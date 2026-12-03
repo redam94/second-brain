@@ -1,0 +1,60 @@
+.prerequisites {
+  margin: 0.5rem 0 1rem 0;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  font-size: 0.9rem;
+
+  & > .note-status {
+    margin: 0 0 0.4rem 0;
+    color: var(--darkgray);
+
+    & > strong {
+      padding: 0.1rem 0.45rem;
+      border-radius: 8px;
+      background-color: var(--highlight);
+      color: var(--secondary);
+    }
+
+    &[data-status="disputed"] > strong,
+    &[data-status="superseded"] > strong {
+      background-color: rgba(190, 80, 40, 0.14);
+      color: #b3501e;
+    }
+  }
+
+  & > details.reading-list {
+    & + details.reading-list {
+      margin-top: 0.4rem;
+    }
+
+    & > summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--dark);
+
+      & > .count {
+        margin-left: 0.2rem;
+        font-weight: 400;
+        color: var(--gray);
+      }
+    }
+
+    & > ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.5rem;
+      margin: 0.4rem 0 0.2rem 0;
+      padding-left: 0;
+
+      & > li {
+        margin: 0;
+
+        & > .unresolved {
+          color: var(--gray);
+        }
+      }
+    }
+  }
+}

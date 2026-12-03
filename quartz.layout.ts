@@ -1,5 +1,6 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import { compareRecentNotes, isIndexOrGenerated } from "./quartz/util/prerequisites"
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -24,6 +25,8 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.TagList(),
+    // prerequisites (depends_on), what the note builds toward (used_by) and its status, before the body
+    Component.Prerequisites(),
   ],
   left: [
     Component.PageTitle(),
@@ -47,6 +50,17 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
+    // the newest notes, on the landing page only: by ingestion date, overview notes first within a day
+    Component.ConditionalRender({
+      component: Component.RecentNotes({
+        title: "Recently added",
+        limit: 8,
+        showTags: false,
+        filter: (file) => !isIndexOrGenerated(file),
+        sort: compareRecentNotes,
+      }),
+      condition: (page) => page.fileData.slug === "index",
+    }),
   ],
 }
 
