@@ -25,3 +25,4 @@ main{position:relative;display:grid;grid-template-columns:320px minmax(0,1fr);he
 @media(max-width:900px){.insights.full .stat-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.insights.full{position:fixed;inset:66px 0 0 0;padding:22px 18px 40px}.insights.full .insight-head{display:block}.insights.full .insight-head h2{margin-bottom:14px;font-size:22px}.insights.full .scope-tabs{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){.loader{animation:none}}
+.excerpt .katex,.snippet .katex{font-size:1.04em}.excerpt .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden}

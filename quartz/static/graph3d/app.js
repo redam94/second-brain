@@ -34,6 +34,16 @@
   let subset = null, clusterOf = new Map(), clusterNames = [];
   const short = (text, max = 60) => text.length > max ? text.slice(0, max - 1).trimEnd() + '…' : text;
   let fitPending = true, firstFit = true;
+  // Note text is set as text; only KaTeX's own output for a marked formula becomes markup.
+  function renderText(el, raw) {
+    el.replaceChildren(...GraphData.segments(raw).map(part => {
+      if (part.text !== undefined) return part.text;
+      const span = document.createElement('span');
+      try { window.katex.render(part.tex, span, { displayMode: part.display, throwOnError: false, strict: 'ignore' }); }
+      catch (_) { span.textContent = part.tex; }
+      return span;
+    }));
+  }
   const listButton = (n, snippet) => {
     const b = document.createElement('button'); b.className = 'result';
     b.dataset.note = n.id;
@@ -42,7 +52,7 @@
     const meta = document.createElement('small');
     const dot = document.createElement('span'); dot.className = 'dot'; dot.dataset.group = n.group; dot.style.background = palette.get(n.group);
     meta.append(dot, `${pretty(n.group)} · ${n.degree} connections`); b.append(title, meta);
-    if (snippet) { const p = document.createElement('span'); p.className = 'snippet'; p.textContent = snippet; b.append(p); }
+    if (snippet) { const p = document.createElement('span'); p.className = 'snippet'; renderText(p, snippet); b.append(p); }
     b.onclick = () => select(n.id); return b;
   };
   function error(message, fatal = true) {
@@ -200,7 +210,7 @@
     showInsights(false);
     if (!passes(n)) { $('topic').value = ''; $('tag').value = ''; subset = null; $('subset').hidden = true; }
     $('detail').hidden = false; $('detail-title').textContent = n.title;
-    $('detail-topic').textContent = pretty(n.group); $('detail-excerpt').textContent = n.excerpt;
+    $('detail-topic').textContent = pretty(n.group); renderText($('detail-excerpt'), n.excerpt);
     $('detail-tags').replaceChildren(...n.tags.map(t => {
       const tag = document.createElement('button'); tag.textContent = t; tag.title = `Show notes tagged ${t}`;
       tag.classList.toggle('active', t === $('tag').value); tag.onclick = () => setTagFilter(t); return tag;
@@ -455,7 +465,7 @@
         $('search-status').textContent = [data.loose && 'No note has every word; showing notes with any of them', data.total > 40 && 'Showing top 40',
           data.total && `${shown} highlighted in the graph`, 'Enter opens first result'].filter(Boolean).join(' · ');
       }
-      if (data.type === 'detail' && data.id === selected) $('detail-excerpt').textContent = data.excerpt + (data.excerpt.length >= 1100 ? '…' : '');
+      if (data.type === 'detail' && data.id === selected) renderText($('detail-excerpt'), data.excerpt + (data.excerpt.length >= 1100 ? '…' : ''));
       if (data.type === 'error') error(data.message, data.phase === 'init');
     };
     worker.postMessage({ type: 'init', url: indexURL.href });

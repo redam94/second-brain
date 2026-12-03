@@ -291,6 +291,27 @@
     if (!id || id === 'index') return new URL('./', base).href;
     return new URL(id.split('/').map(encodeURIComponent).join('/'), base).href;
   }
-  root.GraphData = { normalize, adjacency, neighborhood, idOf, noteURL, analyze };
+  // Note text comes HTML-escaped from the site index, with math marked as $...$ and $$...$$.
+  const entities = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#039': "'" };
+  const decode = value => String(value || '').replace(/&(amp|lt|gt|quot|#0?39);/g, (_, name) => entities[name]);
+  // Inline math may not start or end with a space or be followed by a digit, so prices ("$5 and $10") stay text.
+  const mathPattern = /\$\$([^$]+?)\$\$|\$(?!\s)([^$\n]+?)(?<!\s)\$(?!\d)/g;
+  // Split note text into { text } and { tex, display } parts. The page sets text as text and hands tex to KaTeX.
+  function segments(raw) {
+    const text = decode(raw), out = [];
+    let last = 0;
+    for (const m of text.matchAll(mathPattern)) {
+      if (m.index > last) out.push({ text: text.slice(last, m.index) });
+      out.push({ tex: (m[1] ?? m[2]).trim(), display: m[1] !== undefined });
+      last = m.index + m[0].length;
+    }
+    let tail = text.slice(last);
+    // An excerpt cut mid-formula ends in an unclosed "$..." that looks like TeX: drop it.
+    const open = tail.lastIndexOf('$');
+    if (open >= 0 && /[\\_^{]/.test(tail.slice(open))) tail = tail.slice(0, open).replace(/\$$/, '').trimEnd() + '…';
+    if (tail) out.push({ text: tail });
+    return out;
+  }
+  root.GraphData = { normalize, adjacency, neighborhood, idOf, noteURL, analyze, segments };
   if (typeof module !== 'undefined') module.exports = root.GraphData;
 })(typeof self !== 'undefined' ? self : globalThis);
