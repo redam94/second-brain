@@ -21,3 +21,11 @@ Find entries with: grep "^## \[" _Log.md
 - Hierarchical Models, Posterior Predictive Checking, Potential Outcomes Framework, Instrumental Variables, Differences-in-Differences, Power Analysis and Sample Size, Researcher Degrees of Freedom, Model Selection and Overfitting
 - Each draws on 7 to 10 sources; no flat contradictions between notes were found, so no dispute status was set
 - Concept notes gained used_by and See Also links to their synthesis
+
+## [2026-12-03] repair | Five note-level slips found by the synthesis writers
+- Li et al 2022 - Overview: Bayesian inference no longer listed as Frequentist (source p. 2)
+- Instrumental Variables and Principal Stratification: ^def-cace now states randomization and the exclusion restriction (source Sec. 7a)
+- Hierarchical Models: See Also gloss no longer says non-centring is required
+- Instrumental Variables: See Also gloss no longer calls IV the remedy for activity bias
+- Bayesian Difference in Differences: Card and Krueger heading no longer dated 1992
+- lint: 0 errors before, 0 after; ground: 3 misses before, 3 after

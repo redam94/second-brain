@@ -209,7 +209,7 @@ Hierarchical models appear naturally in causal inference:
 - [[Researcher Degrees of Freedom]] — partial pooling regularizes the researcher-flexibility problem structurally
 - [[Linear Models in Statistical Rethinking]] — the single-level Gaussian model that hierarchical models extend (McElreath Ch. 4 → Ch. 12)
 - [[Generalized Linear Models]] — hierarchical GLMs add group-level random effects to non-Gaussian likelihoods
-- [[Efficient MCMC]] — HMC with non-centered parameterization is required for efficient sampling from hierarchical posteriors
+- [[Efficient MCMC]] — HMC and reparameterization for sampling hierarchical posteriors; non-centring helps when the data are weak, while the centred form can be better when they are strong ([[Betancourt 2015 - Gibbs, Random-Walk Metropolis and Reparameterisation]])
 - [[Power Analysis and Sample Size]] — multilevel models improve effective power by pooling information across groups
 - [[Empirical Bayes - Overview]] — empirical-Bayes estimation of the prior, the frequentist analogue of hierarchical pooling
 - [[Local vs Global Forecasting Models]] — partial pooling analogy for cross-series learning

@@ -45,7 +45,7 @@ aliases:
 
 The paper addresses: *What is the Bayesian approach to causal inference, and what are its unique strengths and challenges?*
 
-Three Frequentist inferential approaches exist within the potential outcomes framework: Fisher randomization testing, Neymanian repeated-sampling evaluation, and Bayesian inference. This review focuses on the Bayesian approach, which has been underrepresented in the literature relative to Frequentist methods.
+Three primary inferential approaches exist within the potential outcomes framework: the Fisherian randomization test, Neymanian repeated-sampling evaluation, and Bayesian inference. The first two belong to the Frequentist paradigm and have been dominant. This review focuses on the third, the Bayesian approach.
 
 **Key contributions**:
 1. Systematic review of Bayesian causal inference structure (factorization, prior independence, estimands)

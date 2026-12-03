@@ -103,9 +103,9 @@ Unlike the frequentist approach (which gives only a point estimate + CI), the Ba
 - Decision-theoretic loss functions
 - Full propagation into downstream calculations
 
-## Classic Application: Card & Krueger (1992)
+## Classic Application: Card & Krueger's Minimum Wage Study
 
-New Jersey raised minimum wage; Pennsylvania did not. DiD estimates:
+New Jersey raised its minimum wage in April 1992; Pennsylvania did not. The tutorial cites the 1993 version of the study; the published article is Card and Krueger (1994), the citation [[Differences-in-Differences]] uses. DiD estimates:
 
 $$
 \hat{\Delta}_\text{DiD} = (\bar{y}_\text{NJ,post} - \bar{y}_\text{NJ,pre}) - (\bar{y}_\text{PA,post} - \bar{y}_\text{PA,pre})
