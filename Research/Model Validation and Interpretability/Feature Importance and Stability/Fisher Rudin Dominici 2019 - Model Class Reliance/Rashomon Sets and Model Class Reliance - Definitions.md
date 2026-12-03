@@ -154,7 +154,7 @@ The authors deliberately say "model reliance" rather than "importance" to signal
 ^ex-why-one-model-s
 
 > [!example] Marketing analogue
-> In weekly media data with 52-156 rows, a class of saturating-adstock regressions with ridge penalties often contains fits that attribute a sales lift to TV and equally good fits that attribute it to branded search. The Rashomon set makes the competing stories explicit. MCR for each channel's spend reports how much any acceptable model must, or could, lean on that channel. Compare [[Challenges and Opportunities in Media Mix Modeling]] and [[MMM Model Selection and Application]].
+> In weekly media data with 52-156 rows, a class of saturating-adstock regressions with ridge penalties often contains fits that attribute a sales lift to TV and equally good fits that attribute it to branded search. The Rashomon set makes the competing stories explicit. MCR for each channel's spend reports how much any acceptable model must, or could, lean on that channel. Compare [[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview|Challenges and Opportunities in Media Mix Modeling]] and [[MMM Model Selection and Application]].
 ^ex-marketing-analogue
 
 ## Connections

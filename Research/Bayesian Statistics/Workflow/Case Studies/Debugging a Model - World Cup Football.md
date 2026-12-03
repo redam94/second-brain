@@ -209,6 +209,8 @@ aliases:
 >
 > "**Running this model, there is no difference in the posterior up to usual Monte Carlo variation.**"
 
+^def-formulation-2-marginalize-the-latent-var
+
 > [!important] Formulation 3 — the continuous model *is* the midpoint approximation
 > $$
 > \int_{y_i-0.5}^{y_i+0.5} p(z_i \mid \cdot)\, dz_i \approx \big((y_i+0.5)-(y_i-0.5)\big)\, p(y_i \mid \cdot) = p(y_i \mid \cdot)

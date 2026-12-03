@@ -39,7 +39,7 @@ concept_count: 9
 | Ljung-Box admissibility filter | [[Bergmeir 2018 - Sunspot Example with Ljung-Box Residual Filter]] | algorithm | [[Model Testing and Specification]] | 763/1,560 configs pass; CV pick RMSE 2.247 vs OOS pick 2.281 |
 | Decision rule | [[Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits]] | algorithm | Theorem 1 | Lag-only and white residuals → K-fold; otherwise time-ordered |
 | Rolling origin / blocked / nested CV | [[Out-of-Sample Validation for Time-Series Models]] | synthesis | [[Forecast Evaluation and Backtesting]] | Nested outer/inner windows remove selection-on-holdout bias (inner min 0.957 vs honest outer 1.027); random K-fold understates a flexible model's error by 39%, blocked CV does not; rolling-origin CRPS backtest: skill 0.281 vs seasonal naive, model undercovers (0.731 vs 0.80) |
-| Null baselines | [[Out-of-Sample Validation for Time-Series Models]] | synthesis | [[Spurious Regression and Nonsense Correlations]] | Naive beats a spurious driver model in 99.8% of simulated runs; random-ranking permutation test (8 channels: ρ = 0.76, exact p = 0.018) |
+| Null baselines | [[Out-of-Sample Validation for Time-Series Models]] | synthesis | [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]] | Naive beats a spurious driver model in 99.8% of simulated runs; random-ranking permutation test (8 channels: ρ = 0.76, exact p = 0.018) |
 
 ## Notes
 
@@ -59,7 +59,7 @@ concept_count: 9
 
 ## See Also
 
-- [[Spurious Regression and Nonsense Correlations]]: sibling note in Time Series Validation; why trending regressors break shuffled CV.
+- [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]]: sibling note in Time Series Validation; why trending regressors break shuffled CV.
 - [[Granger 2003 - Spurious Regression and Cointegration - Overview]]
 - [[Forecast Evaluation and Backtesting]]: rolling origin, MASE, WQL.
 - [[Cross Validation Checking]]: LOO-CV for exchangeable data.

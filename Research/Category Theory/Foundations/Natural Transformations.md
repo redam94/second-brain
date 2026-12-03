@@ -77,6 +77,8 @@ If functors are maps between categories, natural transformations are maps betwee
 >
 > In particular, for a functor $H: \mathcal{B} \to \mathcal{C}$ and $\alpha: F \Rightarrow G: \mathcal{A} \to \mathcal{B}$, the **whiskering** $H\alpha: HF \Rightarrow HG$ has $(H\alpha)_A = H(\alpha_A)$.
 
+^def-definition-horizontal-composition-whiske
+
 ### The Interchange Law
 
 Vertical and horizontal composition satisfy the **interchange law**:

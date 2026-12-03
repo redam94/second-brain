@@ -15,12 +15,12 @@ folder: "Model Validation and Interpretability/Feature Importance and Stability/
 doc_type: paper
 depends_on:
   - "[[Variance-Based Sensitivity and Sobol Indices]]"
-  - "[[Bias in Random Forest Variable Importance]]"
+  - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]]"
 used_by:
   - "[[Hooker Mentch Zhou 2021 - Linear Simulation Design and Theorem 1]]"
   - "[[Hooker Mentch Zhou 2021 - Extrapolation Mechanism in Forests and Neural Nets]]"
   - "[[Hooker Mentch Zhou 2021 - Conditional and Relearning Importance Measures]]"
-  - "[[Problems with Shapley-Value Feature Importance]]"
+  - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]]"
   - "[[Hooker Mentch Zhou 2021 - Partial Dependence Alternatives and Conclusions]]"
 aliases:
   - Permute-and-Predict
@@ -82,7 +82,7 @@ The paper opens by noting that machine-learning models are "algebraically comple
 
 ### Prior evidence of correlation bias (§1, p. 3)
 
-- **Strobl et al. (2007)**: in classification trees, OOB permutation importance is biased toward features that are correlated with others and/or have many categories; bootstrapping makes this worse. See [[Bias in Random Forest Variable Importance]].
+- **Strobl et al. (2007)**: in classification trees, OOB permutation importance is biased toward features that are correlated with others and/or have many categories; bootstrapping makes this worse. See [[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]].
 - **Archer & Kimes (2008)**: performance improves when signal features are uncorrelated with noise features.
 - **Nicodemus et al. (2010)**: a large simulation; OOB measures overestimate correlated predictors.
 - **Toloşi & Lengauer (2011)** (cited in §4): the same pattern in feature ranking.
@@ -166,7 +166,7 @@ Full definitions and theorems: [[Hooker Mentch Zhou 2021 - Conditional and Relea
 ## Connections
 
 - Sobol-index view of importance under independence: [[Variance-Based Sensitivity and Sobol Indices]].
-- The off-manifold issue for SHAP value functions: [[Problems with Shapley-Value Feature Importance]]; causal defence of interventional evaluation: [[Feature Relevance as a Causal Problem]].
+- The off-manifold issue for SHAP value functions: [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]]; causal defence of interventional evaluation: [[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview|Feature Relevance as a Causal Problem]].
 - Permutation **tests**, which permute to build a null distribution, are a different use of permutation: [[Permutation Tests and Exact Inference]].
 - Tree-based learners whose extrapolation drives the bias: [[Honest Trees and Causal Forests]].
 

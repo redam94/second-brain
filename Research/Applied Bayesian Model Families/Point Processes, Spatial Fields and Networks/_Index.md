@@ -47,6 +47,14 @@ E07, E18-E21, E23, E65, E79, E86, E89 — see the [worked examples page](https:/
 - [[raw/Riebler 2016 - BYM2 An Intuitive Bayesian Spatial Model for Disease Mapping.pdf]]
 - [[raw/Simpson 2016 - Going Off Grid LGCP Inference.pdf]]
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Network Outcome Models Concept Notes/_Index|Network Outcome Models Concept Notes]] — Concept notes written without a single raw source, each citing its literature in the body.
+- [[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Spatial Fields Concept Notes/_Index|Spatial Fields Concept Notes]] — Concept notes written without a single raw source, each citing its literature in the body.
+- [[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Structure Learning and Phylogenetics Concept Notes/_Index|Structure Learning and Phylogenetics Concept Notes]] — Concept notes written without a single raw source, each citing its literature in the body.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[../_Index|Applied Bayesian Model Families]] — sibling clusters

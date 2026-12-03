@@ -24,6 +24,7 @@ used_by:
   - "[[Conditional Permutation Importance (Strobl 2008 Algorithm)]]"
   - "[[Strobl 2008 - Correlated Predictor Selection in Tree Ensembles]]"
   - "[[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]]"
+  - "[[Permute-and-Predict Extrapolation in Variable Importance]]"
 aliases:
   - Strobl et al 2007
   - Bias in Random Forest Variable Importance

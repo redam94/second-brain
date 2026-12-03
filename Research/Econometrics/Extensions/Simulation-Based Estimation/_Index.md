@@ -3,7 +3,7 @@ title: "Index: Simulation-Based Estimation"
 tags:
   - type/index
   - source/ingested
-parent: "[[../Extensions/_Index|Extensions]]"
+parent: "[[Research/Econometrics/Extensions/_Index|Extensions]]"
 date_updated: 2026-06-27
 concept_count: 15
 ---

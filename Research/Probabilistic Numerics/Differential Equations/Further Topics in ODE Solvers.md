@@ -50,6 +50,8 @@ This note collects Ch. 41 (Further Topics) and Ch. 42 (the Part VII frontier). T
 >
 > If $f$ is **linear**, $f(x,t)=M(t)x + s(t)$, the likelihood is linear and the posterior is closed-form GP regression (John et al. 2019; from PDE solvers Cockayne et al. 2017a). Nonlinear $f$: quasi-linearisation (Newton's method partitioning into linear BVPs).
 
+^def-bvp-posterior-eq-41-1
+
 To retain the fast **linear-time** state-space formulation, Krämer & Hennig (2021) extend the IWP SSM (38.10)–(38.13) by adding the Dirac likelihood
 $$
 p(x_T\mid x_N) = \delta(x_T - H_0 x_N),
@@ -66,6 +68,8 @@ so $x_T$ enters as data on $x(T)=H_0 x_N$. Inference is then as for IVPs (EKS0/E
 > p(z\mid\theta) = \int p(z\mid x_\theta)p(x_\theta\mid\theta)\,dx_\theta \stackrel{\text{unaware}}{=} \mathcal{N}(z; \hat x_\theta, \sigma^2 I_M).
 > $$
 
+^def-ode-inverse-problem-eq-41-241-5
+
 Inserting a **probabilistic** ODE solver's output $p(x_\theta\mid\theta)$ (a carefully designed distribution, not a Dirac) into the integral yields the **uncertainty-aware likelihood**. For the EKF0 this is Gaussian:
 $$
 p(z\mid\theta) = \mathcal{N}(z; m_\theta,\, P + \sigma^2 I_M), \tag{41.12}
@@ -80,6 +84,8 @@ where $m_\theta$ is the solver's posterior mean and $P$ its posterior covariance
 > These gradient and Hessian estimators come **almost for free** (products of precomputable $K$ and already-computed function evaluations), whereas classically they require expensive sensitivity analysis. Their scale is inversely coupled to the combined numerical+statistical uncertainty $P+\sigma^2 I_M$, inheriting the uncertainty-awareness. ^thm-grad
 >
 > Twice-differentiable, cheap-gradient likelihoods **greatly increase sample efficiency** of MCMC / optimisation-based inverse-problem solvers, improving overall speed. For perturbative solvers the analogous Bayesian inverse-problem posterior is $p(\theta\mid z)\propto p(\theta)\int p(z\mid x_\theta)p_h(x_\theta\mid\theta)\,dx_\theta$ (Eq. 41.6), approximated e.g. by pseudo-marginal MCMC (Lie, Sullivan & Teckentrup 2018 proved convergence as $h\to 0$).
+
+^thm-free-gradient-and-hessian-estimators-fro
 
 ### §41.3 Consolidating numerics and statistics — the keystone
 

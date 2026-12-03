@@ -154,6 +154,8 @@ aliases:
 > influential *and* the approximation is unreliable for it. The threshold used in this book is
 > $\hat{k} < 0.7$; see [[Influence of Likelihood and Prior]].
 
+^def-route-1-importance-weights-from-psis-loo
+
 > [!definition] Route 2 — data removal as a gradient in a larger model space
 > "An alternative approach to importance weighting is to frame the removal of data points as **a gradient
 > in a larger model space.** Suppose we have a simple independent likelihood $\prod_{i=1}^n p(y_i|\theta)$

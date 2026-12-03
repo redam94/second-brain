@@ -266,6 +266,8 @@ and compared."
 > "Asymptotic results can supply some insight into finite-sample performance, but **we generally prefer to
 > consider the posterior distribution that is in front of us.**"
 
+^def-measuring-the-information-provided-by-an
+
 ## Examples
 
 > [!example] Exercise 8.4 — partial pooling under an extreme outlier (Ch. 8.6, p. 155)

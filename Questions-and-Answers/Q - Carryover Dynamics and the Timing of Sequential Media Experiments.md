@@ -57,6 +57,8 @@ Adstock is literally a hidden accumulator that evolves over time and drives obse
 > [!definition] Carryover as a state-space model ([[Linear-Gaussian State-Space Models]])
 > A state-space model pairs a **transition equation** for a hidden Markov state $\mathbf x_k$ with an **observation equation** linking measurements $\mathbf y_k$ to that state. Encode the adstock accumulator as (part of) $\mathbf x_k$: it decays by $\alpha_m$ each period (transition) and, after saturation, contributes to sales (observation). Delayed outcomes are then just observations of a slowly-decaying state.
 
+^def-carryover-as-a-state-space-model-linear
+
 With this framing, [[Bayesian Filtering and Smoothing|Kalman filtering/smoothing]] attributes delayed sales back to the exposures that caused them, in $\mathcal O(N)$ time, and naturally handles the **lag between acting and observing**. The [[Bayesian Structural Time-Series Model|BSTS/CausalImpact]] approach is exactly this: a state-space decomposition (trend + seasonality + regression) whose posterior predictive gives the counterfactual over the **post-intervention period** — the right tool to read a geo-holdout whose effect trails off gradually (see [[Q - Encoding a Geo-Holdout as a Bayesian Experimental Design and Computing Its EIG]]).
 
 ### 5. Consequence D — delayed information changes the adaptive schedule

@@ -22,6 +22,7 @@ used_by:
   - "[[Granger 2003 - Spurious Regression Monte Carlo in Python]]"
   - "[[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview]]"
   - "[[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]]"
+  - "[[Out-of-Sample Validation for Time-Series Models]]"
 aliases:
   - Spurious Regression and Nonsense Correlations
   - Spurious Regression

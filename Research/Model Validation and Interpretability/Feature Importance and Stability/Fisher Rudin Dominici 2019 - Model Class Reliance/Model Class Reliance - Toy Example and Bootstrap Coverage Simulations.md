@@ -15,7 +15,7 @@ doc_type: paper
 depends_on:
   - "[[Model Reliance - Permutation Importance as a U-Statistic]]"
   - "[[Model Class Reliance - Binary Search Computation]]"
-  - "[[Simulation Studies for Evaluating Statistical Methods (ADEMP)]]"
+  - "[[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]]"
 used_by:
   - "[[Model Class Reliance - Recidivism Case Study]]"
   - "[[Model Class Reliance - Discussion, Limitations and Extensions]]"
@@ -34,7 +34,7 @@ aliases:
 
 ## Overview
 
-The two experiments have different jobs. The toy example builds intuition for the three importance notions in a single sample. The simulation tests the central claim: MCR can cover the reliance of an *unknown* true function $f_0$ even when the class is misspecified, provided some good model in the class matches $f_0$'s reliance. Read through [[Simulation Studies for Evaluating Statistical Methods (ADEMP)|ADEMP]]: the **A**im is coverage of $MR(f_0)$; the **D**ata-generating mechanisms vary $\gamma$ and $n$; the **E**stimand is $MR(f_0)$ for $X_1$ and $X_2$; the **M**ethods are MCR-Linear and Standard-Linear; the **P**erformance measure is coverage of nominal 95% CIs.
+The two experiments have different jobs. The toy example builds intuition for the three importance notions in a single sample. The simulation tests the central claim: MCR can cover the reliance of an *unknown* true function $f_0$ even when the class is misspecified, provided some good model in the class matches $f_0$'s reliance. Read through [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|ADEMP]]: the **A**im is coverage of $MR(f_0)$; the **D**ata-generating mechanisms vary $\gamma$ and $n$; the **E**stimand is $MR(f_0)$ for $X_1$ and $X_2$; the **M**ethods are MCR-Linear and Standard-Linear; the **P**erformance measure is coverage of nominal 95% CIs.
 
 ## Main Content
 
@@ -139,7 +139,7 @@ The two experiments have different jobs. The toy example builds intuition for th
 ## Connections
 
 - Bootstrapping a single selected model ignores model-selection uncertainty, one face of the [[Garden of Forking Paths]]. MCR's bootstrap over the *Rashomon set* partly restores it.
-- Simulation-design checklist: [[Designing Simulated-Data Experiments]], [[Simulation Studies for Evaluating Statistical Methods (ADEMP)]], [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]]. The paper reports no Monte Carlo SEs for coverage and gives no explicit number of simulation repetitions in the text.
+- Simulation-design checklist: [[Designing Simulated-Data Experiments]], [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]], [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]]. The paper reports no Monte Carlo SEs for coverage and gives no explicit number of simulation repetitions in the text.
 - Coverage under misspecification is a recurring validation theme: [[Cross Validation Checking]], [[Simulation-Based Calibration - Overview]].
 
 ## See Also

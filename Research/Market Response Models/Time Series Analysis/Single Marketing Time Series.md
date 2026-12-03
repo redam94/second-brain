@@ -38,6 +38,7 @@ used_by:
   - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
   - "[[Granger 2003 - Econometrics, Integrated Series and the String-of-Pearls Picture]]"
   - "[[Granger 2003 - Spurious Regression and Cointegration - Overview]]"
+date_ingested: 2026-04-11
 ---
 
 # Single Marketing Time Series

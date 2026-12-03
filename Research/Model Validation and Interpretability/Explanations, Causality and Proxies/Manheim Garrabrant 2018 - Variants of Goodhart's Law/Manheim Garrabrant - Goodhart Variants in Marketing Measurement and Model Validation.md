@@ -148,5 +148,5 @@ for x in [1, 2, 3, 4]:
 ## See Also
 - [[Manheim Garrabrant 2018 - Variants of Goodhart's Law - Overview]] — taxonomy and source map
 - [[Kumar et al - Shapley Values in Normative Model Evaluation]] — explanations as a proxy for model validity
-- [[Model Risk Management (SR 11-7)]] and [[NIST AI Risk Management Framework]] — governance responses
+- [[SR 11-7 - Model Risk Management Guidance - Overview|Model Risk Management (SR 11-7)]] and [[NIST AI RMF 1.0 - Overview|NIST AI Risk Management Framework]] — governance responses
 - [[Blake 2015 - Consumer and Product Heterogeneity in Paid Search Response]] — attributed vs incremental sales divergence

@@ -62,6 +62,8 @@ For contravariant functors $F: \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$, repr
 > [!definition] Definition: Bifunctor Hom
 > The **hom bifunctor** $\mathcal{A}(-,-): \mathcal{A}^{\mathrm{op}} \times \mathcal{A} \to \mathbf{Set}$ sends $(B,C) \mapsto \mathcal{A}(B,C)$ and $(f: B' \to B, g: C \to C') \mapsto (h \mapsto g \circ h \circ f)$.
 
+^def-definition-bifunctor-hom
+
 ### Generalized Elements
 
 > [!definition] Definition 4.1.25: Generalized Element

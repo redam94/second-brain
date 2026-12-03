@@ -71,6 +71,8 @@ The decisive feature is that $\tau$ is **informed by how much the groups actuall
 > $$
 > so the correction is strongest exactly when between-group variance is small relative to sampling variance. In the eight-schools simulation this cuts "at least one significant comparison" from 47% of replications to 5% and raises correct-sign claims from 63% to 89%.
 
+^thm-theorem-z-score-shrinkage-factor-partial
+
 This is why [[Type S and Type M Errors]] recommends multilevel models: shrinkage repairs the point estimates that underpowered comparisons exaggerate, rather than only widening intervals.
 
 ### The same idea in seven costumes

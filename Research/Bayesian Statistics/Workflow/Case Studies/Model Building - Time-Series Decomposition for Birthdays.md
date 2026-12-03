@@ -270,6 +270,8 @@ aliases:
 > (Piironen and Vehtari 2017b), expressing the assumption that most individual day-of-year effects will be
 > small but with occasional large values.**"
 
+^def-five-models-each-adding-one-component-ch
+
 > [!warning] Two bugs found by fast iteration
 > **The double intercept.** "**The first version of model 2 with the added periodic component turned out to be
 > slow. With the default MCMC options the inference would have taken hours, but with the short chains it was

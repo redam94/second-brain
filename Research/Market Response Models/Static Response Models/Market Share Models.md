@@ -29,6 +29,7 @@ used_by:
   - "[[Price and Distribution Effects]]"
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[BLP Demand Estimation - Overview]]"
+date_ingested: 2026-04-11
 ---
 
 # Market Share Models

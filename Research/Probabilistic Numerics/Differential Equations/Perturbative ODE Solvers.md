@@ -46,6 +46,8 @@ Let $\Psi_h : \mathbb{R}^d\to\mathbb{R}^d$ be a classical deterministic solver o
 > [!definition] Uniform local error (Assumption 40.1)
 > $\sup_{u\in\mathbb{R}^d}\|\Psi_h(u) - \Phi_h(u)\| \le C h^{q+1}$ for all $h>0$, with $\Phi_h$ the true flow map (Eq. 37.2). Then the local step error $\varepsilon_n(h_n) := \Psi_{h_n}(\hat x(t_{n-1})) - \Phi_{h_n}(\hat x(t_{n-1}))$ is $\mathcal{O}(h_n^{q+1})$.
 
+^def-uniform-local-error-assumption-40-1
+
 Model this unknown error by a random variable and add it after every step:
 
 > [!definition] Additive-noise perturbative solver (Eqs. 40.2–40.3, Conrad et al. 2017)
@@ -55,6 +57,8 @@ Model this unknown error by a random variable and add it after every step:
 > where $\xi_n(h_n) := \int_0^{h_n}\chi_n(s)\,ds$ models the off-mesh error accumulation, with $\{\chi_n\}$ **independent** zero-mean GPs on $[0,h_n]$ satisfying $\mathbb{E}(\|\xi_n(t)\xi_n(t)^\top\|_F^2) \le C t^{2p+1}$ (Assumption 40.2) — i.e. local standard deviation of order $p + 1/2$. Each random draw $\{\hat X_n\}$ is a numerically possible trajectory. ^def-additive
 >
 > Note the key contrast with ODE filters: filters put their probabilistic model (the prior) on $x$ via the SDE (38.4); perturbative solvers put their model (40.2) on the numerical *error*.
+
+^def-additive-noise-perturbative-solver-eqs-4
 
 > [!theorem] Mean-square convergence (Theorem 40.5, Lie–Stuart–Sullivan 2019; from Conrad et al. 2017)
 > Suppose Assumptions 40.1, 40.2 hold, fix $x_0$; assume the flow map is globally Lipschitz with $\text{Lip}(\Phi_t)\le 1 + Ct$ (Assumption 40.4, holds if $f$ globally Lipschitz), $\Psi_t(Y)\in L^2$. With $h := \max_n h_n$ there is $C>0$ (independent of $h$) such that
@@ -90,6 +94,8 @@ The additive-noise method has two drawbacks: (i) for fixed $h$ the extra noise u
 > and the global maximum of expected errors is of rate $\min(p,q)$. ^thm-conv-step
 >
 > *Proof sketch.* See Abdulle & Garegnani (2020, Thm. 2). As before, recommend $p=q$. $\square$
+
+^thm-mean-square-convergence-randomised-steps
 
 Both methods are **frequentist**: they sample i.i.d. approximations of $x(t)$. This contrasts with the **particle ODE filter** ([[ODE Filters and Smoothers]]), which is Bayesian and computes a *dependent* set of samples approximating the true posterior.
 

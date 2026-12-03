@@ -115,7 +115,7 @@ aliases:
 
 - Extends [[Cross Validation Checking]] (LOO-CV for exchangeable data) to dependent, purely autoregressive data.
 - Refines the blanket "never shuffle time series" warning in [[Forecast Evaluation and Backtesting]]. The warning is right outside this theorem's conditions and too strict inside them.
-- Trending exogenous regressors fall outside the theorem. See [[Spurious Regression and Nonsense Correlations]] and [[Granger 2003 - Spurious Regression and Cointegration - Overview]].
+- Trending exogenous regressors fall outside the theorem. See [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]] and [[Granger 2003 - Spurious Regression and Cointegration - Overview]].
 - Monte Carlo evaluation of estimators: [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]].
 - Model selection by held-out error and its optimism: [[Model Selection and Overfitting]], [[Model Selection Using Predictive Performance]], [[Researcher Degrees of Freedom]].
 - Purely autoregressive ML forecasters to which the result applies: [[DeepAR and Global Autoregressive Neural Forecasters]], [[Local vs Global Forecasting Models]].

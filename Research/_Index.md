@@ -126,6 +126,12 @@ concept_count: 1375
 - [[Applied Bayesian Model Families/raw/Cinelli Hazlett 2020 - Making Sense of Sensitivity.pdf|Cinelli & Hazlett 2020]], [[Applied Bayesian Model Families/raw/Teh 2010 - Dirichlet Process.pdf|Teh 2010]], [[Applied Bayesian Model Families/raw/Rabiner 1989 - A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition.pdf|Rabiner 1989]], [[Applied Bayesian Model Families/raw/Chipman 2010 - BART Bayesian Additive Regression Trees.pdf|Chipman et al. 2010]] and 49 more — applied Bayesian model families (2026-11-08); full list in [[Research/Applied Bayesian Model Families/_Index|Applied Bayesian Model Families]]
 - [[Market Response Models/raw/Blake Nosko Tadelis 2015 - Consumer Heterogeneity and Paid Search Effectiveness.pdf|Blake, Nosko & Tadelis 2015]] — eBay paid-search field experiment (Econometrica 83(1); NBER WP 20171) (2026-10-13)
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Category Theory/_Index|Category Theory]] — This folder contains notes ingested from *Basic Category Theory* by Tom Leinster (Cambridge, 2014; arXiv 1612.09375v2), plus a Monads sub-topic from Riehl's *Category Theory in Context* (Ch. 5).
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Clippings/_Index|Clippings]] — Web articles and saved content

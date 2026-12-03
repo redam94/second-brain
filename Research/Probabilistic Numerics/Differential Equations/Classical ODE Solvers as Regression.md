@@ -71,6 +71,8 @@ where $x(t) = \Phi_t(a)$ solves the IVP with $x(0) = a$. Standard solvers extrap
 > \Big\{ \Phi_0(\hat{x}(t)) \stackrel{!}{=} \hat{x}(t), \quad \tfrac{\partial^i}{\partial t^i}\Phi_t(\hat{x}(t))\big|_{t=0} \stackrel{!}{=} f^{\langle i\rangle}(\hat{x}(t)); \; i = 1,\dots,p \Big\}. \tag{37.5}
 > $$
 
+^thm-order-of-a-classical-solver-37
+
 Single-step methods collect additional Taylor information at sub-steps of $[t, t+h]$; multistep methods reuse information $\{y_{t-h}, y_{t-2h}, \dots\}$ from previous steps. Both build a better polynomial extrapolation of $\Phi$; Nordsieck (1962) already observed that *all* such methods are equivalent to finding an approximating polynomial.
 
 ### Uncertainty-unawareness: the false data assignment

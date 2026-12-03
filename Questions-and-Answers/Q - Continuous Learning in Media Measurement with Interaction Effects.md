@@ -84,6 +84,8 @@ Shrinkage controls variance, but to actually *learn* the decision-relevant inter
 > $$
 > The optimal next experiment is $\xi^\*=\arg\max_\xi \mathrm{EIG}(\xi)$.
 
+^def-expected-information-gain-expected-infor
+
 Point $\theta$ at the **interaction coefficients you are still uncertain about and that move the budget decision**, and EIG-maximization automatically proposes the test that best resolves them — instead of testing all cells, you test the few that pay for themselves in information.
 
 - **Continuous, adaptive loop.** [[Sequential and Adaptive BED]] (Bayesian adaptive design) chooses each experiment $\xi_t$ from the current posterior $p(\theta\mid h_{t-1})$ by maximizing the **incremental EIG** — literally the design → run → infer → repeat loop of §1.

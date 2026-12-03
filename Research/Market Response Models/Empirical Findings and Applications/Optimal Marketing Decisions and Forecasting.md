@@ -29,6 +29,7 @@ used_by:
   - "[[Q - Budget Allocation Under Power Laws from Chinchilla to Media Mix]]"
   - "[[Q - Optimizing Media Spend on CLV with Delayed Feedback]]"
   - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
+date_ingested: 2026-04-11
 ---
 
 # Optimal Marketing Decisions and Forecasting

@@ -22,6 +22,7 @@ depends_on:
   - "[[Parameter Estimation in Market Response]]"
   - "[[Optimal Marketing Decisions and Forecasting]]"
 used_by: []
+date_ingested: 2026-04-11
 ---
 
 # Implementation of Market Response Models

@@ -423,6 +423,8 @@ aliases:
 > the distribution, effectively moving around this sphere more efficiently.**" See
 > [[The Typical Set and the Log Posterior Density]].
 
+^def-high-dimensions-the-rule
+
 > [!warning] The mixture likelihood is unbounded — always
 > For $p(y|\mu,\sigma,\lambda) = \prod_i \left(\sum_k \lambda_k \,\text{normal}(y_i|\mu_k,\sigma_k)\right)$
 > (Eq. 12.1):

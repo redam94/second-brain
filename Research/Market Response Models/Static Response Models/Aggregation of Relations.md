@@ -23,6 +23,7 @@ used_by:
   - "[[Design of Static Response Models]]"
   - "[[Carryover Effects and Distributed Lags]]"
   - "[[Granger 2003 - Forecasting, Decision Science and Aggregation]]"
+date_ingested: 2026-04-11
 ---
 
 # Aggregation of Relations

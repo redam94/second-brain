@@ -154,6 +154,8 @@ relationships among models along that path.**"
 > "Shortcuts are important for humans as well as computers, and **shortcuts help explain why the
 > typical workflow is iterative.**"
 
+^def-the-template-design-pattern-approach-ch
+
 > [!important] In defense of the cookbook
 > "Despite the negative connotations of 'cookbook analysis,' we think **templates can be useful as
 > starting points and comparison points to more elaborate analyses.**" And a reflexive argument: "if we

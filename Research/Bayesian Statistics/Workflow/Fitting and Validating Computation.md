@@ -27,6 +27,7 @@ expanded_by:
   - "[[Initial Values, Adaptation, and Warmup]]"
   - "[[SBC in the Workflow]]"
   - "[[Effective Sample Size and Monte Carlo Standard Error]]"
+aliases: []
 ---
 
 > [!info] Expanded in the 2026 textbook

@@ -16,9 +16,9 @@ doc_type: paper
 depends_on:
   - "[[Manheim Garrabrant - Goodhart Setup with Regulator, Goal and Proxy]]"
 used_by:
-  - "[[Model Risk Management (SR 11-7)]]"
-  - "[[NIST AI Risk Management Framework]]"
-  - "[[SHAP and Causal Interpretation of Predictive Models]]"
+  - "[[SR 11-7 - Model Risk Management Guidance - Overview|Model Risk Management (SR 11-7)]]"
+  - "[[NIST AI RMF 1.0 - Overview|NIST AI Risk Management Framework]]"
+  - "[[Dillon et al - SHAP and Causal Insights - Overview|SHAP and Causal Interpretation of Predictive Models]]"
   - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]"
   - "[[Liang 2022 - Related Work, Missing Pieces and Limitations]]"
   - "[[Wang 2018 - Evaluation Protocol and Scoring]]"

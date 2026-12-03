@@ -55,6 +55,8 @@ The key conceptual move (Skilling 1991; Hennig & Hauberg 2014; Chkrebtii et al. 
 >
 > Symbols: $x(t)$ the solution/state at time $t$; $x'(t) = \tfrac{d}{dt}x(t)$ its time derivative; $f$ the vector field mapping state to derivative; $x_0$ the (known) initial state; $[0,T]$ the time interval; $d$ the state dimension.
 
+^def-ode-and-ivp-def-36-1-36-2
+
 Restriction to **first-order autonomous** ODEs is without loss of generality: an $n$th-order ODE $x^{(n)}(t) = f(x^{(n-1)}(t),\dots,x(t))$ is reduced to first order by stacking derivatives into an augmented state $\bar{x} := [x, x', \dots, x^{(n-1)}]^\top$; and a non-autonomous $f(x(t),t)$ is analogous. (Notation is decluttered by hiding $t$.)
 
 ### Well-posedness: existence, uniqueness, regularity
@@ -67,6 +69,8 @@ Not every IVP has a well-defined solution (multiple solutions, or blow-up before
 > \|f(x) - f(y)\| \le L_U \|x - y\|, \qquad \forall x,y \in U.
 > $$
 
+^def-local-lipschitz-assumption-assumption-36
+
 > [!theorem] Picard–Lindelöf (Theorem 36.4)
 > Under Assumption 36.3, choose $\delta > 0$ with $\overline{B_\delta(x_0)} := \{x : \|x - x_0\| \le \delta\} \subseteq V$ and set $M := \sup_{x \in \overline{B_\delta(x_0)}} \|f(x)\|$. Then there is a **unique local solution** $x : [0, \delta/M] \to \mathbb{R}^d$. If $V = \mathbb{R}^d$ and $M < \infty$, the unique global solution exists on $[0,\infty)$. ^thm-picard
 
@@ -74,6 +78,8 @@ Not every IVP has a well-defined solution (multiple solutions, or blow-up before
 > Under Assumption 36.3 and Assumption 36.5 ($f \in C^{q-1}(V, \mathbb{R}^d)$, i.e. $f$ is $(q-1)$-times continuously differentiable, for some $q \in \mathbb{N}$), the unique solution is **one order more regular than $f$**: $x \in C^q([0,T], \mathbb{R}^d)$. ^thm-regularity
 >
 > *Proof sketch.* Induction over $q$. Base case $q=1$: continuity of $f$ plus the fundamental theorem of calculus applied to the ODE. Inductive step: differentiate the ODE $x' = f(x)$ once more, using $f \in C^{q}$. $\square$
+
+^thm-regularity-of-ivp-solutions-theorem-36-6
 
 This regularity is the crucial fact exploited by probabilistic solvers: if $f$ is smooth, the solution has $q$ well-defined derivatives that can be **modelled explicitly in a state-space representation** and extrapolated by Taylor polynomials.
 

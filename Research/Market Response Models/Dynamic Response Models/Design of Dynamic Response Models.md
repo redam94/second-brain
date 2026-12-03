@@ -27,6 +27,7 @@ used_by:
   - "[[Implementation of Market Response Models]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
   - "[[Single Marketing Time Series]]"
+date_ingested: 2026-04-11
 ---
 
 # Design of Dynamic Response Models

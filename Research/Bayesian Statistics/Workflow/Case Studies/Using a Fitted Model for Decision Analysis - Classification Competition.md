@@ -171,6 +171,8 @@ aliases:
 > $\theta$ and $\sigma$ — the "simulate first, summarize last" discipline of
 > [[Simulation to Express Uncertainty]] applied to a derived quantity.
 
+^def-computing-classification-probabilities-i
+
 ### Step 4 — the decision, and its evaluation
 
 > [!example] Picking, counting, and computing the odds (Ch. 20.4, pp. 320-321)

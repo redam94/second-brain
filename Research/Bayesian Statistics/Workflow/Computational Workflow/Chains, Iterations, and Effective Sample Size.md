@@ -66,6 +66,8 @@ aliases:
 > explore the distribution sufficiently can be called mixing time. As the target distribution is unknown, we
 > estimate the convergence and mixing time by comparing several independent Markov chains.**"
 
+^def-convergence-vs-mixing-time
+
 ## Main Content
 
 ### Intuition from independent draws
@@ -163,6 +165,8 @@ aliases:
 > all the other chains combined together.** … **At convergence, the average coverage of these 80%
 > separate-chain intervals should be 80%; a much lesser value indicates poor mixing**" (Brooks and Gelman
 > 1998; Brooks, Giudici, and Phillipe 2003).
+
+^def-a-nonparametric-alternative
 
 > [!important] Traceplots — when they help
 > "**When convergence is poor, it can help to look at traceplots — time series of the progress of multiple

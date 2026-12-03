@@ -166,6 +166,8 @@ The update involves the nonlinear $f$ (via $g$); to stay Gaussian, linearise $f$
 >
 > These never leave the Gaussian family, hence **Gaussian ODE filters**. Default $R_{n+1} = 0$ (recommended; a positive $R$ can absorb linearisation error). With $R=0$, EKF0 reproduces classical solvers (Schober, Särkkä & Hennig 2019) — see [[Theory of ODE Filters and Smoothers]] §39.3.
 
+^def-ekf0-ekf1-update-eqs-38-1838-22
+
 ### The extended Kalman ODE smoothers EKS0/EKS1
 
 Extend the filtering distributions to the full smoothing posterior $p(x_n\mid z_{1:N}) = \mathcal{N}(x_n; m_n^s, P_n^s)$ by the backward RTS recursion (Eqs. 38.23–38.25):
@@ -208,6 +210,8 @@ with $\tilde{S}_n$ the innovation covariance at $\sigma:=1$ — nearly free, sin
 
 > [!definition] Recommendation
 > **Short answer: EKS1.** Gaussian filters/smoothers are far faster and more stable than particle filters. Among Gaussian ones, first-order (EKF1/EKS1) use the Jacobian of $f$ (automatic differentiation), giving a more precise mean and better-calibrated uncertainty. Smoothing exploits the full data $z_{1:N}$ over $[0,T]$ while keeping $\mathcal{O}(N)$ cost. **Alternatives:** EKF1 (skip smoothing pass — cheaper, good if only final-time $T$ matters); EKS0 (no Jacobian — cheaper constant, good for stiff ODEs when rough uncertainty suffices); EKF0 (both simplifications); IEKS (best for the MAP estimate); particle ODE filter (only when non-Gaussian structure, e.g. bifurcations, is crucial — then it is really an alternative to perturbative solvers). Efficient implementations: **ProbNum** package.
+
+^def-recommendation
 
 ## Examples
 

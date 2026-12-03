@@ -24,6 +24,7 @@ used_by:
   - "[[Model Selection and Exploratory Analysis]]"
   - "[[Granger 2003 - Spurious Regression from Yule to Granger-Newbold]]"
   - "[[Bergmeir 2018 - Sunspot Example with Ljung-Box Residual Filter]]"
+date_ingested: 2026-04-11
 ---
 
 # Model Testing and Specification

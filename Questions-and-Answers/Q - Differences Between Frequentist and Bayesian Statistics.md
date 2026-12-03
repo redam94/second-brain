@@ -71,8 +71,12 @@ This is the most practically important difference ([[Asymptotics and Frequentist
 > [!definition] Frequentist 95% Confidence Interval
 > An interval $[L(y), U(y)]$ constructed so that, if the experiment were repeated many times, **95% of such intervals would contain the true $\theta$**. This says nothing about the probability that $\theta$ lies in any *particular* interval — it's a property of the procedure, not the realized interval.
 
+^def-frequentist-95-confidence-interval
+
 > [!definition] Bayesian 95% Credible Interval (HPDI or PI)
 > An interval $[a, b]$ such that $P(a \leq \theta \leq b \mid y) = 0.95$. This *is* a direct probability statement: **given the observed data, there is a 95% probability that $\theta$ lies in this interval** ([[Posterior Sampling and Summarization]]).
+
+^def-bayesian-95-credible-interval-hpdi-or-pi
 
 In practice, many researchers *interpret* confidence intervals as credible intervals (which is technically wrong frequentism). Bayesian credible intervals give what users actually want to know.
 

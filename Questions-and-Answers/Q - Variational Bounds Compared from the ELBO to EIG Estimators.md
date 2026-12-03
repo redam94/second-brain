@@ -112,6 +112,8 @@ Excluding $\theta_0$ makes the inner average an unbiased estimate of $p(y)$, and
 > [!theorem] Zero-forcing under reverse KL ([[The ELBO and KL Divergence Minimization#^thm-zero-forcing]])
 > Reverse KL "penalizes placing mass in $q(\cdot)$ on areas where $p(\cdot)$ has little mass, but penalizes less the reverse". Consequences: variance underestimation for factorised $q$, mode-seeking against multimodal targets, lighter tails than the posterior.
 
+^thm-zero-forcing-under-reverse-kl-the-elbo-a
+
 - **Reverse KL is local.** On $0.8\,\mathcal N(0,0.2)+0.2\,\mathcal N(3,0.2)$ a Gaussian $q$ sits on one mode with KL $\approx0.22$ nats while missing 20% of the mass, and $\hat k$ computed from $q$'s samples is blind to it ([[Diagnosing Variational Inference (PSIS k-hat and VSBC)]]). Richer families ([[Normalizing Flows for Variational Inference]]) shrink the family gap but keep the direction.
 - **It is not always under-dispersed.** On centred eight schools ADVI *over*-estimates every $\theta_j$'s sd; "VI uncertainty is unreliable in an unknown direction" ([[Variational Inference - Overview]]). [[Variational Inference and Pathfinder]]: "which divergence works best depends on the inferential task at hand."
 - **Forward KL** "is mass-covering and moment-matching but requires expectations under the unknown posterior" — which simulation supplies. The flows note adds (flagged there as a standard observation, not from its source) that it "tends to over-cover … for a posterior approximation, over-dispersion is usually the less harmful error."

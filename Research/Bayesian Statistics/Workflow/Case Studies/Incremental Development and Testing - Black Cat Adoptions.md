@@ -77,6 +77,8 @@ aliases:
 > This is [[A Data Model Is Not Just a Likelihood]]'s censoring discussion turned into a case study — and
 > here the mismatch is treated as an **opportunity** (three codings) rather than a hazard.
 
+^def-where-the-generative-and-statistical-mod
+
 ## Main Content
 
 ### Step 1 — simulate, before modeling
@@ -149,6 +151,8 @@ aliases:
 >
 > **On the real data:** $p[1] = 0.02$, $p[2] = 0.03$ — "**Black cats do seem to have a lower probability of
 > adoption.**" But: "**we know this model is misspecified, because it ignores the censored (unadopted) cats.**"
+
+^def-the-deliberately-incomplete-first-model
 
 > [!important] Two posterior predictive samples sizes, and why (Figure 22.2)
 > Survival curves are plotted for simulated samples of **1000 cats** and of **100 cats**, "**to illustrate how

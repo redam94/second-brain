@@ -84,4 +84,4 @@ concept_count: 14
 - [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]]: stability across perturbed fits
 - [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]: Shapley-value explanation pitfalls
 - [[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]]: origin of the "Rashomon effect"
-- [[Bias in Random Forest Variable Importance]]: existing vault note on RF importance bias
+- [[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]]: existing vault note on RF importance bias

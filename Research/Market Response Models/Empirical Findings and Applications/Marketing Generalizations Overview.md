@@ -24,6 +24,7 @@ used_by:
   - "[[Price and Distribution Effects]]"
   - "[[Viechtbauer 2010 - Conducting Meta-Analyses in R with the metafor Package - Overview]]"
   - "[[IntHout 2014 - HKSJ vs DerSimonian-Laird Random-Effects Meta-Analysis - Overview]]"
+date_ingested: 2026-04-11
 ---
 
 # Marketing Generalizations Overview

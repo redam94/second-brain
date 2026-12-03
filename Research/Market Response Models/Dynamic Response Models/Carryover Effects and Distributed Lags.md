@@ -39,6 +39,7 @@ used_by:
   - "[[AMSS MMM Evaluation - Simple Scenario and Lagged-Effects Study]]"
   - "[[Carryover (Adstock) Functional Forms]]"
   - "[[Reaction Functions and Competitive Dynamics]]"
+date_ingested: 2026-04-11
 ---
 
 # Carryover Effects and Distributed Lags
