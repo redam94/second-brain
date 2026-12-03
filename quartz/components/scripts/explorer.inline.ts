@@ -228,7 +228,11 @@ async function setupExplorer(currentSlug: FullSlug) {
       // try to scroll to the active element if it exists
       const activeElement = explorerUl.querySelector(".active")
       if (activeElement) {
-        activeElement.scrollIntoView({ behavior: "smooth" })
+        // Scroll the list only. scrollIntoView() also scrolls the window, which
+        // opened a deep note part-way down the page on a first visit.
+        const offset =
+          activeElement.getBoundingClientRect().top - explorerUl.getBoundingClientRect().top
+        explorerUl.scrollTop += offset - explorerUl.clientHeight / 2
       }
     }
 
