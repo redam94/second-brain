@@ -559,10 +559,16 @@ class Callout:
 
 _CALLOUT_RE = re.compile(r"^>\s*\[!([A-Za-z][\w-]*)\][+-]?[ \t]*(.*)$")
 _BLOCK_ID_RE = re.compile(r"^\^([A-Za-z0-9-]+)\s*$")
+_TRAILING_BLOCK_ID_RE = re.compile(r"\s\^([A-Za-z0-9-]+)\s*$")
 
 
 def iter_callouts(text: str) -> Iterator[Callout]:
-    """Yield Obsidian callouts. The vault puts a block ID on its own line after the callout."""
+    """Yield Obsidian callouts with their block ID.
+
+    The vault's form is a block ID on its own line after the callout. Two older
+    forms are recognised too: a last callout line holding only the ID, and an
+    ID at the end of the callout's last line of text.
+    """
     lines = text.split("\n")
     i = 0
     while i < len(lines):
@@ -586,6 +592,9 @@ def iter_callouts(text: str) -> Iterator[Callout]:
         if block_id is None and j < len(lines) and (after := _BLOCK_ID_RE.match(lines[j])):
             block_id = after.group(1)
             i = j + 1
+        if block_id is None and body and (trailing := _TRAILING_BLOCK_ID_RE.search(body[-1])):
+            block_id = trailing.group(1)
+            body[-1] = body[-1][:trailing.start()]
         yield Callout(m.group(1).lower(), m.group(2).strip(), "\n".join(body).strip("\n"), block_id, start + 1, i)
 
 

@@ -3,7 +3,7 @@ title: "Index: Bayesian Causal Inference"
 tags:
   - type/index
   - source/ingested
-parent: "[[../Bayesian Statistics/_Index|Bayesian Statistics]]"
+parent: "[[Research/Bayesian Statistics/_Index|Bayesian Statistics]]"
 date_updated: 2026-06-27
 concept_count: 39
 ---

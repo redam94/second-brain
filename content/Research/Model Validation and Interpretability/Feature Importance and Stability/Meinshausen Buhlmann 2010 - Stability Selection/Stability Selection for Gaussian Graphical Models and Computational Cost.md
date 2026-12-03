@@ -120,7 +120,7 @@ The authors judge this "often" worthwhile given the benefits. Subsample fits are
 
 ## Connections
 
-- An independent-permutation null is a simple form of simulation-based method validation ([[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]], [[Simulation Studies for Evaluating Statistical Methods (ADEMP)]]).
+- An independent-permutation null is a simple form of simulation-based method validation ([[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]], [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]]).
 - Graph-structure learning for dependence among many series: [[Estimation and Structure Selection for Vines]].
 
 ## See Also

@@ -28,6 +28,7 @@ expanded_by:
   - "[[Cross Validation Checking]]"
   - "[[Model Selection Using Predictive Performance]]"
   - "[[Visualizing High-Dimensional Inference]]"
+aliases: []
 ---
 
 > [!info] Expanded in the 2026 textbook

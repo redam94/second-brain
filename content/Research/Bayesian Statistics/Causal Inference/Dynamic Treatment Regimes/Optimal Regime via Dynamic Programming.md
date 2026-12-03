@@ -93,6 +93,8 @@ This note gives the engine shared by [[Q-learning]] and [[A-learning and Robustn
 >
 > **Caveat:** this presentation-invariance requires the conditioning sets to carry the same information; it relies on the sequential-randomization and consistency assumptions holding for the routine-practice history.
 
+^thm-optimal-rules-do-not-depend-on-when-a-pa
+
 ## Connections
 
 - The shared target of [[Q-learning]] (which models the Q-functions directly) and [[A-learning and Robustness]] (which models only the contrast $C_k = Q_k(\cdot, 1) - Q_k(\cdot, 0)$, sufficient for the arg-max).

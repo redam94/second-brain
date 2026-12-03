@@ -45,6 +45,8 @@ Classical [[Survival Analysis]] assumes every unit will *eventually* experience 
 >
 > Labeling every not-yet-converted example as a negative (the "**Naive**" approach) systematically biases a classifier's predicted conversion rate downward, worse for the most recent (least-elapsed-time) examples — precisely the examples a live system needs to learn from fastest.
 
+^def-the-core-ambiguity
+
 This is why delay + censoring is a first-class experimental-design problem, not just a data-cleaning nuisance: **the choice of observation/attribution window trades off label correctness against model freshness.** A short window mislabels many true positives as negatives; a long window is unbiased but forces the model to train on stale data (see [[Delayed Feedback Model for Conversion Prediction#Why naive labeling is biased|the matching-window dilemma]]).
 
 ### Two papers, two settings

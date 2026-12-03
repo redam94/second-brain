@@ -70,6 +70,8 @@ The three clusters cite two books — Särkkä (2013) for the [[State-Space Mode
 > \mathbf m_k=\mathbf m_k^-+\mathbf K_k\mathbf v_k,\qquad \mathbf P_k=\mathbf P_k^--\mathbf K_k\mathbf S_k\mathbf K_k^{\mathsf T}
 > $$
 
+^thm-kalman-filter-the-kalman-filter-thm-kalm
+
 3. **Backward pass.** The RTS smoother with gain $\mathbf G_k=\mathbf P_k\mathbf A^{\mathsf T}[\mathbf P_{k+1}^-]^{-1}$ gives $p(\mathbf x_k\mid\mathbf y_{1:T})$, and $\mathbf P_k^s\preceq\mathbf P_k$ except at the endpoint ([[The RTS Smoother#^thm-rts]]). The ODE smoothers EKS0/EKS1 use the very same recursion ([[ODE Filters and Smoothers]], Eqs. 38.23–38.25).
 4. **Free marginal likelihood.** The update normaliser is $p(\mathbf y_k\mid\mathbf y_{1:k-1})=\mathcal N(\mathbf H\mathbf m_k^-,\mathbf S_k)$, so $p(\mathbf y_{1:T}\mid\boldsymbol\theta)$ is a recursive sum of $\tfrac12\log|2\pi\mathbf S_k|+\tfrac12\mathbf v_k^{\mathsf T}\mathbf S_k^{-1}\mathbf v_k$ ([[Marginal Likelihood via the Kalman Filter#^thm-energy]]). The PN book states the same prediction-error decomposition and uses it to calibrate the prior scale ([[Hierarchical Inference in Gaussian Models#^def-runtime-calibration]]).
 5. **What it "is".** Filter + smoother return marginals **exactly equal** to GP regression under the corresponding Gauss–Markov prior, at $\mathcal O(N)$ instead of $\mathcal O(N^3)$ ([[Bayesian Filtering and Smoothing#^thm-filter-gp-equivalence]]; [[Gaussian Process Regression]]). Discretising a linear SDE $\mathrm dx=Fx\,\mathrm dt+L\,\mathrm d\omega_t$ supplies $A(h)=e^{Fh}$ and $Q(h)=\int_0^h e^{F\tau}LL^{\mathsf T}e^{F^{\mathsf T}\tau}\mathrm d\tau$ ([[Gauss-Markov Processes and SDEs]]).

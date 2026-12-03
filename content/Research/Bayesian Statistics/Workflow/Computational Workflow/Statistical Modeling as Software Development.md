@@ -66,6 +66,8 @@ aliases:
 > into dogma, bean counting, or both.**" The two books recommended instead: Hunt and Thomas (1999) and
 > McConnell (2004).
 
+^def-four-reasons-the-workflow-involves-a-seq
+
 ## Main Content
 
 ### Writing code for single or multiple uses

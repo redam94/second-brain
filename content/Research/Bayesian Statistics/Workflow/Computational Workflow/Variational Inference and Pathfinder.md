@@ -76,6 +76,8 @@ aliases:
 > **The tradeoff:** "**the richer the family of approximations, the more challenging the optimization in
 > (13.1) becomes.**"
 
+^def-tractable-families-and-the-richness-trad
+
 ### The divergence $D$
 
 > [!definition] Reverse KL, and why it is the default (Eq. 13.2)
@@ -152,6 +154,8 @@ aliases:
 >
 > Note the two conditions: **repeated inference on similar data** (so the assessment amortizes) and
 > **accuracy pre-assessed by simulation** (so the approximation is not taken on faith). Both are necessary.
+
+^def-automatic-differentiation-variational-in
 
 ### Pathfinder
 

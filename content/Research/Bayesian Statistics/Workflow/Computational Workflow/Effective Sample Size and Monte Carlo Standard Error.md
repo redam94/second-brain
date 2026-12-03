@@ -70,6 +70,8 @@ aliases:
 > [[Point Estimates and Uncertainties#Univariate summaries]]: as draws increase, **the posterior sd converges
 > to a stable value while the MCSE declines to zero.**
 
+^def-monte-carlo-standard-error
+
 ## Main Content
 
 ### The formulas

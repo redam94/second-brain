@@ -62,6 +62,8 @@ Each strategy below eliminates or neutralizes this selection bias term through a
 > $$
 > Conditional on observed covariates $X_i$, treatment is as good as randomly assigned. Also called **ignorability** ([[Potential Outcomes Framework]]) or **unconfoundedness**.
 
+^def-cia-unconfoundedness
+
 **When it works**: All confounders are observed and controlled for. Treatment selection is entirely driven by observable characteristics.
 
 **Implementations**:
@@ -87,6 +89,8 @@ DAGs formalize which variables to condition on using graphical rules ([[Directed
 > $$
 > P(Y \mid \text{do}(X=x)) = \sum_z P(Y \mid X=x, Z=z)\, P(Z=z)
 > $$
+
+^thm-backdoor-adjustment-formula-directed-acy
 
 **The three junction types** determine what to condition on:
 - **Fork** $A \leftarrow B \rightarrow C$: condition on $B$ to block confounding
@@ -138,6 +142,8 @@ where $\gamma_s$ are group fixed effects and $\lambda_t$ are time effects.
 > [!definition] Common Trends Assumption
 > The identifying assumption: $E(Y_{0ist}|s,t) = \gamma_s + \lambda_t$. Treatment and control groups may have different *levels* but must share the same *trend* in the absence of treatment. Testable with pre-treatment data via parallel pre-trends plots.
 
+^def-common-trends-assumption
+
 **Key example**: Card & Krueger (1994) used NJ vs. PA before/after NJ minimum wage increase to show employment rose rather than fell.
 
 A **Bayesian DiD** formulation ([[Bayesian Difference in Differences]]) encodes parallel trends as a model constraint and returns a full posterior over the treatment effect, making uncertainty explicit.
@@ -171,6 +177,8 @@ For aggregate units (states, countries) where DiD has too few observations, synt
 > $$
 > Weights $w_j \geq 0$, $\sum w_j = 1$ are chosen to minimize pre-treatment divergence between the treated unit and its synthetic version.
 
+^def-synthetic-control-estimator-synthetic-co
+
 Treatment effect:
 $$
 \hat\tau_{1t} = Y_{1t}^I - \hat Y_{1t}^N
@@ -197,6 +205,8 @@ Under the CIA, machine learning methods can estimate **Conditional Average Treat
 > [!theorem] X-Learner Minimax Optimality ([[X-Learner#^thm-x-learner]])
 > For unbalanced designs with $n_0 \gg n_1$, the X-learner achieves rate $\min(m^{-a_\tau}, n^{-a_0})$ vs. the T-learner's $n^{-a_0}$. When the CATE is smoother than the response functions ($a_\tau > a_0$), the X-learner exploits the full data to estimate CATE at the faster rate.
 
+^thm-x-learner-minimax-optimality-x-learner-t
+
 ---
 
 ### Strategy 8: Time-Series Causal Inference (BSTS / CausalImpact)
@@ -213,6 +223,8 @@ All observational strategies rely on untestable assumptions (unconfoundedness, e
 
 > [!definition] E-Value ([[Sensitivity Analysis in Observational Studies#^def-e-value]])
 > The minimum risk-ratio association an unmeasured confounder $U$ would need with *both* treatment and outcome to explain away the observed effect. A large E-value = robust conclusion.
+
+^def-e-value-sensitivity-analysis-in-observat
 
 Other approaches: Rosenbaum & Rubin (1983) hidden binary confounder model, copula-based sensitivity (Franks et al. 2020) using transparent parametrization of non-identified quantities.
 

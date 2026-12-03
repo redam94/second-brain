@@ -228,7 +228,7 @@ ICE panels (11 reference points with $x_{i1}=x_{i2}=(i-1)/10$; letters A-E pair 
 
 ## Connections
 
-- The ADEMP structure for writing up a design like this: [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]], [[Simulation Studies for Evaluating Statistical Methods (ADEMP)]].
+- The ADEMP structure for writing up a design like this: [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]], [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]].
 - Simulating from a known truth to check a method: [[Designing Simulated-Data Experiments]].
 - Gaussian copulas for building dependent uniforms: [[Copula Estimation]].
 - Tied coefficients $x_1$-$x_5$ show how unstable importance rankings are; compare [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]].

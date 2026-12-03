@@ -118,6 +118,8 @@ class BlockTest(unittest.TestCase):
         text = ("> [!theorem] Bayes\n> $P(A|B)$\n> more\n\n^thm-bayes\n\nprose\n\n"
                 "> [!definition]- Prior\n> text\n> ^def-prior\n\n> [!note]\n> untitled\n")
         got = [(c.kind, c.title, c.body, c.block_id) for c in common.iter_callouts(text)]
+        inline = list(common.iter_callouts("> [!definition] Stock\n> $z_t^k=z_t$ at the end. ^def-stock\n\nNext paragraph.\n"))
+        self.assertEqual([(c.body, c.block_id, c.end_line) for c in inline], [("$z_t^k=z_t$ at the end.", "def-stock", 2)])
         self.assertEqual(got, [("theorem", "Bayes", "$P(A|B)$\nmore", "thm-bayes"),
                                ("definition", "Prior", "text", "def-prior"), ("note", "", "untitled", None)])
 

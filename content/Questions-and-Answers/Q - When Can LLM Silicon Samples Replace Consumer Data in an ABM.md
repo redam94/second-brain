@@ -73,6 +73,8 @@ The answer differs by row. The third is the safest, the first is conditional on 
 >
 > "As long as GPT-3 models the conditional distribution $P(V\mid B)$ well, we can explore patterns in any designated population."
 
+^thm-silicon-sampling-corrects-skewed-margina
+
 This is the MRP estimator $\sum_j N_j\,E(y\mid\text{cell }j,\theta)/\sum_j N_j$ of [[Poststratification]] with one change. In MRP the cell model is fitted to sampled humans, partially pooled, and its uncertainty "propagates for free" as $S$ posterior columns in the poststratification table. In silicon sampling the cell model has "no fitted parameters and no uncertainty quantification". Both rest on the same assumption, that the conditional transports from the source (the sample, or the training corpus) to the target, and both fail under selection on unobservables within a cell. [[Validity, Bias and Calibration of LLM-Simulated Populations]] separates the three ways this goes wrong: **composition** (threat 1, fixed by reweighting), **conditional infidelity** (threat 2, bias in cell means) and **variance compression** (threat 3, under-dispersion within cells). "Reweighting repairs neither" of the last two.
 
 ### Four ways to give agents behaviour, side by side

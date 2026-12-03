@@ -26,6 +26,7 @@ used_by:
   - "[[Empirical Causal Ordering]]"
   - "[[Price and Distribution Effects]]"
   - "[[Q - Budget Allocation Under Power Laws from Chinchilla to Media Mix]]"
+date_ingested: 2026-04-11
 ---
 
 # Reaction Functions and Competitive Dynamics

@@ -177,6 +177,8 @@ Divergent transitions, poor mixing, and slow convergence often signal a nonsensi
 > [!theorem] Large Standard Errors Inflate Type M Errors ([[Type S and Type M Errors#^thm-type-m-inflation]])
 > When the true effect is near zero, an estimator with a large standard deviation is more likely to produce large point estimates. Statistically significant results from underpowered studies are likely *exaggerated* -- large estimates are a byproduct of large standard errors, not evidence of large effects.
 
+^thm-large-standard-errors-inflate-type-m-err
+
 This is the mechanism behind the "winner's curse": the most impressive result in a set of comparisons is likely the most exaggerated ([[Power Analysis and Sample Size]]).
 
 **Remedy:** Frame questions in terms of sign and magnitude, not "is it zero?" Use [[Hierarchical Models|multilevel models]] that naturally control Type S/M errors through shrinkage. Be suspicious of large effects from small samples.

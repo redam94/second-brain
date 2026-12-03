@@ -23,6 +23,7 @@ used_by:
   - "[[IntHout 2014 - Simulation Design]]"
   - "[[Morris et al 2019 - Full Reference List and Further Reading]]"
   - "[[Morris et al 2019 - Motivation and Review of Simulation Practice]]"
+  - "[[Model Class Reliance - Toy Example and Bootstrap Coverage Simulations]]"
 aliases:
   - Simulation Studies for Evaluating Statistical Methods (ADEMP)
   - ADEMP

@@ -69,7 +69,7 @@ The closing caveat, quoted in full (§7, p. 15):
 
 The theorem is about purely autoregressive models. It says nothing about regressions with **exogenous, persistent regressors**, the typical marketing mix or KPI-driver model in which weekly sales are regressed on media, price, distribution and macro series. Three things break the conditions there:
 
-- **Shared trends.** Exogenous regressors can be trending or $I(1)$. A shuffled fold then lets the model interpolate a shared trend from neighbouring weeks, which is the [[Spurious Regression and Nonsense Correlations|spurious regression]] mechanism ([[Granger 2003 - Spurious Regression and Cointegration - Overview]]).
+- **Shared trends.** Exogenous regressors can be trending or $I(1)$. A shuffled fold then lets the model interpolate a shared trend from neighbouring weeks, which is the [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|spurious regression]] mechanism ([[Granger 2003 - Spurious Regression and Cointegration - Overview]]).
 - **Correlated residuals.** Residuals of such models are often autocorrelated (omitted dynamics, slow-moving baselines), violating A3.
 - **Leaky features.** Many pipelines include lagged or smoothed **target-derived features**: moving averages, carryover transforms of the KPI ([[Carryover (Adstock) Functional Forms]] applied to the target rather than to media), and target encodings. Their windows straddle fold boundaries and leak test information.
 
@@ -120,4 +120,4 @@ The list on p. 18 has **22 entries**, and every one appears in the table above (
 
 - [[Out-of-Sample Validation for Time-Series Models]]: the full toolbox.
 - [[Bergmeir 2018 - Theorem 1 Validity of K-Fold CV for Autoregressive Models]]: the conditions.
-- [[Spurious Regression and Nonsense Correlations]]: why trending regressors break shuffled CV.
+- [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]]: why trending regressors break shuffled CV.

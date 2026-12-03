@@ -73,6 +73,8 @@ The first two coincide *numerically* under Fisher's sharp null — "re-assigning
 > [!definition] Exchangeability ([[Hierarchical Models#^def-exchangeability]])
 > $\theta_1,\dots,\theta_J$ is exchangeable if $p(\theta_1,\dots,\theta_J)=p(\theta_{\pi(1)},\dots,\theta_{\pi(J)})$ for every permutation $\pi$. "Exchangeability implies a prior, not the other way around."
 
+^def-exchangeability-hierarchical-models-def
+
 **The shared engine.** If $V_1,\dots,V_{n+1}$ are exchangeable, the rank of $V_{n+1}$ is uniform on $\{1,\dots,n+1\}$ (the [[Split Conformal Prediction and the Coverage Guarantee#^thm-quantile-lemma|quantile lemma]]). The same "+1" appears in the Monte Carlo permutation $p$-value $(1+\#\{T_\pi\ge T\})/(1+B)$, in the synthetic-control placebo $p=\tfrac1{J+1}\sum_j\mathbf 1(r_j\ge r_1)$, and in SBC's discrete-uniform ranks ([[Q - Four Meanings of Calibration]]). "Conformal prediction is a permutation test, inverted" ([[Conformal Prediction - Overview]]).
 
 ### What breaks, and what replaces it
@@ -98,6 +100,8 @@ The first two coincide *numerically* under Fisher's sharp null — "re-assigning
 > $$
 > "This is the honest route for time-series data, where exchangeability is false."
 
+^thm-coverage-under-drift-conformal-predictio
+
 Panels are easier because the symmetry survives *across units*: "stores-within-week may be treated as exchangeable, weeks-within-store generally not" ([[Conformalized Quantile Regression]]), and SDID's bootstrap resamples whole rows because "unit-level resampling respects serial correlation" ([[SDID Inference - Bootstrap, Jackknife and Placebo]]). Most striking is the [[Switchback Experiment Design and Analysis|switchback]]: a single autocorrelated series, yet the FRT is exact because paths are re-drawn from the design with $Y^{\text{obs}}$ held fixed — "no time-series model is needed despite arbitrary autocorrelation in the outcomes." Exchangeability of *outcomes* has been replaced by knowledge of the *assignment law*, at the cost of the $m$-carryover assumption and a variance "governed by the number of *assignments*, not the number of users".
 
 ### 2. Covariate shift
@@ -106,6 +110,8 @@ Tibshirani et al. isolate the step that uses exchangeability — $\mathbb P\{V_{
 
 > [!definition] Weighted exchangeability ([[Conformal Prediction Under Covariate Shift#^def-weighted-exch]])
 > $V_1,\dots,V_n$ are weighted exchangeable if $f(v_1,\dots,v_n)=\prod_i w_i(v_i)\cdot g(v_1,\dots,v_n)$ with $g$ permutation-invariant. Independent draws $Z_i\sim P_i$ are weighted exchangeable with $w_i=dP_i/dP_1$.
+
+^def-weighted-exchangeability-conformal-predi
 
 Oracle or classifier-odds weights restore 90.8–91.0% coverage. [[Conformal Inference for Counterfactuals and ITEs]] reads treatment selection as the same shift, $w_1(x)\propto1/e(x)$: coverage is **exact in randomized experiments** because $e$ is known by design, doubly robust otherwise, and the interval becomes $(-\infty,\infty)$ where overlap fails — a loud failure rather than silent bias. The repair works only if $P_{Y\mid X}$ is stable; otherwise only the drift bound applies.
 

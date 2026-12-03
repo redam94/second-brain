@@ -73,6 +73,8 @@ nuisance parameters marginalized. This makes the design "spend" its information 
 > $$
 > The inner marginal $p(y\mid\xi)$ is itself an intractable integral, so the EIG is **doubly intractable**.
 
+^def-eig-as-a-nested-expectation-expected-inf
+
 Concrete recipe:
 
 1. Draw $\theta_n\sim p(\theta)$ — i.e. take $N$ posterior samples from your fitted MMM (you already have these from MCMC/HMC, [[Bayesian Estimation and Priors for MMM]]).

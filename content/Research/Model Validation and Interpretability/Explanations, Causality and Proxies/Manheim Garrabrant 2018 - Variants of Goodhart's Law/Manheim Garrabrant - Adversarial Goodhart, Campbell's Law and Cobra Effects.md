@@ -152,7 +152,7 @@ The paper is "an attempt to categorize a class of the simple statistical misalig
 
 ## Connections
 
-- **Governance frameworks** treat gamed metrics as a risk: [[NIST AI RMF 1.0 - Overview]], [[Model Risk Management (SR 11-7)]].
+- **Governance frameworks** treat gamed metrics as a risk: [[NIST AI RMF 1.0 - Overview]], [[SR 11-7 - Model Risk Management Guidance - Overview|Model Risk Management (SR 11-7)]].
 - **Analyst flexibility as an adversarial channel**: [[Researcher Degrees of Freedom]], [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]].
 - **Activity and selection bias** in ad platforms resemble agent-side selection: [[Activity Bias in Advertising]].
 

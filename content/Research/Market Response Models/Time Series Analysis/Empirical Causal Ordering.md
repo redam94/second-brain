@@ -22,6 +22,7 @@ depends_on:
   - "[[Reaction Functions and Competitive Dynamics]]"
 used_by:
   - "[[Granger 2003 - Granger Causality and Its Link to Cointegration]]"
+date_ingested: 2026-04-11
 ---
 
 # Empirical Causal Ordering

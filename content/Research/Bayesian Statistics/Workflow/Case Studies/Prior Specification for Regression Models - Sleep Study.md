@@ -166,6 +166,8 @@ aliases:
 > same number of observations**," but "**the uncertainty in the overall intercept has now increased**": the
 > 95% interval goes from $(253, 283)$ to $(246, 289)$.
 
+^def-splitting-the-variance-budget-ch-17-2-p
+
 > [!definition] The two-dimensional case and LKJ in $d$ dimensions (Figure 17.5)
 > Adding varying slopes requires a joint prior on $(b_{0j}, b_{1j})$:
 > $$

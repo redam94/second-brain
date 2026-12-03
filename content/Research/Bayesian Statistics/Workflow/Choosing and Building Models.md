@@ -26,6 +26,7 @@ expanded_by:
   - "[[Prior Distributions]]"
   - "[[Prior Predictive Checking]]"
   - "[[Expressing a Bayesian Model with Probability Distributions]]"
+aliases: []
 ---
 
 > [!info] Expanded in the 2026 textbook

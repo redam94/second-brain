@@ -287,6 +287,8 @@ aliases:
 > Also: "**since reasons communicate assumptions in ways that assumptions do not, the augmentation of the
 > workflow graph with explicit strategies that license the connections can also strengthen the tangle.**"
 
+^def-explicit-strategies-ch-10-2-p-180
+
 > [!definition] Indirect strategies — justification by simulation
 > "**Another way to justify a workflow is to appeal to simulation tests of efficacy.**
 >

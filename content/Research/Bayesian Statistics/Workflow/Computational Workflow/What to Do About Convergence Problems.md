@@ -108,6 +108,8 @@ aliases:
 > "**In some cases, these corrections provide reasonable estimates of the posterior. If not, we must consider
 > other approaches to improve computing.**"
 
+^def-case-2-multiple-modes-all-carry-real-mas
+
 ### The four-way taxonomy of difficult geometry
 
 > [!definition] From §12.3 — the classification that determines the remedy

@@ -152,8 +152,8 @@ Vault gloss: the RF $x_2$ panel is the visual counterpart of the inflated $\math
 ## Connections
 
 - Forest predictions as adaptive nearest-neighbour weights are the basis of [[Honest Trees and Causal Forests]] and [[Asymptotic Normality and Inference for Forests]].
-- The same off-support querying undermines interventional SHAP: [[Problems with Shapley-Value Feature Importance]].
-- Extrapolation risk for any diagnostic queried off the data is a general model-validation concern: [[Model Risk Management (SR 11-7)]], which requires knowing the limits of a model's applicability.
+- The same off-support querying undermines interventional SHAP: [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]].
+- Extrapolation risk for any diagnostic queried off the data is a general model-validation concern: [[SR 11-7 - Model Risk Management Guidance - Overview|Model Risk Management (SR 11-7)]], which requires knowing the limits of a model's applicability.
 
 ## See Also
 - [[Hooker Mentch Zhou 2021 - Linear Simulation Design and Theorem 1]] — the empirical symptom

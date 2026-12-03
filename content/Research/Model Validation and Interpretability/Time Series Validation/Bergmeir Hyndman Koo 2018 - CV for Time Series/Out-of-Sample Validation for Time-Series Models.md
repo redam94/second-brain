@@ -16,7 +16,7 @@ doc_type: synthesis
 depends_on:
   - "[[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview]]"
   - "[[Forecast Evaluation and Backtesting]]"
-  - "[[Spurious Regression and Nonsense Correlations]]"
+  - "[[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]]"
   - "[[Cross Validation Checking]]"
 used_by:
   - "[[Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits]]"
@@ -47,7 +47,7 @@ Ordinary validation assumes exchangeable rows. Time-ordered data breaks this in 
 - **non-stationarity:** the relationship drifts;
 - **leakage:** features computed from windows that include test-period values.
 
-How much each matters depends on the model. [[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview|Bergmeir et al.]] show that for purely autoregressive models only dependence *in the residuals* matters. [[Spurious Regression and Nonsense Correlations]] shows how badly things go when persistent exogenous regressors are evaluated as if rows were exchangeable. This note collects the schemes, the tuning protocol and the null baselines into one toolbox, and points to the vault notes with the formal details.
+How much each matters depends on the model. [[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview|Bergmeir et al.]] show that for purely autoregressive models only dependence *in the residuals* matters. [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]] shows how badly things go when persistent exogenous regressors are evaluated as if rows were exchangeable. This note collects the schemes, the tuning protocol and the null baselines into one toolbox, and points to the vault notes with the formal details.
 
 ## Main Content
 
@@ -468,7 +468,7 @@ $$
 
 - **Theory of when shuffling is fine:** [[Bergmeir 2018 - Theorem 1 Validity of K-Fold CV for Autoregressive Models]], [[Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits]].
 - **Time-ordered evaluation, MASE and aggregation in forecasting practice:** [[Forecast Evaluation and Backtesting]], [[Probabilistic Forecasting - Overview]], [[DeepAR and Global Autoregressive Neural Forecasters]], [[Hierarchical Forecast Reconciliation (MinT)]], [[Local vs Global Forecasting Models]], [[Time-Series Foundation Models (Chronos)]] (zero-shot forecasters are scored on a held-out tail with WQL and MASE; a rolling origin with nested selection applies equally to them). Scores for probabilistic backtests: [[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]].
-- **Why trending regressors mislead:** [[Spurious Regression and Nonsense Correlations]], [[Multivariate Persistence and Cointegration]], [[Granger 2003 - Spurious Regression and Cointegration - Overview]].
+- **Why trending regressors mislead:** [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]], [[Multivariate Persistence and Cointegration]], [[Granger 2003 - Spurious Regression and Cointegration - Overview]].
 - **Exchangeable-data counterparts:** [[Cross Validation Checking]], [[Model Selection Using Predictive Performance]], [[Model Selection and Overfitting]]; and [[Cross-Fitting and Sample Splitting]] for causal ML, where folds serve orthogonalisation rather than evaluation.
 - **When exchangeability fails more generally:** [[Q - Exchangeability and What Replaces It When It Fails]].
 - **Media-mix-specific validation:** [[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]], [[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]] (simulate ground truth to test the validation scheme itself), [[MMM Model Selection and Application]], [[Bayesian Media Mix Modeling - Overview]].

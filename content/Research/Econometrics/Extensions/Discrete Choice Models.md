@@ -26,6 +26,7 @@ used_by:
   - "[[Elrod and Keane 1995 - Factor-Analytic Probit Market Structure - Overview]]"
   - "[[Market Structure Analysis - IIA, Nested Logit and Choice Maps (Concept Note)]]"
   - "[[Caron 2012 - Plackett-Luce Model for Full Rankings]]"
+aliases: []
 ---
 
 # Discrete Choice Models

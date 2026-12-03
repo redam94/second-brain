@@ -112,6 +112,8 @@ aliases:
 > whereby success is followed by further success, so that a dog that gets on the right track can learn
 > quickly, whereas a dog that is repeatedly shocked will be slower to figure out what to do.**"
 
+^def-the-model-sequence-ch-21-2-pp-325-331
+
 > [!important] Assessing the priors by projecting them, before fitting
 > For M0's default `brms` priors — $t_3(0, 2.5)$ on the intercept, $\text{normal}(0,1)$ added on the slope:
 > - **The intercept prior** "implies that $\alpha$ will roughly be in the range $(-2.5, 2.5)$, which becomes

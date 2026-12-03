@@ -131,7 +131,7 @@ In the vault simulation with unit variances, the shared-cause correlation drops 
 ## Examples
 
 > [!example] Acting on a predictive driver (vault illustration)
-> A tree model predicts weekly sales. Branded search clicks get the largest SHAP value. Branded search is largely an *intermediary*: TV and offline demand → branded search → sales tracking. Raising branded-search bids increases the metric (attributed search conversions) without moving underlying demand much. This is intermediary intervention, and the observed metric-goal relationship falls apart. [[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]] documents this pattern experimentally, and [[SHAP and Causal Interpretation of Predictive Models]] explains why SHAP cannot tell the cases apart.
+> A tree model predicts weekly sales. Branded search clicks get the largest SHAP value. Branded search is largely an *intermediary*: TV and offline demand → branded search → sales tracking. Raising branded-search bids increases the metric (attributed search conversions) without moving underlying demand much. This is intermediary intervention, and the observed metric-goal relationship falls apart. [[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]] documents this pattern experimentally, and [[Dillon et al - SHAP and Causal Insights - Overview|SHAP and Causal Interpretation of Predictive Models]] explains why SHAP cannot tell the cases apart.
 ^ex-acting-on-a-predictive
 
 > [!example] Shared-cause intervention in promotions

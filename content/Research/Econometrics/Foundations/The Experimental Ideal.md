@@ -49,6 +49,7 @@ used_by:
   - "[[Survival Analysis]]"
   - "[[Garden of Forking Paths]]"
   - "[[Researcher Degrees of Freedom]]"
+aliases: []
 ---
 
 # The Experimental Ideal

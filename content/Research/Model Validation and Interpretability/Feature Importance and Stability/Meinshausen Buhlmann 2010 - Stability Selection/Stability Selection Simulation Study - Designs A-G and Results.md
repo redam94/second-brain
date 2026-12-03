@@ -144,7 +144,7 @@ For the arithmetic of $q_\Lambda=\sqrt{0.8p}$ with $\pi_{thr}=0.6$, see the cali
 > [!example] Replicating the design for a media-mix feature screen
 > **Setup:** Take a real weekly design matrix (e.g. 120 weeks × 60 candidate drivers). Following (F)/(G), keep the real $X$ and simulate $Y=X\beta+\varepsilon$ with random sparse $\beta$ ($s\in\{3,6,10\}$, SNR in {0.5, 2}).
 > **Compare:** CV-Lasso vs stability selection at $E(V)\le1$. Record false selections and the share of true drivers recovered.
-> **Why:** Real collinearity among adstocked channels is the condition the paper's (F)/(G) experiment probes. The simulation tells you how much a "selected driver" claim is worth *for your design*. It is a design-specific check of the type described in [[Designing Simulated-Data Experiments]] and [[Simulation Studies for Evaluating Statistical Methods (ADEMP)]].
+> **Why:** Real collinearity among adstocked channels is the condition the paper's (F)/(G) experiment probes. The simulation tells you how much a "selected driver" claim is worth *for your design*. It is a design-specific check of the type described in [[Designing Simulated-Data Experiments]] and [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]].
 ^example-ss-replicating-the-design-for
 
 ## Connections

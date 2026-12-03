@@ -107,6 +107,8 @@ minimum distance "**so as to not affect their natural movements**," recording po
 > - **The von Mises** is "a continuous distribution on the circle, where the state-specific location parameter
 >   $\tau_k$ refers to the expected directional mean."
 
+^def-the-state-dependent-distributions-chosen
+
 > [!definition] Marginalizing the discrete states — the forward algorithm (Eq. 26.1, Ch. 26.2, pp. 403-404)
 > "**In order to fit an HMM in Stan, we need to** [marginalize over the states]**, as Stan does not support
 > discrete parameters.**"
@@ -257,6 +259,8 @@ minimum distance "**so as to not affect their natural movements**," recording po
 >
 > **Implementation detail:** the diagonal is fixed to 1 before row-normalization
 > (`tpm[t,i,j] = 1` when `i == j`), which identifies the multinomial logit.
+
+^def-predictors-in-the-transition-matrix-eq-2
 
 > [!important] Varying effects, and where to put them
 > "**Incorporation of predictors in the transition probability matrix may not completely explain the

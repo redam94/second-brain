@@ -13,11 +13,11 @@ date_ingested: 2026-10-13
 folder: "Model Validation and Interpretability/Feature Importance and Stability/Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation"
 doc_type: paper
 depends_on:
-  - "[[Bias in Random Forest Variable Importance]]"
+  - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]]"
   - "[[Variance-Based Sensitivity and Sobol Indices]]"
 used_by:
-  - "[[Problems with Shapley-Value Feature Importance]]"
-  - "[[Feature Relevance as a Causal Problem]]"
+  - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]]"
+  - "[[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview|Feature Relevance as a Causal Problem]]"
   - "[[Hooker Mentch Zhou 2021 - References and Acknowledgments]]"
   - "[[Strobl 2008 - Permutation Importance Null Hypotheses]]"
 aliases:
@@ -35,7 +35,7 @@ aliases:
 
 ## Overview
 
-**Citation.** Giles Hooker (UC Berkeley), Lucas Mentch and Siyu Zhou (University of Pittsburgh). *Unrestricted permutation forces extrapolation: variable importance requires at least one more model, or there is no free variable importance.* Statistics and Computing 31, 82 (2021) (journal venue added from the published record; the ingested arXiv file prints only arXiv:1905.03151v2 [stat.ME], 7 Oct 2021). Earlier versions circulated as Hooker & Mentch (2019), which is how [[Problems with Shapley-Value Feature Importance]] cites it.
+**Citation.** Giles Hooker (UC Berkeley), Lucas Mentch and Siyu Zhou (University of Pittsburgh). *Unrestricted permutation forces extrapolation: variable importance requires at least one more model, or there is no free variable importance.* Statistics and Computing 31, 82 (2021) (journal venue added from the published record; the ingested arXiv file prints only arXiv:1905.03151v2 [stat.ME], 7 Oct 2021). Earlier versions circulated as Hooker & Mentch (2019), which is how [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]] cites it.
 
 **Research question.** Why do permutation-based importance measures and effect plots over-weight correlated features when applied to flexible learners, and what should replace them?
 
@@ -114,10 +114,10 @@ aliases:
 ## Connections
 
 - Owner note for **permutation importance and extrapolation** in this run: [[Permute-and-Predict Extrapolation in Variable Importance]].
-- The **selection/categorical** bias of RF importance is a different mechanism: [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]] and [[Bias in Random Forest Variable Importance]].
+- The **selection/categorical** bias of RF importance is a different mechanism: [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]] and [[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]].
 - **Conditional** permutation inside tree partitions: [[Strobl et al 2008 - Conditional Variable Importance - Overview]].
 - **Model reliance / model class reliance** (cited for averaging over all permutations, U-statistic bounds, conditional permutation): [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]].
-- The same off-manifold problem for interventional **SHAP**: [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]] and [[Problems with Shapley-Value Feature Importance]]; the causal reading that defends interventional evaluation: [[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]].
+- The same off-manifold problem for interventional **SHAP**: [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]] and [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview|Problems with Shapley-Value Feature Importance]]; the causal reading that defends interventional evaluation: [[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]].
 - Stability of selected sets when importances are noisy: [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]].
 - Algorithmic-modelling culture where permutation importance originated: [[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]].
 - The simulation design follows the aims/data/estimand/methods/performance structure in [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]].
@@ -126,7 +126,7 @@ aliases:
 ## See Also
 - [[Research/Model Validation and Interpretability/Feature Importance and Stability/Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]] — routing table for this note set
 - [[Variance-Based Sensitivity and Sobol Indices]] — PaP importance equals a Sobol index when features are independent
-- [[SHAP and Causal Interpretation of Predictive Models]] — interpretation-as-causation warnings
+- [[Dillon et al - SHAP and Causal Insights - Overview|SHAP and Causal Interpretation of Predictive Models]] — interpretation-as-causation warnings
 - [[Dillon et al - SHAP and Causal Insights - Overview]] — practical SHAP caveats
 - [[Strobl 2007 - Null and Power Case Results]] — earlier documented failure of permutation importance
 - [[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]] — states the permutation-mimics-absence premise that Hooker et al. critique

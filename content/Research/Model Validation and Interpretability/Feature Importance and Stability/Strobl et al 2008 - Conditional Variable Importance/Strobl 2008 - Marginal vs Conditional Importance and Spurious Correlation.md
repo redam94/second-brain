@@ -121,4 +121,4 @@ This "mimic the absence" premise is exactly what the paper goes on to qualify. S
 
 - [[Strobl et al 2008 - Conditional Variable Importance - Overview]]
 - [[Strobl 2008 - Permutation Importance Null Hypotheses]]: the formal version of the marginal/conditional distinction.
-- [[Spurious Regression and Nonsense Correlations]]: the time-series form of spurious association.
+- [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]]: the time-series form of spurious association.

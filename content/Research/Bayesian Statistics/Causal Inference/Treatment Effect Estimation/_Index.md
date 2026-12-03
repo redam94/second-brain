@@ -3,7 +3,7 @@ title: "Index: Treatment Effect Estimation"
 tags:
   - type/index
   - source/ingested
-parent: "[[../Causal Inference/_Index|Bayesian Causal Inference]]"
+parent: "[[Research/Bayesian Statistics/Causal Inference/_Index|Causal Inference]]"
 date_updated: 2026-04-10
 concept_count: 6
 ---

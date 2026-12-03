@@ -183,7 +183,7 @@ The last row is not discussed in the paper. It is the vault's extension, develop
 - [[Cross Validation Checking]]: LOO-CV in the exchangeable setting; this theorem is its dependent-data analogue.
 - [[Model Testing and Specification]] and [[Single Marketing Time Series]]: residual whiteness diagnostics that make A3 checkable.
 - [[Model Selection and Overfitting]]: CV as a guard against overfitting. The theorem shows the guard stays valid for autoregressions.
-- [[Spurious Regression and Nonsense Correlations]]: what happens with persistent exogenous regressors, which are outside eq. (3).
+- [[Granger 2003 - Spurious Regression from Yule to Granger-Newbold|Spurious Regression and Nonsense Correlations]]: what happens with persistent exogenous regressors, which are outside eq. (3).
 - [[Q - Exchangeability and What Replaces It When It Fails]]: the broader map of exchangeability failures.
 
 ## See Also

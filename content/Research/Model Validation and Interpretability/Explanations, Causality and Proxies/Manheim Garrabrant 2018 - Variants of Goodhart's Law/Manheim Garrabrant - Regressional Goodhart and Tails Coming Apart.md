@@ -86,7 +86,7 @@ The paper states this informally and gives no proof. The Gaussian derivation bel
 ## Examples
 
 > [!example] Best-of-$K$ model selection (vault illustration)
-> An analyst evaluates $K$ candidate models by a hold-out score $M_k=G_k+\varepsilon_k$, where $G_k$ is the model's true out-of-sample skill and $\varepsilon_k$ is the hold-out sampling error. With a short weekly hold-out (8-13 weeks), $\sigma$ is large relative to the true spread $\tau$ of skill across reasonable specifications, so $\lambda$ is small. The winning model's hold-out score then mostly reflects its luck. This is why [[Model Selection and Overfitting]] recommends nested validation, or reporting the winner's score on fresh data. It is also why [[Cross-Validation for Time Series Prediction]] warns against tuning on the same folds used for reporting.
+> An analyst evaluates $K$ candidate models by a hold-out score $M_k=G_k+\varepsilon_k$, where $G_k$ is the model's true out-of-sample skill and $\varepsilon_k$ is the hold-out sampling error. With a short weekly hold-out (8-13 weeks), $\sigma$ is large relative to the true spread $\tau$ of skill across reasonable specifications, so $\lambda$ is small. The winning model's hold-out score then mostly reflects its luck. This is why [[Model Selection and Overfitting]] recommends nested validation, or reporting the winner's score on fresh data. It is also why [[Bergmeir 2018 - Theorem 1 Validity of K-Fold CV for Autoregressive Models|Cross-Validation for Time Series Prediction]] warns against tuning on the same folds used for reporting.
 ^ex-best-of-model-selection
 
 > [!example] Inflated effect sizes in significant findings

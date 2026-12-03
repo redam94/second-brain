@@ -179,7 +179,7 @@ Every section, numbered result, table and figure of the paper, mapped to the not
 
 - **Rashomon effect.** The term comes from Breiman's "two cultures" paper ([[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]]). This paper turns it into an estimand. This note set owns the Rashomon-set and model-reliance concepts for the vault.
 - **Permutation importance and its extrapolation problem.** MR is "unrestricted" permutation importance; see [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]] for why permuting correlated features evaluates models off the data manifold. §8.2's CMR is this paper's answer, close to [[Strobl et al 2008 - Conditional Variable Importance - Overview]].
-- **Bias in tree importances.** See [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]] and [[Bias in Random Forest Variable Importance]].
+- **Bias in tree importances.** See [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]] and [[Strobl et al 2007 - Bias in RF Variable Importance - Overview|Bias in Random Forest Variable Importance]].
 - **Stability across perturbed fits.** [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]] studies how stable *selection* is across perturbed fits. MCR studies *reliance* across near-optimal fits.
 - **Shapley-based explanations.** These share the single-model limitation; see [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]] and [[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]].
 - **Analytic flexibility.** The Rashomon set formalizes the set of analyses a researcher *could* have reported: [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]], [[Researcher Degrees of Freedom]], [[Garden of Forking Paths]].
@@ -189,7 +189,7 @@ Every section, numbered result, table and figure of the paper, mapped to the not
 - [[Rashomon Sets and Model Class Reliance - Definitions]]: start here for the formal objects
 - [[Model Class Reliance - Discussion, Limitations and Extensions]]: practical takeaways and caveats
 - [[Dillon et al - SHAP and Causal Insights - Overview]]: why predictive importance is not causal effect
-- [[Simulation Studies for Evaluating Statistical Methods (ADEMP)]]: framework for reading the §9 simulation
+- [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview|Simulation Studies for Evaluating Statistical Methods (ADEMP)]]: framework for reading the §9 simulation
 - [[Permute-and-Predict Extrapolation in Variable Importance]] — MCR as a profile-CI analogue usable with conditional permutations
 - [[Breiman 2001 - Rashomon Effect and the Multiplicity of Good Models]] — Breiman's original Rashomon statement
 - [[Chan Perry 2017 - Five Plausible MMMs (Model Selection and Model Uncertainty)]] — applied Rashomon set in MMM

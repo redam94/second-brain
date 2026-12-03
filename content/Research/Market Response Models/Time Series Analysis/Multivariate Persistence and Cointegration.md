@@ -30,6 +30,7 @@ used_by:
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
   - "[[Granger 2003 - Spurious Regression and Cointegration - Overview]]"
+date_ingested: 2026-04-11
 ---
 
 # Multivariate Persistence and Cointegration

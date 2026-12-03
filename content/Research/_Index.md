@@ -126,6 +126,12 @@ concept_count: 1375
 - Cinelli & Hazlett 2020, Teh 2010, Rabiner 1989, Chipman et al. 2010 and 49 more — applied Bayesian model families (2026-11-08); full list in [[Research/Applied Bayesian Model Families/_Index|Applied Bayesian Model Families]]
 - Blake, Nosko & Tadelis 2015 — eBay paid-search field experiment (Econometrica 83(1); NBER WP 20171) (2026-10-13)
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Category Theory/_Index|Category Theory]] — This folder contains notes ingested from *Basic Category Theory* by Tom Leinster (Cambridge, 2014; arXiv 1612.09375v2), plus a Monads sub-topic from Riehl's *Category Theory in Context* (Ch. 5).
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Clippings/_Index|Clippings]] — Web articles and saved content

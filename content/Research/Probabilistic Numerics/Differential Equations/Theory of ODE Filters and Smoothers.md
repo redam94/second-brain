@@ -41,6 +41,8 @@ Classical numerics has two analytical desiderata: **convergence rates** ($\|\hat
 > [!definition] Regularity assumption (Assumption 39.1)
 > $f \in C^q(\mathbb{R}^d,\mathbb{R}^d)$; $f$ globally Lipschitz; all derivatives of $f$ up to order $q$ uniformly bounded and globally Lipschitz. Formally there is $L>0$ with $\|D^\alpha f\|_\infty \le L$ for all multi-indices $1 \le \sum_i\alpha_i \le q$, and $\|D^\alpha f(a) - D^\alpha f(b)\| \le L\|a-b\|$ for $0 \le \sum_i\alpha_i \le q$.
 
+^def-regularity-assumption-assumption-39-1
+
 > [!theorem] Local convergence of the EKF0 (Theorem 39.2)
 > Let the prior be a $q$-times IWP or IOUP, $R>0$, and $m(h)$ the filtering mean from **one step** of the EKF0. Under Assumption 39.1 there is $C>0$ such that for all sufficiently small $h>0$,
 > $$
@@ -50,6 +52,8 @@ Classical numerics has two analytical desiderata: **convergence rates** ($\|\hat
 >
 > *Proof sketch.* Bound all relevant quantities and apply Taylor's theorem; full argument in Kersting, Sullivan & Hennig (2020, Thm. 8). $\square$
 
+^thm-local-convergence-of-the-ekf0-theorem-39
+
 > [!theorem] Global convergence of the EKF0/EKS0 (Theorem 39.3)
 > Under the assumptions of Thm. 39.2, additionally restrict $q=1$, the prior to a $q$-times IWP, and $R \in \mathcal{O}(h^q)$ constant across time. Then there is $C(T)>0$, depending on final time $T$, such that for all sufficiently small $h>0$
 > $$
@@ -58,6 +62,8 @@ Classical numerics has two analytical desiderata: **convergence rates** ($\|\hat
 > where $m(T) = H_0 m_N$ is the EKF0 posterior-mean estimate of $x(T)$. The same bound holds for the EKS0. ^thm-global
 >
 > *Proof sketch.* Combine fixed-point arguments with a discrete Grönwall inequality (Kersting, Sullivan & Hennig 2020, Thm. 14). For the EKS0 the bound follows because filtering and smoothing distributions coincide at the final time $T$. $\square$
+
+^thm-global-convergence-of-the-ekf0-eks0-theo
 
 > [!theorem] Global calibration (Theorem 39.4)
 > Under the assumptions/restrictions of Thm. 39.3, there is $C(T)>0$ such that the final posterior standard deviation $\sqrt{P(T)} := \sqrt{H_0 P_N H_0^\top}$ obeys
@@ -85,6 +91,8 @@ vanishes at grid points, $\mathcal{Z}[X](t_i) = 0$. The MAP is then a scattered-
 >
 > *Proof sketch.* Analyse the regularity $\mathcal{Z}$ inherits from $f$ under Assumption 39.5, then apply scattered-data interpolation bounds in the RKHS/Sobolev space of the prior (Tronarp, Särkkä & Hennig 2021, Thm. 3). $\square$
 
+^thm-convergence-of-the-map-estimate-theorem
+
 > [!theorem] Uniform error of the MAP estimate (Corollary 39.7)
 > If Assumption 39.5 holds and $f$ is globally $L$-Lipschitz, then for any prior of smoothness $q$ there is $C(T)>0$ with
 > $$
@@ -110,10 +118,14 @@ vanishes at grid points, $\mathcal{Z}[X](t_i) = 0$. The MAP is then a scattered-
 > $$
 > and A-stability holds iff $[A(h)-A(h)K_\infty B]$ has eigenvalues in the unit circle (with steady-state gain $K_\infty = \lim_n K_n$).
 
+^def-a-stability-39-2-1
+
 > [!theorem] A-stability of EKF1/EKS1 (Theorem 39.8, Tronarp et al. 2019)
 > The **EKF1 and EKS1 with a $q$-times IWP prior are A-stable.** ^thm-astable
 >
 > *Proof sketch.* Filtering theory (Anderson & Moore 1979) guarantees the steady-state gain $K_\infty$ exists and $[A(h)-A(h)K_\infty B]$ has eigenvalues in the unit circle for the EKF1; the EKS1 inherits this since smoothing and filtering means coincide as $t\to\infty$. $\square$
+
+^thm-a-stability-of-ekf1-eks1-theorem-39-8-tr
 
 By contrast the **EKF0 is not A-stable** (Exercise 39.9): on $\Lambda = -\alpha<0$ its mean fails to converge to $0$ if $\alpha$ is large enough. The EKS1's A-stability was demonstrated on a very stiff Van-der-Pol ODE (Bosch, Hennig & Tronarp 2021).
 
