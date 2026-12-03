@@ -44,6 +44,7 @@ used_by:
   - "[[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]"
   - "[[Riley 2020 - Precision Criteria for Overall Risk, MAPE and Residual SD]]"
   - "[[Type S and Type M Errors]]"
+  - "[[Power Analysis and Sample Size - Synthesis]]"
 ---
 
 # Power Analysis and Sample Size
@@ -137,3 +138,4 @@ In Bayesian analysis, the concept of "power" is less central — instead, one ca
 - [[IntHout 2014 - Simulation Results and Error Rates]] — false-positive rates of DL with few studies
 - [[Wasserman Zhou 2010 - Differential Privacy as a Hypothesis-Testing Constraint]] — privacy caps the power of any test
 - [[Dong Roth Su 2022 - Trade-off Functions and f-DP]] — privacy as a type I/II error trade-off
+- [[Power Analysis and Sample Size - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

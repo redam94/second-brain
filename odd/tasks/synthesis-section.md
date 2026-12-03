@@ -75,8 +75,8 @@ Rules:
 | ID | Specs | Route | Status | Evidence |
 |---|---|---|---|---|
 | T1 | S1 (tools) | inline | done | 5 tests in `test_synthesis_section.py`, RED then GREEN |
-| T2 | S2, S3 (eight notes) | delegated: four parallel writers, two notes each | pending | |
-| T3 | S1 (site, schema, skills, index, landing, backlinks) | inline | pending | |
+| T2 | S2, S3 (eight notes) | delegated: four parallel writers, two notes each | done | each note lints with 0 errors; all wikilinks and block IDs resolve; 7-10 sources per note |
+| T3 | S1 (site, schema, skills, index, landing, backlinks) | inline | done | landing test RED then GREEN; 273 tests pass; `lint.py` 0 errors; sync and build publish 8 synthesis pages plus the index, 0 katex-error pages |
 | T4 | all (seam: tests, lint, site build; one independent verifier because the deploy sync script changes) | inline plus verifier | pending | |
 
 Route evidence: T2 is four independent units (two notes each, disjoint files, each a long read of dozens of notes) launched together.
@@ -86,3 +86,5 @@ Route evidence: T2 is four independent units (two notes each, disjoint files, ea
 - L1 (2026-12-03, owner, verbatim): "Should there be a synthesis section beyond the research and q and a section. also the theme should be more in line with my other github pages sites"
 - L2 (2026-12-03, owner, verbatim, in answer to "Do you want me to build the Synthesis section and seed it with the top eight concepts from the candidate list?"): "commit and push and then create the synthesis section,"
 - L3 (2026-12-03): The eight concepts are the top candidates of `synthesis_candidates.py` after merging overlapping ones (forking paths into researcher degrees of freedom; cross-validation and information criteria into model selection; prior into posterior predictive checking) and leaving out two narrower notes whose counts are inflated by mentions. Existing synthesis-type notes under `Research/` are not moved, so their published addresses stay valid.
+- L4 (2026-12-03, owner, verbatim, sent while the notes were being written): "commit and push the synthesis notes and  the 3d graph note previews don't show latex math correctly fix this commit and push those changes as well to website as soon as it is finished"
+- L5 (2026-12-03): Writers reported no flat contradictions, but several note-level slips for the owner to check: three different years for Card and Krueger across the DiD notes (1992, 1993, 1994); `Li et al 2022 - Overview` calls Bayesian inference a "Frequentist" approach; the See Also gloss in `Hierarchical Models` says non-centred parameterisation "is required", against the Betancourt note; the gloss in `Instrumental Variables` calls IV the remedy for activity bias, against the ad-measurement note; `^def-cace` omits the exclusion restriction. The alias "SDID vs DiD vs Synthetic Control synthesis" was removed because it made the candidate tool count Synthetic Control as covered. `lint.py` does not check that a `#^block-id` exists in its target.

@@ -16,3 +16,8 @@ Find entries with: grep "^## \[" _Log.md
 - ground.py checked 22,820 facts in 1,315 notes: 89% found, 567 notes marked grounded, 464 notes have at least one figure or quotation not found in the source
 - Generated 14 learning paths and 14 flashcard decks (3,541 cards); every clipping has a status; landing page lists all 14 topics
 - Skills updated: vault-ingest, vault-repair, vault-qa, vault-graph; new: vault-review, vault-inbox, vault-synthesize
+
+## [2026-12-03] synthesis | Synthesis section seeded with eight notes
+- Hierarchical Models, Posterior Predictive Checking, Potential Outcomes Framework, Instrumental Variables, Differences-in-Differences, Power Analysis and Sample Size, Researcher Degrees of Freedom, Model Selection and Overfitting
+- Each draws on 7 to 10 sources; no flat contradictions between notes were found, so no dispute status was set
+- Concept notes gained used_by and See Also links to their synthesis

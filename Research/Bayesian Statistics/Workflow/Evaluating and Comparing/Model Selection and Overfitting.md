@@ -35,6 +35,7 @@ used_by:
   - "[[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]]"
   - "[[Riley 2020 - Beyond the 10 Events-per-Variable Rule]]"
   - "[[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]]"
+  - "[[Model Selection and Overfitting - Synthesis]]"
 aliases:
   - "Double dipping"
   - "Post-selection inference"
@@ -210,3 +211,4 @@ aliases:
 - [[Riley et al 2020 - Sample Size for Prediction Models - Overview]] — closed-form criteria for the parameters a dataset can support
 - [[Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits]] — underfitting, not overfitting, breaks CV validity
 - [[Model Validation and Interpretability - Overview]] — best-of-many optimism and nested outer windows
+- [[Model Selection and Overfitting - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

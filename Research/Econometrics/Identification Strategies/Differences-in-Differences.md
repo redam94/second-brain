@@ -48,6 +48,7 @@ used_by:
   - "[[Blake 2015 - Brand Keyword Experiments and Paid-Organic Substitution]]"
   - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
+  - "[[Differences-in-Differences - Synthesis]]"
 status: grounded
 ---
 
@@ -133,3 +134,4 @@ Advantages:
 - [[Event Study Designs and Dynamic Treatment Effects]] — the leads-and-lags specification in depth
 - [[Pre-Trend Testing and Its Pitfalls]] — why passing a pre-trend test does not validate parallel trends
 - [[Activity Bias in Advertising]] — a cautionary marketing application: parallel trends fails when treatment timing is driven by user activity
+- [[Differences-in-Differences - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ
