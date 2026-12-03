@@ -142,15 +142,15 @@ The owner, verbatim: "I also have ingestion skills that help with source ingesti
 
 | ID | Specs | Route | Status | Evidence |
 |---|---|---|---|---|
-| T0 | S2, S10, S11 (schema, shared helpers, capture folders) | inline | done | 16 tests pass (`test_common.py`) |
-| T1 | S1, S5 (`registry.py`, `resolve.py`, `citations.py`) | delegated: parallel unit | pending | |
-| T2 | S2, S3, S4 (`lint.py`, `ground.py`) | delegated: parallel unit | pending | |
-| T3 | S6, S7, S9 (`indexes.py`, `learning_paths.py`, Quartz) | delegated: parallel unit | pending | |
-| T4 | S8 (`search.py`, `retrieval_eval.py`, question set) | delegated: parallel unit | pending | |
-| T5 | S10, S12 (`review.py`, `cards.py`, `synthesis_candidates.py`) | delegated: parallel unit | pending | |
-| T6 | S1, S2, S7, S9, S12, S13 (run the tools on the vault: registry, lint fixes, indexes, learning paths, citations, decks, clippings) | inline (parent owns vault data and git) | pending | |
-| T7 | S14 (skills) | delegated: two parallel units (existing skills, new skills) | pending | |
-| T8 | all (seam check: tests, lint, site build) | inline | pending | |
+| T0 | S2, S10, S11 (schema, shared helpers, capture folders) | inline | done | `38b9479`; seam fixes `af01d28`, `ffe5624` |
+| T1 | S1, S5 (`registry.py`, `resolve.py`, `citations.py`) | delegated: parallel unit | done | `ceb9fba`; 86 tests; live arXiv, Crossref and OpenAlex check in a scratch vault |
+| T2 | S2, S3, S4 (`lint.py`, `ground.py`) | delegated: parallel unit | done | `3591a12`; 82 tests; math port byte-identical to the old fixer on all notes |
+| T3 | S6, S7, S9 (`indexes.py`, `learning_paths.py`, Quartz) | delegated: parallel unit | done | `38c529b`, `c603b1a`; 43 Python and 16 site tests; `tsc --noEmit` clean |
+| T4 | S8 (`search.py`, `retrieval_eval.py`, question set) | delegated: parallel unit | done | `69883ee`; recall@5 0.809 overall, 0.746 paraphrase; title-only baseline 0.223 |
+| T5 | S10, S12 (`review.py`, `cards.py`, `synthesis_candidates.py`) | delegated: parallel unit | done | `ed4199f`, `c41e9c0`; 71 tests |
+| T6 | S1, S2, S7, S9, S12, S13 (run the tools on the vault) | inline (parent owns vault data and git) | done | `46d37d4` clippings, `bd88d40` registry, `124a2f6` lint fixes, `01f1452` used_by, `45d37f1` residual errors, `c64f278` learning paths and landing, `07ff377` grounded, `a34c8ad` citations, `07cce4d` decks |
+| T7 | S14 (skills) | delegated: two parallel units (existing skills, new skills) | done | `0a0cbda`, `ce0a23a`; every command in the skills checked against `--help` |
+| T8 | all (seam check: tests, lint, site build) | inline | done | 267 tests pass; `lint.py`: 0 errors, 13 ambiguous-link warnings; `indexes.py check`: nothing unlisted; site build: 1,669 files, 0 katex-error pages, 0 literal block IDs, prerequisites on 1,383 pages |
 
 Route evidence: T1-T5 are five independent units with disjoint files, each several hundred lines with tests, launched together (Writer trigger a). Writers never edit vault notes; the parent runs every tool against the vault in T6 so note edits have one owner.
 
@@ -162,3 +162,8 @@ Route evidence: T1-T5 are five independent units with disjoint files, each sever
 - L4 (2026-12-02): Decisions made by the implementer, open to the owner's correction. (a) `doc_type` stays the source kind and the note role stays in `type/*` tags, so no new field and no churn on 1,600 notes. (b) One `status` ladder covers maturity, grounding, review, disputes and supersession; absent means `ingested`. (c) Lexical search plus a measured recall figure now; qmd left as the owner's call because it needs a local install and models. (d) No CI or deploy-script change: lint runs locally and from the skills. (e) `Notes/`, `Inbox/`, `Flashcards/`, `Templates/` are not published, since the site sync copies only `Research/` and `Questions-and-Answers/`.
 - L5 (2026-12-02): Forecast is several thousand authored lines, above the 400-line budget. Commits are sliced per work unit so either chain strategy can be built from them; the chain question is put to the owner at delivery, together with the main/website question (the Dream weekly run works from `main`, which has no site code and will not see these skills until the vault changes reach it).
 - L6 (2026-12-02): Receipt-driven development is off globally (`gentle-ai review mode status`), so no native review runs.
+- L7 (2026-12-03): Corrections to the audit, measured with the tools. The "244 orphans" figure came from filename matching: with resolved links the vault had 0 orphan notes and 1 unlisted sub-folder index. The "214 notes missing doc_type" were index notes, which carry none. Theorem and definition callouts number 3,561, not 521.
+- L8 (2026-12-03): Decisions taken during the seam, open to the owner's correction. (a) `depends_on` is authoritative; `used_by` must contain its inverse and may list more, because `used_by` held 2,009 looser entries that would have created dependency cycles if mirrored into `depends_on`. (b) `ground.py` skips worked examples (example callouts and the Examples section), since about 70% of misses were numbers the note computed itself. (c) Index notes carry no `doc_type`. (d) RecentNotes lists overview notes first within a day.
+- L9 (2026-12-03): Findings left for the owner. 464 notes have at least one number or quotation that `ground.py` did not find in the raw source (2,574 facts): a review list, not a list of errors. 61 sources did not match on OpenAlex and 69 have no identifier. 10 raw files have no notes. Learning paths report dependency cycles in 8 topics, mostly overview notes that list their own chapters in `depends_on`. The Obsidian Spaced Repetition plugin is not installed. The skill copies uploaded to the owner's Claude account and the user-level `vault-search` agent are outside this repository and were not changed.
+- L10 (2026-12-03): Behaviour changes in `vault-ingest` made by the skills writer for the owner to confirm: articles are ingested under `Research/` (keep-for-later pages go through `vault-inbox`) instead of into `Clippings/`; the "ask before more than 20 notes" prompt is replaced by plan approval; `_Log.md` replaces the "Recent Ingestions" section of `_Vault_Index.md`, which stops growing.
+- L11 (2026-12-03): This clone has a local pre-commit hook that runs `scripts/sync-content.sh` and stages `content/`, so each commit above also carries the published copy as it stood at that moment. After the last commit a fresh sync changes nothing.
