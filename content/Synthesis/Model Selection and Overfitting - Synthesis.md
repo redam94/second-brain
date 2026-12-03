@@ -34,7 +34,7 @@ aliases:
 # Model Selection and Overfitting - Synthesis
 
 > [!summary]
-> The sources agree that a model's fit to its own data flatters it, more so the more parameters it has, and that models should be scored by estimated out-of-sample prediction: an information criterion, cross-validation or held-out data. Picking the best-scoring model uses the data again and overfits when many candidates score alike. They differ on which estimate to use, whether to split the data, and whether to select one model at all. The media mix sources add that predictive fit does not identify the causal model.
+> The sources agree that a model's fit to its own data flatters it, more so the more parameters it has, and that models should be scored by estimated out-of-sample prediction: an information criterion, cross-validation or held-out data. Picking the best-scoring model uses the data again and overfits when many candidates score alike. They differ on which estimate to use, whether to split the data, and whether to select one model at all; the media mix sources add that predictive fit does not identify the causal model.
 
 ## The idea in brief
 

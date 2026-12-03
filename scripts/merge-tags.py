@@ -13,7 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-VAULT_FOLDERS = ["Research", "Questions-and-Answers", "Clippings"]
+VAULT_FOLDERS = ["Research", "Synthesis", "Questions-and-Answers", "Clippings"]
 
 MERGES = {
     # Synonyms and abbreviations
