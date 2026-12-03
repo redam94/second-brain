@@ -55,5 +55,11 @@ The latent daily $\beta_{ij}$ is a random-walk state observed through binomial p
 ## Relevance to marketing measurement
 Combining an informative structural prior with noisy, unevenly sampled trackers is how one would blend an MMM-derived baseline with brand-tracker waves: the prior governs far-ahead forecasts, data take over as they accrue, and a common national shock separates market-wide movements from market-specific ones.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Bayesian Workflow - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 [[Bayesian Structural Time-Series Model]]

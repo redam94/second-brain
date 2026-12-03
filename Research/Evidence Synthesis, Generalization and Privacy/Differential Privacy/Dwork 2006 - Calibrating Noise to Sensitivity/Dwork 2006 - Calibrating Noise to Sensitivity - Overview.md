@@ -94,6 +94,12 @@ The three worked examples in the paper (randomized response, Laplace-noised coun
 - Relevance to marketing measurement: the Laplace mechanism with a bounded per-user contribution is the standard building block of privacy-preserving aggregate reporting (noisy conversion counts by campaign or geo). Because the noise law and scale $S(f)/\varepsilon$ are public, a Bayesian analyst can write the noise into the likelihood as known measurement error (see [[Bayesian Media Mix Modeling - Overview]]). The cost is $O(1/\varepsilon)$ per released count regardless of how many users contributed, so large aggregates are almost unaffected while small cells (campaign by day) are not. See also [[Identity Fragmentation and the Privacy-Era Limits of User-Level Tests]].
 - Companion foundations: the textbook treatment of the same material is [[Dwork Roth 2014 - Algorithmic Foundations of Differential Privacy Ch 1-3 - Overview]]; the statistical re-reading (hypothesis-testing interpretation, rates of convergence) is [[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Abadi 2016 - Deep Learning with Differential Privacy - Overview]], [[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]], [[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]], [[Dwork Roth 2014 - Algorithmic Foundations of Differential Privacy Ch 1-3 - Overview]], [[Mironov 2017 - Renyi Differential Privacy - Overview]], [[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Power Analysis and Sample Size]] (the hypothesis-testing language used to interpret $\varepsilon$)

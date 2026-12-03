@@ -73,6 +73,14 @@ Toy illustration (this vault's simulation, 4,000 replicates, $K=20$ strata, $\ta
 - Sensitivity link to Bayesian bias priors: [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]].
 - Transportability when the experiment population differs: [[Degtiar 2023 - Marketing Application Transporting Experiment Results]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]]
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Hierarchical Models]], [[Partial Pooling as Multiple Comparisons Correction]], [[Propensity Score and the Balancing Property]]

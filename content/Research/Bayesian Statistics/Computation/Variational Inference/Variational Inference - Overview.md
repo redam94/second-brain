@@ -134,6 +134,14 @@ A minimal decision procedure, synthesizing the recommendations in the four paper
 - [[Approximation Methods]] - BDA3 Ch. 13: modal/Laplace approximation, EM, variational Bayes and expectation propagation.
 - [[Approximate Algorithms and Approximate Models]] - the workflow-level framing of when an approximate computation is acceptable.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Blei 2003 - Latent Dirichlet Allocation - Overview]], [[Horseshoe and Regularized Horseshoe Priors]]
+
+Cited by: [[Bayesian Experimental Design - Overview]], [[Bayesian Workflow - Overview]], [[Chen 2018 - Neural ODEs - Overview]], [[Dehghani 2021 - The Benchmark Lottery - Overview]], [[Margossian 2022 - Bayesian Pharmacometrics - Overview]], [[Simulation-Based Calibration - Overview]], [[Variational BOED - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[SBC Case Studies]] - the ADVI-on-linear-regression failure that motivated this cluster.

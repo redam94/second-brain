@@ -82,6 +82,12 @@ See Table 2 and the profit example in [[Meager 2019 - Average Treatment Effects 
 
 The setup is the same as combining many geo or conversion-lift experiments for a channel: site $\leftrightarrow$ experiment/market, $\tau$ the channel's general lift, $\sigma_\tau$ how portable it is, $\tau_{K+1}$ the lift you should expect in the next flight. See the marketing-focused section in [[Meager 2019 - Conclusion, Limitations and Marketing Analogues]] (extension is mine, not the paper's).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]], [[Betancourt 2015 - HMC for Hierarchical Models - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Meager 2019 - Hierarchical Model Specifications]]

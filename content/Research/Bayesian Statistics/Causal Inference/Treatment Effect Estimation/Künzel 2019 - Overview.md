@@ -61,6 +61,14 @@ aliases:
 - **S-learner + RF** shrinks CATE toward zero for constant effects (useful regularization), but underperforms when effect is heterogeneous and treatment groups are similar size
 - Simulation results across social pressure and transphobia datasets validate theoretical predictions
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Chipman 2010 - BART - Overview]]
+
+Cited by: [[Li et al 2022 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Metalearners for CATE]] — formal framework

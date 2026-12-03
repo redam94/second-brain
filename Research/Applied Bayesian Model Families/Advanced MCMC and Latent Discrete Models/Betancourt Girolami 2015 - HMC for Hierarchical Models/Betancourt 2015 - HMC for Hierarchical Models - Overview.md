@@ -71,5 +71,11 @@ Existing vault: [[Hierarchical Models]], [[Hierarchical Linear Models]], [[Effic
 
 Hierarchical MMM (brand/region/channel effects with partial pooling) and hierarchical geo-lift models are one-level or multi-level hierarchies of exactly this kind. With sparse data per group the posterior is funnel-shaped; divergences in Stan/PyMC are the signature. The paper's practical advice (non-centre when data are weak, centre when data are strong, check that inference is stable as target acceptance rises, run an auxiliary chain at smaller step size) maps directly onto diagnosing MMM sampling problems.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Margossian 2022 - Bayesian Pharmacometrics - Overview]], [[Meager 2019 - Bayesian Hierarchical Analysis of Microcredit - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 [[Hierarchical Models]], [[Efficient MCMC]], [[HMC and Stan in Practice]], [[Hoffman 2021 - ChEES-HMC - Overview]]

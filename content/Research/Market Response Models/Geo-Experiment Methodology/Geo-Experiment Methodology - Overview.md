@@ -107,6 +107,12 @@ The vault's existing [[Synthetic Control]] note (and its extensions in [[Xu 2016
 - **Feeds** [[Bayesian Media Mix Modeling - Overview]] measurement programs: a geo experiment's iROAS estimate is exactly the kind of ground truth used to calibrate or validate an MMM's channel coefficients.
 - **Contrasts with** [[Differences-in-Differences]] and [[Synthetic Control]] in its unit of randomization (geos, not individuals) and in using *time* (TBR) or *cross-section* (GBR) as the source of statistical replication rather than a matched comparison group alone.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Brodersen 2015 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Geo-Experiment Design and Power Analysis]] — GBR model, spend-differential construction, variance formula, simulation-based power analysis
 - [[Time-Based Regression Estimator for Geo Experiments]] — the TBR/Matched Markets model and its posterior causal-effect and iROAS estimates

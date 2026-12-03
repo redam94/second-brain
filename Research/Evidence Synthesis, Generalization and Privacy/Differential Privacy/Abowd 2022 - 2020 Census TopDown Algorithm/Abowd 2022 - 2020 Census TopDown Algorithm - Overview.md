@@ -89,6 +89,12 @@ Measure marginals at each geographic level with independent noise. Then estimate
 - Hierarchy-consistent least squares in forecasting: [[Hierarchical Forecast Reconciliation (MinT)]].
 - Marketing relevance: [[Abowd 2022 - Conclusion, Limitations and Marketing Relevance]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]], [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]], [[Dwork Roth 2014 - Algorithmic Foundations of Differential Privacy Ch 1-3 - Overview]], [[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Abowd 2022 - Privacy-Loss Budget Allocation and Tuning]]

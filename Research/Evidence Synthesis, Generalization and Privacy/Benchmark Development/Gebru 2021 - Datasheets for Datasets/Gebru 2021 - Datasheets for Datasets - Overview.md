@@ -80,6 +80,12 @@ The worked example in the paper is the *Movie Review Polarity* datasheet; see [[
 - **Experimental benchmarks for ads.** Experiment-derived benchmark datasets such as those in [[Experimental Benchmarks for Observational Ad Measurement]] have exactly the composition and collection issues the datasheet probes (who was randomized, what was logged, what is missing).
 - **Simulation benchmarks.** [[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]] shows the synthetic counterpart: a competition whose released code and knob table play the role of a datasheet for a family of DGPs.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Dehghani 2021 - The Benchmark Lottery - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Gebru 2021 - Motivation, Objectives and Development Process]]

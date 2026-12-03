@@ -97,6 +97,14 @@ The appendices (pp. 33-86) were read at the level of their stated lemmas and pro
 - The hypothesis-testing view of DP originates with Wasserman and Zhou (sibling source in this cluster).
 - Marketing relevance: [[Dong Roth Su 2022 - Divergence Conversion, Discussion and Limitations]] (communicating privacy as attacker power).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Abadi 2016 - Deep Learning with Differential Privacy - Overview]], [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]], [[Mironov 2017 - Renyi Differential Privacy - Overview]], [[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]]
+
+Cited by: [[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dong Roth Su 2022 - Gaussian Differential Privacy Definition and Gaussian Mechanism]]

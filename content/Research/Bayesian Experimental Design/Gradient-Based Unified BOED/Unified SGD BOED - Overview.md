@@ -72,6 +72,12 @@ On a 400-dimensional regression design, the gradient methods (BA/ACE/PCE) achiev
 - **Generalized / contextualized by** [[Modern Bayesian Experimental Design - Overview|Rainforth 2023]], which presents this unified SGA scheme (their Eq. 15) as the turning point that made gradient-based EIG optimization consistent.
 - **Connects to** InfoNCE / contrastive representation learning (PCE ≈ InfoNCE with $\theta,y$ as the two views).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Bayesian Experimental Design - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Adaptive Contrastive Estimation (ACE)]] — the recommended default bound (Theorem 1)
 - [[Prior Contrastive Estimation (PCE)]] — the no-network contrastive bound

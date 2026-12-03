@@ -115,6 +115,12 @@ No theorems or proofs in the formal sense: the paper's "results" are simulation 
 - **Tree and forest inference** — [[Honest Trees and Causal Forests]], [[Asymptotic Normality and Inference for Forests]].
 - **Other sources in this cluster** — [[Strobl et al 2008 - Conditional Variable Importance - Overview]] (correlated predictors), [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]] (extrapolation), [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]] (Rashomon set), [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]] (subsampling-based selection), [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]] and [[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]] (what importance should mean).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]], [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]], [[Strobl et al 2008 - Conditional Variable Importance - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Research/Model Validation and Interpretability/Feature Importance and Stability/Strobl et al 2007 - Bias in RF Variable Importance/_Index|Index: Strobl et al 2007 - Bias in RF Variable Importance]]
 - [[Strobl 2007 - Conclusions, Scope and Practical Guidance]] — the practitioner checklist

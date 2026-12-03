@@ -70,6 +70,12 @@ IRT underlies survey scale development (brand-health items, satisfaction batteri
 - Annotation models are IRT-like: [[Paun 2018 - Comparing Bayesian Models of Annotation - Overview]].
 - Hierarchical Bayes: [[Hierarchical Models]]; Stan/HMC: [[HMC and Stan in Practice]]; LOO: [[Posterior Predictive Checking]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Horseshoe and Regularized Horseshoe Priors]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Factor Analysis and PPCA]]

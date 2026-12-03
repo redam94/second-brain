@@ -61,5 +61,11 @@ State-space view: the random-walk $\alpha_t$ is a local-level model observed thr
 
 Conversions, offline sales and survey responses also arrive with reporting lag (attribution windows, delayed store feeds). The same reporting-triangle thinking applies to "latest-week" dashboards in MMM and incrementality monitoring: the most recent weeks are systematically under-counted and should be nowcast, not read at face value.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Gostic 2020 - Practical Considerations for Measuring Rt - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 [[McGough 2020 - NobBS Model and Priors]] · [[Hierarchical Models]]

@@ -66,6 +66,12 @@ The EIG ([[Expected Information Gain]]) cannot be evaluated directly because bot
 - **Builds on** mutual-information estimation from representation learning (InfoNCE, MINE, Barber–Agakov) — the variational EIG bounds are MI bounds repurposed for design.
 - **Contrasts with** frequentist [[Research/Research Methodology/Experimental Design/_Index|experimental design]] (power analysis, Type S/M errors) which fixes a design before data and reasons about long-run error rates rather than information.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Unified SGD BOED - Overview]], [[Variational BOED - Overview]], [[Variational Inference - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Expected Information Gain]] — the objective every method optimizes
 - [[Decision Analysis]] — EIG as the expected utility of an experiment under a KL/log-score utility

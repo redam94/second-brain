@@ -89,6 +89,12 @@ Illustration used by the authors: a cancer RCT with no African American particip
 - Weighting machinery familiar from [[Bayesian Inverse Probability Weighting]] and [[Propensity Score Matching - Overview]] (here the propensity is of *selection into the study*, not of treatment).
 - Marketing: geo and lift experiments are RCTs on a convenience set of markets; the review's framework tells you how to move their result to the markets you will actually spend in. See [[Degtiar 2023 - Marketing Application Transporting Experiment Results]], [[Geo-Experiment Methodology - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]], [[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]], [[Chipman 2010 - BART - Overview]], [[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]], [[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]], [[Propensity Score Matching - Overview]], [[Rosenman 2020 - Combining Observational and Experimental Datasets - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Hierarchical Models]] (multilevel regression and post-stratification is one of the review's pooling devices)

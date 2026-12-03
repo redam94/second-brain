@@ -81,6 +81,14 @@ A geo or lift experiment is a "trial": the randomized markets or users are $S=1$
 - Randomization inside the trial is the "experimental ideal" of [[The Experimental Ideal]]; this paper handles what happens *outside* the trial.
 - Applied ad-measurement context: [[Geo-Experiment Methodology - Overview]], [[Conversion Lift Studies on Ad Platforms]], [[Observational vs Experimental Methods in Advertising]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]]
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Dahabreh 2020 - Trial Participation Process, Designs and Estimands]]
 - [[Dahabreh 2020 - Identifiability Conditions and Identification]]

@@ -77,6 +77,12 @@ Listed at https://redam94.github.io/pymc-challenges/examples.html :
 
 Prior-over-functions peers: [[Gaussian Process Regression]], [[Hilbert Space Gaussian Processes]]. Forest comparison: [[Breiman 2001 - Occam Dilemma and Random Forests vs Single Trees]], [[Hooker Mentch Zhou 2021 - Extrapolation Mechanism in Forests and Neural Nets]]. Computation: [[MCMC Basics]], [[HMC and Stan in Practice]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]], [[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]], [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]], [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]], [[Künzel 2019 - Overview]], [[Li et al 2022 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Model Selection and Overfitting]], [[Prior Predictive Checking]].

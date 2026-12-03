@@ -95,6 +95,12 @@ All numbers above were independently recomputed with a grid approximation in Pyt
 - Frequentist counterpart: [[Viechtbauer 2010 - Conducting Meta-Analyses in R with the metafor Package - Overview]]; the Knapp-Hartung (HKSJ) approach to the same small-$k$ problem is in [[IntHout 2014 - HKSJ vs DerSimonian-Laird Random-Effects Meta-Analysis - Overview]].
 - Relevance to marketing measurement: this is the exact model for combining experiment estimates (lift tests, geo tests) into a prior for a Bayesian MMM or for the next test. The posterior predictive for $\theta_{k+1}$ is the right prior for a new market, and shrinkage estimates ($\theta_i\mid y$) give partially pooled estimates for each test. See [[Hierarchical Models]], [[Constructing Priors for Effect Sizes]] and [[Geo-Experiment Methodology - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Viechtbauer 2010 - Conducting Meta-Analyses in R with the metafor Package - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Posterior Sampling and Summarization]]

@@ -75,6 +75,12 @@ This is the most direct empirical warning for extrapolating marketing experiment
 - The paper's external unconfoundedness is condition (4) of [[Dahabreh 2020 - Identifiability Conditions and Identification]]; Allcott provides an empirical case where it fails even after rich conditioning.
 - Experimental context: [[The Experimental Ideal]], [[Geo-Experiment Methodology - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]], [[Meager 2019 - Bayesian Hierarchical Analysis of Microcredit - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Allcott 2015 - Motivating Evidence from Microfinance and Clinical Trials]]
 - [[Allcott 2015 - Model of External Validity and Site Selection Bias]]

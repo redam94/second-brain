@@ -99,6 +99,12 @@ The full BCG analysis, with independent Python reproduction of $\hat\tau^2_{\tex
 - The two-stage random-effects model is a frequentist special case of [[Hierarchical Models]] with partial pooling (see BLUP shrinkage in [[Viechtbauer 2010 - LRT, Permutation Tests, BLUPs and Model Fit]] and [[Partial Pooling as Multiple Comparisons Correction]]).
 - Publication-bias and small-study diagnostics connect to [[Researcher Degrees of Freedom]] and [[Ioannidis 2005 - Why Most Published Findings Are False - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Roever 2020 - Bayesian Random-Effects Meta-Analysis with bayesmeta - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Roever 2020 - Bayesian Random-Effects Meta-Analysis with bayesmeta - Overview]]

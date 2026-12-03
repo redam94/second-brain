@@ -72,6 +72,12 @@ Continuous-time latent dynamics with adaptive solvers are a candidate for irregu
 
 Probabilistic view of ODE solvers: [[ODE Filters and Smoothers]], [[Solving ODEs as Inference]]. Flows: [[Normalizing Flows for Variational Inference]], [[Normalizing Flows as Conditional Density Estimators]]. Simulation-based inference with neural estimators: [[Neural Simulation-Based Inference - Overview]]. Latent-variable ELBO: [[Variational Inference - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Variational Inference - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Izmailov 2021 - Bayesian Neural Network Posteriors - Overview]] for the Bayesian treatment of the network weights.

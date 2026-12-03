@@ -122,6 +122,12 @@ The IHDP model is extended to include birth-weight subgroups (lighter vs. heavie
 - Extends the [[Garden of Forking Paths]] discussion by showing how Bayesian models handle the multiplicity that arises from data-contingent analysis
 - The formal mechanism is detailed in [[Partial Pooling as Multiple Comparisons Correction]]
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Bayesian Workflow - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Type S and Type M Errors]] — the alternative error framework proposed here

@@ -85,6 +85,14 @@ The central quantitative example is the Beta(10,10) histogram simulation (Figure
 - **Marketing measurement.** The paper's lesson for anyone consuming privatised aggregates is statistical: (i) the *noise law is public*, so the privatised histogram is an additive-error observation and can be modelled, not just tolerated (the paper leaves "how a data analyst can use knowledge of $Q_n$ to improve inferences" to future work); (ii) the loss is governed by the ratio $m/(n\alpha)$ of bins to sample size times privacy: more granular cells (campaign x day x geo) inflate error quickly; (iii) rates hide constants and in the Beta(10,10) simulation (re-run in the rates note) perturbation inflated integrated squared error by factors from about 1x to about 20x even though the method attains the minimax rate. See [[Geo-Experiment Design and Power Analysis]] and [[Bayesian Estimation and Priors for MMM]].
 - Nonparametric density estimation background: [[Nonparametric Models Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]]
+
+Cited by: [[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]], [[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]] — the Laplace mechanism used in the perturbed histogram.

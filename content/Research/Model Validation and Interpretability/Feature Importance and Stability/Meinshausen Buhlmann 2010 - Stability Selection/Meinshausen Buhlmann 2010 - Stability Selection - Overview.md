@@ -127,6 +127,14 @@ Lasso / graphical Lasso / OMP (base selectors, §1.1)
 - **Other importance and stability methods in this run.** [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]], [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]] (stability across near-optimal models, not across subsamples) and [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]].
 - **Marketing analytics.** In weekly media data with 52-156 rows and dozens of correlated channel, price and macro controls, a single Lasso fit's selected set is fragile. Selection frequency over subsamples is a direct diagnostic of that fragility. See [[Stability Selection - Discussion, Limitations and Practice]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Strobl et al 2008 - Conditional Variable Importance - Overview]]
+
+Cited by: [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso]]
 - [[Stability Paths and the Stable-Variable Set]]

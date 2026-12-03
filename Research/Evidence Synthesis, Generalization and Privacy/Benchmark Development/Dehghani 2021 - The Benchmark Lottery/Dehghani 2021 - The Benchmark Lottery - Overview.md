@@ -92,6 +92,12 @@ See [[Dehghani 2021 - Task Selection Bias Case Studies]] for numerical examples,
 - **Statistical foundations.** The adaptive-reuse argument is the benchmark version of [[Researcher Degrees of Freedom]] and the [[Garden of Forking Paths]]; multiplicity is discussed in [[Multiple Testing Corrections]].
 - **Marketing measurement.** Model-selection on a single holdout, or on a fixed set of past experiments, is exposed to the same lottery; see [[Dehghani 2021 - Reviewer Checklist and Marketing Measurement Applications]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Gebru 2021 - Datasheets for Datasets - Overview]], [[Variational Inference - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dehghani 2021 - Life of a Benchmark]]

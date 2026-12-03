@@ -78,6 +78,14 @@ Having a *lower* bound ($\hat\mu_{\text{post}}$) and an *upper* bound ($\hat\mu_
 - **Repurposes mutual-information bounds** from representation learning: $\hat\mu_{\text{post}}$ = Barber–Agakov; $\hat\mu_{\text{marg}}$ = a variational marginal MI bound; see Poole et al. 2019.
 - **Generalized by** [[Unified SGD BOED - Overview|Foster 2020]], which makes these bounds differentiable in the design too, fusing estimation and optimization.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Variational Inference - Overview]]
+
+Cited by: [[Bayesian Experimental Design - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Variational Posterior Estimator (Barber-Agakov)]] / [[Variational Marginal Estimator]] / [[Variational NMC Estimator]] / [[Implicit Likelihood Estimator]] — the four estimators in detail
 - [[Convergence Rates and Estimator Selection]] — the $\mathcal{O}(T^{-1/2})$ theorem and how to choose

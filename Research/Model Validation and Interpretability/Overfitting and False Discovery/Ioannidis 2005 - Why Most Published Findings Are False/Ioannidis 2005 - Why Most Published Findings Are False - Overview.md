@@ -178,6 +178,12 @@ Full section, table and figure checklist mapped to the note that captures it.
 - [[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]]: contrasting view, judging models by predictive accuracy rather than significance.
 - [[Riley et al 2020 - Sample Size for Prediction Models - Overview]]: small samples are the root of Corollary 1. The same problem appears in prediction-model development.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Andrews Kasy 2019 - Identification of and Correction for Publication Bias - Overview]], [[Pre-registration and Open Science - Overview]], [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]: owner of the analytic-flexibility simulations that operationalize $u$.

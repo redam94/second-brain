@@ -151,6 +151,14 @@ For an MMM prior, steps 1-2 convert to incremental conversions by multiplying th
 - [[Activity Bias in Advertising]] and [[Observational vs Experimental Methods in Advertising]] — the earlier Lewis-Rao-Reiley evidence that motivates experiments in the first place.
 - [[Potential Outcomes Framework]], [[The Experimental Ideal]], [[The Selection Problem]] — the causal-inference foundations.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]], [[Propensity Score Matching - Overview]]
+
+Cited by: [[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Online Experimentation - Overview]] — generic A/B-testing statistics; [[CUPED and Regression-Adjusted Variance Reduction]], [[Sample Ratio Mismatch and Trustworthiness Checks]], [[Always-Valid p-values and the mSPRT]] apply directly to lift tests.

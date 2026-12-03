@@ -145,6 +145,14 @@ plot(tau.hat)                                      # parallel-trends picture + t
 - [[Bayesian Difference in Differences]] — a Bayesian treatment of the same parallel-trends problem.
 - [[Randomization Inference - Overview]] — placebo inference for SDID is a permutation-style procedure.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Abadie 2021 - Overview]], [[Andrews Kasy 2019 - Identification of and Correction for Publication Bias - Overview]], [[Difference-in-Differences with Multiple Time Periods - Overview]], [[Xu 2016 - Overview]]
+
+Cited by: [[Difference-in-Differences with Multiple Time Periods - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Synthetic Control Inference and Diagnostics]]

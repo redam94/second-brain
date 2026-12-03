@@ -102,6 +102,12 @@ status: grounded
 
 **Relevance to marketing measurement.** HELM's design recipe applies to evaluating MMM or incrementality methods: enumerate the use cases (scenarios) and the desiderata (accuracy of ROI, interval calibration, robustness to data perturbations, fairness across segments or geographies, compute cost), measure all of them for every scenario, standardize the "adaptation" (priors, tuning budget, data preprocessing), and publish what the benchmark does not cover. See [[Experimental Benchmarks for Observational Ad Measurement]] for an experiment-based ground truth.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Transformers and LLM Foundations - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]

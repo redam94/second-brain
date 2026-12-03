@@ -78,6 +78,12 @@ A key conceptual point: causal discovery is "nothing but statistical estimation 
 - Continuous-optimization alternative: [[NOTEARS - Overview]].
 - Relation to expert/knowledge-driven structure building: [[BN Construction Methods Comparison]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Shaposhnyk 2025 - Overview]], [[Zeng 2025 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Markov and Faithfulness Assumptions]]

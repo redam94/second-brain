@@ -137,6 +137,12 @@ def crps_samples(samples, y):          # samples: (n,), y: scalar
 - [[Linear-Gaussian State-Space Models]] and [[The Kalman Filter]] — the classical probabilistic forecaster: closed-form Gaussian predictive distributions; DeepAR's benchmark ISSM is an innovations state-space model.
 - [[Bayesian Structural Time-Series Model]] — a local Bayesian probabilistic forecaster; the posterior predictive is its forecast distribution.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Riebler 2016 - BYM2 Intuitive Spatial Model - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Transformers and LLM Foundations - Overview]] — the T5/GPT architectures Chronos reuses unchanged.

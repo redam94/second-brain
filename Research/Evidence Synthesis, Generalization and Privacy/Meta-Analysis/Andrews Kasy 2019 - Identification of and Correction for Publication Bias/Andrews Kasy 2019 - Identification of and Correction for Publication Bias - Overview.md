@@ -93,6 +93,14 @@ See the illustrative example with a ten-fold preference for significance in [[An
 
 The setting maps to an internal repository of experiments: tests that "won" get documented; $p(z)$ is the probability a test result enters the repository given its z-statistic. Replication analogues are re-runs of the same geo test; meta-study analogues are the repository itself with varying standard errors. The correction is a way to deflate headline lifts before using them as priors in an MMM. This extension is mine; the paper does not discuss marketing.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]
+
+Cited by: [[Synthetic Difference-in-Differences - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Andrews Kasy 2019 - Setting and the Truncated Sampling Model]]

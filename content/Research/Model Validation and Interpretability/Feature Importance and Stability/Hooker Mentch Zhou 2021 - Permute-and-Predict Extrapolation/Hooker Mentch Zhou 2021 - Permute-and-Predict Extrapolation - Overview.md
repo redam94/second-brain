@@ -123,6 +123,14 @@ aliases:
 - The simulation design follows the aims/data/estimand/methods/performance structure in [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]].
 - Choosing among importance variants after seeing results is one of the [[Researcher Degrees of Freedom]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]], [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]], [[Strobl et al 2008 - Conditional Variable Importance - Overview]]
+
+Cited by: [[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Research/Model Validation and Interpretability/Feature Importance and Stability/Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]] — routing table for this note set
 - [[Variance-Based Sensitivity and Sobol Indices]] — PaP importance equals a Sobol index when features are independent

@@ -166,6 +166,12 @@ Shapley Values and SHAP Value Functions (§2)
 - [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]] and [[Researcher Degrees of Freedom]] — analyst flexibility in choosing players, value function and model.
 - [[SR 11-7 - Model Risk Management Guidance - Overview]] and [[NIST AI RMF 1.0 - Overview]] — governance frameworks that ask for testable evaluation rather than plausibility.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Shapley Values and SHAP Value Functions]] — owner note for Shapley/SHAP definitions.

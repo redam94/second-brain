@@ -90,6 +90,14 @@ The central thesis: **mechanical application of synthetic controls without regar
 - [[Synthetic Control Requirements]] — 5 contextual requirements, data requirements, when not to use
 - [[Synthetic Control Extensions]] — multiple treated units, bias correction, elastic net, matrix completion
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Brodersen 2015 - Overview]], [[Xu 2016 - Overview]]
+
+Cited by: [[Synthetic Difference-in-Differences - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Synthetic Control]] — the core estimator (from CIBT tutorial + this paper)

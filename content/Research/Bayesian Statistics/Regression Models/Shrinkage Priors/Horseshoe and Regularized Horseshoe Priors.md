@@ -97,6 +97,12 @@ The paper also shows the regularized horseshoe is the **continuous counterpart o
 - **Versus ridge and LASSO.** A single Gaussian (ridge) prior over-shrinks large signals, while a Laplace (Bayesian LASSO) prior under-shrinks noise and biases signals; global-local priors avoid both by giving each coefficient its own heavy-tailed scale. The horseshoe can be read as a continuous relaxation of spike-and-slab selection.
 - **Computation.** Global-local scale mixtures are fit with the same HMC/NUTS machinery as other hierarchical priors ([[Efficient MCMC]], [[Hierarchical Models]]); a non-centered parameterization of $\lambda_j,\tau$ is usually needed for good posterior geometry.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Bayesian Workflow - Overview]], [[Bürkner 2021 - Bayesian IRT with brms Overview]], [[Margossian 2022 - Bayesian Pharmacometrics - Overview]], [[Variational Inference - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Global-Local Shrinkage Priors]] — the framework these priors belong to
 - [[The Horseshoe Prior]] — the base prior being fixed

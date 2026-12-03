@@ -91,6 +91,12 @@ Three transport formulas from the paper, all for the same experimental data $P(y
 - The estimator-level counterpart (weighting by $P(S=1\mid X)$) is reviewed in [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]. The 2016 PNAS survey that places this paper inside a unified taxonomy is [[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]].
 - Marketing: transporting a geo or conversion-lift result to a new market, or to a later period, is exactly Example 1 with markets for cities ([[Geo-Experiment Methodology - Overview]], [[Conversion Lift Studies on Ad Platforms]]). See [[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]], [[Bayesian Workflow - Overview]], [[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]], [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Potential Outcomes Framework]], [[Causal Estimands]], [[Instrumental Variables]] (z-identification is a nonparametric cousin, see the 2016 note on confounding).

@@ -92,6 +92,14 @@ See [[Dorie 2019 - Toy ACIC-Style Simulation in Python]] for a runnable miniatur
 - **Simulation methodology.** ADEMP framing: [[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]].
 - **Related causal methods.** [[Potential Outcomes Framework]], [[Causal Estimands]], [[Nonparametric Causal Inference]], [[Propensity Score Matching - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Chipman 2010 - BART - Overview]], [[Propensity Score Matching - Overview]]
+
+Cited by: [[Li et al 2022 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dorie 2019 - Motivation and Shortcomings of Method Comparisons]]

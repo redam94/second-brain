@@ -84,6 +84,14 @@ Three recoverability/transport designs in one table (details in the topic notes)
 - Underlying identification machinery: [[DAGs and Causal Identification]], [[Do-Calculus in Summary Causal DAGs]], [[Directed Acyclic Graphs]].
 - Marketing: a measurement stack typically has an observational panel (task 1), geo experiments (tasks 2/4) and platform-biased user data (task 3). The paper's contribution for a practitioner is a *checklist* for which combinations of these answer a given query. Concrete mapping: [[Bareinboim 2016 - Transportability and Data Fusion]] and [[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]]
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]], [[Rosenman 2020 - Combining Observational and Experimental Datasets - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Potential Outcomes Framework]], [[Propensity Score Matching - Overview]], [[Instrumental Variables]]

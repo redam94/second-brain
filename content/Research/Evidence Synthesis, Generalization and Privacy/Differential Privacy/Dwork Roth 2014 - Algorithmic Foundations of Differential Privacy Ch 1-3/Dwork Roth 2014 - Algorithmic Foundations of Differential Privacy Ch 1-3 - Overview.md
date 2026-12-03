@@ -93,6 +93,14 @@ Worked examples captured with full setup, solution and interpretation: the coin-
 - **Marketing measurement.** The monograph's toolbox maps directly onto privacy-era measurement design: counting queries and histograms with bounded contribution (Laplace); choosing the best of $m$ candidates without releasing every score (exponential mechanism, Report Noisy Max, for example picking the top creative or channel); a privacy budget across repeated reports (composition); and monitoring many metrics but paying only when one crosses a threshold (sparse vector). The structural properties are what an analyst relies on: post-processing means any model fit on a DP release carries no extra privacy cost, and composition means every extra cut of the same users spends budget. See [[Identity Fragmentation and the Privacy-Era Limits of User-Level Tests]], [[Conversion Lift Studies on Ad Platforms]] and [[Bayesian Media Mix Modeling - Overview]].
 - The multiple-comparison flavour of accuracy statements (union bound over $k$ queries gives $\ln(k/\delta)$ inflation) parallels [[Multiple Testing Corrections]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]]
+
+Cited by: [[Abadi 2016 - Deep Learning with Differential Privacy - Overview]], [[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]] — the original paper behind the Laplace mechanism.

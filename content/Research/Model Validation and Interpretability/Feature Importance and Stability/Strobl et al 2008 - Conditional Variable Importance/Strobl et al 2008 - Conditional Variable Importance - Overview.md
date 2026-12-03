@@ -159,6 +159,14 @@ Marketing driver models are full of correlated inputs. TV and online-video spend
 - **Stability.** [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]] takes a different route to reliable variable selection.
 - **Causal reading.** [[Conditional Independence Assumption]], [[Spurious Association and Confounds]] and [[Omitted Variables Bias]] cover the regression version of "marginal vs conditional".
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]]
+
+Cited by: [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]], [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]], [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Dillon et al - SHAP and Causal Insights - Overview]]: why neither importance flavour is a causal effect.

@@ -64,5 +64,11 @@ Dotplot-20 with a 3-of-20 rule ("we are willing to miss the bus 3/20 times") giv
 - Decision link: a risk tolerance (miss 1 in 20) is a threshold decision of the same kind as the [[Vickers 2019 - Net Benefit and Threshold Probability]] exchange rate.
 - Base: [[Posterior Predictive Checking]] for predictive distributions.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Hullman 2015 - Hypothetical Outcome Plots - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Kay 2016 - When-ish is My Bus/_Index|Index for this source]]

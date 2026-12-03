@@ -75,6 +75,14 @@ The paper situates itself within the heterogeneous-treatment-effects-in-DiD lite
 - Generalizes the canonical 2x2 design in [[Differences-in-Differences]] and the DiD chapter of [[Mostly Harmless Econometrics - Overview|Mostly Harmless Econometrics]].
 - Conceptual cousin to [[Synthetic Control]] for staggered policy adoption.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Synthetic Difference-in-Differences - Overview]]
+
+Cited by: [[Synthetic Difference-in-Differences - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[The Experimental Ideal]] — the randomization benchmark DiD approximates

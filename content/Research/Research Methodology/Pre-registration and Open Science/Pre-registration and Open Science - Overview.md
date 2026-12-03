@@ -90,6 +90,12 @@ Pre-registration **reduces but does not eliminate** bias. It does not fix multip
 - [[Forking Paths and Bayesian Approaches]] — recommends pre-registration as a (frequentist) safeguard complementary to Bayesian regularization.
 - [[The Experimental Ideal]] — randomization is the design-side analog of pre-registration's analysis-side commitment.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Ioannidis 2005 - Why Most Published Findings Are False - Overview]], [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Prediction vs Postdiction]] — the core epistemic argument

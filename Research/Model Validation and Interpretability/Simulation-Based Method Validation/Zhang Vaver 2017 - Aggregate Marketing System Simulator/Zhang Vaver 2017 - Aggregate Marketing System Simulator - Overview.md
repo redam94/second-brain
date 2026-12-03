@@ -201,6 +201,12 @@ The paper's reference list (pp.41-43), grouped by the role each work plays:
 - **Agent-based modelling.** [[ABM in Marketing Strategy]] and [[ABM Validation Challenges]]. AMSS is a
   segment-count cousin of a marketing ABM.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Research/Model Validation and Interpretability/Simulation-Based Method Validation/Zhang Vaver 2017 - Aggregate Marketing System Simulator/_Index|Index: Zhang Vaver 2017 - Aggregate Marketing System Simulator]]

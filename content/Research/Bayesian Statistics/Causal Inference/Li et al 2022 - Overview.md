@@ -95,6 +95,12 @@ Three Frequentist inferential approaches exist within the potential outcomes fra
 - [[Nonparametric Causal Inference]] — existing vault note; BART and GP models discussed in §4
 - [[Copula Estimation]] — copula-based sensitivity analysis in §6
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Chipman 2010 - BART - Overview]], [[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]], [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]], [[Künzel 2019 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Causal Estimands]] — formal definitions of ITE, SATE, CATE, PATE, MATE
 - [[Propensity Score in Bayesian CI]] — three strategies for incorporating propensity scores

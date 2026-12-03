@@ -89,6 +89,14 @@ The key insight: by estimating the IFE model on the control group only, then pro
 - [[Xu 2016 - Overview]] — this note
 - [[Generalized Synthetic Control Method]] — full formal treatment: IFE model, assumptions, 3-step estimator, cross-validation, bootstrap, empirical application
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Brodersen 2015 - Overview]]
+
+Cited by: [[Abadie 2021 - Overview]], [[Synthetic Difference-in-Differences - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Synthetic Control]] — the canonical single-unit estimator that GSC generalizes

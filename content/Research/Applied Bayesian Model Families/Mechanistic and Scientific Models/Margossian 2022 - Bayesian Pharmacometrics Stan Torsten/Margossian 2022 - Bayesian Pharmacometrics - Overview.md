@@ -70,6 +70,12 @@ Structurally this is a Bayesian hierarchical nonlinear model with latent dynamic
 
 [[HMC and Stan in Practice]], [[Prior Predictive Checking]], [[Posterior Predictive Checking]], [[Overfitting and Information Criteria]], [[Chen 2018 - Adjoint Sensitivity Method]] (sensitivities for the ODE gradients), [[Linear-Gaussian State-Space Models]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Bayesian Workflow - Overview]], [[Betancourt 2015 - HMC for Hierarchical Models - Overview]], [[Horseshoe and Regularized Horseshoe Priors]], [[Simulation-Based Calibration - Overview]], [[Variational Inference - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Chen 2018 - Neural ODEs - Overview]], [[Izmailov 2021 - Bayesian Neural Network Posteriors - Overview]].

@@ -68,6 +68,14 @@ status: grounded
 | ARIMA/AR/MA | Special case: CausalImpact = state-space model with specific parameter restrictions |
 | Multiple linear regression | Special case: zero-variance local level, no local trend, static coefficients |
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Geo-Experiment Methodology - Overview]]
+
+Cited by: [[Abadie 2021 - Overview]], [[Xu 2016 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Bayesian Structural Time-Series Model]] — the core model specification

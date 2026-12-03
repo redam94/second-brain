@@ -140,6 +140,14 @@ Earlier synthesis of this paper together with Lewis-Rao-Reiley (2013/2015), John
 - [[Ioannidis 2005 - Why Most Published Findings Are False - Overview]] — low power plus selective reporting; Lewis & Rao withhold point estimates partly for this reason.
 - [[Experimental Benchmarks for Observational Ad Measurement]] and [[Observational vs Experimental Methods in Advertising]] — empirical follow-ups on the observational-bias implication.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[User-Level Ad Experiments - Overview]]
+
+Cited by: [[User-Level Ad Experiments - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[User-Level Ad Experiments - Overview]] — cluster overview.
 - [[Lewis Rao 2015 - Reference List and Cited Literature]] — every cited work and where the paper uses it.

@@ -75,6 +75,12 @@ A quick worked case (full details in the linked notes): with $\beta_2=0.8$, $\ga
 - OVB-style sensitivity for the outcome regression: [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]].
 - Hierarchical/Bayesian mediation: [[Hierarchical Models]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Sensitivity Analysis in Observational Studies]], [[Omitted Variables Bias]]

@@ -79,6 +79,14 @@ Quick intuition (Example 2): binary outcome with $f^{obs}=\text{Bern}(\text{logi
 - Bayesian ML for the observed model: [[Chipman 2010 - BART - Overview]], [[Teh 2010 - Dirichlet Process - Overview]].
 - Existing vault review: [[Sensitivity Analysis in Observational Studies]], [[Propensity Score in Bayesian CI]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Chipman 2010 - BART - Overview]], [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]]
+
+Cited by: [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]], [[Li et al 2022 - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Missing Data Models]], [[Potential Outcomes Framework]], [[Prior Predictive Checking]]

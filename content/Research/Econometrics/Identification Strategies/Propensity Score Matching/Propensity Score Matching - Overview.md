@@ -85,6 +85,12 @@ A worked pipeline: estimate $\hat e_i$ by logistic regression of treatment on co
 - Frequentist estimation context: [[Frequentist Causal Estimation]]; the weighting use connects to [[Bayesian Inverse Probability Weighting]] and [[Bayesian Inverse Probability Weighting]].
 - Addresses [[The Selection Problem]] and [[Omitted Variables Bias]] for *observed* confounders; an alternative observational-design strategy is [[Synthetic Control]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]], [[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]], [[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]], [[User-Level Ad Experiments - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Propensity Score Matching - Balancing Theorem and Failure Modes]] — companion synthesis (Rosenbaum & Rubin 1983): balancing theorem with proof sketch, ATT vs ATE, PSM vs IPW, and why PSM fails under activity bias

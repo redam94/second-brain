@@ -128,6 +128,12 @@ In a classical consumer ABM the line marked "replaces" would be, e.g., the two-s
 - [[Opinion Alignment Metrics for Language Models]] and [[Validity, Bias and Calibration of LLM-Simulated Populations]] — evaluation and failure modes.
 - [[Agent Decision Rules and Bounded Rationality]], [[Heterogeneity in Agent Models]], [[Emergent Phenomena in ABM]], [[ABM Validation Challenges]], [[ABM Calibration Overview]] — the classical counterparts of each component.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Wang 2018 - GLUE - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[ABM in Marketing Strategy]] — the rule-based marketing ABM these agents could extend.

@@ -91,6 +91,14 @@ DP-SGD bounds each example's influence by clipping its gradient norm to $C$, the
 - Overfitting angle: the paper observes that DP training has a small train/test gap, consistent with the generalization property of DP; see [[Overfitting and Information Criteria]].
 - Marketing relevance: [[Abadi 2016 - Related Work, Limitations and Marketing Relevance]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]], [[Dwork Roth 2014 - Algorithmic Foundations of Differential Privacy Ch 1-3 - Overview]], [[Mironov 2017 - Renyi Differential Privacy - Overview]]
+
+Cited by: [[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]], [[Mironov 2017 - Renyi Differential Privacy - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Abadi 2016 - MNIST and CIFAR-10 Experiments]]

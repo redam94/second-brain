@@ -148,6 +148,14 @@ Every section, table, figure and note of the paper, and the note that holds it.
 - **Proxy optimisation:** chasing p < .05 instead of truth is a Goodhart failure: [[Manheim Garrabrant 2018 - Variants of Goodhart's Law - Overview]].
 - **Marketing measurement:** small-n, low-signal ad experiments are where flexibility matters most: [[The Unfavorable Economics of Ad Experiments - Power and Signal-to-Noise]], [[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]
+
+Cited by: [[Bayesian Workflow - Overview]], [[Pre-registration and Open Science - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[The Replication Crisis and Multiple Levels of Variation]]

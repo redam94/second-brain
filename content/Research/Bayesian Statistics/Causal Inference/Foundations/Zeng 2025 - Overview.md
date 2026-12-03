@@ -75,6 +75,12 @@ Evaluated on 6 datasets: REDSHIFT (cloud performance monitoring, 12 nodes), FLIG
 - The robustness result (summary DAGs filter extraneous edges) is relevant to [[Frequentist Causal Estimation]] — misspecified confounders lead to biased ATE estimates.
 - The NP-hardness motivates CaGReS as a practical solution — analogous to how MCMC methods address intractable posteriors in [[Probability and Bayesian Inference|Bayesian Inference]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Causal Discovery - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Summary Causal DAGs]] — formal definition and NP-hardness
 - [[Canonical Causal DAGs]] — the node-contraction-as-edge-addition connection

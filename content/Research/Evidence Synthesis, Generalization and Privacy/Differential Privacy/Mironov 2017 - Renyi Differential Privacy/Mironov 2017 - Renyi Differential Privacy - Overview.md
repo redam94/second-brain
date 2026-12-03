@@ -74,6 +74,14 @@ aliases:
 - A real deployment that uses the zCDP member of this family: [[Abowd 2022 - Why Differential Privacy, zCDP and Curator Models]].
 - Marketing relevance: [[Mironov 2017 - Discussion, Budget Curves and Open Questions]] (budget curves for multi-release reporting).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Abadi 2016 - Deep Learning with Differential Privacy - Overview]], [[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]]
+
+Cited by: [[Abadi 2016 - Deep Learning with Differential Privacy - Overview]], [[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Mironov 2017 - RDP of Randomized Response, Laplace and Gaussian]]

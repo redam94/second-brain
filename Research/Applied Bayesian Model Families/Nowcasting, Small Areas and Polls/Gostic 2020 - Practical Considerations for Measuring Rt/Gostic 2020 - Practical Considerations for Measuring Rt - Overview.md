@@ -52,5 +52,11 @@ Pairs with [[McGough 2020 - Nowcasting by Bayesian Smoothing - Overview]] (nowca
 ## Relevance to marketing measurement
 The renewal idea (new events = current "infectiousness" times a time-varying rate) parallels adstock-style carry-over: today's response is a convolution of past exposure with a lag kernel. The warning that backward convolution blurs peaks and that deconvolution or a forward model is needed applies to inferring when a campaign's effect began.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[McGough 2020 - Nowcasting by Bayesian Smoothing - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 [[Bayesian Structural Time-Series Model]] · [[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]]

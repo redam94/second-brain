@@ -185,6 +185,14 @@ Every section, numbered result, table and figure of the paper, mapped to the not
 - **Analytic flexibility.** The Rashomon set formalizes the set of analyses a researcher *could* have reported: [[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]], [[Researcher Degrees of Freedom]], [[Garden of Forking Paths]].
 - **Model risk.** MCR is a quantitative form of "effective challenge" of a model's interpretation: [[SR 11-7 - Model Risk Management Guidance - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Chipman 2010 - BART - Overview]], [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]], [[Propensity Score Matching - Overview]], [[Strobl et al 2007 - Bias in RF Variable Importance - Overview]], [[Strobl et al 2008 - Conditional Variable Importance - Overview]]
+
+Cited by: [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Rashomon Sets and Model Class Reliance - Definitions]]: start here for the formal objects
 - [[Model Class Reliance - Discussion, Limitations and Extensions]]: practical takeaways and caveats

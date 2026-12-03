@@ -55,5 +55,13 @@ Worked scaling-factor and PC-prior code in [[Riebler 2016 - Scaling and the BYM2
 - Relevance to marketing measurement: BYM2 is the principled way to smooth noisy geo-level (DMA, state, county) outcomes or effects over adjacency while keeping an interpretable "how spatial is it" parameter $\phi$; this is useful for geo-experiment readouts and geo-level MMM random effects (analogy; not covered by the paper). See [[Hierarchical Models]] for partial pooling and [[Spatial Models - BYM]].
 - Related field-based route: [[Simpson 2016 - Going Off Grid - Overview]] (continuous Matern fields) and [[Hilbert Space Gaussian Processes]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Probabilistic Forecasting - Overview]]
+
+Cited by: [[Bayesian Workflow - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 [[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Riebler 2016 - BYM2 Intuitive Spatial Model/_Index|Riebler 2016 - BYM2 Intuitive Spatial Model]]

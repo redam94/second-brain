@@ -69,6 +69,12 @@ status: grounded
 - Bidirectional dependencies (Sleep Duration ↔ Stress Level, Heart Rate ↔ Stress Level) require manual direction resolution
 - Contextual constraints, hallucinated dependencies, and training data biases may affect LLM-generated structures
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Causal Discovery - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[LLM Expert Elicitation for Bayesian Networks]] — dual-LLM methodology

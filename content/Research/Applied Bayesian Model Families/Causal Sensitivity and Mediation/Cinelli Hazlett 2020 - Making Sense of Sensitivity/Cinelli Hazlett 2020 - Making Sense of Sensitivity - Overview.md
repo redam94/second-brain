@@ -91,6 +91,14 @@ See [[Cinelli Hazlett 2020 - Darfur Application and Reporting]] for the worked D
 - Bayesian counterpart with a full posterior over a sensitivity parameter: [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]].
 - Confounding in marketing: [[Observational vs Experimental Methods in Advertising]], [[Experimental Benchmarks for Observational Ad Measurement]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]], [[Imai 2010 - Causal Mediation Analysis - Overview]]
+
+Cited by: [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 [[Potential Outcomes Framework]], [[DAGs and Causal Identification]], [[Propensity Score in Bayesian CI]]

@@ -206,6 +206,12 @@ Where the paper says "forthcoming" or gives a URL, that is kept.
 19. Zhang, S. S. & Vaver, J. (2017). Introduction to the Aggregate Marketing System Simulator. research.google.com.
     Cited in §5.6; see [[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Research/Model Validation and Interpretability/Simulation-Based Method Validation/Chan Perry 2017 - Challenges in Media Mix Modeling/_Index|Index: Chan Perry 2017 - Challenges in Media Mix Modeling]]

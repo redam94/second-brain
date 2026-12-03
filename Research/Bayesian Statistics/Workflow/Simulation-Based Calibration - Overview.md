@@ -78,6 +78,14 @@ SBC answers the question: **does my algorithm actually sample the posterior of t
 - **Workflow:** SBC is the "fitting and validating computation" step of [[Bayesian Workflow - Overview]] (see [[Fitting and Validating Computation]]). It complements [[Model Checking]] (posterior predictive checks) and MCMC convergence diagnostics in [[MCMC Basics]]/[[Efficient MCMC]].
 - **Shared authorship:** Betancourt, Vehtari, and Gelman also author the Bayesian Workflow paper and BDA3 (see [[BDA3 - Overview]]).
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cites: [[Variational Inference - Overview]]
+
+Cited by: [[Bayesian Workflow - Overview]], [[Margossian 2022 - Bayesian Pharmacometrics - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Data-Averaged Posterior Self-Consistency]]

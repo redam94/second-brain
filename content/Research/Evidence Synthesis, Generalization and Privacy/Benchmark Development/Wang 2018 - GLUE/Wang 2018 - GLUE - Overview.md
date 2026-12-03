@@ -89,6 +89,12 @@ aliases:
 
 **Relevance to marketing measurement.** Two ideas port directly. (1) *Private test labels*: a benchmark of attribution or MMM methods needs held-out ground truth (experiments) that modelers cannot tune against, matching [[Experimental Benchmarks for Observational Ad Measurement]]. (2) *Macro-averaging across heterogeneous tasks* is a design choice with consequences: it weights a tiny noisy task (WNLI, 146 test examples) equally with a large one, so a single unweighted summary can hide where a method fails.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[LLM-Powered Agents - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]

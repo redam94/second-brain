@@ -64,5 +64,11 @@ For the HOP precision bound: with $p=0.66$ and 25 frames the standard deviation 
 - Relevance to marketing measurement: a HOP of channel-ROI posterior draws shows "channel B beats channel A in 13 of 20 frames" and preserves correlation between channel estimates, which marginal intervals hide (distribution 8 in the paper, correlation 0.95).
 - Static alternative evaluated later: [[Kay 2016 - Quantile Dotplot Construction]].
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Kay 2016 - When-ish is My Bus - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 - [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Hullman 2015 - Hypothetical Outcome Plots/_Index|Index for this source]]

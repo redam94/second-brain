@@ -112,6 +112,12 @@ matching the $3.14 \times 10^{23}$ FLOPs and $3.64 \times 10^{3}$ PF-days report
 - [[Overfitting and Information Criteria]]: cross-entropy, KL divergence and out-of-sample deviance are the same quantities the scaling laws track.
 - [[Probability and Bayesian Inference]]: the chain rule factorization underlying the training objective.
 
+<!-- vault:citations:start -->
+## Citation Links
+
+Cited by: [[Liang 2022 - HELM - Overview]]
+<!-- vault:citations:end -->
+
 ## See Also
 
 - [[LLM Expert Elicitation for Bayesian Networks]], [[LLM Causal Reasoning Tasks]], [[Code Prompts for Causal Structure]], [[Fine-tuning on Conditional Statements]], [[Code vs Text Prompt Evaluation]]: applied uses of LLMs already in the vault.
