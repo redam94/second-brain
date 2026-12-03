@@ -9,7 +9,7 @@ source: "concept note, no raw source"
 source_location: "Concept note, no raw source; literature: Chang et al. 2009, Mimno et al. 2011, Bouma 2009, Lau et al. 2014, Dieng et al. 2020; Arora et al. 2012 Sec. 5.1 (read)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Arora 2012 - Experiments and Evaluation Metrics]]"
   - "[[Blei 2003 - Smoothed LDA, Examples and Experiments]]"

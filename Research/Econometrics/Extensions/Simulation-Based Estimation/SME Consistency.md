@@ -5,7 +5,7 @@ tags:
   - topic/econometrics
   - type/theorem
   - doc/paper
-source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices]]"
+source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices.pdf]]"
 source_location: "§4.3 Weak Consistency, §4.4 Strong Consistency, §4.5, pp. 939-943"
 date_ingested: 2026-06-27
 folder: "Econometrics/Extensions/Simulation-Based Estimation"

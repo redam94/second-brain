@@ -9,7 +9,7 @@ source: "Concept note, no raw source (cites the literature listed under Sources)
 source_location: "Literature synthesis (see Sources)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions"
-doc_type: paper
+doc_type: concept-note
 depends_on:
   - "[[Krause 2008 - Lazy Evaluation and Local Kernels]]"
   - "[[Hilbert Space Gaussian Processes]]"

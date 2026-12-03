@@ -6,7 +6,7 @@ tags:
   - topic/likelihood-free-inference
   - type/overview
   - doc/paper
-source: "[[raw/Wood 2010 - Statistical Inference for Noisy Nonlinear Ecological Dynamic Systems]]"
+source: "[[raw/Wood 2010 - Statistical Inference for Noisy Nonlinear Ecological Dynamic Systems.pdf]]"
 source_location: "Abstract & Introduction, pp. 1-2 (Nature 466:1102-1104)"
 date_ingested: 2026-06-27
 folder: "Bayesian Statistics/Synthetic Likelihood"

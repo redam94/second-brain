@@ -10,7 +10,7 @@ source: "Concept note, no raw source (literature: Rackauckas et al. 2020, arXiv 
 source_location: "Synthesis note"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Mechanistic and Scientific Models/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Chen 2018 - Neural ODEs - Overview]]"
   - "[[Izmailov 2021 - Bayesian Neural Network Posteriors - Overview]]"

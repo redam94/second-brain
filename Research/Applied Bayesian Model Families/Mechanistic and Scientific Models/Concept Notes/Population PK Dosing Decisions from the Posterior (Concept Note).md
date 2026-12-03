@@ -10,7 +10,7 @@ source: "Concept note, no raw source (literature: Gelman, Bois & Jiang 1996, JAS
 source_location: "Synthesis note"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Mechanistic and Scientific Models/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Margossian 2022 - Population Two-Compartment Model]]"
   - "[[Decision Analysis]]"

@@ -9,7 +9,7 @@ source: "concept note, no raw source (cites Hui and Walter 1980; Dawid and Skene
 source_location: "Synthesis; see Paun 2018 notes for the annotation-model zoo"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Rankings, Raters and Latent Traits/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Paun 2018 - Pooled and Unpooled Models Multinomial Dawid-Skene MACE]]"
   - "[[Monsters and Mixtures]]"

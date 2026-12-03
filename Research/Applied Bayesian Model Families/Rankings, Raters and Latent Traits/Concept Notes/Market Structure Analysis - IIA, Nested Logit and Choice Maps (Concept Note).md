@@ -9,7 +9,7 @@ source: "concept note, no raw source (cites Allenby and Rossi 1991; Elrod 1988; 
 source_location: "Synthesis; see Elrod and Keane 1995 notes for the probit factor model"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Rankings, Raters and Latent Traits/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Elrod and Keane 1995 - Factor-Analytic Probit Model Specification]]"
   - "[[Discrete Choice Models]]"

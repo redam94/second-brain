@@ -9,7 +9,7 @@ source: "concept note, no raw source"
 source_location: "Concept note, no raw source; literature: Stephens 2000, Jasra-Holmes-Stephens 2005, Meila 2007, Wade and Ghahramani 2018"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Teh 2010 - DP Mixture Models and Applications]]"
   - "[[Blei 2003 - LDA Beyond Text Baskets and Sessions]]"

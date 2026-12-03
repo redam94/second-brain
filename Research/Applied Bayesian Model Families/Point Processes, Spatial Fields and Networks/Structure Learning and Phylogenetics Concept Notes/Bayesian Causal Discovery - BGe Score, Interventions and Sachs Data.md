@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature cited in body)"
 source_location: "Concept note; literature: Geiger & Heckerman 1994/2002 (BGe); Cooper & Yoo 1999; Friedman & Koller 2003; Koivisto & Sood 2004; Sachs et al. 2005; Zheng et al. 2018 (NOTEARS)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Structure Learning and Phylogenetics Concept Notes"
-doc_type: paper
+doc_type: concept-note
 depends_on:
   - "[[Friedman 2000 - Closed Form for a Known Ordering]]"
 used_by:
