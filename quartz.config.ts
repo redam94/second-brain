@@ -17,36 +17,40 @@ const config: QuartzConfig = {
     baseUrl: "redam94.github.io/second-brain",
     ignorePatterns: ["private", "templates", ".obsidian", "Dream", ".claude", "node_modules", "quartz", "Clippings", "**/raw"],
     defaultDateType: "modified",
+    // House style shared with redam94.github.io and its project sites: white and
+    // mist surfaces, near-black ink, one olive accent. The font names below are the
+    // web-font fallbacks (and what the social images use); custom.scss puts the
+    // system fonts ahead of them.
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Source Sans Pro",
-        code: "IBM Plex Mono",
+        header: { name: "Inter", weights: [400, 500, 600] },
+        body: { name: "Inter", weights: [400, 500, 600], includeItalic: true },
+        code: "JetBrains Mono",
       },
       colors: {
         lightMode: {
-          light: "#f6f5ee",       // warm off-white with slight green tint
-          lightgray: "#e4e3d8",   // warm light gray
-          gray: "#9a9a80",        // warm mid gray
-          darkgray: "#3a3a28",    // warm near-black
-          dark: "#1e1e14",        // rich warm dark
-          secondary: "#5c6b22",   // olive green (links, interactive)
-          tertiary: "#8a9e4a",    // lighter olive / sage (hover, visited)
-          highlight: "rgba(92, 107, 34, 0.1)",   // olive-tinted code bg
-          textHighlight: "#c8d46688",             // soft yellow-olive selection
+          light: "#ffffff",       // paper
+          lightgray: "#e8e8ed",   // hairlines and quiet fills
+          gray: "#6e6e73",        // secondary text
+          darkgray: "#1d1d1f",    // body text
+          dark: "#1d1d1f",        // headings
+          secondary: "#606d3d",   // olive: links and the active state
+          tertiary: "#4a5532",    // deep olive: hover
+          highlight: "rgba(96, 109, 61, 0.1)",
+          textHighlight: "#c3cf8f88",
         },
         darkMode: {
-          light: "#1a1c12",       // deep olive-dark background
-          lightgray: "#2e3120",   // dark olive border
-          gray: "#6a6a50",        // muted olive gray
-          darkgray: "#c8c8a8",    // warm light text
-          dark: "#e8e8cc",        // near-white warm
-          secondary: "#a8b850",   // bright olive (links in dark)
-          tertiary: "#7a9e60",    // sage green (hover, visited in dark)
-          highlight: "rgba(140, 160, 60, 0.15)",  // olive-tinted code bg
-          textHighlight: "#8b9a3a88",             // muted olive selection
+          light: "#000000",
+          lightgray: "#2a2a2d",
+          gray: "#a1a1a6",
+          darkgray: "#f5f5f7",
+          dark: "#f5f5f7",
+          secondary: "#c3cf8f",   // bright olive
+          tertiary: "#dbe3b6",
+          highlight: "rgba(195, 207, 143, 0.14)",
+          textHighlight: "#c3cf8f55",
         },
       },
     },

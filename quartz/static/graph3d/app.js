@@ -6,8 +6,8 @@
   const indexURL = new URL('../contentIndex.json', location.href);
   // Topic colors per theme, tuned against the Quartz background (--light) of each mode.
   const topicColors = {
-    light: ['#5c6b22','#2f7d6b','#b0632a','#3e6aa8','#7d4f9a','#b0474d','#2b7f93','#8a8420','#5a58b0','#9a6532','#3f8a52','#6f7f5a','#5e6670','#a07a45'],
-    dark: ['#a8b850','#8bc6b2','#e2b786','#a5bde7','#c6a4d8','#e0989b','#78bbc9','#d2cf84','#afaee6','#d2a67b','#82ba90','#b6c8ad','#a6abb1','#d8c5aa'],
+    light: ['#606d3d','#2f7d6b','#b0632a','#3e6aa8','#7d4f9a','#b0474d','#2b7f93','#8a8420','#5a58b0','#9a6532','#3f8a52','#6f7f5a','#5e6670','#a07a45'],
+    dark: ['#c3cf8f','#8bc6b2','#e2b786','#a5bde7','#c6a4d8','#e0989b','#78bbc9','#d2cf84','#afaee6','#d2a67b','#82ba90','#b6c8ad','#a6abb1','#d8c5aa'],
   };
   const themeName = () => document.documentElement.getAttribute('saved-theme') === 'dark' ? 'dark' : 'light';
   const cssVar = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();

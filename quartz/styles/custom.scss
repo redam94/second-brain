@@ -1,3 +1,297 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
-// put your custom CSS here!
+// House style shared with redam94.github.io and its project sites.
+// Tokens that Quartz's theme does not carry live here; colours come from
+// quartz.config.ts. Selectors start at html or body so they win over the
+// component styles Quartz emits after this file.
+
+html:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter",
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --headerFont: var(--font-sans);
+  --bodyFont: var(--font-sans);
+  --titleFont: var(--font-sans);
+  --codeFont: var(--font-mono);
+  --mist: #f5f5f7; // second surface: code, tiles, search
+  --rule: #d2d2d7; // section rules and table lines
+  --nav-height: 48px;
+  scroll-padding-top: calc(var(--nav-height) + 1rem);
+}
+
+html:root[saved-theme="dark"] {
+  --mist: #161617;
+  --rule: #424245;
+}
+
+body {
+  padding-top: var(--nav-height);
+  font-size: 17px;
+  line-height: 1.47;
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Math and code keep their own spacing.
+body .katex,
+body code,
+body pre {
+  letter-spacing: 0;
+}
+
+// ---------- layout under the fixed nav bar
+
+.page > #quartz-body .sidebar {
+  top: var(--nav-height);
+  height: calc(100vh - var(--nav-height));
+}
+
+.page > #quartz-body .page-header > header {
+  margin: 0;
+}
+
+@media all and not ($mobile) {
+  .page > #quartz-body .sidebar {
+    padding-top: 3.5rem;
+  }
+
+  .page > #quartz-body .page-header {
+    margin-top: 3.5rem;
+  }
+}
+
+// ---------- type
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+body .article-title {
+  margin: 1.25rem 0 0.4rem;
+  font-size: clamp(2rem, 4.2vw, 2.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+}
+
+body article {
+  & > h1 {
+    font-size: 2rem;
+    line-height: 1.12;
+    letter-spacing: -0.026em;
+  }
+
+  // A hairline above each section, as on the long-form project pages.
+  & > h2 {
+    margin: 3rem 0 0.9rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    font-size: 1.75rem;
+    line-height: 1.14;
+    letter-spacing: -0.022em;
+  }
+
+  // A horizontal rule right before a section would double the hairline.
+  & > hr + h2 {
+    margin-top: 2rem;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  & > h3 {
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    letter-spacing: -0.016em;
+  }
+
+  & > h4 {
+    font-size: 1.06rem;
+    letter-spacing: -0.012em;
+  }
+
+  & p,
+  & li {
+    line-height: 1.6;
+  }
+}
+
+body .content-meta {
+  color: var(--gray);
+  font-size: 0.88rem;
+}
+
+// ---------- links: olive text with a quiet underline, no tinted background
+
+body a {
+  font-weight: 500;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+body a.internal {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  line-height: inherit;
+}
+
+body article a.internal,
+body article a.external {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--secondary) 34%, transparent);
+
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+// A linked heading is already set apart by its size.
+body article :is(h1, h2, h3, h4) a.internal,
+body article :is(h1, h2, h3, h4) a.external {
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+body a.internal.tag-link {
+  margin: 0 0.1rem;
+  padding: 0.16rem 0.62rem;
+  border-radius: 980px;
+  background: var(--mist);
+  color: var(--gray);
+  font-size: 0.82rem;
+  text-decoration: none;
+
+  &:hover {
+    color: var(--secondary);
+  }
+}
+
+// ---------- surfaces
+
+body code {
+  padding: 0.1em 0.34em;
+  border-radius: 6px;
+  background: var(--mist);
+  color: inherit;
+  font-size: 0.86em;
+}
+
+body pre {
+  border: 0;
+  border-radius: 14px;
+  background: var(--mist);
+
+  & > code {
+    padding: 0.7rem 0.3rem;
+    background: none;
+  }
+}
+
+body .callout {
+  padding: 0.15rem 1.15rem;
+  border: 0;
+  border-radius: 16px;
+
+  & .callout-title {
+    font-weight: 600;
+  }
+}
+
+body blockquote:not(.callout) {
+  border-left: 2px solid var(--rule);
+  color: var(--gray);
+}
+
+body hr {
+  background-color: var(--rule);
+}
+
+body .table-container > table {
+  margin: 1rem 0;
+  padding: 0;
+  font-size: 0.94rem;
+
+  & th {
+    border-bottom: 1px solid var(--rule);
+    color: var(--gray);
+    font-weight: 600;
+  }
+
+  & tr {
+    border-bottom: 1px solid var(--lightgray);
+  }
+}
+
+body .search > .search-button {
+  border: 0;
+  border-radius: 980px;
+  background: var(--mist);
+  color: var(--gray);
+}
+
+body .search > .search-container > .search-space {
+  & > input {
+    border-radius: 14px;
+  }
+
+  & > .search-layout {
+    border-radius: 14px;
+  }
+}
+
+body .graph > .graph-outer {
+  border: 0;
+  border-radius: 16px;
+  background: var(--mist);
+}
+
+body .popover > .popover-inner {
+  border: 1px solid var(--lightgray);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.14);
+}
+
+body .prerequisites {
+  padding: 0.8rem 1.1rem;
+  border: 0;
+  border-radius: 16px;
+  background: var(--mist);
+}
+
+// ---------- side columns and footer: smaller, quieter text
+
+body .sidebar {
+  font-size: 0.9rem;
+
+  & h2,
+  & h3 {
+    color: var(--gray);
+    font-size: 0.82rem;
+    letter-spacing: 0;
+  }
+}
+
+body footer {
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--gray);
+  font-size: 0.75rem;
+  opacity: 1;
+}
+
+body :focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}

@@ -5,7 +5,16 @@ import { compareRecentNotes, isIndexOrGenerated } from "./quartz/util/prerequisi
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [],
+  header: [
+    Component.SiteNav({
+      links: [
+        { label: "Research", href: "Research/_Index", section: "Research/" },
+        { label: "Questions and answers", href: "Questions-and-Answers/_Index", section: "Questions-and-Answers/" },
+        { label: "3D graph", href: "static/graph3d/", reload: true },
+        { label: "Matthew Reda", href: "https://redam94.github.io/", external: true, wideOnly: true },
+      ],
+    }),
+  ],
   afterBody: [],
   footer: Component.Footer({
     links: {
@@ -29,7 +38,6 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Prerequisites(),
   ],
   left: [
-    Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
     Component.Flex({
       components: [
@@ -68,7 +76,6 @@ export const defaultContentPageLayout: PageLayout = {
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
   left: [
-    Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
     Component.Flex({
       components: [
