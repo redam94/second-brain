@@ -26,6 +26,7 @@ aliases:
   - Non-dependent cross-validation
   - h-block cross-validation
   - nonDepCV
+status: grounded
 ---
 
 # Bergmeir 2018 - Lag-Embedded K-Fold CV vs h-Block CV

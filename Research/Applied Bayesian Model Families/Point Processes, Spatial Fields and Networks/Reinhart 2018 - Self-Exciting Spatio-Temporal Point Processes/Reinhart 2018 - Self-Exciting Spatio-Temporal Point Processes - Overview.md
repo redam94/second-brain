@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "Reinhart 2018 overview"
   - "Self-exciting point process review"
+status: grounded
 ---
 
 # Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes - Overview

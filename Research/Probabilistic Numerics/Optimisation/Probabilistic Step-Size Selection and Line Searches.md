@@ -26,6 +26,7 @@ aliases:
   - Step-Size Selection
   - Batch-Size Selection
   - Early Stopping
+status: grounded
 ---
 # Probabilistic Step-Size Selection and Line Searches
 > [!summary]

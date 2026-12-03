@@ -29,6 +29,7 @@ aliases:
   - Algorithmic modeling culture
   - Breiman two cultures definitions
   - Breiman black box picture
+status: grounded
 ---
 
 # Breiman 2001 - Data Modeling vs Algorithmic Modeling Cultures

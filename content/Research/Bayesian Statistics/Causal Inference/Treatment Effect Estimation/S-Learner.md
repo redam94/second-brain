@@ -21,6 +21,7 @@ used_by:
 aliases:
   - single learner
   - S-RF
+status: grounded
 ---
 
 # S-Learner

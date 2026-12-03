@@ -24,6 +24,7 @@ aliases:
   - "Multiverse analysis"
   - "Eight reasons to fit multiple models"
   - "Explore the process of model fitting"
+status: grounded
 ---
 
 # Comparing Models Visually

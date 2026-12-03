@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Bayesian threshold MSE results
   - Silverman conclusions on MSE
+status: grounded
 ---
 
 # Silverman 2020 - Bayesian-Threshold Results and Conclusions

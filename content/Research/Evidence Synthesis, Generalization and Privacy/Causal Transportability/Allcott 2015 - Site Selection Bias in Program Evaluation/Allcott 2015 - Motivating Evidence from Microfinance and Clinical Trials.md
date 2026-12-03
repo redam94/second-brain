@@ -17,6 +17,7 @@ used_by:
   - "[[Allcott 2015 - Model of External Validity and Site Selection Bias]]"
 aliases:
   - "RCT partner representativeness microfinance hospitals"
+status: grounded
 ---
 
 # Allcott 2015 - Motivating Evidence from Microfinance and Clinical Trials

@@ -23,6 +23,7 @@ aliases:
   - Breiman Bellman lesson
   - Vapnik support-vector generalization bound
   - Amit-Geman shape recognition forest
+status: grounded
 ---
 
 # Breiman 2001 - Bellman, Blessing of Dimensionality and Support Vector Machines

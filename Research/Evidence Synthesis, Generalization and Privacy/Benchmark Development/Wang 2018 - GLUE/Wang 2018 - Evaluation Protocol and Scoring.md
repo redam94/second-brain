@@ -21,6 +21,7 @@ aliases:
   - GLUE score
   - GLUE macro-average
   - GLUE leaderboard protocol
+status: grounded
 ---
 
 # Wang 2018 - Evaluation Protocol and Scoring

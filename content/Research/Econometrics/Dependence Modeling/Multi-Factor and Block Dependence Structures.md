@@ -21,6 +21,7 @@ aliases:
   - multi-factor copula
   - block equidependence
   - K-factor copula model
+status: grounded
 ---
 
 # Multi-Factor and Block Dependence Structures

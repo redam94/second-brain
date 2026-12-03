@@ -22,6 +22,7 @@ aliases:
   - factor copula model
   - latent factor copula
   - equidependence copula
+status: grounded
 ---
 
 # Factor Copula Construction

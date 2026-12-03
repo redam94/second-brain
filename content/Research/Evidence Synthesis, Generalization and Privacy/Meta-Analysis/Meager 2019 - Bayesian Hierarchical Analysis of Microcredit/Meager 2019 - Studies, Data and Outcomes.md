@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Seven microcredit RCTs data"
   - "Microcredit study attributes (Table 1)"
+status: grounded
 ---
 # Meager 2019 - Studies, Data and Outcomes
 

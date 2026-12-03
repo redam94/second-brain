@@ -24,6 +24,7 @@ aliases:
   - "The virtuous tangle"
   - "Portuguese man o' war"
   - "Estimand estimator estimate"
+status: grounded
 ---
 
 # Statistical and Scientific Inference

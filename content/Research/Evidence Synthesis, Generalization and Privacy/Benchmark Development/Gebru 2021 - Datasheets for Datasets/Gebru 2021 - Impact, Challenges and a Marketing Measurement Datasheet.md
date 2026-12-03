@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Datasheet adoption and limits
   - Datasheet for a marketing measurement dataset
+status: grounded
 ---
 
 # Gebru 2021 - Impact, Challenges and a Marketing Measurement Datasheet

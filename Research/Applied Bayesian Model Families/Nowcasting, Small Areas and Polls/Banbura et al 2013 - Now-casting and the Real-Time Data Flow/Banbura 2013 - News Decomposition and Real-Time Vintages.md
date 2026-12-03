@@ -19,6 +19,7 @@ aliases:
   - "model-based news"
   - "nowcast revision decomposition"
   - "data vintages"
+status: grounded
 ---
 
 # Banbura 2013 - News Decomposition and Real-Time Vintages

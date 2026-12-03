@@ -25,6 +25,7 @@ aliases:
   - AI RMF Table 3
   - MEASURE 2.13 Meta-Evaluation of TEVV
   - AI RMF Independent Assessors
+status: grounded
 ---
 
 # NIST AI RMF - MEASURE Function

@@ -18,6 +18,7 @@ aliases:
   - Rosenman simulation design
   - risk reduction relative to RCT-only
   - shrinkage conclusions and extensions
+status: grounded
 ---
 
 # Rosenman 2020 - Simulation Results

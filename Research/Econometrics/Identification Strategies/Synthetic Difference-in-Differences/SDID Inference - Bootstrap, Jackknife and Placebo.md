@@ -29,6 +29,7 @@ aliases:
   - SDID placebo variance
   - SDID jackknife
   - SDID asymptotic normality
+status: grounded
 ---
 
 # SDID Inference - Bootstrap, Jackknife and Placebo

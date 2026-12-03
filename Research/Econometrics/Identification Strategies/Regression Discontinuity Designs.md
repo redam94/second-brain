@@ -26,6 +26,7 @@ used_by:
   - "[[Mostly Harmless Econometrics - Overview]]"
   - "[[Q - Uncovering Causal Estimates from Non-Experimental Data]]"
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
+status: grounded
 ---
 
 # Regression Discontinuity Designs

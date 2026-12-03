@@ -17,6 +17,7 @@ used_by:
 aliases:
   - Poisson regression for relative abundance
   - alder flycatcher N-mixture example
+status: grounded
 ---
 
 # Barker 2018 - Relative Abundance, Alder Flycatcher Example and Discussion

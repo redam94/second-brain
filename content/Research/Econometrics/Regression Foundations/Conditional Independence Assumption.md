@@ -40,6 +40,7 @@ used_by:
   - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
   - "[[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]]"
   - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
+status: grounded
 ---
 
 # Conditional Independence Assumption

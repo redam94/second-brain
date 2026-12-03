@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Weng-Lin Halo 2 prediction error
   - online ranking experiments TrueSkill comparison
+status: grounded
 ---
 
 # Weng and Lin 2011 - Halo 2 Experiments and Results

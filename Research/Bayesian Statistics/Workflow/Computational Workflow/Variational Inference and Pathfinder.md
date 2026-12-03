@@ -29,6 +29,7 @@ aliases:
   - "Multi-Pathfinder"
   - "Mean-field"
   - "Reverse KL divergence"
+status: grounded
 ---
 
 # Variational Inference and Pathfinder

@@ -27,6 +27,7 @@ aliases:
   - gauge field
   - covariant derivative
   - gauge boson
+status: grounded
 ---
 
 # Gauge Theory - Overview

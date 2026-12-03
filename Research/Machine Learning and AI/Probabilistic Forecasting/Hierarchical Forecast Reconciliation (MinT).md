@@ -28,6 +28,7 @@ aliases:
   - Grouped Time Series
   - Coherent Forecasts
   - Wickramasuriya Athanasopoulos Hyndman 2019
+status: grounded
 ---
 
 # Hierarchical Forecast Reconciliation (MinT)

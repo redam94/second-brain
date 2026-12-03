@@ -27,6 +27,7 @@ aliases:
   - Dwork McSherry Nissim Smith 2006
   - Calibrating Noise to Sensitivity in Private Data Analysis
   - DMNS 2006
+status: grounded
 ---
 
 # Dwork 2006 - Calibrating Noise to Sensitivity - Overview

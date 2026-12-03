@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "NobBS results"
   - "nowcast scoring"
+status: grounded
 ---
 
 # McGough 2020 - Evaluation Design and Results

@@ -18,6 +18,7 @@ used_by:
 aliases:
   - NASCAR 2002 Plackett-Luce
   - Bradley-Terry chess experiment
+status: grounded
 ---
 
 # Caron 2012 - Experiments NASCAR and Chess

@@ -19,6 +19,7 @@ aliases:
   - "ordering sum over DAGs"
   - "Buntine decomposition"
   - "edge posterior given ordering"
+status: grounded
 ---
 
 # Friedman 2000 - Closed Form for a Known Ordering

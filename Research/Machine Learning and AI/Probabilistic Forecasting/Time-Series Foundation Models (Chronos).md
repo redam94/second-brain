@@ -33,6 +33,7 @@ aliases:
   - TSMixup
   - KernelSynth
   - Ansari et al. 2024
+status: grounded
 ---
 
 # Time-Series Foundation Models (Chronos)

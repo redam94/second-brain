@@ -22,6 +22,7 @@ aliases:
   - EMM
   - SNP Approach
   - Semi-Nonparametric Estimation
+status: grounded
 ---
 
 # Efficient Method of Moments

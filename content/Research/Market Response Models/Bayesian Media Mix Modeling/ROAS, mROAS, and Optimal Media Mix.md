@@ -35,6 +35,7 @@ aliases:
   - Marginal ROAS
   - Optimal Media Mix
   - Budget Allocation MMM
+status: grounded
 ---
 
 # ROAS, mROAS, and Optimal Media Mix

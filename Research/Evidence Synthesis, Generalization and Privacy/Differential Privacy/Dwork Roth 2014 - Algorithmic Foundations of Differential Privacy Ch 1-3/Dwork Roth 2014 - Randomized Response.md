@@ -18,6 +18,7 @@ aliases:
   - Warner randomized response (Dwork Roth)
   - Two-coin randomized response is (ln 3, 0)-DP
   - Plausible deniability mechanism
+status: grounded
 ---
 
 # Dwork Roth 2014 - Randomized Response

@@ -19,6 +19,7 @@ aliases:
   - "Cori estimator"
   - "instantaneous reproductive number"
   - "Wallinga-Teunis estimator"
+status: grounded
 ---
 
 # Gostic 2020 - Instantaneous vs Case Reproductive Number and the Three Estimators

@@ -22,6 +22,7 @@ aliases:
   - Conrad et al. 2017
   - Randomised Step Sizes
   - Sampling-Based ODE Solvers
+status: grounded
 ---
 
 # Perturbative ODE Solvers

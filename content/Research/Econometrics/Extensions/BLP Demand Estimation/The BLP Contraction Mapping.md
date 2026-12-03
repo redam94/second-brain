@@ -23,6 +23,7 @@ aliases:
   - Share Inversion
   - Mean Utility Inversion
   - Inner Loop
+status: grounded
 ---
 
 # The BLP Contraction Mapping

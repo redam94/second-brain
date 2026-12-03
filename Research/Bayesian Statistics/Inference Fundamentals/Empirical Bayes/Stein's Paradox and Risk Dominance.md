@@ -23,6 +23,7 @@ aliases:
   - Stein Paradox
   - Inadmissibility of the MLE
   - Risk Dominance
+status: grounded
 ---
 
 # Stein's Paradox and Risk Dominance

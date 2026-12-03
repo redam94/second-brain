@@ -28,6 +28,7 @@ aliases:
   - Permutation Variable Importance (Breiman)
   - Permutation Importance Extrapolation
   - Partial Dependence and ICE Extrapolation
+status: grounded
 ---
 
 # Permute-and-Predict Extrapolation in Variable Importance

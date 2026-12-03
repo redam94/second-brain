@@ -24,6 +24,7 @@ aliases:
   - Process Verification
   - Override Analysis
   - Benchmarking (SR 11-7)
+status: grounded
 ---
 
 # SR 11-7 - Ongoing Monitoring, Process Verification, Overrides and Benchmarking

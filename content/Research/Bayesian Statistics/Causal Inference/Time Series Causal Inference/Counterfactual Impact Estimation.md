@@ -26,6 +26,7 @@ aliases:
   - causal effect time series
   - pointwise causal impact
   - cumulative causal impact
+status: grounded
 ---
 
 # Counterfactual Impact Estimation

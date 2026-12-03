@@ -21,6 +21,7 @@ aliases:
   - SugarScape calibration
   - RISC calibration
   - territorial birds calibration
+status: grounded
 ---
 
 # ABM Calibration Case Studies

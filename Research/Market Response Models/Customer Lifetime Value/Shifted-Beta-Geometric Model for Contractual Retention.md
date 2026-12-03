@@ -27,6 +27,7 @@ aliases:
   - Beta-Geometric Retention Model
   - How to Project Customer Retention
   - Ruse of Heterogeneity
+status: grounded
 ---
 
 # Shifted-Beta-Geometric Model for Contractual Retention

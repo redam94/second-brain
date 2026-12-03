@@ -20,6 +20,7 @@ aliases:
   - "Euclidean HMC limits on hierarchical models"
   - "Density variation limit d/2"
   - "Characteristic length scale of HMC"
+status: grounded
 ---
 
 # Betancourt 2015 - Euclidean HMC Weaknesses - Step Size and Density Variation

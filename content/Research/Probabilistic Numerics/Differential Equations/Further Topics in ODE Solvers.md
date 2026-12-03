@@ -26,6 +26,7 @@ aliases:
   - The Frontier
   - So What
   - Numerics-Statistics Consolidation
+status: grounded
 ---
 
 # Further Topics in ODE Solvers

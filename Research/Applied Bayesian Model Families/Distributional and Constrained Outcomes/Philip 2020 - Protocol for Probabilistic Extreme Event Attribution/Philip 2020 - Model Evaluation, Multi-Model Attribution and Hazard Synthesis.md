@@ -21,6 +21,7 @@ aliases:
   - weighted average log PR
   - chi-square inflation
   - fixed forcing transient forcing
+status: grounded
 ---
 
 # Philip 2020 - Model Evaluation, Multi-Model Attribution and Hazard Synthesis

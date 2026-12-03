@@ -19,6 +19,7 @@ aliases:
   - "variance explained by first principal component mortality"
   - "Lee-Carter applicability diagnostic"
   - "Table 1 Girosi King"
+status: grounded
 ---
 
 # Girosi King 2007 - Information Loss with One Principal Component

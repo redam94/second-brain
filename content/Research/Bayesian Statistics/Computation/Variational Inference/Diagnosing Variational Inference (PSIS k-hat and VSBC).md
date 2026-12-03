@@ -30,6 +30,7 @@ aliases:
   - VSBC
   - Variational Simulation-Based Calibration
   - Evaluating Variational Inference
+status: grounded
 ---
 
 # Diagnosing Variational Inference (PSIS k-hat and VSBC)

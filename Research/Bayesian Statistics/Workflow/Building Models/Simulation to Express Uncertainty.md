@@ -30,6 +30,7 @@ aliases:
   - "Propagating uncertainty"
   - "Three replication scenarios"
   - "generated quantities block"
+status: grounded
 ---
 
 # Simulation to Express Uncertainty

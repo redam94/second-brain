@@ -22,6 +22,7 @@ aliases:
   - "Red or pink at peak fertility example"
   - "Beall and Tracy forking paths"
   - "Beall-Tracy vs Durante comparison"
+status: grounded
 ---
 
 # Gelman & Loken (2013) §3 — Data Exclusion, Coding and Pooling Forks in the Red-Pink Study

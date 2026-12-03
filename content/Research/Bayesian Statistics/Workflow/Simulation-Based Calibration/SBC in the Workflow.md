@@ -26,6 +26,7 @@ aliases:
   - "Gamma metric"
   - "Test quantities"
   - "SBC and wide priors"
+status: grounded
 ---
 
 # SBC in the Workflow

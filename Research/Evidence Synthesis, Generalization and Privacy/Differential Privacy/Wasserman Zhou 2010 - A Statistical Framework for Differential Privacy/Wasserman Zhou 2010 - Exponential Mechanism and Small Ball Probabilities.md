@@ -20,6 +20,7 @@ aliases:
   - Small ball probability bound for the exponential mechanism
   - Theorem 5.3 Wasserman Zhou
   - Exponential mechanism KS rate n^{-1/3}
+status: grounded
 ---
 
 # Wasserman Zhou 2010 - Exponential Mechanism and Small Ball Probabilities

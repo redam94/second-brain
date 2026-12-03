@@ -21,6 +21,7 @@ aliases:
   - full-batch HMC
   - HMC trajectory length rule for BNNs
   - Bayesian model average
+status: grounded
 ---
 
 # Izmailov 2021 - Full-Batch HMC for Neural Networks

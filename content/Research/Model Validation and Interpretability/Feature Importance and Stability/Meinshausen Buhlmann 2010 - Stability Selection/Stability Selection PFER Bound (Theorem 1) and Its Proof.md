@@ -26,6 +26,7 @@ aliases:
   - PFER Bound for Stability Selection
   - Meinshausen-Buhlmann Theorem 1
   - Simultaneous Selection Probability
+status: grounded
 ---
 
 # Stability Selection PFER Bound (Theorem 1) and Its Proof

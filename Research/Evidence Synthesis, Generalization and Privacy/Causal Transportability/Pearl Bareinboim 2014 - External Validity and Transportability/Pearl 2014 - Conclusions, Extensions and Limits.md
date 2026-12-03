@@ -19,6 +19,7 @@ aliases:
   - Transportability limits and extensions
   - Meta-transportability
   - Statistical transportability
+status: grounded
 ---
 
 # Pearl 2014 - Conclusions, Extensions and Limits

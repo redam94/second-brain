@@ -37,6 +37,7 @@ aliases:
   - Interval Score
   - Winkler Score
   - Energy Score
+status: grounded
 ---
 
 # Proper Scoring Rules (CRPS, Log Score, Pinball Loss)

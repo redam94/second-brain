@@ -25,6 +25,7 @@ aliases:
   - Geo-level hierarchical MMM (Chan Perry)
   - Search query volume as demand control
   - Chan Perry Figure 5 media funnel
+status: grounded
 ---
 
 # Chan Perry 2017 - Opportunities (Better Data, Bayesian, Category, Geo, Controls, Graphs)

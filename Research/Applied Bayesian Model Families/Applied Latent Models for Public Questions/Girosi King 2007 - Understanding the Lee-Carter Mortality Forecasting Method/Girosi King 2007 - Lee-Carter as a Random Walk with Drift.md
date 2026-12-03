@@ -19,6 +19,7 @@ aliases:
   - "Lee-Carter random walk with drift equivalence"
   - "Lee-Carter bias"
   - "multivariate random walk with drift"
+status: grounded
 ---
 
 # Girosi King 2007 - Lee-Carter as a Random Walk with Drift

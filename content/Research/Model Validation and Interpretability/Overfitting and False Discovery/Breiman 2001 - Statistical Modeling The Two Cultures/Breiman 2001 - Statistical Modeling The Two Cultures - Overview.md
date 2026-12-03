@@ -34,6 +34,7 @@ aliases:
   - Statistical Modeling - The Two Cultures
   - Two Cultures paper
   - Algorithmic modeling
+status: grounded
 ---
 
 # Breiman 2001 - Statistical Modeling The Two Cultures - Overview

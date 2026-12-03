@@ -30,6 +30,7 @@ aliases:
   - "elpd_loo"
   - "Expected log predictive density"
   - "Three scenarios for the normal approximation"
+status: grounded
 ---
 
 # Model Selection Using Predictive Performance

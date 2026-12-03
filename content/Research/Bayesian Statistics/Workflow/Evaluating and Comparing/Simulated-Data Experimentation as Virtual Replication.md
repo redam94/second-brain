@@ -25,6 +25,7 @@ aliases:
   - "Virtual replication"
   - "Preregistration"
   - "Design analysis"
+status: grounded
 ---
 
 # Simulated-Data Experimentation as Virtual Replication

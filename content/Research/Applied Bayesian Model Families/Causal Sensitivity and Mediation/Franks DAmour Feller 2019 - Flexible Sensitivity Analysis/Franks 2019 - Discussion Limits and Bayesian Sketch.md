@@ -17,6 +17,7 @@ aliases:
   - outcome overlap limits Tukey
   - post-hoc sensitivity weighting step
   - hidden targeting sign of bias
+status: grounded
 ---
 
 # Franks 2019 - Discussion Limits and Bayesian Sketch

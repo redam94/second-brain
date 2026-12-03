@@ -26,6 +26,7 @@ aliases:
   - "Multiple choice exam example"
   - "Item-response model workflow"
   - "Exam grading example"
+status: grounded
 ---
 
 # Multiple-Choice Exam — A Full Workflow Walkthrough

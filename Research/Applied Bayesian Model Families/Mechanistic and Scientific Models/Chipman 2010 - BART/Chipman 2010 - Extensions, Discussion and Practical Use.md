@@ -19,6 +19,7 @@ used_by:
 aliases:
   - BART extensions
   - BART limitations and practical use
+status: grounded
 ---
 
 # Chipman 2010 - Extensions, Discussion and Practical Use

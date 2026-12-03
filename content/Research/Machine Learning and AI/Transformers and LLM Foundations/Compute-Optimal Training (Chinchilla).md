@@ -25,6 +25,7 @@ aliases:
   - Compute-Optimal Large Language Models
   - IsoFLOP Analysis
   - Hoffmann Scaling Laws
+status: grounded
 ---
 
 # Compute-Optimal Training (Chinchilla)

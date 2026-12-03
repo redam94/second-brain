@@ -25,6 +25,7 @@ aliases:
   - Numerical Integration
   - Quadrature Problem
   - The Quadrature Task
+status: grounded
 ---
 
 # The Integration Problem

@@ -22,6 +22,7 @@ aliases:
   - Laplace mechanism (DMNS 2006 proof)
   - L1 sensitivity (DMNS 2006)
   - Adaptive Laplace mechanism theorem
+status: grounded
 ---
 
 # Dwork 2006 - Sensitivity and the Laplace Mechanism

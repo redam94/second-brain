@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Weng-Lin online ranking
   - Bayesian approximation method for online ranking
+status: grounded
 ---
 
 # Weng and Lin 2011 - Bayesian Online Ranking Overview

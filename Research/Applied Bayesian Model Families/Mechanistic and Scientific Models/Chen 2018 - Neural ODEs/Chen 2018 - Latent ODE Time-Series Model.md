@@ -19,6 +19,7 @@ used_by:
 aliases:
   - latent ODE
   - continuous-time generative time series model
+status: grounded
 ---
 
 # Chen 2018 - Latent ODE Time-Series Model

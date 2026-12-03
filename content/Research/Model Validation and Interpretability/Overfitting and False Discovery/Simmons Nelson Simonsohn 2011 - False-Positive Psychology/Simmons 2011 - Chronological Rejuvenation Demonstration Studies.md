@@ -23,6 +23,7 @@ aliases:
   - Chronological rejuvenation experiment
   - Simmons 2011 Study 1 and Study 2
   - Simmons 2011 Table 3
+status: grounded
 ---
 
 # Simmons 2011 - Chronological Rejuvenation Demonstration Studies

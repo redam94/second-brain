@@ -20,6 +20,7 @@ aliases:
   - discrete Gaussian mechanism census
   - TDA problem statement
   - marginal query groups L2 sensitivity
+status: grounded
 ---
 
 # Abowd 2022 - Discrete Gaussian, Queries and the Optimization Problem

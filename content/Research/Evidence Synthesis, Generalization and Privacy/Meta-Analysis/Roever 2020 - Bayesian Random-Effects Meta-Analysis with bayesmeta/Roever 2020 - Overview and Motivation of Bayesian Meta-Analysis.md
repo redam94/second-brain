@@ -18,6 +18,7 @@ used_by:
 aliases:
   - why Bayesian meta-analysis
   - Bayesian vs frequentist meta-analysis with few studies
+status: grounded
 ---
 
 # Roever 2020 - Overview and Motivation of Bayesian Meta-Analysis

@@ -24,6 +24,7 @@ aliases:
   - Kumar redundant-feature Shapley example
   - Kumar out-of-distribution Shapley problem
   - Asymmetric Shapley values (Frye et al, as discussed by Kumar)
+status: grounded
 ---
 
 # Kumar et al - Conditional vs Interventional Shapley Catch-22

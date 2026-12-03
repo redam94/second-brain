@@ -23,6 +23,7 @@ used_by:
   - "[[Griffiths 2011 - Two-Parameter IBP, Stick-Breaking and Beta Process]]"
 aliases:
   - "Indian Buffet Process Introduction and Review"
+status: grounded
 ---
 
 # Griffiths 2011 - The Indian Buffet Process - Overview

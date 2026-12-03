@@ -27,6 +27,7 @@ aliases:
   - Degtiar and Rose review
   - Generalizability and transportability review
   - A Review of Generalizability and Transportability
+status: grounded
 ---
 
 # Degtiar Rose 2023 - Generalizability and Transportability Review - Overview

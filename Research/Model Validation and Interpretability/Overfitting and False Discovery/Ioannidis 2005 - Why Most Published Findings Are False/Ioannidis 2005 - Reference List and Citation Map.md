@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Ioannidis 2005 references
   - Ioannidis 2005 bibliography
+status: grounded
 ---
 
 # Ioannidis 2005 - Reference List and Citation Map

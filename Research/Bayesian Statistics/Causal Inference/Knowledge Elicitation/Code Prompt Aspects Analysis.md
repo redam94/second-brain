@@ -20,6 +20,7 @@ used_by:
 aliases:
   - code prompt intervention study
   - what makes code prompts work
+status: grounded
 ---
 
 # Code Prompt Aspects Analysis: What Makes Code Prompts Effective for Causal Reasoning

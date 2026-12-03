@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Benchmarking checklist
   - Benchmark lottery in marketing measurement
+status: grounded
 ---
 
 # Dehghani 2021 - Reviewer Checklist and Marketing Measurement Applications

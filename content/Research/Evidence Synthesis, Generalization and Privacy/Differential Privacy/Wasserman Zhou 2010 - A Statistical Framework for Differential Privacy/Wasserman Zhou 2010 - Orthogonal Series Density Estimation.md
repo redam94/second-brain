@@ -19,6 +19,7 @@ aliases:
   - Private orthogonal series density estimator
   - Sobolev ellipsoid minimax rate with differential privacy
   - Exponential mechanism versus perturbation for density estimation
+status: grounded
 ---
 
 # Wasserman Zhou 2010 - Orthogonal Series Density Estimation

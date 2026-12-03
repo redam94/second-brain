@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Regression EVPPI
   - EVPPI by non-parametric regression
+status: grounded
 ---
 
 # Heath 2015 - Regression-Based EVPPI (GAM and Gaussian Process)

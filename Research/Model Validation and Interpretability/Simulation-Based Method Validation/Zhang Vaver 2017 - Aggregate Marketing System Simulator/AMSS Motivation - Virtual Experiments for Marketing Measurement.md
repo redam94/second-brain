@@ -21,6 +21,7 @@ used_by:
 aliases:
   - Why simulate marketing measurement
   - Virtual experiment (marketing simulation)
+status: grounded
 ---
 
 # AMSS Motivation - Virtual Experiments for Marketing Measurement

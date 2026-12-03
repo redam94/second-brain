@@ -21,6 +21,7 @@ aliases:
   - Weak selective pressure on advertising spend
   - Media buyer persuasion game (Lewis-Rao)
   - Quantitative veneer of advertising metrics
+status: grounded
 ---
 
 # Lewis Rao 2015 - Market Implications, Persuasion Games and Conclusion

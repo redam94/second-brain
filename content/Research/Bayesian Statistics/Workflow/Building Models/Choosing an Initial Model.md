@@ -26,6 +26,7 @@ aliases:
   - "Model components as placeholders"
   - "Modular model building"
   - "True model myth"
+status: grounded
 ---
 
 # Choosing an Initial Model

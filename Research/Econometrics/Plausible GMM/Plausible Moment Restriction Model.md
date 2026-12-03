@@ -25,6 +25,7 @@ aliases:
   - plausibility characteristic
   - non-dogmatic prior over misspecification
   - PGMM model
+status: grounded
 ---
 
 # Plausible Moment Restriction Model

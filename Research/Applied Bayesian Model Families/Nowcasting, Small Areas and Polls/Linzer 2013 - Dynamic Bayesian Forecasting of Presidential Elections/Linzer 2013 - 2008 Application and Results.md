@@ -17,6 +17,7 @@ used_by:
   - "[[Linzer 2013 - Extensions - House Effects, Correlated Errors and Election-Night Updating (Concept Note)]]"
 aliases:
   - "2008 election forecast results"
+status: grounded
 ---
 
 # Linzer 2013 - 2008 Application and Results

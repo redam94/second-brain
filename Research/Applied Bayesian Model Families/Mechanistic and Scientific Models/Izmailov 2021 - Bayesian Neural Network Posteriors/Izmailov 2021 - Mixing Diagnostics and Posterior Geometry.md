@@ -20,6 +20,7 @@ aliases:
   - function-space R-hat
   - BNN posterior geometry
   - mode connectivity and HMC
+status: grounded
 ---
 
 # Izmailov 2021 - Mixing Diagnostics and Posterior Geometry

@@ -22,6 +22,7 @@ aliases:
   - Janzing attribution axioms
   - Integrated gradients axioms (Janzing 2020 restatement)
   - Path methods and Theorem 1 (Friedman 2004)
+status: grounded
 ---
 
 # Janzing 2020 - Baseline Attribution Axioms and Integrated Gradients

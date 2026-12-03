@@ -21,6 +21,7 @@ aliases:
   - Breiman ozone project
   - Breiman chlorine project
   - Breiman five perceptions on statistical analysis
+status: grounded
 ---
 
 # Breiman 2001 - Consulting Projects and Perceptions on Statistical Analysis

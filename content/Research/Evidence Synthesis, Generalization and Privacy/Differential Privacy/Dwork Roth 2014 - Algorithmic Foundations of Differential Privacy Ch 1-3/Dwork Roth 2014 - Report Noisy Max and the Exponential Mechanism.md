@@ -19,6 +19,7 @@ aliases:
   - Exponential mechanism (Dwork Roth Ch 3)
   - Gumbel max trick (Dwork Roth Remark 3.1)
   - Differentially private selection
+status: grounded
 ---
 
 # Dwork Roth 2014 - Report Noisy Max and the Exponential Mechanism

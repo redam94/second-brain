@@ -23,6 +23,7 @@ aliases:
   - PGMM
   - Plausible GMM
   - Quasi-Bayesian GMM
+status: grounded
 ---
 
 # Plausible GMM - Overview

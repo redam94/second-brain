@@ -24,6 +24,7 @@ aliases:
   - Conceptual Soundness (SR 11-7)
   - SR 11-7 Sensitivity Analysis
   - SR 11-7 Stress Testing
+status: grounded
 ---
 
 # SR 11-7 - Conceptual Soundness, Sensitivity Analysis and Stress Testing

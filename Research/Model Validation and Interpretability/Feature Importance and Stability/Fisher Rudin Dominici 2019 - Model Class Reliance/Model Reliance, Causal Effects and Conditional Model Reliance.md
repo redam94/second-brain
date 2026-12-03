@@ -28,6 +28,7 @@ aliases:
   - Conditional MCR
   - CMCR
   - Causal Interpretation of Model Reliance
+status: grounded
 ---
 
 # Model Reliance, Causal Effects and Conditional Model Reliance

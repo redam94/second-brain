@@ -20,6 +20,7 @@ aliases:
   - Debiasing schemes BED
   - Multi-level Monte Carlo EIG
   - Variational bounds EIG
+status: grounded
 ---
 
 # The Computational Revolution in EIG Estimation

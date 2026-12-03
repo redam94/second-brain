@@ -24,6 +24,7 @@ aliases:
   - Breiman model R linear regression example
   - Breiman faculty salary regression example
   - If the model is a poor emulation of nature
+status: grounded
 ---
 
 # Breiman 2001 - Critique of Data Models - Goodness of Fit, Multiplicity and Predictive Accuracy

@@ -20,6 +20,7 @@ aliases:
   - "Omori-Utsu law"
   - "aftershock forecasting"
   - "Gutenberg-Richter"
+status: grounded
 ---
 
 # Reinhart 2018 - ETAS Earthquake Models and Omori Law

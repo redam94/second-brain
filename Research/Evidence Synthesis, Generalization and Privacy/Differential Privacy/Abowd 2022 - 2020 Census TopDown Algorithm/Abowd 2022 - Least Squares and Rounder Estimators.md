@@ -19,6 +19,7 @@ aliases:
   - census controlled rounding
   - multi-pass least squares TDA
   - total unimodularity census
+status: grounded
 ---
 
 # Abowd 2022 - Least Squares and Rounder Estimators

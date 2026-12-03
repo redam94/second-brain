@@ -23,6 +23,7 @@ used_by:
 aliases:
   - Consumer utility in ABM
   - Karakaya utility function
+status: grounded
 ---
 
 # Consumer Utility Function Components

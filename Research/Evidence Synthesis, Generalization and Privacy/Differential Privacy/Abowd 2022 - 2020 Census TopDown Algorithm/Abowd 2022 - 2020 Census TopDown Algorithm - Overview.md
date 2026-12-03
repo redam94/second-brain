@@ -20,6 +20,7 @@ aliases:
   - Census TopDown Algorithm overview
   - 2020 Census DAS overview
   - TDA paper overview
+status: grounded
 ---
 
 # Abowd 2022 - 2020 Census TopDown Algorithm - Overview

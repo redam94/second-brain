@@ -24,6 +24,7 @@ aliases:
   - Cross-design synthesis
   - Calibrated risk-adjusted regression
   - Combining RCT and observational data
+status: grounded
 ---
 
 # Degtiar 2023 - Doubly Robust and Combined Methods

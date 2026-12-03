@@ -17,6 +17,7 @@ used_by:
 aliases:
   - Transit uncertainty design requirements
   - OneBusAway survey
+status: grounded
 ---
 
 # Kay 2016 - Transit User Survey and Design Requirements

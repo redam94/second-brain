@@ -27,6 +27,7 @@ aliases:
   - Information-Theoretic Acquisition
   - PES
   - MES
+status: grounded
 ---
 # Value Loss and Entropy Search
 > [!summary]

@@ -27,6 +27,7 @@ aliases:
   - Supervisory Guidance on Model Risk Management
   - Model Risk Management Guidance
   - Model Risk Management (SR 11-7)
+status: grounded
 ---
 
 # SR 11-7 - Model Risk Management Guidance - Overview

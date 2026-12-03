@@ -20,6 +20,7 @@ aliases:
   - NoisySGD GDP analysis
   - GDP bound for DP-SGD
   - f-DP privacy of SGD
+status: grounded
 ---
 
 # Dong Roth Su 2022 - Noisy SGD Privacy Analysis

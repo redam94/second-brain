@@ -23,6 +23,7 @@ aliases:
   - Death process experiment
   - Biomolecular docking design
   - CES iterated design
+status: grounded
 ---
 
 # High-Dimensional Design Applications

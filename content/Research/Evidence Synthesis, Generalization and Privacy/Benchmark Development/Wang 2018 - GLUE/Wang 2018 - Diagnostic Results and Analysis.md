@@ -20,6 +20,7 @@ aliases:
   - GLUE diagnostic results
   - GLUE Table 5
   - GLUE conclusion
+status: grounded
 ---
 
 # Wang 2018 - Diagnostic Results and Analysis

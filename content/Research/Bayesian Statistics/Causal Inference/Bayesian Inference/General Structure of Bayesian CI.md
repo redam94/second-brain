@@ -24,6 +24,7 @@ used_by:
 aliases:
   - Bayesian causal inference structure
   - Bayesian factorization causal
+status: grounded
 ---
 
 # General Structure of Bayesian Causal Inference

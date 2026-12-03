@@ -24,6 +24,7 @@ used_by:
 aliases:
   - SHAP Redundancy Clustering Diagnostic
   - Independence Condition for Causal SHAP
+status: grounded
 ---
 
 # Dillon et al - When SHAP Recovers Causal Effects

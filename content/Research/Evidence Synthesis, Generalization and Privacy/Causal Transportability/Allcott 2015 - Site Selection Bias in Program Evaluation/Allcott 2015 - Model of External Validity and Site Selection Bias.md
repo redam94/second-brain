@@ -21,6 +21,7 @@ used_by:
 aliases:
   - "external unconfoundedness"
   - "site selection bias definition"
+status: grounded
 ---
 
 # Allcott 2015 - Model of External Validity and Site Selection Bias

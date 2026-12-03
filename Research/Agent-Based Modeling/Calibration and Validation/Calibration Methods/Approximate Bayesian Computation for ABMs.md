@@ -25,6 +25,7 @@ aliases:
   - ABC calibration
   - rejection sampling ABC
   - ABC posterior ABM
+status: grounded
 ---
 
 # Approximate Bayesian Computation for ABMs

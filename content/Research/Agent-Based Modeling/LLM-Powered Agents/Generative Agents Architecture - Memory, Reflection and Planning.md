@@ -26,6 +26,7 @@ aliases:
   - Memory Stream
   - Smallville
   - Park et al 2023
+status: grounded
 ---
 
 # Generative Agents Architecture - Memory, Reflection and Planning

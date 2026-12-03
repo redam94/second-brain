@@ -21,6 +21,7 @@ aliases:
   - "exchangeable partition probability function"
   - "species sampling model"
   - "prediction rule"
+status: grounded
 ---
 
 # De Blasi 2015 - EPPF and Predictive Structure

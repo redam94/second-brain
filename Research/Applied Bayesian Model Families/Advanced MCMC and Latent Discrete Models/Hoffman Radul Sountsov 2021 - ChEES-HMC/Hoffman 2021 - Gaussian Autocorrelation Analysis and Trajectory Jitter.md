@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Jittered HMC autocorrelation on Gaussians"
   - "Why jitter trajectory length"
+status: grounded
 ---
 
 # Hoffman 2021 - Gaussian Autocorrelation Analysis and Trajectory Jitter

@@ -29,6 +29,7 @@ aliases:
   - Autoregressive Recurrent Network Forecasting
   - Global Neural Forecaster
   - Salinas et al. 2017
+status: grounded
 ---
 
 # DeepAR and Global Autoregressive Neural Forecasters

@@ -31,6 +31,7 @@ used_by:
   - "[[Q - Does Peeking Matter for a Bayesian]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
   - "[[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]"
+status: grounded
 ---
 
 # Forking Paths and Bayesian Approaches

@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "nowcast moving window"
   - "time-varying reporting delay"
+status: grounded
 ---
 
 # McGough 2020 - Delay Dynamics, Moving Windows and Limitations

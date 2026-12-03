@@ -20,6 +20,7 @@ aliases:
   - learning rate calibration
   - generalized Bayes quantile regression
   - tempered posterior
+status: grounded
 ---
 
 # Ji 2024 - Gibbs Posterior and Learning-Rate Calibration

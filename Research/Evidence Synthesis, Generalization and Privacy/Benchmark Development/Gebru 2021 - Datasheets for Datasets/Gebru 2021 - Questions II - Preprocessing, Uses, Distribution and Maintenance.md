@@ -17,6 +17,7 @@ used_by:
   - "[[Gebru 2021 - Impact, Challenges and a Marketing Measurement Datasheet]]"
 aliases:
   - Datasheet questions preprocessing uses distribution maintenance
+status: grounded
 ---
 
 # Gebru 2021 - Questions II - Preprocessing, Uses, Distribution and Maintenance

@@ -26,6 +26,7 @@ aliases:
   - "Partial ordering of models"
   - "Automatic Statistician"
   - "Navigating not averaging"
+status: grounded
 ---
 
 # Topology of Models

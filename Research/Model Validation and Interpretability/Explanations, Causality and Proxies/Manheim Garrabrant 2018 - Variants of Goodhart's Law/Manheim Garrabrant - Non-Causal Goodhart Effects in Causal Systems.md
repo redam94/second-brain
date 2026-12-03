@@ -25,6 +25,7 @@ aliases:
   - Ignored Intermediary
   - Ignored Additional Cause
   - Non-Causal Goodhart in Causal Systems
+status: grounded
 ---
 
 # Manheim Garrabrant - Non-Causal Goodhart Effects in Causal Systems

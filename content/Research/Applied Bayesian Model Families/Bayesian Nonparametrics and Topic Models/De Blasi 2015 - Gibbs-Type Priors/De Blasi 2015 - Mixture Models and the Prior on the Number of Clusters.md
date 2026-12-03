@@ -19,6 +19,7 @@ aliases:
   - "prior on number of clusters"
   - "Gibbs-type mixtures"
   - "PY mixture number of components"
+status: grounded
 ---
 
 # De Blasi 2015 - Mixture Models and the Prior on the Number of Clusters

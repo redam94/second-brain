@@ -24,6 +24,7 @@ aliases:
   - Meinshausen-Buhlmann Theorem 2
   - Sparse Eigenvalue Condition (Stability Selection)
   - Randomised Lasso Consistency Theorem
+status: grounded
 ---
 
 # Randomised Lasso Consistency under Stability Selection (Theorem 2)

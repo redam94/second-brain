@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Transporting a geo test to a new market
   - Marketing transportability worked example
+status: grounded
 ---
 
 # Pearl 2014 - Marketing Application Transporting Geo and Lift Results

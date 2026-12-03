@@ -19,6 +19,7 @@ aliases:
   - Engel food expenditure quantile
   - Project STAR quantile regression
   - AL coverage simulation
+status: grounded
 ---
 
 # Ji 2024 - Simulation Results and Applications

@@ -26,6 +26,7 @@ aliases:
   - Simulated ground-truth ROAS
   - Ground-truth ROAS by simulation
   - AMSS counterfactual scenario
+status: grounded
 ---
 
 # AMSS Ground Truth - Counterfactual Scenarios and Simulated ROAS

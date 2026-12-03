@@ -19,6 +19,7 @@ aliases:
   - "anchor words experiments"
   - "topic coherence metric"
   - "recover vs Gibbs"
+status: grounded
 ---
 
 # Arora 2012 - Experiments and Evaluation Metrics

@@ -18,6 +18,7 @@ used_by:
 aliases:
   - DP-SGD related work and limitations
   - Abadi privacy-era measurement relevance
+status: grounded
 ---
 
 # Abadi 2016 - Related Work, Limitations and Marketing Relevance

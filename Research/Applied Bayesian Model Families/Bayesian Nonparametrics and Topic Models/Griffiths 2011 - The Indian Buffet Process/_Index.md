@@ -12,6 +12,7 @@ folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Model
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 8
+status: grounded
 ---
 
 # Griffiths 2011 - The Indian Buffet Process

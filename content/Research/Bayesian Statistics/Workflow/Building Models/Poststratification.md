@@ -34,6 +34,7 @@ aliases:
   - "Multilevel regression and poststratification"
   - "Average predictive comparison"
   - "Poststratification table"
+status: grounded
 ---
 
 # Poststratification

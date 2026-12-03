@@ -18,6 +18,7 @@ used_by:
   - "[[Heath 2015 - Discussion Limitations and Practical Guidance]]"
 aliases:
   - Vaccine EVPPI case study
+status: grounded
 ---
 
 # Heath 2015 - Influenza Vaccine Case Study and Table 1

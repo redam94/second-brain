@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Net benefit formula
   - Threshold probability and exchange rate
+status: grounded
 ---
 
 # Vickers 2019 - Net Benefit and Threshold Probability

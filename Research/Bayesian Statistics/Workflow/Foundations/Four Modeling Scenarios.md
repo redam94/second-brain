@@ -25,6 +25,7 @@ aliases:
   - "Ladder of modeling scenarios"
   - "Scenario 1 2 3 4"
   - "Psychological struggles"
+status: grounded
 ---
 
 # Four Modeling Scenarios

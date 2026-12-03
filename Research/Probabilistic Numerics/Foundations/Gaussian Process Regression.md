@@ -44,6 +44,7 @@ aliases:
   - Parametric Gaussian Regression
   - Kernel Ridge Regression
   - Positive Definite Kernel
+status: grounded
 ---
 # Gaussian Process Regression
 > [!summary]

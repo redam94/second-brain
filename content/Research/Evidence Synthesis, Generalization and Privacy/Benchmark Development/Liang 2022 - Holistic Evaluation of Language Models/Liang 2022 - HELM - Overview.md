@@ -29,6 +29,7 @@ aliases:
   - HELM
   - Holistic Evaluation of Language Models
   - HELM overview
+status: grounded
 ---
 
 # Liang 2022 - HELM - Overview

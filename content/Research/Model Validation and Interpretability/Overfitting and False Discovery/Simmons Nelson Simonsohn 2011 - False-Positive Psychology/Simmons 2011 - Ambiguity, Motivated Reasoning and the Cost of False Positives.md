@@ -25,6 +25,7 @@ aliases:
   - Simmons 2011 introduction
   - Flexibility-ambiguity problem
   - Self-serving interpretation of analytic ambiguity
+status: grounded
 ---
 
 # Simmons 2011 - Ambiguity, Motivated Reasoning and the Cost of False Positives

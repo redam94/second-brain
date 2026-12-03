@@ -16,6 +16,7 @@ used_by:
 aliases:
   - "graphical horseshoe simulation"
   - "CEU gene network"
+status: grounded
 ---
 
 # Li 2019 - Simulation Study and Gene Expression Application

@@ -21,6 +21,7 @@ aliases:
   - Crins 2014 IL-2RA example
   - bayesmeta worked example
   - liver transplant meta-analysis
+status: grounded
 ---
 
 # Roever 2020 - Pediatric Liver Transplant Worked Example

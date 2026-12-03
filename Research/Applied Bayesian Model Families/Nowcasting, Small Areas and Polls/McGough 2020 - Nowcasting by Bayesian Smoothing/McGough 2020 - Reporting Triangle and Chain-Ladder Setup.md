@@ -19,6 +19,7 @@ aliases:
   - "reporting triangle"
   - "right truncation"
   - "chain ladder"
+status: grounded
 ---
 
 # McGough 2020 - Reporting Triangle and Chain-Ladder Setup

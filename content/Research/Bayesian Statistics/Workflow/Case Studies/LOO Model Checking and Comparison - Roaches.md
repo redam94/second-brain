@@ -27,6 +27,7 @@ aliases:
   - "K-fold cross validation"
   - "Integrated LOO"
   - "Zero-inflated negative binomial"
+status: grounded
 ---
 
 # LOO Model Checking and Comparison — Roaches

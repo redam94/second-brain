@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Prior business experience subgroup in microcredit"
   - "Ridge regression on site-level covariates"
+status: grounded
 ---
 # Meager 2019 - Covariates - Prior Business Experience and Site-Level Ridge
 

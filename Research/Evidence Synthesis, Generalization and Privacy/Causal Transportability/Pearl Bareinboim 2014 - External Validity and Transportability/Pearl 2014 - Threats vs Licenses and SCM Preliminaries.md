@@ -21,6 +21,7 @@ aliases:
   - Threats vs licenses to transport
   - Structural equation model definition (Pearl Bareinboim)
   - Do-calculus rules (Pearl Bareinboim 2014)
+status: grounded
 ---
 
 # Pearl 2014 - Threats vs Licenses and SCM Preliminaries

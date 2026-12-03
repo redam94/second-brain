@@ -22,6 +22,7 @@ aliases:
   - GLUE baselines
   - GLUE Table 4
   - GLUE multi-task vs single-task
+status: grounded
 ---
 
 # Wang 2018 - Baselines and Benchmark Results

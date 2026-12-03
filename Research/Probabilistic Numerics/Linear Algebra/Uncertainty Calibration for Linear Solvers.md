@@ -24,6 +24,7 @@ aliases:
   - Rayleigh Regression
   - Scale Estimation for Linear Solvers
   - Calibrating CG uncertainty
+status: grounded
 ---
 
 # Uncertainty Calibration for Linear Solvers

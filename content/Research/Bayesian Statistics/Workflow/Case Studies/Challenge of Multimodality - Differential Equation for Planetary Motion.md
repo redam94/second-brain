@@ -27,6 +27,7 @@ aliases:
   - Multimodality case study
   - Pathfinder initialization example
   - Bad Markov chain slow Markov chain
+status: grounded
 ---
 
 # Challenge of Multimodality: Differential Equation for Planetary Motion

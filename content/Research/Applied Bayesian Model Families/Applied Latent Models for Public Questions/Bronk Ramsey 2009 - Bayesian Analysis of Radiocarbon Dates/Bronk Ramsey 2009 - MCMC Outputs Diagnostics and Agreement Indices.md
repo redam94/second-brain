@@ -20,6 +20,7 @@ aliases:
   - "OxCal agreement index"
   - "radiocarbon MCMC diagnostics"
   - "outlier analysis radiocarbon"
+status: grounded
 ---
 
 # Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices

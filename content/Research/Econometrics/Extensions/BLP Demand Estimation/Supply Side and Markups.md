@@ -22,6 +22,7 @@ aliases:
   - Marginal Cost Recovery
   - Pricing Equilibrium
   - Merger Simulation
+status: grounded
 ---
 
 # Supply Side and Markups

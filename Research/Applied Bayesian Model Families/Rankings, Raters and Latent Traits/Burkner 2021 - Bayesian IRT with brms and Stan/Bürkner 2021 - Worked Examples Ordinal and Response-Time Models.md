@@ -18,6 +18,7 @@ aliases:
   - graded response model brms example
   - drift diffusion IRT example
   - IRT R package comparison
+status: grounded
 ---
 
 # Bürkner 2021 - Worked Examples Ordinal and Response-Time Models

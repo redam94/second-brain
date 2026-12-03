@@ -26,6 +26,7 @@ aliases:
   - BFGS as Inference
   - Probabilistic Gradient Descent
   - Dennis Family
+status: grounded
 ---
 # First- and Second-Order Optimisation Methods
 > [!summary]

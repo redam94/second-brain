@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Vickers Van Calster Steyerberg 2019
   - Decision curve analysis guide
+status: grounded
 ---
 
 # Vickers 2019 - Step-by-Step Guide to Decision Curve Analysis - Overview

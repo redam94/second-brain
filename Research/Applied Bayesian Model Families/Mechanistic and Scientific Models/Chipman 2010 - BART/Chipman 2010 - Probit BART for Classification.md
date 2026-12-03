@@ -18,6 +18,7 @@ used_by:
 aliases:
   - BART probit
   - BART binary outcomes
+status: grounded
 ---
 
 # Chipman 2010 - Probit BART for Classification

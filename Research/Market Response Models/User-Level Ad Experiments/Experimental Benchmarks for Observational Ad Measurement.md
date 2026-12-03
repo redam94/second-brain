@@ -47,6 +47,7 @@ aliases:
   - Close Enough Non-Experimental Ad Measurement
   - RCT vs Observational Ad Measurement
   - Within-Study Comparison for Ad Effects
+status: grounded
 ---
 
 # Experimental Benchmarks for Observational Ad Measurement

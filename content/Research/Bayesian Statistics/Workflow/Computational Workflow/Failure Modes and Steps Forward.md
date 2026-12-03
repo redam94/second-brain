@@ -30,6 +30,7 @@ aliases:
   - "Label switching"
   - "Improper posterior diagnosis"
   - "Pedantic mode"
+status: grounded
 ---
 
 # Failure Modes and Steps Forward

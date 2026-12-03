@@ -16,6 +16,7 @@ used_by:
 aliases:
   - "BYM2 simulation study"
   - "Sardinia IDDM"
+status: grounded
 ---
 
 # Riebler 2016 - Simulation Study and Sardinia IDDM Application

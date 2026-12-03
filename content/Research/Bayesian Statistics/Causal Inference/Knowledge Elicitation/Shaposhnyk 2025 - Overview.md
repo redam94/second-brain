@@ -22,6 +22,7 @@ used_by:
 aliases:
   - Shaposhnyk 2025
   - Can LLMs assist expert elicitation
+status: grounded
 ---
 
 # Shaposhnyk 2025 - Overview

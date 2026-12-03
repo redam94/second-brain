@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Bayesian thresholding MSE
   - Gaussian prior on interactions with thresholding
+status: grounded
 ---
 
 # Silverman 2020 - Bayesian-Threshold Method

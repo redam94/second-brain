@@ -17,6 +17,7 @@ used_by:
 aliases:
   - brms formula syntax IRT
   - brms generated Stan code
+status: grounded
 ---
 
 # Bürkner 2021 - brms Specification Stan Code and Post-Processing

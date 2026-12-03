@@ -19,6 +19,7 @@ aliases:
   - "Point process log-likelihood"
   - "Hawkes EM algorithm"
   - "branching structure EM"
+status: grounded
 ---
 
 # Reinhart 2018 - Likelihood, EM and Bayesian Estimation

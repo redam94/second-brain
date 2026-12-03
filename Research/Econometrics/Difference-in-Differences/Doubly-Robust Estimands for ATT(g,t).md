@@ -23,6 +23,7 @@ aliases:
   - outcome regression DiD
   - IPW DiD
   - Theorem 1 Callaway Sant'Anna
+status: grounded
 ---
 
 # Doubly-Robust Estimands for ATT(g,t)

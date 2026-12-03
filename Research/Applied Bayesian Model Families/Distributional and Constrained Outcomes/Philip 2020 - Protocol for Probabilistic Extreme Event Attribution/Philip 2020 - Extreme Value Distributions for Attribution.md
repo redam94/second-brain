@@ -25,6 +25,7 @@ aliases:
   - block maxima
   - Gumbel
   - return levels
+status: grounded
 ---
 
 # Philip 2020 - Extreme Value Distributions for Attribution

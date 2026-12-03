@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "OM IOW DR estimators for transporting trial effects"
   - "inverse odds of trial participation weighting"
+status: grounded
 ---
 
 # Dahabreh 2020 - Outcome Model, Inverse Odds Weighting and Doubly Robust Estimators

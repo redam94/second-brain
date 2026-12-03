@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Meager 2019 conclusion and marketing analogues"
   - "Using hierarchical aggregation for marketing experiments"
+status: grounded
 ---
 # Meager 2019 - Conclusion, Limitations and Marketing Analogues
 

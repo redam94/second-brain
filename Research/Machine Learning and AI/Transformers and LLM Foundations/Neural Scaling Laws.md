@@ -25,6 +25,7 @@ aliases:
   - Kaplan Scaling Laws
   - Power-Law Scaling of Language Models
   - Critical Batch Size
+status: grounded
 ---
 
 # Neural Scaling Laws

@@ -23,6 +23,7 @@ aliases:
   - "Mixture model classification"
   - "Time series competition"
   - "Should I take this bet?"
+status: grounded
 ---
 
 # Using a Fitted Model for Decision Analysis — Classification Competition

@@ -20,6 +20,7 @@ aliases:
   - ACIC lessons learned
   - Causal inference competition lessons
   - ACIC marketing measurement relevance
+status: grounded
 ---
 
 # Dorie 2019 - Discussion, Lessons and Marketing Measurement Relevance

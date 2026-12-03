@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "electoral college simulation"
   - "state win probability"
+status: grounded
 ---
 
 # Linzer 2013 - Forecast Computation and Electoral College Simulation

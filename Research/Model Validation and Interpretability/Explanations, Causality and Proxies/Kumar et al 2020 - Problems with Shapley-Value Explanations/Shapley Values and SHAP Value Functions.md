@@ -31,6 +31,7 @@ aliases:
   - Shapley sampling values
   - Shapley axioms (symmetry, dummy, additivity)
   - Conditional and interventional SHAP value functions
+status: grounded
 ---
 
 # Shapley Values and SHAP Value Functions

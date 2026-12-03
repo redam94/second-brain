@@ -48,6 +48,7 @@ used_by:
   - "[[Blake 2015 - Brand Keyword Experiments and Paid-Organic Substitution]]"
   - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
+status: grounded
 ---
 
 # Differences-in-Differences

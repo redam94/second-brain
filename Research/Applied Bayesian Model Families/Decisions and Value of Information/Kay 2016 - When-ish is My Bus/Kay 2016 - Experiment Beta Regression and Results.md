@@ -17,6 +17,7 @@ used_by:
 aliases:
   - Quantile dotplot experiment results
   - Beta regression of probability estimates
+status: grounded
 ---
 
 # Kay 2016 - Experiment Beta Regression and Results

@@ -19,6 +19,7 @@ aliases:
   - quasi-isometry
   - amalgamation logratio SLR
   - Achilles heel of CoDA
+status: grounded
 ---
 
 # Greenacre 2023 - Wide Data, Zeros and Quasi-Coherence

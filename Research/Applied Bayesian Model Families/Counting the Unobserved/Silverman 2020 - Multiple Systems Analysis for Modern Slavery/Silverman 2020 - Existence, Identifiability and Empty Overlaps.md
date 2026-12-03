@@ -17,6 +17,7 @@ used_by:
 aliases:
   - extended maximum likelihood MSE
   - non-overlapping lists posterior at minus infinity
+status: grounded
 ---
 
 # Silverman 2020 - Existence, Identifiability and Empty Overlaps

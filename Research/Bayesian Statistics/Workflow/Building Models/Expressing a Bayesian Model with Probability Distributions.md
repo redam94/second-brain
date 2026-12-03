@@ -23,6 +23,7 @@ aliases:
   - "The target function"
   - "target +="
   - "Log posterior density as target"
+status: grounded
 ---
 
 # Expressing a Bayesian Model with Probability Distributions

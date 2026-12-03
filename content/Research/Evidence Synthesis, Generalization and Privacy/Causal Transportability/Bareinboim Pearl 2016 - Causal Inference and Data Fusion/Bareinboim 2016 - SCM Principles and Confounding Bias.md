@@ -23,6 +23,7 @@ aliases:
   - z-identification
   - Two principles of causal inference
   - Four generalization tasks
+status: grounded
 ---
 
 # Bareinboim 2016 - SCM Principles and Confounding Bias

@@ -26,6 +26,7 @@ aliases:
   - ANOVA Variance Decomposition
   - First-order and Total-effect Indices
   - HDMR
+status: grounded
 ---
 
 # Variance-Based Sensitivity and Sobol Indices

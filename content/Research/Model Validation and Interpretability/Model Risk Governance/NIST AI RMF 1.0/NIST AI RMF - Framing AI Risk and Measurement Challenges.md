@@ -27,6 +27,7 @@ aliases:
   - AI RMF Residual Risk
   - AI Risk Measurement Challenges
   - AI RMF Harm Taxonomy (Fig. 1)
+status: grounded
 ---
 
 # NIST AI RMF - Framing AI Risk and Measurement Challenges

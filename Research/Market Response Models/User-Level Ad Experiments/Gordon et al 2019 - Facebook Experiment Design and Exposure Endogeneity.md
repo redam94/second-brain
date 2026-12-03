@@ -26,6 +26,7 @@ aliases:
   - Gordon 2019 Experiment Design
   - Three Sources of Exposure Endogeneity
   - User, Targeting and Competition-Induced Endogeneity
+status: grounded
 ---
 
 # Gordon et al 2019 - Facebook Experiment Design and Exposure Endogeneity

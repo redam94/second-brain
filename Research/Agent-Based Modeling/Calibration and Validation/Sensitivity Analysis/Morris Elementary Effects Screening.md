@@ -22,6 +22,7 @@ aliases:
   - Morris Screening
   - mu-star sigma
   - EE method
+status: grounded
 ---
 
 # Morris Elementary Effects Screening

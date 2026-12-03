@@ -21,6 +21,7 @@ aliases:
   - quantum electrodynamics
   - QED
   - Feynman diagrams
+status: grounded
 ---
 
 # QED and Renormalization

@@ -22,6 +22,7 @@ aliases:
   - Conjugate Directions
   - Krylov Subspace Methods
   - Preconditioning
+status: grounded
 ---
 
 # Classic Linear Solvers - A Review

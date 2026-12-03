@@ -22,6 +22,7 @@ used_by:
 aliases:
   - BART prior
   - BART regularization prior
+status: grounded
 ---
 
 # Chipman 2010 - Sum-of-Trees Model and Regularization Prior

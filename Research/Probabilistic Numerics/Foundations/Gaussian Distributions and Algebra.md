@@ -32,6 +32,7 @@ aliases:
   - Normal Distribution
   - Gaussian Conditioning
   - Gaussian Closure Properties
+status: grounded
 ---
 # Gaussian Distributions and Algebra
 > [!summary]

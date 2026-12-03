@@ -28,6 +28,7 @@ aliases:
   - Model Class Reliance
   - MCR
   - Population Model Class Reliance
+status: grounded
 ---
 
 # Rashomon Sets and Model Class Reliance - Definitions

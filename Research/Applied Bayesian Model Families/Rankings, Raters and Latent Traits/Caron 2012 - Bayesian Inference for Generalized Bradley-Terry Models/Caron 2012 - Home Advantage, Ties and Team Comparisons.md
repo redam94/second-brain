@@ -17,6 +17,7 @@ used_by:
 aliases:
   - Rao-Kupper ties EM Gibbs
   - BT home advantage EM Gibbs
+status: grounded
 ---
 
 # Caron 2012 - Home Advantage, Ties and Team Comparisons

@@ -13,6 +13,7 @@ folder: "Evidence Synthesis, Generalization and Privacy/Meta-Analysis/Meager 201
 concept_count: 10
 aliases:
   - "Meager 2019 - Bayesian Hierarchical Analysis of Microcredit index"
+status: grounded
 ---
 # Meager 2019 - Bayesian Hierarchical Analysis of Microcredit
 

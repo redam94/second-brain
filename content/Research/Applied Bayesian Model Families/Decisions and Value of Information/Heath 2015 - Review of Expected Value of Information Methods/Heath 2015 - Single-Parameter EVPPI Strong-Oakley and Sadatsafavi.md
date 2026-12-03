@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Strong-Oakley EVPPI
   - Sadatsafavi EVPPI
+status: grounded
 ---
 
 # Heath 2015 - Single-Parameter EVPPI Strong-Oakley and Sadatsafavi

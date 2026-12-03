@@ -18,6 +18,7 @@ aliases:
   - "BYM2 scaled parameterisation (Riebler)"
   - "scaled ICAR"
   - "generalised variance scaling"
+status: grounded
 ---
 
 # Riebler 2016 - Scaling and the BYM2 Construction

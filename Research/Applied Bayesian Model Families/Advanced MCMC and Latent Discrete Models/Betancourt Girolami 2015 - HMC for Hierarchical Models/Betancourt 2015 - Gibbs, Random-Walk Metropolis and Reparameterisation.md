@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Betancourt non-centred reparameterisation"
   - "Centred vs non-centred parameterisation"
+status: grounded
 ---
 
 # Betancourt 2015 - Gibbs, Random-Walk Metropolis and Reparameterisation

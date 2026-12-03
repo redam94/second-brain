@@ -19,6 +19,7 @@ aliases:
   - "Lee-Carter second stage reestimation"
   - "Wilmoth weighted least squares Poisson MLE"
   - "Lee-Carter concluding remarks"
+status: grounded
 ---
 
 # Girosi King 2007 - Second-Stage Reestimation and Wilmoth Estimators

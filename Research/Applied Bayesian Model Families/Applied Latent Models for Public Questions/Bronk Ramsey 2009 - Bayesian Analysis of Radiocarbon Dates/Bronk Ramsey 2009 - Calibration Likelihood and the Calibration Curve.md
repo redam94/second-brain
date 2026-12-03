@@ -19,6 +19,7 @@ aliases:
   - "radiocarbon calibration likelihood"
   - "IntCal calibration equation"
   - "calibration curve Bayesian"
+status: grounded
 ---
 
 # Bronk Ramsey 2009 - Calibration Likelihood and the Calibration Curve

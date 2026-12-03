@@ -24,6 +24,7 @@ aliases:
   - "Big data is messy data"
   - "Why iterate - four reasons"
   - "Model building as a language-like task"
+status: grounded
 ---
 
 # Big Data Need Big Models

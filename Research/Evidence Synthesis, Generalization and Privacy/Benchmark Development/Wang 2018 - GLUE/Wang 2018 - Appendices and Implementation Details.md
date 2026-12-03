@@ -20,6 +20,7 @@ aliases:
   - GLUE appendix
   - GLUE Table 6 development results
   - GLUE reproducibility details
+status: grounded
 ---
 
 # Wang 2018 - Appendices and Implementation Details

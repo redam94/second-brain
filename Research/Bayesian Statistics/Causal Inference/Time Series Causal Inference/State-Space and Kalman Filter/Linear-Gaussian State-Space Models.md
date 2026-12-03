@@ -35,6 +35,7 @@ aliases:
   - linear Gaussian model
   - observation equation
   - state transition equation
+status: grounded
 ---
 
 # Linear-Gaussian State-Space Models

@@ -19,6 +19,7 @@ aliases:
   - epsilon_n-informative mechanism
   - Consistency of a data release mechanism
   - Inconsistency for point-mass distributions under differential privacy
+status: grounded
 ---
 
 # Wasserman Zhou 2010 - Informative Mechanisms and the Impossibility Theorem

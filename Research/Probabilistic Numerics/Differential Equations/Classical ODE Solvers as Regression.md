@@ -24,6 +24,7 @@ aliases:
   - Nordsieck Methods
   - Uncertainty-Unawareness
   - Taylor Extrapolation of the Flow
+status: grounded
 ---
 
 # Classical ODE Solvers as Regression

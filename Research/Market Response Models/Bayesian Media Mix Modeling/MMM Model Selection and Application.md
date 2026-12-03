@@ -34,6 +34,7 @@ aliases:
   - BIC Model Selection MMM
   - Shampoo Advertiser MMM
   - MMM Simulation Recovery
+status: grounded
 ---
 
 # MMM Model Selection and Application

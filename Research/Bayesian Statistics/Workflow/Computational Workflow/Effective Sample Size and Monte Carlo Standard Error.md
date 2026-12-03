@@ -27,6 +27,7 @@ aliases:
   - "Tail-ESS"
   - "MCSE"
   - "Rank-normal transformation"
+status: grounded
 ---
 
 # Effective Sample Size and Monte Carlo Standard Error

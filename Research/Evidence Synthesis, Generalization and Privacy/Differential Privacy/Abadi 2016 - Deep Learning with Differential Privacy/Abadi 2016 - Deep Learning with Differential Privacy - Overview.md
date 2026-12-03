@@ -22,6 +22,7 @@ used_by:
 aliases:
   - Abadi et al 2016 overview
   - DP-SGD paper overview
+status: grounded
 ---
 
 # Abadi 2016 - Deep Learning with Differential Privacy - Overview

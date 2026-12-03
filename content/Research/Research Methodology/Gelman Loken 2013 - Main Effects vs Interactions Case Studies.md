@@ -24,6 +24,7 @@ aliases:
   - "Bem ESP forking paths example"
   - "Ovulation and vote intention example"
   - "One-to-many mapping from scientific to statistical hypotheses"
+status: grounded
 ---
 
 # Gelman & Loken (2013) §2 — Main Effects vs Interactions: Three Case Studies

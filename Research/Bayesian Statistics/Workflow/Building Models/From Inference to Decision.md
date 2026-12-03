@@ -29,6 +29,7 @@ aliases:
   - "ORBITA"
   - "Heart stents study"
   - "Against significance thresholding"
+status: grounded
 ---
 
 # From Inference to Decision

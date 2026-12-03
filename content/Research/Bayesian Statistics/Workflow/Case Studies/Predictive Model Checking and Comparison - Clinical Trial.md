@@ -24,6 +24,7 @@ aliases:
   - "Cannabis use clinical trial"
   - "Beta-binomial overdispersion"
   - "Midpoint rule for comparing continuous and discrete models"
+status: grounded
 ---
 
 # Predictive Model Checking and Comparison — Clinical Trial

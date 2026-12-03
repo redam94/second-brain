@@ -19,6 +19,7 @@ aliases:
   - deep ensembles as approximate Bayes
   - fidelity of approximate BNN inference
   - BNN discussion and practical advice
+status: grounded
 ---
 
 # Izmailov 2021 - Cheaper Approximations versus HMC

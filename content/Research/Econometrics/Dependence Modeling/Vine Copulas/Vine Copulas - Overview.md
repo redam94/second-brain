@@ -22,6 +22,7 @@ aliases:
   - Vine copulas
   - R-vines
   - PCC review
+status: grounded
 ---
 
 # Vine Copulas - Overview

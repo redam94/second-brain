@@ -28,6 +28,7 @@ aliases:
   - Conditional Variable Importance Algorithm
   - Tree-Partition Conditional Permutation
   - varimp conditional
+status: grounded
 ---
 
 # Conditional Permutation Importance (Strobl 2008 Algorithm)

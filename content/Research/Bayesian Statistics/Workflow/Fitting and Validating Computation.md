@@ -28,6 +28,7 @@ expanded_by:
   - "[[SBC in the Workflow]]"
   - "[[Effective Sample Size and Monte Carlo Standard Error]]"
 aliases: []
+status: grounded
 ---
 
 > [!info] Expanded in the 2026 textbook

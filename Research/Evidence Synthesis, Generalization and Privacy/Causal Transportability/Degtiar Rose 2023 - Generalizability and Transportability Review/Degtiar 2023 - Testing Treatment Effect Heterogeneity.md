@@ -19,6 +19,7 @@ aliases:
   - Treatment effect heterogeneity tests
   - Effect modification tests generalizability
   - What to do when generalizability fails
+status: grounded
 ---
 
 # Degtiar 2023 - Testing Treatment Effect Heterogeneity

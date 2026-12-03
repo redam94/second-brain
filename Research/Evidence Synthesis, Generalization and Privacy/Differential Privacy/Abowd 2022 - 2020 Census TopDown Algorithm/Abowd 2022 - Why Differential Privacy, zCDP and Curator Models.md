@@ -21,6 +21,7 @@ aliases:
   - zero-concentrated DP in the census
   - census trusted curator model
   - why the census adopted differential privacy
+status: grounded
 ---
 
 # Abowd 2022 - Why Differential Privacy, zCDP and Curator Models

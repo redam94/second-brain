@@ -24,6 +24,7 @@ aliases:
   - "Birthdays"
   - "Valentine's Day and Halloween births"
   - "Fast approximate workflow"
+status: grounded
 ---
 
 # Model Building — Time-Series Decomposition for Birthdays

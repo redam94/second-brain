@@ -21,6 +21,7 @@ aliases:
   - Standardized mean difference study target
   - Covariate shift detection study target
   - Equivalence tests for generalizability
+status: grounded
 ---
 
 # Degtiar 2023 - Assessing Dissimilarity Between Study and Target

@@ -22,6 +22,7 @@ aliases:
   - COMPAS Model Class Reliance Analysis
   - Broward County MCR Analysis
   - MCR for Proprietary Black-Box Models
+status: grounded
 ---
 
 # Model Class Reliance - Recidivism Case Study

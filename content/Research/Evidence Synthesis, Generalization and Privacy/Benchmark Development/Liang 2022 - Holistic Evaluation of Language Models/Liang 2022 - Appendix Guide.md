@@ -17,6 +17,7 @@ used_by:
 aliases:
   - HELM appendices
   - HELM appendix map
+status: grounded
 ---
 
 # Liang 2022 - Appendix Guide

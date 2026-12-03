@@ -21,6 +21,7 @@ aliases:
   - Laplace mechanism (Dwork Roth Ch 3)
   - l1 sensitivity (Dwork Roth)
   - Counting queries and histogram queries (Dwork Roth)
+status: grounded
 ---
 
 # Dwork Roth 2014 - Laplace Mechanism

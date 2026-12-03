@@ -24,6 +24,7 @@ aliases:
   - "Graphical model exploration"
   - "Fivethirtyeight tail behavior"
   - "Checking a forecast distribution"
+status: grounded
 ---
 
 # Visualizing High-Dimensional Inference

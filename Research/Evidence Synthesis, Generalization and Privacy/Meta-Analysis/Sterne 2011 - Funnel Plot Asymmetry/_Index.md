@@ -13,6 +13,7 @@ folder: "Evidence Synthesis, Generalization and Privacy/Meta-Analysis/Sterne 201
 concept_count: 7
 aliases:
   - "Sterne 2011 - Funnel Plot Asymmetry index"
+status: grounded
 ---
 # Sterne 2011 - Funnel Plot Asymmetry
 

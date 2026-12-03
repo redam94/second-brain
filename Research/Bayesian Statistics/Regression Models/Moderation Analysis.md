@@ -24,6 +24,7 @@ depends_on:
 used_by:
   - "[[Nonparametric Causal Inference]]"
   - "[[Q - Which Heterogeneous Treatment Effect Method Answers Which Question]]"
+status: grounded
 ---
 
 # Bayesian Moderation Analysis

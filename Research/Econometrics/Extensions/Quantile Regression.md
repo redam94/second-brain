@@ -27,6 +27,7 @@ used_by:
   - "[[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]]"
   - "[[Breiman 2001 - Discussion by Cox, Efron, Hoadley and Parzen and Rejoinder]]"
   - "[[Ji 2024 - Valid Standard Errors for Bayesian Quantile Regression - Overview]]"
+status: grounded
 ---
 
 # Quantile Regression

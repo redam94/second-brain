@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Microcredit average treatment effects Table 2"
   - "Hierarchical vs full-pooling average effects"
+status: grounded
 ---
 # Meager 2019 - Average Treatment Effects - Results
 

@@ -30,6 +30,7 @@ used_by:
   - "[[Pewsey 2021 - Circular Models in PyMC]]"
   - "[[Value of Information Concept Note - Adaptive Sampling and Acting on a Noisy Belief]]"
   - "[[Model Building - Time-Series Decomposition for Birthdays]]"
+status: grounded
 ---
 
 # Hilbert Space Gaussian Processes (HSGPs)

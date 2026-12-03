@@ -21,6 +21,7 @@ aliases:
   - External validity bias
   - Target population study population sample
   - Generalizability vs transportability definitions
+status: grounded
 ---
 
 # Degtiar 2023 - Populations, Estimands and External Validity Bias

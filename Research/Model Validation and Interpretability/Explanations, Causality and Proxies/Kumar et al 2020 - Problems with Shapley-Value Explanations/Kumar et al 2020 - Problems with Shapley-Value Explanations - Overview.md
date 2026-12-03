@@ -27,6 +27,7 @@ aliases:
   - Kumar et al 2020 Shapley Critique
   - Problems with Shapley-value-based explanations as feature importance measures
   - Problems with Shapley-Value Feature Importance
+status: grounded
 ---
 
 # Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview

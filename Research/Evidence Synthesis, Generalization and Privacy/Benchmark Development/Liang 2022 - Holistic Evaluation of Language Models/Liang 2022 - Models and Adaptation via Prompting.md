@@ -21,6 +21,7 @@ aliases:
   - HELM 30 models
   - HELM 5-shot prompting
   - HELM adaptation
+status: grounded
 ---
 
 # Liang 2022 - Models and Adaptation via Prompting

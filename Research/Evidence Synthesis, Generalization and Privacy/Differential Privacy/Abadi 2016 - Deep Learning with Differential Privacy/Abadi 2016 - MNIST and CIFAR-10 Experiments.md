@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Abadi MNIST CIFAR results
   - DP-SGD empirical results
+status: grounded
 ---
 
 # Abadi 2016 - MNIST and CIFAR-10 Experiments

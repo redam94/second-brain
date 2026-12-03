@@ -22,6 +22,7 @@ aliases:
   - "Lee-Carter model"
   - "Lee-Carter SVD estimation"
   - "Lee-Carter forecast random walk with drift"
+status: grounded
 ---
 
 # Girosi King 2007 - Lee-Carter Model Estimation and Forecasting

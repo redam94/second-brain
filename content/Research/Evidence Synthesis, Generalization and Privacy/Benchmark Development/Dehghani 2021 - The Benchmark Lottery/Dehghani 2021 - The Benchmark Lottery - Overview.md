@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Benchmark Lottery
   - Dehghani benchmark lottery
+status: grounded
 ---
 
 # Dehghani 2021 - The Benchmark Lottery - Overview

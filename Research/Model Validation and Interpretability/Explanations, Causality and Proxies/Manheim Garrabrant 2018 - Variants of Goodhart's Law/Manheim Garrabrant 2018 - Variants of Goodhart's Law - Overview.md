@@ -28,6 +28,7 @@ aliases:
   - Categorizing Variants of Goodhart's Law
   - Manheim and Garrabrant 2018
   - Four Goodhart Mechanisms
+status: grounded
 ---
 
 # Manheim Garrabrant 2018 - Variants of Goodhart's Law - Overview

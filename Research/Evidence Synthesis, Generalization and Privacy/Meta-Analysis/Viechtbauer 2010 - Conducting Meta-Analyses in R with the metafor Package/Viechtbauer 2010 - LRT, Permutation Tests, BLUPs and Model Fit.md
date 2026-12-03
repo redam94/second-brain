@@ -19,6 +19,7 @@ aliases:
   - permutation test in meta-analysis
   - BLUP shrinkage in meta-analysis
   - likelihood ratio test for moderators
+status: grounded
 ---
 
 # Viechtbauer 2010 - LRT, Permutation Tests, BLUPs and Model Fit

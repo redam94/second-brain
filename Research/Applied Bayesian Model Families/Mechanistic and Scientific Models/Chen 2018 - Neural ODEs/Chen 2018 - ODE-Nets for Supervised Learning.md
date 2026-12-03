@@ -18,6 +18,7 @@ used_by:
 aliases:
   - neural ODE classifier
   - continuous-depth residual networks
+status: grounded
 ---
 
 # Chen 2018 - ODE-Nets for Supervised Learning

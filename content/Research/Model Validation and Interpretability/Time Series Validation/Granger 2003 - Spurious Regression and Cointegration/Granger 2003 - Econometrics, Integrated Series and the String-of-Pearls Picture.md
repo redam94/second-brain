@@ -24,6 +24,7 @@ aliases:
   - String of Pearls Time Series Analogy
   - Granger Pearls and Magnets Analogy
   - Integrated vs Stationary Series (Granger 2003)
+status: grounded
 ---
 
 # Granger 2003 - Econometrics, Integrated Series and the String-of-Pearls Picture

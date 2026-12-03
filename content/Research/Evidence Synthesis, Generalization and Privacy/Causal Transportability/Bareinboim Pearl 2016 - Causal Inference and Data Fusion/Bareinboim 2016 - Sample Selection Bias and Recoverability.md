@@ -21,6 +21,7 @@ aliases:
   - S-backdoor
   - Recoverability from selection bias
   - Generalizability of clinical trials (Bareinboim Pearl)
+status: grounded
 ---
 
 # Bareinboim 2016 - Sample Selection Bias and Recoverability

@@ -30,6 +30,7 @@ aliases:
   - e_switch
   - Algorithm Reliance
   - Model Reliance Difference
+status: grounded
 ---
 
 # Model Reliance - Permutation Importance as a U-Statistic

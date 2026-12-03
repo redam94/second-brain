@@ -18,6 +18,7 @@ used_by:
   - "[[Silverman 2020 - Poisson Log-Linear Model for Multiple Lists]]"
 aliases:
   - UK Netherlands New Orleans Kosovo MSE data
+status: grounded
 ---
 
 # Silverman 2020 - Data Sets for Multiple Systems Estimation

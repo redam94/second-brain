@@ -25,6 +25,7 @@ aliases:
   - "Figure 2.1"
   - "The Bayesian workflow diagram"
   - "Meta-workflow of statistical methodology"
+status: grounded
 ---
 
 # From Inference to Data Analysis to Workflow

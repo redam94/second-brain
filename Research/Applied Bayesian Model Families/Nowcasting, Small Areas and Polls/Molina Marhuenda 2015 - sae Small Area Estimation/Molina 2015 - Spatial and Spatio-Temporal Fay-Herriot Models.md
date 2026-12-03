@@ -18,6 +18,7 @@ aliases:
   - "spatial Fay-Herriot"
   - "SFH"
   - "STFH"
+status: grounded
 ---
 
 # Molina 2015 - Spatial and Spatio-Temporal Fay-Herriot Models

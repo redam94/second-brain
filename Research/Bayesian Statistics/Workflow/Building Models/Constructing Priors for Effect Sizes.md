@@ -30,6 +30,7 @@ aliases:
   - "Cochrane prior"
   - "Signal-to-noise ratio prior"
   - "Exaggeration factor"
+status: grounded
 ---
 
 # Constructing Priors for Effect Sizes

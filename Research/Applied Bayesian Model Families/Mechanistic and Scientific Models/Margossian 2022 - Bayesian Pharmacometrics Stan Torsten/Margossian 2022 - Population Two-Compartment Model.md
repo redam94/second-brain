@@ -22,6 +22,7 @@ aliases:
   - nonlinear mixed-effects model Bayesian
   - allometric scaling
   - flip-flop kinetics
+status: grounded
 ---
 
 # Margossian 2022 - Population Two-Compartment Model

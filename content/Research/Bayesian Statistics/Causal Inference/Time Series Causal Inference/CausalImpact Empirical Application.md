@@ -20,6 +20,7 @@ used_by:
 aliases:
   - CausalImpact advertising example
   - Google advertising campaign CausalImpact
+status: grounded
 ---
 
 # CausalImpact Empirical Application

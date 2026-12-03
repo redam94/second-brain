@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Gelman Loken 2013 - Bibliography"
   - "Gelman Loken 2013 - Borges epigraph"
+status: grounded
 ---
 
 # Gelman & Loken (2013) — Front Matter, Borges Epigraph and References

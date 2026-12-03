@@ -22,6 +22,7 @@ aliases:
   - simultaneous confidence bands
   - Theorem 2 Theorem 3 Callaway Sant'Anna
   - minimum wage application
+status: grounded
 ---
 
 # Simultaneous Inference via Multiplier Bootstrap

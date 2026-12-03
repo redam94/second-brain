@@ -20,6 +20,7 @@ aliases:
   - dynamic treatment effects DiD
   - overall ATT aggregation
   - calendar-time effects
+status: grounded
 ---
 
 # Aggregating Group-Time Effects

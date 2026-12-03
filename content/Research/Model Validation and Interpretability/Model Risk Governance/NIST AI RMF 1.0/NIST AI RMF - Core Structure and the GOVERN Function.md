@@ -28,6 +28,7 @@ aliases:
   - AI RMF GOVERN Function
   - AI RMF Table 1
   - AI RMF Playbook
+status: grounded
 ---
 
 # NIST AI RMF - Core Structure and the GOVERN Function

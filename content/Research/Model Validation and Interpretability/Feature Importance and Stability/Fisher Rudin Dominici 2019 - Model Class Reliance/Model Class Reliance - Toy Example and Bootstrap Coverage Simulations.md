@@ -24,6 +24,7 @@ aliases:
   - MCR Bootstrap Coverage
   - MCR-Linear vs Standard-Linear
   - AR MR MCR Polynomial Classifier Example
+status: grounded
 ---
 
 # Model Class Reliance - Toy Example and Bootstrap Coverage Simulations

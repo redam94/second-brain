@@ -19,6 +19,7 @@ used_by:
 aliases:
   - ABM vs differential equations
   - Mean-field vs agent-based
+status: grounded
 ---
 
 # ABM vs Equation-Based Modeling

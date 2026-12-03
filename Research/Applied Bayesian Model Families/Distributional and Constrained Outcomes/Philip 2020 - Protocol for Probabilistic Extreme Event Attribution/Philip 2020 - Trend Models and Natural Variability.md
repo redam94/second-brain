@@ -22,6 +22,7 @@ aliases:
   - scale fit
   - index flood assumption
   - pattern scaling GMST
+status: grounded
 ---
 
 # Philip 2020 - Trend Models and Natural Variability

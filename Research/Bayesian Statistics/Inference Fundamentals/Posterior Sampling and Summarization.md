@@ -26,6 +26,7 @@ used_by:
   - "[[Q - Differences Between Frequentist and Bayesian Statistics]]"
   - "[[Point Estimates and Uncertainties]]"
   - "[[Simulation to Express Uncertainty]]"
+status: grounded
 ---
 
 # Posterior Sampling and Summarization

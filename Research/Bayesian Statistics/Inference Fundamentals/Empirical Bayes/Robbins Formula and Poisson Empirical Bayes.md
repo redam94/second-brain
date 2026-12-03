@@ -23,6 +23,7 @@ aliases:
   - Robbins' Formula
   - Poisson Empirical Bayes
   - Nonparametric Empirical Bayes
+status: grounded
 ---
 
 # Robbins Formula and Poisson Empirical Bayes

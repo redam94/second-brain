@@ -23,6 +23,7 @@ aliases:
   - Nonlinear Optimisation Problem
   - Stochastic Optimisation Setting
   - Empirical Risk Minimisation
+status: grounded
 ---
 # The Local Optimisation Problem
 > [!summary]

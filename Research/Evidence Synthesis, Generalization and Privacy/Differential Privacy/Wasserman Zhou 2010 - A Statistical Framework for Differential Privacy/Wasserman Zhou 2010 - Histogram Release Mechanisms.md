@@ -21,6 +21,7 @@ aliases:
   - Smoothed histogram release
   - Perturbed histogram release
   - Private histogram rates of convergence
+status: grounded
 ---
 
 # Wasserman Zhou 2010 - Histogram Release Mechanisms

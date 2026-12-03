@@ -21,6 +21,7 @@ aliases:
   - Jin 2017 MMM limitations
   - Jin 2017 conclusion
   - Adstock-then-shape ordering
+status: grounded
 ---
 
 # Jin 2017 MMM - Conclusions, Limitations and Extensions

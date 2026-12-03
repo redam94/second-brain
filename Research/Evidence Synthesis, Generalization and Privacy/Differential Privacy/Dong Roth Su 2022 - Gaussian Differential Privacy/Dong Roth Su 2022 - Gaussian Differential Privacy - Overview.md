@@ -21,6 +21,7 @@ aliases:
   - GDP paper overview
   - f-DP paper overview
   - Dong Roth Su overview
+status: grounded
 ---
 
 # Dong Roth Su 2022 - Gaussian Differential Privacy - Overview

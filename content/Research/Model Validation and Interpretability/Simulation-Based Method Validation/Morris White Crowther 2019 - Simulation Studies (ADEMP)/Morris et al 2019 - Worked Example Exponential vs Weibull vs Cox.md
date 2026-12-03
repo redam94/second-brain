@@ -24,6 +24,7 @@ aliases:
   - Morris simulation tutorial worked example
   - Exponential vs Weibull vs Cox simulation
   - Misspecified baseline hazard simulation
+status: grounded
 ---
 
 # Morris et al 2019 - Worked Example Exponential vs Weibull vs Cox

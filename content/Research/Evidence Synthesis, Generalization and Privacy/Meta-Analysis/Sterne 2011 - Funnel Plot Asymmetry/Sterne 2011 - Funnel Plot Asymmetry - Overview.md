@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Sterne 2011 funnel plot recommendations"
   - "Funnel plot asymmetry recommendations (Sterne et al. 2011)"
+status: grounded
 ---
 # Sterne 2011 - Funnel Plot Asymmetry - Overview
 

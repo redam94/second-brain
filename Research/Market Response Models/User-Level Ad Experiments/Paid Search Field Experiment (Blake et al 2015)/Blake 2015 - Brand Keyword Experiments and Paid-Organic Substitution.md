@@ -24,6 +24,7 @@ aliases:
   - eBay Brand Keyword Test
   - Brand Search Shutoff Experiment
   - 99.5 Percent Click Retention
+status: grounded
 ---
 
 # Blake 2015 - Brand Keyword Experiments and Paid-Organic Substitution

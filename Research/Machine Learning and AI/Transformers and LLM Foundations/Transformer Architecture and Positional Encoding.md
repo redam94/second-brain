@@ -25,6 +25,7 @@ aliases:
   - Sinusoidal Positional Encoding
   - Positional Encoding
   - Position-wise Feed-Forward Network
+status: grounded
 ---
 
 # Transformer Architecture and Positional Encoding

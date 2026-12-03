@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "design-based remedies for site selection bias"
   - "extrapolating marketing experiments across markets"
+status: grounded
 ---
 
 # Allcott 2015 - Conclusions, Remedies and Marketing Implications

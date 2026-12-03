@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Shortcomings of causal method comparisons
   - File drawer effect in method comparison
+status: grounded
 ---
 
 # Dorie 2019 - Motivation and Shortcomings of Method Comparisons

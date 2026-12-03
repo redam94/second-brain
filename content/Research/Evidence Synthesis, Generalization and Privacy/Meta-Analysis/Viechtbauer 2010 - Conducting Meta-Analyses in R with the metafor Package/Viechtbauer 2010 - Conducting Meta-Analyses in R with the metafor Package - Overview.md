@@ -26,6 +26,7 @@ used_by:
 aliases:
   - metafor package paper
   - Viechtbauer metafor JSS 2010
+status: grounded
 ---
 
 # Viechtbauer 2010 - Conducting Meta-Analyses in R with the metafor Package - Overview

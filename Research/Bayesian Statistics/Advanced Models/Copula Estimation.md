@@ -26,6 +26,7 @@ used_by:
   - "[[SMM Estimator for Copulas]]"
   - "[[Simulation-Based Estimation - Overview]]"
   - "[[Hooker Mentch Zhou 2021 - Linear Simulation Design and Theorem 1]]"
+status: grounded
 ---
 
 # Bayesian Copula Estimation

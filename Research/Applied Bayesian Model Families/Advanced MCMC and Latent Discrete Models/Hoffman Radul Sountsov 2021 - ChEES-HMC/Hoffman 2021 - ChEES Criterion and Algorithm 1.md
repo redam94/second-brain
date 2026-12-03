@@ -20,6 +20,7 @@ aliases:
   - "ChEES criterion"
   - "ChEES-HMC algorithm"
   - "Change in the Estimator of the Expected Square"
+status: grounded
 ---
 
 # Hoffman 2021 - ChEES Criterion and Algorithm 1

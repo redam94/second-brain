@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Phrase Detectives annotation results
   - annotation model evaluation lpd
+status: grounded
 ---
 
 # Paun 2018 - Evaluation Protocol and Results Tables

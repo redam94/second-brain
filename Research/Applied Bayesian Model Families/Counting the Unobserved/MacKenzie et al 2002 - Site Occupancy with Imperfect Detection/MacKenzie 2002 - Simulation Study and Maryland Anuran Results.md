@@ -16,6 +16,7 @@ used_by:
   - "[[MacKenzie 2002 - Extensions, Design Guidance and PyMC Sketch]]"
 aliases:
   - occupancy simulation and frog data
+status: grounded
 ---
 
 # MacKenzie 2002 - Simulation Study and Maryland Anuran Results

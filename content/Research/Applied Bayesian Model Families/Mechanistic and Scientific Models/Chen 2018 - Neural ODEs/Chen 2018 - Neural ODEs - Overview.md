@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Neural ODE paper overview
   - Neural Ordinary Differential Equations overview
+status: grounded
 ---
 
 # Chen 2018 - Neural ODEs - Overview

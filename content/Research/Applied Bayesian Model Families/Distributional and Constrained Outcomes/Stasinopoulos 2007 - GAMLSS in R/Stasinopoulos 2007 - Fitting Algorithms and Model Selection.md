@@ -21,6 +21,7 @@ aliases:
   - CG algorithm
   - GAIC
   - GAMLSS model selection
+status: grounded
 ---
 
 # Stasinopoulos 2007 - Fitting Algorithms and Model Selection

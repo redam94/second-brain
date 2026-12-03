@@ -22,6 +22,7 @@ used_by:
 aliases:
   - Vendor Model Validation
   - Third-Party Model Validation (SR 11-7)
+status: grounded
 ---
 
 # SR 11-7 - Validation of Vendor and Third-Party Models

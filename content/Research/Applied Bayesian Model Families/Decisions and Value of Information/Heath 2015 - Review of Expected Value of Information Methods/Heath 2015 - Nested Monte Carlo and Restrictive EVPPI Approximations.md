@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Two-step Monte Carlo EVPPI
   - Unit loss integral approximation
+status: grounded
 ---
 
 # Heath 2015 - Nested Monte Carlo and Restrictive EVPPI Approximations

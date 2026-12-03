@@ -21,6 +21,7 @@ aliases:
   - ImageNet construction
   - ImageNet AMT adaptive consensus
   - ImageNet confidence score table
+status: grounded
 ---
 
 # Deng 2009 - Construction Pipeline and AMT Quality Control

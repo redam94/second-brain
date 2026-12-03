@@ -33,6 +33,7 @@ aliases:
   - structural time-series model
   - BSTS model
   - diffusion-regression model
+status: grounded
 ---
 
 # Bayesian Structural Time-Series Model

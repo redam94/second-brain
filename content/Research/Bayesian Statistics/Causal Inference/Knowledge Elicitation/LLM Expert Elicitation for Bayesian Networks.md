@@ -26,6 +26,7 @@ used_by:
 aliases:
   - dual-LLM elicitation
   - LLM causal structure discovery
+status: grounded
 ---
 
 # LLM Expert Elicitation for Bayesian Networks

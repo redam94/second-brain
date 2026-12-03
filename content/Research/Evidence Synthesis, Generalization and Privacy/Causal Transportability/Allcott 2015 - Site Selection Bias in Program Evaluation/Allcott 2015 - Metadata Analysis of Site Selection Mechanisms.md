@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "within-utility and between-utility selection decomposition"
   - "positive selection from population preferences"
+status: grounded
 ---
 
 # Allcott 2015 - Metadata Analysis of Site Selection Mechanisms

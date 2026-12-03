@@ -24,6 +24,7 @@ aliases:
   - AMSS search module
   - AMSS share of voice and CPC
   - AMSS organic vs paid search effect
+status: grounded
 ---
 
 # AMSS Paid Search Module (Queries, Auction, Organic vs Paid)

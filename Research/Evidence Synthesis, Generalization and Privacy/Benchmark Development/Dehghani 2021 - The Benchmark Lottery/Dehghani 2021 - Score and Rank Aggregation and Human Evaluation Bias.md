@@ -19,6 +19,7 @@ aliases:
   - Benchmark score aggregation
   - Rank aggregation for benchmarks
   - Annotation bias
+status: grounded
 ---
 
 # Dehghani 2021 - Score and Rank Aggregation and Human Evaluation Bias

@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "Hogwild ECA counterexample"
   - "Proof of expected negative Hessian equals gradient outer product"
+status: grounded
 ---
 
 # Hoffman 2022 - Appendix - Hogwild Counterexample and Hessian Identity Proof

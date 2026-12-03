@@ -27,6 +27,7 @@ aliases:
   - spike-and-slab prior
   - Bayesian variable selection BSTS
   - Zellner g-prior
+status: grounded
 ---
 
 # Spike-and-Slab Prior for Covariate Selection

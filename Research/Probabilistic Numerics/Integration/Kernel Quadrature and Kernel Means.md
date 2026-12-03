@@ -25,6 +25,7 @@ aliases:
   - Kernel Herding
   - Worst-Case Error
   - Maximum Mean Discrepancy
+status: grounded
 ---
 
 # Kernel Quadrature and Kernel Means

@@ -31,6 +31,7 @@ aliases:
   - Local Centering
   - Instrumental Forest
   - Quantile Forest
+status: grounded
 ---
 
 # Generalized Random Forests - Local Moment Equations

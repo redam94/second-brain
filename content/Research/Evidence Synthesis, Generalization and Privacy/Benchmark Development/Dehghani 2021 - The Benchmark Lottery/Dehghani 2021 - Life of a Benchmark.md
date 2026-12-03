@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Benchmark life cycle
   - Benchmark maturity and renewal
+status: grounded
 ---
 
 # Dehghani 2021 - Life of a Benchmark

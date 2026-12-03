@@ -25,6 +25,7 @@ aliases:
   - "Sleep deprivation reaction times"
   - "Priors on the log scale"
   - "Quantile matching for priors"
+status: grounded
 ---
 
 # Prior Specification for Regression Models — Sleep Study

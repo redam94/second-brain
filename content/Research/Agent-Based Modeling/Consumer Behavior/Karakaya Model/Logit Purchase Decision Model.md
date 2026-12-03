@@ -21,6 +21,7 @@ used_by:
 aliases:
   - Logit purchase model
   - Stochastic purchase decision
+status: grounded
 ---
 
 # Logit Purchase Decision Model

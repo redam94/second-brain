@@ -22,6 +22,7 @@ aliases:
   - DP-SGD
   - Differentially private SGD Algorithm 1
   - per-example gradient clipping
+status: grounded
 ---
 
 # Abadi 2016 - DP-SGD Algorithm and Implementation

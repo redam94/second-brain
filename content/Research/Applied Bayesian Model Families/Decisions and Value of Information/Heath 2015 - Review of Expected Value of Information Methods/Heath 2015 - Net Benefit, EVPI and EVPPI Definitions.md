@@ -21,6 +21,7 @@ used_by:
 aliases:
   - EVPPI definition
   - Known-distribution net benefit
+status: grounded
 ---
 
 # Heath 2015 - Net Benefit, EVPI and EVPPI Definitions

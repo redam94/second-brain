@@ -18,6 +18,7 @@ aliases:
   - "FastAnchorWords"
   - "gamma-robust simplex"
   - "anchor selection farthest point"
+status: grounded
 ---
 
 # Arora 2012 - FastAnchorWords Algorithm and Guarantees

@@ -17,6 +17,7 @@ used_by:
 aliases:
   - sensitivity to multiple confounders
   - linear combination confounder Z*
+status: grounded
 ---
 
 # Cinelli Hazlett 2020 - Multiple and Nonlinear Confounders

@@ -21,6 +21,7 @@ aliases:
   - Simmons 2011 General Discussion
   - Simmons 2011 nonsolutions
   - Why Bayesian statistics does not fix researcher degrees of freedom
+status: grounded
 ---
 
 # Simmons 2011 - Criticisms, Nonsolutions and Concluding Remarks

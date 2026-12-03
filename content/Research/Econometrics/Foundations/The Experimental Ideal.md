@@ -50,6 +50,7 @@ used_by:
   - "[[Garden of Forking Paths]]"
   - "[[Researcher Degrees of Freedom]]"
 aliases: []
+status: grounded
 ---
 
 # The Experimental Ideal

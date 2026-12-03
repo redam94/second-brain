@@ -21,6 +21,7 @@ aliases:
   - Gaussian differential privacy
   - mu-GDP
   - GDP Gaussian mechanism
+status: grounded
 ---
 
 # Dong Roth Su 2022 - Gaussian Differential Privacy Definition and Gaussian Mechanism

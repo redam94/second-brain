@@ -21,6 +21,7 @@ used_by:
 aliases:
   - When is K-fold CV valid for time series
   - Bergmeir CV decision rule
+status: grounded
 ---
 
 # Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits

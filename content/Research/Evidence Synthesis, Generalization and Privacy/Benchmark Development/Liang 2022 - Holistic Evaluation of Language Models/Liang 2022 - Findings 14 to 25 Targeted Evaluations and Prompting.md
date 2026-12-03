@@ -21,6 +21,7 @@ aliases:
   - HELM findings 14-25
   - HELM multiple choice adaptation sensitivity
   - HELM perplexity vs accuracy
+status: grounded
 ---
 
 # Liang 2022 - Findings 14 to 25 Targeted Evaluations and Prompting

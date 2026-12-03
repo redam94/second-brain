@@ -21,6 +21,7 @@ aliases:
   - Appendix A
   - Workflow for non-Bayesians
   - Non-Bayesian workflow
+status: grounded
 ---
 
 # Statistical and Computational Workflow for Bayesians and Non-Bayesians

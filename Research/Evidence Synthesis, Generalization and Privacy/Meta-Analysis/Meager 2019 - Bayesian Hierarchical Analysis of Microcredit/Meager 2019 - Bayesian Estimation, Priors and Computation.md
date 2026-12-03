@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Priors and Stan estimation for the microcredit model"
   - "LKJ prior and HMC in Meager 2019"
+status: grounded
 ---
 # Meager 2019 - Bayesian Estimation, Priors and Computation
 

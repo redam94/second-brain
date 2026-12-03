@@ -25,6 +25,7 @@ aliases:
   - "Predictively consistent priors"
   - "Against parsimony"
   - "Sieve of models"
+status: grounded
 ---
 
 # Model Expansion — Predictive Consistency and Coherence

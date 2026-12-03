@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "Identification of publication probability from replications"
   - "Replication asymmetry identification (Theorem 1)"
+status: grounded
 ---
 # Andrews Kasy 2019 - Identification Using Replication Studies
 

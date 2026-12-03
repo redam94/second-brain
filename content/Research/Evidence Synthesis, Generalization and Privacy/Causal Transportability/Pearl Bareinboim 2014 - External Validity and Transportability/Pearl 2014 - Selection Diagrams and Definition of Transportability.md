@@ -23,6 +23,7 @@ aliases:
   - Direct transportability
   - Trivial transportability
   - Theorem 1 transportability do-calculus reduction
+status: grounded
 ---
 
 # Pearl 2014 - Selection Diagrams and Definition of Transportability

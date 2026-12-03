@@ -25,6 +25,7 @@ aliases:
   - "No safe haven"
   - "Convincing evidence"
   - "Chesterton's fence in statistics"
+status: grounded
 ---
 
 # There Is No Safe Haven

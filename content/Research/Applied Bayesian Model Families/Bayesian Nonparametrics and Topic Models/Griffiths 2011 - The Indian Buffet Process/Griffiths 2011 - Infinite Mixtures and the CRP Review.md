@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "infinite limit of Dirichlet-multinomial"
   - "CRP derivation by limit"
+status: grounded
 ---
 
 # Griffiths 2011 - Infinite Mixtures and the CRP Review

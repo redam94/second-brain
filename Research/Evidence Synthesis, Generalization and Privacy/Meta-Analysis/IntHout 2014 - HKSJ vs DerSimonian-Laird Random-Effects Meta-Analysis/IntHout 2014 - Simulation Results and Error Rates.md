@@ -19,6 +19,7 @@ aliases:
   - DL type I error inflation
   - HKSJ error rates
   - Table 1 min max error rates
+status: grounded
 ---
 
 # IntHout 2014 - Simulation Results and Error Rates

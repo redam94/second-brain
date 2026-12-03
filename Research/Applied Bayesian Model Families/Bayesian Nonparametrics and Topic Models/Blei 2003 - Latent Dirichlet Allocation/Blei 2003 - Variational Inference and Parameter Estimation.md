@@ -20,6 +20,7 @@ aliases:
   - "LDA variational EM"
   - "LDA variational inference"
   - "LDA E-step updates"
+status: grounded
 ---
 
 # Blei 2003 - Variational Inference and Parameter Estimation

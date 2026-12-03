@@ -21,6 +21,7 @@ aliases:
   - UV divergence
   - running coupling
   - asymptotic freedom
+status: grounded
 ---
 
 # Renormalization

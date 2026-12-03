@@ -17,6 +17,7 @@ used_by:
 aliases:
   - trial size mixtures simulation
   - DL vs HKSJ simulation design
+status: grounded
 ---
 
 # IntHout 2014 - Simulation Design

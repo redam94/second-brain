@@ -26,6 +26,7 @@ aliases:
   - "AsPredicted"
   - "AEA RCT Registry"
   - "Open Science Framework"
+status: grounded
 ---
 
 # Pre-analysis Plans and the Open Science Ecosystem

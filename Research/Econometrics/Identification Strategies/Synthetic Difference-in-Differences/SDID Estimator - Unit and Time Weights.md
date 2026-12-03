@@ -29,6 +29,7 @@ aliases:
   - SDID time weights
   - SDID Algorithm 1
   - weighted double-differencing estimator
+status: grounded
 ---
 
 # SDID Estimator - Unit and Time Weights

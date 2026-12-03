@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "positivity diagnostic for trial participation"
   - "sensitivity analysis and covariate selection for transportability"
+status: grounded
 ---
 
 # Dahabreh 2020 - Practical Issues, Diagnostics and Discussion

@@ -25,6 +25,7 @@ aliases:
   - "Concession, Insistence, Contingency"
   - "Bem 53.1 percent Bayesian reanalysis"
   - "Flat prior one-sided p-value correspondence"
+status: grounded
 ---
 
 # Gelman & Loken (2013) §4.2 — Three Reactions and the Bayesian Reading of Bem's 53%

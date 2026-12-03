@@ -16,6 +16,7 @@ used_by:
   - "[[Dahabreh 2020 - Practical Issues, Diagnostics and Discussion]]"
 aliases:
   - "Coronary Artery Surgery Study transportability analysis"
+status: grounded
 ---
 
 # Dahabreh 2020 - CASS Coronary Surgery Application

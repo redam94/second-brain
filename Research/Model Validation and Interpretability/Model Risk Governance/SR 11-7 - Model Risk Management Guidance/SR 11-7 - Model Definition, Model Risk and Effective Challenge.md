@@ -25,6 +25,7 @@ aliases:
   - Effective Challenge
   - Effective Challenge of Models
   - Aggregate Model Risk
+status: grounded
 ---
 
 # SR 11-7 - Model Definition, Model Risk and Effective Challenge

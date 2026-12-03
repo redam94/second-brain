@@ -20,6 +20,7 @@ aliases:
   - Living benchmarks
   - Benchmark guidelines
   - Statistical testing for benchmarks
+status: grounded
 ---
 
 # Dehghani 2021 - Guidelines, Statistical Testing and Living Benchmarks

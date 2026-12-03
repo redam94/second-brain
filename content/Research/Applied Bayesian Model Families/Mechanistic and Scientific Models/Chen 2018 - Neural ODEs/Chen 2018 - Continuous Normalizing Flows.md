@@ -19,6 +19,7 @@ used_by:
 aliases:
   - CNF
   - instantaneous change of variables
+status: grounded
 ---
 
 # Chen 2018 - Continuous Normalizing Flows

@@ -25,6 +25,7 @@ used_by:
 aliases:
   - Pearl Bareinboim transportability overview
   - External Validity From Do-Calculus to Transportability
+status: grounded
 ---
 
 # Pearl Bareinboim 2014 - External Validity and Transportability - Overview

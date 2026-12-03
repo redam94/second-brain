@@ -27,6 +27,7 @@ aliases:
   - DET
   - Increasing Frequency Paradox
   - Recency Frequency Monetary Value
+status: grounded
 ---
 
 # RFM Sufficient Statistics and Iso-Value Curves

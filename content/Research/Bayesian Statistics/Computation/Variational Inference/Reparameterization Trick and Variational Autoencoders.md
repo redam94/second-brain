@@ -32,6 +32,7 @@ aliases:
   - AEVB
   - SGVB Estimator
   - Amortized Variational Inference
+status: grounded
 ---
 
 # Reparameterization Trick and Variational Autoencoders

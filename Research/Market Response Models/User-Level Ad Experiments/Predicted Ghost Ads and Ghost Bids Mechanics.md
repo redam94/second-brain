@@ -31,6 +31,7 @@ aliases:
   - Ghost Bidding
   - Ghost Events
   - Auction Isolation
+status: grounded
 ---
 
 # Predicted Ghost Ads and Ghost Bids Mechanics

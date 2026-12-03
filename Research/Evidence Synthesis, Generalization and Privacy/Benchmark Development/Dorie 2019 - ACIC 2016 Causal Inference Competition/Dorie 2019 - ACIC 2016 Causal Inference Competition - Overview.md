@@ -21,6 +21,7 @@ aliases:
   - ACIC 2016 competition
   - Is Your SATT Where It's At
   - Dorie et al causal inference competition
+status: grounded
 ---
 
 # Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview

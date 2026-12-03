@@ -21,6 +21,7 @@ used_by:
 aliases:
   - Acemoglu Johnson Robinson PGMM
   - institutions and GDP plausible IV
+status: grounded
 ---
 
 # Plausible GMM - Institutions and GDP Application

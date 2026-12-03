@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Bergmeir Lemma 1
   - Proof of CV validity for autoregression
+status: grounded
 ---
 
 # Bergmeir 2018 - Proof of Theorem 1 and Lemma 1

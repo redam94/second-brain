@@ -26,6 +26,7 @@ aliases:
   - BG/NBD Model
   - Beta-Geometric NBD
   - Counting Your Customers the Easy Way
+status: grounded
 ---
 
 # BG-NBD Model

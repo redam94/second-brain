@@ -21,6 +21,7 @@ aliases:
   - Product adoption
   - Diffusion of innovations
   - S-curve adoption
+status: grounded
 ---
 
 # Product Adoption and Diffusion Models

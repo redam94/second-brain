@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "reverse random walk"
   - "Linzer model"
+status: grounded
 ---
 
 # Linzer 2013 - Reverse Random-Walk Model and Priors

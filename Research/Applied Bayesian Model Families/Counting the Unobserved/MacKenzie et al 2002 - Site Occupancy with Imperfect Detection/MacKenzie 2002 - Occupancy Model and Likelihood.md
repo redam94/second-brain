@@ -20,6 +20,7 @@ used_by:
 aliases:
   - single-season occupancy likelihood
   - MacKenzie occupancy likelihood
+status: grounded
 ---
 
 # MacKenzie 2002 - Occupancy Model and Likelihood

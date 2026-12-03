@@ -23,6 +23,7 @@ aliases:
   - "L-BFGS"
   - "Nested Laplace"
   - "Pareto k diagnostic"
+status: grounded
 ---
 
 # Approximations Based on Joint and Conditional Posterior Modes

@@ -19,6 +19,7 @@ aliases:
   - "infra-marginality"
   - "outcome test Becker"
   - "benchmark test discrimination"
+status: grounded
 ---
 
 # Simoiu 2017 - Benchmark and Outcome Tests and the Infra-Marginality Problem

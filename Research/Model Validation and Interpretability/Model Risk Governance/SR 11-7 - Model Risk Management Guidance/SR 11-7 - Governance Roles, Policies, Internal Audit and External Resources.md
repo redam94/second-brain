@@ -23,6 +23,7 @@ aliases:
   - Model Owner (SR 11-7)
   - Three Lines of Model Risk Management
   - Internal Audit of Model Risk Management
+status: grounded
 ---
 
 # SR 11-7 - Governance Roles, Policies, Internal Audit and External Resources

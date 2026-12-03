@@ -22,6 +22,7 @@ aliases:
   - Ioannidis remedies
   - How can we improve the situation (Ioannidis)
   - Critiques of Ioannidis 2005
+status: grounded
 ---
 
 # Ioannidis 2005 - Remedies, Limitations and Later Critiques

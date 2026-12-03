@@ -19,6 +19,7 @@ used_by:
 aliases:
   - Mutual information sensor criterion
   - Entropy criterion boundary effect
+status: grounded
 ---
 
 # Krause 2008 - Entropy versus Mutual Information Criteria

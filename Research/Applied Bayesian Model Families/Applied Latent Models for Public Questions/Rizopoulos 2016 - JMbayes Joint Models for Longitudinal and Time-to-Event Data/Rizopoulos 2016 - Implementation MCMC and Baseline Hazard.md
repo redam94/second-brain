@@ -19,6 +19,7 @@ aliases:
   - "JMbayes MCMC implementation"
   - "joint model baseline hazard splines"
   - "hierarchical centering joint models"
+status: grounded
 ---
 
 # Rizopoulos 2016 - Implementation MCMC and Baseline Hazard

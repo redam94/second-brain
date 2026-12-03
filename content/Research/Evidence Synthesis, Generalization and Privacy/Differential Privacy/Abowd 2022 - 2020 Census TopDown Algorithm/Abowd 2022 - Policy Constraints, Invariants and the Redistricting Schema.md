@@ -19,6 +19,7 @@ aliases:
   - census invariants and edit constraints
   - census redistricting schema
   - microdata requirement census DP
+status: grounded
 ---
 
 # Abowd 2022 - Policy Constraints, Invariants and the Redistricting Schema

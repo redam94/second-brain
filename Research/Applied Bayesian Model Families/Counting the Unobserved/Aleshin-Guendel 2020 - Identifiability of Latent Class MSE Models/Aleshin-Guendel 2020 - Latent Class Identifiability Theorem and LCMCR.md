@@ -17,6 +17,7 @@ used_by:
 aliases:
   - 2J <= K identifiability
   - LCMCR nonidentifiable
+status: grounded
 ---
 
 # Aleshin-Guendel 2020 - Latent Class Identifiability Theorem and LCMCR

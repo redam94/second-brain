@@ -23,6 +23,7 @@ aliases:
   - HELM taxonomy
   - HELM scenarios metrics adaptation
   - HELM design principles
+status: grounded
 ---
 
 # Liang 2022 - Holistic Evaluation Framework and Taxonomy

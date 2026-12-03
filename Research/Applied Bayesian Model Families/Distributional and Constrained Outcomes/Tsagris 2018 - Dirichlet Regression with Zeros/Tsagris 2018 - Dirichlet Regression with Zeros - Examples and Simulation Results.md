@@ -17,6 +17,7 @@ used_by:
 aliases:
   - ZADR empirical results
   - Arctic lake zero experiment
+status: grounded
 ---
 
 # Tsagris 2018 - Dirichlet Regression with Zeros - Examples and Simulation Results

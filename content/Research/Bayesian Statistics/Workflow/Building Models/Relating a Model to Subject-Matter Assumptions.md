@@ -25,6 +25,7 @@ aliases:
   - "8 schools"
   - "Eight schools model"
   - "SAT coaching experiment"
+status: grounded
 ---
 
 # Relating a Model to Subject-Matter Assumptions

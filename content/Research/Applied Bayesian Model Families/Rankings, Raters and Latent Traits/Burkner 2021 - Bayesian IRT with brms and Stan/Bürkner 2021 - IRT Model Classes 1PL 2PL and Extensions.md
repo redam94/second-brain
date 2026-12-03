@@ -20,6 +20,7 @@ aliases:
   - Rasch model
   - 1PL 2PL 3PL
   - item response theory binary models
+status: grounded
 ---
 
 # Bürkner 2021 - IRT Model Classes 1PL 2PL and Extensions

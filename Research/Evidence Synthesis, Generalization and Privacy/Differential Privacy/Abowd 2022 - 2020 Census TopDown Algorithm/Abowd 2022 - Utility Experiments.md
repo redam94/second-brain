@@ -19,6 +19,7 @@ aliases:
   - census TDA accuracy results
   - TDA error tables baseline inc_rho l2_onepass
   - census DP bias non-negativity
+status: grounded
 ---
 
 # Abowd 2022 - Utility Experiments

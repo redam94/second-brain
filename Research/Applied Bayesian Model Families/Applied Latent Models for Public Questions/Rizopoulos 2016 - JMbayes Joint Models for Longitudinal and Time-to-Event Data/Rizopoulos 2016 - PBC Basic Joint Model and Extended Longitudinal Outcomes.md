@@ -20,6 +20,7 @@ aliases:
   - "PBC joint model results"
   - "joint model Student-t binary censored longitudinal"
   - "PBC Mayo Clinic bilirubin"
+status: grounded
 ---
 
 # Rizopoulos 2016 - PBC Basic Joint Model and Extended Longitudinal Outcomes

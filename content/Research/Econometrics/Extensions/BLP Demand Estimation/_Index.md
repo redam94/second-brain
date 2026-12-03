@@ -11,6 +11,7 @@ folder: "Econometrics/Extensions/BLP Demand Estimation"
 aliases:
   - BLP Demand Estimation Index
   - PyBLP Index
+status: grounded
 ---
 
 # BLP Demand Estimation - Index

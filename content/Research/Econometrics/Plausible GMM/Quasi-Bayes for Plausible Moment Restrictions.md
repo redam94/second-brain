@@ -25,6 +25,7 @@ aliases:
   - QBP
   - quasi-posterior
   - Laplace-type estimator
+status: grounded
 ---
 
 # Quasi-Bayes for Plausible Moment Restrictions

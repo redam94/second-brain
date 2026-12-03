@@ -24,6 +24,7 @@ aliases:
   - "Signed square root bug"
   - "Latent continuous rounded model"
   - "Jacobian for LOO comparison"
+status: grounded
 ---
 
 # Debugging a Model — World Cup Football

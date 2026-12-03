@@ -19,6 +19,7 @@ aliases:
   - RDP discussion
   - RDP privacy budget curves
   - RDP open questions
+status: grounded
 ---
 
 # Mironov 2017 - Discussion, Budget Curves and Open Questions

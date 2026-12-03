@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Dahabreh generalizability vs transportability"
   - "nested trial design and non-nested trial design"
+status: grounded
 ---
 
 # Dahabreh 2020 - Trial Participation Process, Designs and Estimands

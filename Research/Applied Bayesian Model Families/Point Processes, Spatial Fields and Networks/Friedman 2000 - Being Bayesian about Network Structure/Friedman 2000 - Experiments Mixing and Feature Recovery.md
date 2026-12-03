@@ -16,6 +16,7 @@ used_by:
 aliases:
   - "order MCMC experiments"
   - "Alarm network structure MCMC"
+status: grounded
 ---
 
 # Friedman 2000 - Experiments Mixing and Feature Recovery

@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "Riebler et al 2016"
   - "BYM2 paper"
+status: grounded
 ---
 
 # Riebler 2016 - BYM2 Intuitive Spatial Model - Overview

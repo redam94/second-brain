@@ -28,6 +28,7 @@ aliases:
   - Click-Priced Spend Endogeneity
   - Intent-Driven Ad Spend Endogeneity
   - Brand vs Non-Brand Keywords (Blake)
+status: grounded
 ---
 
 # Blake 2015 - SEM Mechanics and the Endogeneity of Click-Priced Spend

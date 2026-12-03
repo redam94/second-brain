@@ -23,6 +23,7 @@ aliases:
   - AI RMF Table 4
   - AI RMF Risk Response Options
   - MANAGE 2.4 Supersede, Disengage, or Deactivate
+status: grounded
 ---
 
 # NIST AI RMF - MANAGE Function

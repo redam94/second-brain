@@ -18,6 +18,7 @@ aliases:
   - closure and the simplex
   - subcompositional coherence
   - spurious correlation compositions
+status: grounded
 ---
 
 # Greenacre 2023 - Simplex, Closure and Core CoDA Properties

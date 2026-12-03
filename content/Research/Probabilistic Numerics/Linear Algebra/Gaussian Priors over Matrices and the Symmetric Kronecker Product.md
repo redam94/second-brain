@@ -22,6 +22,7 @@ aliases:
   - Kronecker Covariance
   - Symmetric Kronecker Product
   - Vectorised Matrices
+status: grounded
 ---
 
 # Gaussian Priors over Matrices and the Symmetric Kronecker Product

@@ -25,6 +25,7 @@ aliases:
   - SBC Algorithm
   - Algorithm 1
   - Algorithm 2
+status: grounded
 ---
 
 # The SBC Algorithm

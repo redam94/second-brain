@@ -20,6 +20,7 @@ aliases:
   - "NOTEARS optimization"
   - "Equality-constrained program ECP"
   - "Augmented Lagrangian for DAG learning"
+status: grounded
 ---
 
 # NOTEARS Algorithm

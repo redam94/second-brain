@@ -22,6 +22,7 @@ aliases:
   - Score-Based Causal Discovery
   - GFCI
   - BIC score
+status: grounded
 ---
 
 # GES and Score-Based Discovery

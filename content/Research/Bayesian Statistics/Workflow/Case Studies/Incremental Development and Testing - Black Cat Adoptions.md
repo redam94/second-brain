@@ -23,6 +23,7 @@ aliases:
   - "Survival analysis with censoring"
   - "Three ways to code censoring"
   - "Being smart means working smart"
+status: grounded
 ---
 
 # Incremental Development and Testing — Black Cat Adoptions

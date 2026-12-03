@@ -18,6 +18,7 @@ aliases:
   - "HDDM simulation study"
   - "parameter recovery drift diffusion"
   - "hierarchical Bayes power DDM"
+status: grounded
 ---
 
 # Wiecki 2013 - Parameter Recovery Simulations and Detection Power

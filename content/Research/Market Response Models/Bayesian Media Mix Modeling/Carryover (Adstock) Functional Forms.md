@@ -35,6 +35,7 @@ aliases:
   - Delayed Adstock
   - Peak Adstock
   - Carryover Effect
+status: grounded
 ---
 
 # Carryover (Adstock) Functional Forms

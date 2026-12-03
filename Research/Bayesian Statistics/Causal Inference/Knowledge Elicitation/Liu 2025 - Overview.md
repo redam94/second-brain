@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Liu 2025
   - Magic-IF
+status: grounded
 ---
 
 # Liu 2025 — Eliciting and Improving Causal Reasoning in LLMs with Conditional Statements

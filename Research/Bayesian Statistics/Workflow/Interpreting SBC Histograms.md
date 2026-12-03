@@ -22,6 +22,7 @@ used_by:
 aliases:
   - SBC Histogram Shapes
   - Reading SBC Diagnostics
+status: grounded
 ---
 
 # Interpreting SBC Histograms

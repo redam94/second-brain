@@ -21,6 +21,7 @@ aliases:
   - cold posterior effect
   - priors over functions for neural networks
   - weight priors and architecture
+status: grounded
 ---
 
 # Izmailov 2021 - Priors, Prior Predictive and Cold Posteriors

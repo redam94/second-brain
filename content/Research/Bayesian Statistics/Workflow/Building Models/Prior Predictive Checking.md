@@ -28,6 +28,7 @@ aliases:
   - "Prior predictive check"
   - "Prior predictive simulation"
   - "Weak priors in high dimensions"
+status: grounded
 ---
 
 # Prior Predictive Checking

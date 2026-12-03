@@ -20,6 +20,7 @@ aliases:
   - "Registered Reports"
   - "Results-blind peer review"
   - "In-principle acceptance"
+status: grounded
 ---
 
 # Pre-registration vs Registered Reports

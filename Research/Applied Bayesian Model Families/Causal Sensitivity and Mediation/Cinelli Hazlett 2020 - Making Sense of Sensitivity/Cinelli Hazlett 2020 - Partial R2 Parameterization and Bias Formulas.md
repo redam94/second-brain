@@ -21,6 +21,7 @@ aliases:
   - partial R2 omitted variable bias
   - bias factor
   - relative bias formula
+status: grounded
 ---
 
 # Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas

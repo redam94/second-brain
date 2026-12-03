@@ -32,6 +32,7 @@ aliases:
   - "Prior sensitivity analysis"
   - "Static sensitivity analysis"
   - "Bayesian R2 prior"
+status: grounded
 ---
 
 # Influence of Likelihood and Prior

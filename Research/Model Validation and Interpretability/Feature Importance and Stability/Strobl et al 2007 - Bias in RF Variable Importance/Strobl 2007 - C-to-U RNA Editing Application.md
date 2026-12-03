@@ -22,6 +22,7 @@ aliases:
   - Strobl 2007 C-to-U Conversion Data
   - Strobl 2007 Table 5
   - Arabidopsis RNA Editing Random Forest Reanalysis
+status: grounded
 ---
 
 # Strobl 2007 - C-to-U RNA Editing Application

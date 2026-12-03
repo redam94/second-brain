@@ -23,6 +23,7 @@ aliases:
   - growth centile charts
   - worm plot
   - Q statistics
+status: grounded
 ---
 
 # Stasinopoulos 2007 - Centile Curves, LMS and Residual Diagnostics

@@ -19,6 +19,7 @@ aliases:
   - "two-parameter Indian buffet process"
   - "beta process IBP"
   - "Markov IBP"
+status: grounded
 ---
 
 # Griffiths 2011 - Two-Parameter IBP, Stick-Breaking and Beta Process

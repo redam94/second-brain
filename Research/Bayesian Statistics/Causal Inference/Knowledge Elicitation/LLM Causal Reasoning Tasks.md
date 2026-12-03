@@ -22,6 +22,7 @@ aliases:
   - TimeTravel task
   - abductive NLG
   - counterfactual reasoning task
+status: grounded
 ---
 
 # LLM Causal Reasoning Tasks: Abductive NLG and Counterfactual Reasoning

@@ -29,6 +29,7 @@ aliases:
   - Time-Split Experiments
   - Crossover Design for Marketplaces
   - Carryover Effects in Switchback Experiments
+status: grounded
 ---
 
 # Switchback Experiment Design and Analysis

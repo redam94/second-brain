@@ -18,6 +18,7 @@ aliases:
   - Metric-space sensitivity (DMNS 2006)
   - Exponential-type noise mechanism (DMNS 2006)
   - Precursor of the exponential mechanism
+status: grounded
 ---
 
 # Dwork 2006 - Sensitivity in General Metric Spaces

@@ -20,6 +20,7 @@ aliases:
   - Hartung-Knapp-Sidik-Jonkman variance
   - HKSJ confidence interval
   - Knapp-Hartung random effects
+status: grounded
 ---
 
 # IntHout 2014 - HKSJ and DerSimonian-Laird Formal Specification

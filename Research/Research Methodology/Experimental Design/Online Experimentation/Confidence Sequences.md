@@ -29,6 +29,7 @@ aliases:
   - Time-Uniform Confidence Intervals
   - Uniform Boundaries
   - Finite LIL Bound
+status: grounded
 ---
 
 # Confidence Sequences

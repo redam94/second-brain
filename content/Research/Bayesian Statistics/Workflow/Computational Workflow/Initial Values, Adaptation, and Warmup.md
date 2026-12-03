@@ -26,6 +26,7 @@ aliases:
   - "uniform(-2,2)"
   - "Warmup"
   - "Pathfinder initialization"
+status: grounded
 ---
 
 # Initial Values, Adaptation, and Warmup

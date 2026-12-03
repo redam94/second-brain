@@ -38,6 +38,7 @@ aliases:
   - IPTW Bayesian
   - inverse probability treatment weights
   - Liao-Zigler method
+status: grounded
 ---
 
 # Bayesian Inverse Probability Weighting

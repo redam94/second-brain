@@ -21,6 +21,7 @@ used_by: []
 aliases:
   - SMM Copula Monte Carlo
   - Financial Firm Dependence Application
+status: grounded
 ---
 
 # SMM Copula Simulation and Application

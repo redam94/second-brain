@@ -27,6 +27,7 @@ aliases:
   - "Approximate inference"
   - "Speed accuracy tradeoff"
   - "Exact algorithm for an approximate model"
+status: grounded
 ---
 
 # Approximate Algorithms and Approximate Models

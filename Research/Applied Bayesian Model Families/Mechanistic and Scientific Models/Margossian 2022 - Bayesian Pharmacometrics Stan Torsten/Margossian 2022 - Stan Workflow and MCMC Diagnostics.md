@@ -20,6 +20,7 @@ aliases:
   - Stan program blocks
   - R-hat and effective sample size
   - Torsten workflow
+status: grounded
 ---
 
 # Margossian 2022 - Stan Workflow and MCMC Diagnostics

@@ -19,6 +19,7 @@ aliases:
   - census TDA limitations
   - privacy-era measurement lessons census DP
   - TDA development timeline
+status: grounded
 ---
 
 # Abowd 2022 - Conclusion, Limitations and Marketing Relevance

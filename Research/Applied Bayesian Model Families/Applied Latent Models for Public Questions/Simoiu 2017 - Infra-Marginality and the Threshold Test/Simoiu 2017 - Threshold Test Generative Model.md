@@ -21,6 +21,7 @@ aliases:
   - "threshold test model"
   - "latent threshold signal detection model"
   - "hierarchical threshold model"
+status: grounded
 ---
 
 # Simoiu 2017 - Threshold Test Generative Model

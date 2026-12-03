@@ -20,6 +20,7 @@ aliases:
   - two-compartment PK model
   - clinical event schedule
   - NONMEM event conventions
+status: grounded
 ---
 
 # Margossian 2022 - Compartment Models and Event Schedules

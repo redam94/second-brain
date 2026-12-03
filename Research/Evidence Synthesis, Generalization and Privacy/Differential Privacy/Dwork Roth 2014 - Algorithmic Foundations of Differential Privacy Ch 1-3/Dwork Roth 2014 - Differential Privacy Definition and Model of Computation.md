@@ -21,6 +21,7 @@ aliases:
   - (epsilon, delta)-differential privacy definition (Dwork Roth)
   - Privacy loss random variable (Dwork Roth)
   - Curator model and synopsis generator
+status: grounded
 ---
 
 # Dwork Roth 2014 - Differential Privacy Definition and Model of Computation

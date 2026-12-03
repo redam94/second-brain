@@ -22,6 +22,7 @@ aliases:
   - AMSS sales module
   - AMSS competitor strength and substitutability
   - AMSS linear demand curve
+status: grounded
 ---
 
 # AMSS Sales Event - Demand Curves, Competition and Post-Purchase Migration

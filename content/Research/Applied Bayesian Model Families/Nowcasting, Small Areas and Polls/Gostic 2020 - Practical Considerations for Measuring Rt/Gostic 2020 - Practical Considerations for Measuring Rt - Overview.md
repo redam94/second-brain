@@ -19,6 +19,7 @@ used_by:
   - "[[Gostic 2020 - Observation Process, Smoothing Windows and Recommendations]]"
 aliases:
   - "Gostic Rt review"
+status: grounded
 ---
 
 # Gostic 2020 - Practical Considerations for Measuring Rt - Overview

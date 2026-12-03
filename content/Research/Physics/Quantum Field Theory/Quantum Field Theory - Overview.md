@@ -26,6 +26,7 @@ used_by:
 aliases:
   - quantum fields
   - QFT
+status: grounded
 ---
 
 # Quantum Field Theory - Overview

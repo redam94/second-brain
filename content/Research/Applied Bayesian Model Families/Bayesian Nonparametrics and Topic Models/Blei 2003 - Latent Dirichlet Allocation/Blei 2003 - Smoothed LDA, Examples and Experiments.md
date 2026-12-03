@@ -20,6 +20,7 @@ aliases:
   - "LDA perplexity experiments"
   - "LDA smoothing"
   - "LDA collaborative filtering experiment"
+status: grounded
 ---
 
 # Blei 2003 - Smoothed LDA, Examples and Experiments

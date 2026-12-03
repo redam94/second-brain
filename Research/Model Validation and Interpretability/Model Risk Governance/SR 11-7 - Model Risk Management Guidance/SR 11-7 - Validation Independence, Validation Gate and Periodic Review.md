@@ -26,6 +26,7 @@ aliases:
   - Independence of Model Validation
   - SR 11-7 Validation Gate
   - Three Core Elements of Validation
+status: grounded
 ---
 
 # SR 11-7 - Validation Independence, Validation Gate and Periodic Review

@@ -20,6 +20,7 @@ aliases:
   - LA to NYC transport example
   - Age, language and biomarker transport examples
   - Transport formula 3.1 3.2 3.3 3.4
+status: grounded
 ---
 
 # Pearl 2014 - Motivating Examples and Transport Formulas

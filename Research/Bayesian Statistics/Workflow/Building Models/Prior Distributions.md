@@ -33,6 +33,7 @@ aliases:
   - "Noninformative priors"
   - "Five levels of informativity"
   - "Zero-avoiding prior"
+status: grounded
 ---
 
 # Prior Distributions

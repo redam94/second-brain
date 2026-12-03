@@ -17,6 +17,7 @@ aliases:
   - "Barro Colorado Island LGCP"
   - "LGCP with sampling effort"
   - "ocean point process"
+status: grounded
 ---
 
 # Simpson 2016 - Examples BCI Sampling Effort and Ocean

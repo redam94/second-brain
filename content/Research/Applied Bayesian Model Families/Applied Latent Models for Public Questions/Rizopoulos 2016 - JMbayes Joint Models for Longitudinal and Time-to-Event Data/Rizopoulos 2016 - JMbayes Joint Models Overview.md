@@ -21,6 +21,7 @@ used_by: []
 aliases:
   - "JMbayes paper overview"
   - "Rizopoulos joint models overview"
+status: grounded
 ---
 
 # Rizopoulos 2016 - JMbayes Joint Models Overview

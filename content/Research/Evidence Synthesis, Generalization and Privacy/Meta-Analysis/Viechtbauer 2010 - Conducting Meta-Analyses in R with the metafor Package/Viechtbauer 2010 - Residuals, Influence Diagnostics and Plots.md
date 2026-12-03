@@ -19,6 +19,7 @@ aliases:
   - externally standardized residuals in meta-analysis
   - radial Galbraith plot
   - leave-one-out meta-analysis
+status: grounded
 ---
 
 # Viechtbauer 2010 - Residuals, Influence Diagnostics and Plots

@@ -29,6 +29,7 @@ aliases:
   - Empirical Bayes
   - EB
   - Empirical Bayes Estimation
+status: grounded
 ---
 
 # Empirical Bayes - Overview

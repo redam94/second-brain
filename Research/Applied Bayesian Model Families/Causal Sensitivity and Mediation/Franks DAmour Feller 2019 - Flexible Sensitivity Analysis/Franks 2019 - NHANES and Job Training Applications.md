@@ -19,6 +19,7 @@ aliases:
   - JTPA job training quantile sensitivity
   - BART sensitivity example
   - Dirichlet process zero-inflated sensitivity
+status: grounded
 ---
 
 # Franks 2019 - NHANES and Job Training Applications

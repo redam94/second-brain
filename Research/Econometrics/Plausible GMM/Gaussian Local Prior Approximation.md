@@ -23,6 +23,7 @@ aliases:
   - PGMM Gaussian approximation
   - plausibility-adjusted weighting matrix
   - no free lunch
+status: grounded
 ---
 
 # Gaussian Local Prior Approximation

@@ -30,6 +30,7 @@ aliases:
   - TBR Stationarity Assumption
   - TBR-OR
   - Pseudo-Geo-Experiment Design
+status: grounded
 ---
 
 # TBR Design Sensitivity and the Stationarity Assumption

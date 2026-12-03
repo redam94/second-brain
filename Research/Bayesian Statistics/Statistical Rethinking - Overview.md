@@ -29,6 +29,7 @@ used_by:
 authors:
   - Richard McElreath
 year: 2015
+status: grounded
 ---
 
 # Statistical Rethinking

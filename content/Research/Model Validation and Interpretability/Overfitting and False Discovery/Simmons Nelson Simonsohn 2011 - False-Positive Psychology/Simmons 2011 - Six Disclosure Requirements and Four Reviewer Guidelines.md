@@ -27,6 +27,7 @@ aliases:
   - Six requirements for authors
   - Four guidelines for reviewers
   - Disclosure-based solution to false positives
+status: grounded
 ---
 
 # Simmons 2011 - Six Disclosure Requirements and Four Reviewer Guidelines

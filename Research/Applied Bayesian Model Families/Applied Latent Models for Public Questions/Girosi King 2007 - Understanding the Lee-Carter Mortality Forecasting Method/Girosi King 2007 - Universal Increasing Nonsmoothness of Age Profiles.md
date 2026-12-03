@@ -20,6 +20,7 @@ aliases:
   - "increasing nonsmoothness Lee-Carter"
   - "Lee-Carter age profile fanning out"
   - "quadratic smoothness measure forecast"
+status: grounded
 ---
 
 # Girosi King 2007 - Universal Increasing Nonsmoothness of Age Profiles

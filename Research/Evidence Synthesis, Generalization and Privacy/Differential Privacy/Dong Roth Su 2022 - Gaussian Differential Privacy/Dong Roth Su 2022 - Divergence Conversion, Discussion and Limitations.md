@@ -20,6 +20,7 @@ aliases:
   - f-DP to Renyi DP conversion
   - f-DP future work and limitations
   - GDP marketing privacy communication
+status: grounded
 ---
 
 # Dong Roth Su 2022 - Divergence Conversion, Discussion and Limitations

@@ -18,6 +18,7 @@ used_by:
 aliases:
   - HOP limitations
   - HOP viewer strategies
+status: grounded
 ---
 
 # Hullman 2015 - Discussion and Limitations

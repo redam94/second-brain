@@ -24,6 +24,7 @@ aliases:
   - AI RMF Valid and Reliable
   - AI RMF Weakest-Link Principle
   - AI RMF Safe, Secure and Resilient
+status: grounded
 ---
 
 # NIST AI RMF - Trustworthy AI Characteristics, Tradeoffs and Validity

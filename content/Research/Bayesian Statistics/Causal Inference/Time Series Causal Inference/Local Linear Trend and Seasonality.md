@@ -23,6 +23,7 @@ aliases:
   - local linear trend model
   - state-space trend
   - seasonal component BSTS
+status: grounded
 ---
 
 # Local Linear Trend and Seasonality

@@ -27,6 +27,7 @@ aliases:
   - "Forward algorithm"
   - "Label switching in HMMs"
   - "Ordering constraints can hurt"
+status: grounded
 ---
 
 # Model Building with Latent Variables — Markov Models for Animal Movement

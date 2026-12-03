@@ -16,6 +16,7 @@ used_by:
   - "[[Value of Information Concept Note - EVPI, EVPPI and EVSI]]"
 aliases:
   - EVPPI practical guidance
+status: grounded
 ---
 
 # Heath 2015 - Discussion Limitations and Practical Guidance

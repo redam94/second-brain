@@ -19,6 +19,7 @@ aliases:
   - trim and fill method
   - Egger regression test
   - cumulative meta-analysis
+status: grounded
 ---
 
 # Viechtbauer 2010 - Publication Bias, Trim-and-Fill and Cumulative Meta-Analysis

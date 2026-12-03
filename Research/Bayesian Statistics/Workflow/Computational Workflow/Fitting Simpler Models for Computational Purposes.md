@@ -23,6 +23,7 @@ aliases:
   - "Model simplification"
   - "Pinning parameters"
   - "Bring the model to the computation"
+status: grounded
 ---
 
 # Fitting Simpler Models for Computational Purposes

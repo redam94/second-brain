@@ -19,6 +19,7 @@ used_by:
 aliases:
   - VerbAgg IRT example
   - brms 1PL 2PL covariate DIF example
+status: grounded
 ---
 
 # Bürkner 2021 - Worked Examples Binary Models VerbAgg

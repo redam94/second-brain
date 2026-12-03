@@ -21,6 +21,7 @@ aliases:
   - epsilon-differential privacy definition (DMNS 2006)
   - epsilon-indistinguishability
   - Randomized response with epsilon (DMNS 2006)
+status: grounded
 ---
 
 # Dwork 2006 - Differential Privacy Definition and Basic Examples

@@ -19,6 +19,7 @@ aliases:
   - "HDDM priors and workflow"
   - "hierarchical drift-diffusion estimation"
   - "HDDMRegressor"
+status: grounded
 ---
 
 # Wiecki 2013 - Hierarchical Bayesian Estimation Regression and Model Checking in HDDM

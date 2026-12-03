@@ -27,6 +27,7 @@ aliases:
   - Jin Table 6
   - MMM prior on beta sensitivity
   - MMM prior on half saturation sensitivity
+status: grounded
 ---
 
 # Jin 2017 MMM - Prior Sensitivity Experiments on Beta and Half-Saturation

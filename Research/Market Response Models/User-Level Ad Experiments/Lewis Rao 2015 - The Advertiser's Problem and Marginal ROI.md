@@ -23,6 +23,7 @@ aliases:
   - Lewis-Rao campaign ROI model
   - Optimal per-person ad spend c-star
   - Break-even ad spend c_h
+status: grounded
 ---
 
 # Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI

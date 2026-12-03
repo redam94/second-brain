@@ -19,6 +19,7 @@ aliases:
   - "pLSI versus LDA"
   - "mixture of unigrams"
   - "topic simplex geometry"
+status: grounded
 ---
 
 # Blei 2003 - Related Models and the Topic Simplex

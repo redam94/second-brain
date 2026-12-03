@@ -20,6 +20,7 @@ aliases:
   - cylindrical models
   - directional PCA
   - spatial circular processes
+status: grounded
 ---
 
 # Pewsey 2021 - Directional Statistics - Spherical, Toroidal and Other Topics

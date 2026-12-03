@@ -23,6 +23,7 @@ aliases:
   - How AI Risks Differ from Traditional Software Risks
   - AI RMF Human-AI Interaction
   - Human-AI Configurations
+status: grounded
 ---
 
 # NIST AI RMF - How AI Risks Differ and Human-AI Interaction

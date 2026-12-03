@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "Opower Home Energy Report setting"
   - "utility-level site selection mechanisms"
+status: grounded
 ---
 
 # Allcott 2015 - Opower Program, Selection Mechanisms and Data

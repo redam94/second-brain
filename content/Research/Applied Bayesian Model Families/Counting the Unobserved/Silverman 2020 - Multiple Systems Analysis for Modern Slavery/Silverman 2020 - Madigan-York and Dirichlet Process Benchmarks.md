@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Madigan York graphical model MSE
   - LCMCR benchmark on modern slavery data
+status: grounded
 ---
 
 # Silverman 2020 - Madigan-York and Dirichlet Process Benchmarks

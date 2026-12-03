@@ -18,6 +18,7 @@ used_by:
 aliases:
   - ACIC toy simulation
   - Python ACIC-style DGP
+status: grounded
 ---
 
 # Dorie 2019 - Toy ACIC-Style Simulation in Python

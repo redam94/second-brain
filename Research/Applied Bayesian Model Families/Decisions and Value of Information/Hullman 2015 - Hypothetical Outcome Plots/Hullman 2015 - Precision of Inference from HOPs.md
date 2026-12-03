@@ -18,6 +18,7 @@ used_by:
 aliases:
   - HOP precision bound
   - HOP frame rate
+status: grounded
 ---
 
 # Hullman 2015 - Precision of Inference from HOPs

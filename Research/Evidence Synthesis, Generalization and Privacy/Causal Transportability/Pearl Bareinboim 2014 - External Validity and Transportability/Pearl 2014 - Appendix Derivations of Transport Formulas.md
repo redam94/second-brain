@@ -19,6 +19,7 @@ aliases:
   - Transport formula derivation Fig 6d
   - Transport formula derivation Fig 7
   - Equation 5.9 and 5.10 derivation
+status: grounded
 ---
 
 # Pearl 2014 - Appendix Derivations of Transport Formulas

@@ -28,6 +28,7 @@ aliases:
   - Irrepresentable Condition
   - Neighbourhood Stability Condition
   - Weakness Parameter (Randomised Lasso)
+status: grounded
 ---
 
 # Randomised Lasso and the Irrepresentable Condition

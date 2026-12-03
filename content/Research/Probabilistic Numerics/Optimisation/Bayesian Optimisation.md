@@ -30,6 +30,7 @@ aliases:
   - Surrogate and Acquisition
   - Acquisition Function
   - Myopic Approximation
+status: grounded
 ---
 # Bayesian Optimisation
 > [!summary]

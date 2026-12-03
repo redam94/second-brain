@@ -16,6 +16,7 @@ used_by:
 aliases:
   - "self-exciting crime model"
   - "Hawkes on networks"
+status: grounded
 ---
 
 # Reinhart 2018 - Crime, Epidemic and Network Applications

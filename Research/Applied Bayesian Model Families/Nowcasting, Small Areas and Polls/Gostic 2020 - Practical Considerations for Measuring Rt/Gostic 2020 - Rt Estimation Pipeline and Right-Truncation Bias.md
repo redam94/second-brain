@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "right truncation bias in Rt"
   - "deconvolution of infection curve"
+status: grounded
 ---
 
 # Gostic 2020 - Rt Estimation Pipeline and Right-Truncation Bias

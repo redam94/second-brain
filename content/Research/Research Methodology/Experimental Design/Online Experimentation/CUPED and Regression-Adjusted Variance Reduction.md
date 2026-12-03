@@ -27,6 +27,7 @@ aliases:
   - Controlled-experiment Using Pre-Experiment Data
   - Control Variates for A/B Tests
   - Pre-Experiment Covariate Adjustment
+status: grounded
 ---
 
 # CUPED and Regression-Adjusted Variance Reduction

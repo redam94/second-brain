@@ -17,6 +17,7 @@ used_by:
 aliases:
   - Subitizing and discrete outcome plots
   - Glanceability false precision tradeoff
+status: grounded
 ---
 
 # Kay 2016 - Discussion and Design Implications

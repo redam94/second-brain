@@ -22,6 +22,7 @@ aliases:
   - Brock Mirman SMM
   - BM1972 SMM
   - stochastic growth model SMM
+status: grounded
 ---
 
 # Brock-Mirman Model — SMM Estimation Exercise

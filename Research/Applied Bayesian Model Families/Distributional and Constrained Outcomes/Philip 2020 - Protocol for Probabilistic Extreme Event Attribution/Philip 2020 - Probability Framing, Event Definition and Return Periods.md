@@ -22,6 +22,7 @@ aliases:
   - FAR
   - return period
   - storyline vs probability approach
+status: grounded
 ---
 
 # Philip 2020 - Probability Framing, Event Definition and Return Periods

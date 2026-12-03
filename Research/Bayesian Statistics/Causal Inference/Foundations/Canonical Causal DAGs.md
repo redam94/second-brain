@@ -21,6 +21,7 @@ aliases:
   - canonical causal DAG
   - node contraction equals edge addition
   - CaGReS canonical DAG
+status: grounded
 ---
 
 # Canonical Causal DAGs: Node Contraction as Edge Addition

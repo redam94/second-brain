@@ -23,6 +23,7 @@ aliases:
   - Breiman Rashomon effect (original statement)
   - Breiman 2001 Pictures 1-3
   - Breiman instability and multiplicity
+status: grounded
 ---
 
 # Breiman 2001 - Rashomon Effect and the Multiplicity of Good Models

@@ -19,6 +19,7 @@ used_by:
 aliases:
   - BART bake-off
   - BART Friedman function experiments
+status: grounded
 ---
 
 # Chipman 2010 - Predictive Bake-Off and Friedman Simulations

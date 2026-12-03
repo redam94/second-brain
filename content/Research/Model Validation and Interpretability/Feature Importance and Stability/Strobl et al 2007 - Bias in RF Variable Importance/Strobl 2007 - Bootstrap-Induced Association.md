@@ -25,6 +25,7 @@ aliases:
   - Effects Induced by Bootstrapping
   - Strobl 2007 Figure 11
   - Bootstrap p-value Shift Under the Null
+status: grounded
 ---
 
 # Strobl 2007 - Bootstrap-Induced Association

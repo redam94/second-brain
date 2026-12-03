@@ -41,6 +41,7 @@ aliases:
   - "Leave-one-out cross validation"
   - "PSIS-LOO"
   - "POT uniformity test"
+status: grounded
 ---
 
 # Cross Validation Checking

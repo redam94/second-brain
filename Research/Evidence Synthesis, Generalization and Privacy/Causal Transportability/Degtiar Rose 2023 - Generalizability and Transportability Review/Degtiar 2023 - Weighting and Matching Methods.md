@@ -23,6 +23,7 @@ aliases:
   - Odds of participation weights
   - Post-stratification for generalizability
   - Matching for generalizability
+status: grounded
 ---
 
 # Degtiar 2023 - Weighting and Matching Methods

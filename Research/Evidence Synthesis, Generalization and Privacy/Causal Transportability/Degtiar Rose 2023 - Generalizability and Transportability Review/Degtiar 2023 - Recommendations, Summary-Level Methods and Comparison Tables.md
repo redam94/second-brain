@@ -20,6 +20,7 @@ aliases:
   - Generalizability recommendations
   - Summary-level data generalizability methods
   - Method comparison generalizability transportability
+status: grounded
 ---
 
 # Degtiar 2023 - Recommendations, Summary-Level Methods and Comparison Tables

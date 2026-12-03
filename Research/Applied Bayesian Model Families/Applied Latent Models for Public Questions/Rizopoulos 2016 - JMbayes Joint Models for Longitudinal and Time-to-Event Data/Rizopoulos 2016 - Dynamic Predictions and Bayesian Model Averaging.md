@@ -20,6 +20,7 @@ aliases:
   - "dynamic predictions joint models"
   - "Bayesian model averaging joint models"
   - "conditional survival probability longitudinal"
+status: grounded
 ---
 
 # Rizopoulos 2016 - Dynamic Predictions and Bayesian Model Averaging

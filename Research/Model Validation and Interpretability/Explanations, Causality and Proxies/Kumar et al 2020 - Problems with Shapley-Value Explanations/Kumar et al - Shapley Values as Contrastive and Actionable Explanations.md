@@ -24,6 +24,7 @@ aliases:
   - Shapley values do not enable action
   - Kumar quadratic Shapley example
   - Selbst and Barocas three motivations for explanation
+status: grounded
 ---
 
 # Kumar et al - Shapley Values as Contrastive and Actionable Explanations

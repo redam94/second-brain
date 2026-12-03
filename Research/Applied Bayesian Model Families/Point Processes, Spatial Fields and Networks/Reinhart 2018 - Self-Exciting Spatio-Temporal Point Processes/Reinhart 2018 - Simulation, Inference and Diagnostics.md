@@ -18,6 +18,7 @@ aliases:
   - "Hawkes simulation thinning"
   - "point process residual diagnostics"
   - "super-thinning"
+status: grounded
 ---
 
 # Reinhart 2018 - Simulation, Inference and Diagnostics

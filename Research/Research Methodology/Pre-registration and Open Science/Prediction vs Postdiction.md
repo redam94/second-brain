@@ -23,6 +23,7 @@ aliases:
   - "Prediction and Postdiction"
   - "Hypothesis Testing vs Hypothesis Generation"
   - "HARKing"
+status: grounded
 ---
 
 # Prediction vs Postdiction

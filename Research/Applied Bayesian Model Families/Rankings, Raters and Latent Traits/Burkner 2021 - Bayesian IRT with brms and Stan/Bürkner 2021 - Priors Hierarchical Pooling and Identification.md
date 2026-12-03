@@ -18,6 +18,7 @@ used_by:
 aliases:
   - IRT priors partial pooling
   - IRT identification weak vs strong
+status: grounded
 ---
 
 # Bürkner 2021 - Priors Hierarchical Pooling and Identification

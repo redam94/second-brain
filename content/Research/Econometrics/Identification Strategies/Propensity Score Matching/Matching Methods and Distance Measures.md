@@ -21,6 +21,7 @@ aliases:
   - Mahalanobis Matching
   - Full Matching
   - Optimal Matching
+status: grounded
 ---
 
 # Matching Methods and Distance Measures

@@ -21,6 +21,7 @@ aliases:
   - tau priors in meta-analysis
   - unit information prior
   - Jeffreys prior for heterogeneity
+status: grounded
 ---
 
 # Roever 2020 - Priors for the Effect and Heterogeneity

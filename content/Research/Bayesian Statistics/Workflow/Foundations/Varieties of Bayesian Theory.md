@@ -27,6 +27,7 @@ aliases:
   - "M-open vs M-closed"
   - "M-closed framework"
   - "M-open framework"
+status: grounded
 ---
 
 # Varieties of Bayesian Theory

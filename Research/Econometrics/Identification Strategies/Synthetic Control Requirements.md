@@ -27,6 +27,7 @@ aliases:
   - "synthetic control feasibility"
   - "synthetic control assumptions"
   - "when to use synthetic control"
+status: grounded
 ---
 
 # Synthetic Control Requirements

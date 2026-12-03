@@ -24,6 +24,7 @@ aliases:
   - AMSS media module
   - AMSS Hill effect on frequency
   - AMSS reach and frequency simulation
+status: grounded
 ---
 
 # AMSS Traditional Media Module (Reach, Frequency, Hill Effect)

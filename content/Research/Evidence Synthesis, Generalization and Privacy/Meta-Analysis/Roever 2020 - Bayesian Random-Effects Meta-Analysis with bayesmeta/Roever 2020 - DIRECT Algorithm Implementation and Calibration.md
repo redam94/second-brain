@@ -19,6 +19,7 @@ aliases:
   - discrete normal mixture approximation
   - simulation-based calibration of bayesmeta
   - probability integral transform check
+status: grounded
 ---
 
 # Roever 2020 - DIRECT Algorithm Implementation and Calibration

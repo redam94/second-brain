@@ -17,6 +17,7 @@ used_by:
 aliases:
   - mediation identification assumptions compared
   - FRCISTG no-interaction trade-off
+status: grounded
 ---
 
 # Imai 2010 - Identification Compared with Pearl Robins and Principal Strata

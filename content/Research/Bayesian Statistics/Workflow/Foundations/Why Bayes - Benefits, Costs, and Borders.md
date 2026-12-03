@@ -23,6 +23,7 @@ used_by:
 aliases:
   - "Why Bayes?"
   - "On the borders of Bayes"
+status: grounded
 ---
 
 # Why Bayes — Benefits, Costs, and Borders

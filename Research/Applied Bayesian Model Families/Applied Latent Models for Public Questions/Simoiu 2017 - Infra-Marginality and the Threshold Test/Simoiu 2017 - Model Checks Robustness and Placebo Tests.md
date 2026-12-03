@@ -20,6 +20,7 @@ aliases:
   - "threshold test robustness"
   - "placebo tests threshold"
   - "posterior predictive threshold test"
+status: grounded
 ---
 
 # Simoiu 2017 - Model Checks Robustness and Placebo Tests

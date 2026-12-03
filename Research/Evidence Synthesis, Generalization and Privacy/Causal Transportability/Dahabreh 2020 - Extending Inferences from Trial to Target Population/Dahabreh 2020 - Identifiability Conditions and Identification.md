@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "exchangeability over S and positivity of trial participation"
   - "transport formula for the target potential outcome mean"
+status: grounded
 ---
 
 # Dahabreh 2020 - Identifiability Conditions and Identification

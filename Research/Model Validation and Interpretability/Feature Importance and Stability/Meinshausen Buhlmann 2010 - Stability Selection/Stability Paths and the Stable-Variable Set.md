@@ -26,6 +26,7 @@ aliases:
   - Selection Probability (Stability Selection)
   - Stable Variables
   - Stability Selection Algorithm
+status: grounded
 ---
 
 # Stability Paths and the Stable-Variable Set

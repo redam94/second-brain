@@ -29,6 +29,7 @@ used_by:
 aliases:
   - "linear factor model synthetic control"
   - "synthetic control bias bound"
+status: grounded
 ---
 
 # Synthetic Control Bias Theory

@@ -19,6 +19,7 @@ aliases:
   - "radiocarbon deposition models"
   - "age-depth models"
   - "Bchron Sluggan Bog"
+status: grounded
 ---
 
 # Bronk Ramsey 2009 - Deposition Models and Sequences

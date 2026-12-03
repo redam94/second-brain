@@ -24,6 +24,7 @@ aliases:
   - Oh Patton 2012
   - Modelling Dependence in High Dimensions with Factor Copulas
   - High-dimensional copulas
+status: grounded
 ---
 
 # Factor Copulas - Overview

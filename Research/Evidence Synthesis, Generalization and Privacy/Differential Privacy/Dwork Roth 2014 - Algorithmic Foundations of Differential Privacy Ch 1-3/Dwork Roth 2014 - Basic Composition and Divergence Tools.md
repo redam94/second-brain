@@ -20,6 +20,7 @@ aliases:
   - Max divergence and approximate max divergence
   - Concentration inequalities for differential privacy
   - Lemma 3.17 approximate max-divergence characterisation
+status: grounded
 ---
 
 # Dwork Roth 2014 - Basic Composition and Divergence Tools

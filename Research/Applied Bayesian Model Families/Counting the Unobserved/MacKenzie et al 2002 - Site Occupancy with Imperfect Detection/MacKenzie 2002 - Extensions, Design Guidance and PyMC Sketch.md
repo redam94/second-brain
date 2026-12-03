@@ -18,6 +18,7 @@ used_by:
 aliases:
   - occupancy design guidance
   - occupancy PyMC sketch
+status: grounded
 ---
 
 # MacKenzie 2002 - Extensions, Design Guidance and PyMC Sketch

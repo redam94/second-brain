@@ -21,6 +21,7 @@ aliases:
   - Causal inference and the data-fusion problem
   - Bareinboim Pearl PNAS 2016
   - Data fusion in causal inference
+status: grounded
 ---
 
 # Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview

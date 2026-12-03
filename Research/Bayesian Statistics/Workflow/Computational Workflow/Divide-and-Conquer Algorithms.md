@@ -24,6 +24,7 @@ aliases:
   - "Particle filtering"
   - "Federated learning"
   - "Parallel computation over data subsets"
+status: grounded
 ---
 
 # Divide-and-Conquer Algorithms

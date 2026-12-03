@@ -18,6 +18,7 @@ used_by:
   - "[[Krause 2008 - Near-Optimal Sensor Placements in Gaussian Processes - Overview]]"
 aliases:
   - Sensor placement experiments Intel lab precipitation
+status: grounded
 ---
 
 # Krause 2008 - Experiments and Empirical Findings

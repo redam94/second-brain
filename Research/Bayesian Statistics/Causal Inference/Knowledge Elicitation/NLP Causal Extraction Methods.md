@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Method A causal extraction
   - Method B causal extraction
+status: grounded
 ---
 
 # NLP Causal Extraction Methods

@@ -21,6 +21,7 @@ aliases:
   - Rashomon Set Confidence Interval
   - MCR Proposition 7
   - Profile Likelihood as Rashomon Set
+status: grounded
 ---
 
 # Rashomon-Set Confidence Intervals and Profile Likelihood

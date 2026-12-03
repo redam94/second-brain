@@ -27,6 +27,7 @@ aliases:
   - "Sensitivity and specificity"
   - "Prevalence estimation"
   - "Rare disease testing"
+status: grounded
 ---
 
 # Building Up to a Hierarchical Model — Coronavirus Testing

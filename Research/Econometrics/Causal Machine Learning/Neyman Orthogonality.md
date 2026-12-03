@@ -30,6 +30,7 @@ aliases:
   - Orthogonal Score
   - Locally Robust Moment
   - Neyman Near-Orthogonality
+status: grounded
 ---
 
 # Neyman Orthogonality

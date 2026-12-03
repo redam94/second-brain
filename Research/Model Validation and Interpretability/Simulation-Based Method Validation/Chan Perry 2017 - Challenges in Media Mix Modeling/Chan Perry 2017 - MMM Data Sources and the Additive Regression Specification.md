@@ -25,6 +25,7 @@ aliases:
   - Chan Perry MMM regression form
   - Chan Perry MMM data quality
   - Conditions for trustworthy MMM estimates
+status: grounded
 ---
 
 # Chan Perry 2017 - MMM Data Sources and the Additive Regression Specification

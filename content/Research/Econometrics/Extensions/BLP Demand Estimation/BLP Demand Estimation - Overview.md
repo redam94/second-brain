@@ -22,6 +22,7 @@ aliases:
   - BLP Overview
   - Berry Levinsohn Pakes Overview
   - PyBLP Best Practices
+status: grounded
 ---
 
 # BLP Demand Estimation - Overview

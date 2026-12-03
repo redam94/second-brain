@@ -28,6 +28,7 @@ aliases:
   - Conformal ITE Intervals
   - Weighted Split-CQR
   - Lei and Candès 2020
+status: grounded
 ---
 
 # Conformal Inference for Counterfactuals and ITEs

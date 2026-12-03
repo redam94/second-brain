@@ -23,6 +23,7 @@ used_by:
 aliases:
   - "LDA paper overview"
   - "Latent Dirichlet Allocation Blei Ng Jordan"
+status: grounded
 ---
 
 # Blei 2003 - Latent Dirichlet Allocation - Overview

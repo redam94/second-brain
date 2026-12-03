@@ -28,6 +28,7 @@ used_by:
   - "[[The Selection Problem]]"
   - "[[Regression and the CEF]]"
   - "[[Garden of Forking Paths]]"
+status: grounded
 ---
 
 # Research Questions in Econometrics

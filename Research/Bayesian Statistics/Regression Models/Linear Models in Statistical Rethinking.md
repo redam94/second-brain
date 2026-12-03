@@ -23,6 +23,7 @@ used_by:
   - "[[Spurious Association and Confounds]]"
   - "[[Overfitting and Information Criteria]]"
   - "[[Monsters and Mixtures]]"
+status: grounded
 ---
 
 # Linear Models in Statistical Rethinking

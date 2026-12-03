@@ -19,6 +19,7 @@ aliases:
   - "Ensemble-chain adaptation"
   - "ECA"
   - "K-fold ECA"
+status: grounded
 ---
 
 # Hoffman 2022 - Ensemble-Chain Adaptation and Parallelism

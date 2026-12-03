@@ -19,6 +19,7 @@ aliases:
   - metafor model assumptions
   - metafor package comparison
   - Mantel-Haenszel and Peto in metafor
+status: grounded
 ---
 
 # Viechtbauer 2010 - Technical Details, Validation and Package Comparison

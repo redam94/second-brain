@@ -24,6 +24,7 @@ aliases:
   - Unit and Multiplication
   - Monoid in the Category of Endofunctors
   - Comonad
+status: grounded
 ---
 
 # Monads and the Monad Laws

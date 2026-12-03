@@ -23,6 +23,7 @@ used_by:
 aliases:
   - Structure Estimation Problem (Stability Selection)
   - Sparse Structure Estimation Setup
+status: grounded
 ---
 
 # Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso

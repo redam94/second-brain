@@ -22,6 +22,7 @@ used_by:
 aliases:
   - Hooker Mentch Zhou 2021 bibliography
   - Permute-and-predict paper reference list
+status: grounded
 ---
 
 # Hooker Mentch Zhou 2021 - References and Acknowledgments

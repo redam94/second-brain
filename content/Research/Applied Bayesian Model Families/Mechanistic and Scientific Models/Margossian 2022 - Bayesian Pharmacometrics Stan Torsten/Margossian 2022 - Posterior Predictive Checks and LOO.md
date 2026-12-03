@@ -20,6 +20,7 @@ aliases:
   - PK posterior predictive checks
   - PSIS-LOO for PK models
   - NPDE and PIT
+status: grounded
 ---
 
 # Margossian 2022 - Posterior Predictive Checks and LOO

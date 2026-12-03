@@ -20,6 +20,7 @@ aliases:
   - S&P 100 factor copula application
   - factor copula systemic risk
   - marginal expected shortfall factor copula
+status: grounded
 ---
 
 # Factor Copula Application - S&P 100 and Systemic Risk

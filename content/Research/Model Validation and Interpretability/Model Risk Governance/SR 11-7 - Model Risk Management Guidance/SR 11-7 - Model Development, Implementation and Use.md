@@ -22,6 +22,7 @@ aliases:
   - SR 11-7 Model Development Standards
   - Asymmetry of User Challenge
   - SR 11-7 Conservatism Principle
+status: grounded
 ---
 
 # SR 11-7 - Model Development, Implementation and Use

@@ -19,6 +19,7 @@ aliases:
   - "North Carolina stops results"
   - "Raleigh infra-marginality example"
   - "threshold test empirical results"
+status: grounded
 ---
 
 # Simoiu 2017 - North Carolina Traffic Stops and the Three Tests

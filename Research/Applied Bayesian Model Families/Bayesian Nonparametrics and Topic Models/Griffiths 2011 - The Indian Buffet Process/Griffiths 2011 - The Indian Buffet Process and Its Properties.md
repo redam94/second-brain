@@ -20,6 +20,7 @@ aliases:
   - "Indian buffet process"
   - "IBP"
   - "exchangeable IBP"
+status: grounded
 ---
 
 # Griffiths 2011 - The Indian Buffet Process and Its Properties

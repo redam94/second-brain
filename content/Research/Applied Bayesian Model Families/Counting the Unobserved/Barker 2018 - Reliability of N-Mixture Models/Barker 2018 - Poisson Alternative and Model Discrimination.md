@@ -17,6 +17,7 @@ used_by:
 aliases:
   - N-mixture nonidentifiability
   - double Poisson lognormal counterexample
+status: grounded
 ---
 
 # Barker 2018 - Poisson Alternative and Model Discrimination

@@ -21,6 +21,7 @@ used_by:
 aliases:
   - Brodersen 2015
   - CausalImpact paper
+status: grounded
 ---
 
 # Brodersen 2015 - Overview

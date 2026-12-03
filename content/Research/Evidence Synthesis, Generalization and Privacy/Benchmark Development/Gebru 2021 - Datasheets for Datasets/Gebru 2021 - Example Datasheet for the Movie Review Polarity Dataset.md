@@ -18,6 +18,7 @@ used_by:
 aliases:
   - Movie Review Polarity datasheet
   - Pang and Lee datasheet
+status: grounded
 ---
 
 # Gebru 2021 - Example Datasheet for the Movie Review Polarity Dataset

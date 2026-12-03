@@ -30,6 +30,7 @@ aliases:
   - RM Training
   - Pairwise Preference Learning
   - Bradley-Terry Reward Model
+status: grounded
 ---
 
 # Reward Modeling from Human Preferences

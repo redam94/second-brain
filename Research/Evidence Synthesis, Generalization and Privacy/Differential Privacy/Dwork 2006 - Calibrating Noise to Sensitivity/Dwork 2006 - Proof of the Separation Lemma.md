@@ -17,6 +17,7 @@ aliases:
   - Lemma 4.3 (DMNS 2006)
   - Hybrid argument for DP separation
   - Pairwise independence variance bound for DP
+status: grounded
 ---
 
 # Dwork 2006 - Proof of the Separation Lemma

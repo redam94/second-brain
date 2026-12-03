@@ -20,6 +20,7 @@ aliases:
   - "MEADS algorithm"
   - "Max-eigenvalue adaptation of damping and step size"
   - "tr(Sigma^2)/tr(Sigma) estimator"
+status: grounded
 ---
 
 # Hoffman 2022 - MEADS Heuristics - Step Size, Damping, Drift and Eigenvalue Estimation

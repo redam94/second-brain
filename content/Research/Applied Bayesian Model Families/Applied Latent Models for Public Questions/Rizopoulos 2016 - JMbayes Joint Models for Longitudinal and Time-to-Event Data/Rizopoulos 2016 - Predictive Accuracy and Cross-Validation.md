@@ -18,6 +18,7 @@ aliases:
   - "time-dependent AUC joint model"
   - "dynamic concordance index"
   - "prediction error validation joint model"
+status: grounded
 ---
 
 # Rizopoulos 2016 - Predictive Accuracy and Cross-Validation

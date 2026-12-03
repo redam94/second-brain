@@ -19,6 +19,7 @@ used_by:
 aliases:
   - "in-sample test of external validity Opower"
   - "linear prediction and reweighting extrapolation"
+status: grounded
 ---
 
 # Allcott 2015 - Microdata Extrapolation and the Prediction Failure

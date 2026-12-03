@@ -18,6 +18,7 @@ used_by:
 aliases:
   - "HMC leapfrog and trajectory length"
   - "NUTS on GPU problem"
+status: grounded
 ---
 
 # Hoffman 2021 - HMC Background and the GPU Problem for NUTS

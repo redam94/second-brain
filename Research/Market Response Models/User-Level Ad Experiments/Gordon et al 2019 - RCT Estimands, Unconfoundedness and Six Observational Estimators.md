@@ -30,6 +30,7 @@ aliases:
   - Gordon 2019 Estimators
   - EM PSM STRAT RA IPWRA STRATREG
   - Gordon 2019 ATT Lift Definition
+status: grounded
 ---
 
 # Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators

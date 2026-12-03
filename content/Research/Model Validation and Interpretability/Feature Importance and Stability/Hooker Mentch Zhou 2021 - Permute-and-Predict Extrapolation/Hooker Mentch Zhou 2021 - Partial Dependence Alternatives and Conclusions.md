@@ -22,6 +22,7 @@ aliases:
   - Generalized functional ANOVA partial dependence
   - Restricted ICE plots
   - Additive model distillation for effect plots
+status: grounded
 ---
 
 # Hooker Mentch Zhou 2021 - Partial Dependence Alternatives and Conclusions

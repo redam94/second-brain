@@ -24,6 +24,7 @@ aliases:
   - Table 2 fallacy
   - mutual adjustment fallacy
   - nuisance parameter misinterpretation
+status: grounded
 ---
 
 # Table 2 Fallacy

@@ -20,6 +20,7 @@ aliases:
   - "uniform phase model"
   - "span prior problem"
   - "radiocarbon order constraints"
+status: grounded
 ---
 
 # Bronk Ramsey 2009 - Order Constraints and the Uniform Phase Prior

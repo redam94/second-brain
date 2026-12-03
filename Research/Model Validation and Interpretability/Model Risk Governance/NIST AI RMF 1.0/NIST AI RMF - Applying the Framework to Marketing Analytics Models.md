@@ -24,6 +24,7 @@ aliases:
   - AI RMF for Marketing Models
   - AI RMF and SR 11-7 Crosswalk
   - AI RMF Validation Checklist
+status: grounded
 ---
 
 # NIST AI RMF - Applying the Framework to Marketing Analytics Models

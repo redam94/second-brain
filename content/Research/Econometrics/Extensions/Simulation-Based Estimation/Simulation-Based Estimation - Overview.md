@@ -24,6 +24,7 @@ used_by:
 aliases:
   - Simulation-Based Inference
   - Simulation Estimation
+status: grounded
 ---
 
 # Simulation-Based Estimation - Overview

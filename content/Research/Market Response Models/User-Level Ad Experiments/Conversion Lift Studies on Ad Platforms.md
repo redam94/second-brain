@@ -36,6 +36,7 @@ aliases:
   - Platform Lift Studies
   - Incrementality Studies on Walled Gardens
   - Opportunity Set
+status: grounded
 ---
 
 # Conversion Lift Studies on Ad Platforms

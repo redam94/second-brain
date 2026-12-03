@@ -21,6 +21,7 @@ aliases:
   - SMM factor copula estimation
   - simulated method of moments copula
   - rank-based SMM
+status: grounded
 ---
 
 # SMM Estimation of Factor Copulas

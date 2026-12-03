@@ -26,6 +26,7 @@ aliases:
   - Exploration-Exploitation Trade-off
   - Black-Box Optimisation
   - Expensive Objective
+status: grounded
 ---
 # The Global Optimisation Problem
 > [!summary]

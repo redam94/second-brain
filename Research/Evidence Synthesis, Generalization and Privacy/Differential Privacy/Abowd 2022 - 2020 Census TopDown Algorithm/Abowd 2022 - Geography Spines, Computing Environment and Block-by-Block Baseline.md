@@ -19,6 +19,7 @@ aliases:
   - optimized spine custom block groups
   - block-by-block algorithm
   - census DAS computing environment
+status: grounded
 ---
 
 # Abowd 2022 - Geography Spines, Computing Environment and Block-by-Block Baseline

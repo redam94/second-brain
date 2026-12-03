@@ -18,6 +18,7 @@ aliases:
   - Insensitive functions (DMNS 2006)
   - Private mean and covariance (DMNS 2006)
   - Low sample complexity implies low sensitivity
+status: grounded
 ---
 
 # Dwork 2006 - Low-Sensitivity Functions and Applications

@@ -25,6 +25,7 @@ aliases:
   - regression adjustment
   - statistical control
   - backdoor regression
+status: grounded
 ---
 
 # Logic of Regression Adjustment

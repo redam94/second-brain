@@ -23,6 +23,7 @@ used_by:
 aliases:
   - Unobserved Confounding (Dillon et al)
   - Discount Double ML Failure
+status: grounded
 ---
 
 # Dillon et al - Unobserved Confounding and Quasi-Experimental Remedies

@@ -19,6 +19,7 @@ used_by:
   - "[[NLP Causal Extraction Methods]]"
 aliases:
   - Yamashita 2020
+status: grounded
 ---
 
 # Yamashita 2020 - Overview

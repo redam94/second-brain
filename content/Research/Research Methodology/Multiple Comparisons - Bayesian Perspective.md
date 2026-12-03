@@ -30,6 +30,7 @@ used_by:
 aliases:
   - "Gelman Hill Yajima 2009"
   - "Why we don't have to worry about multiple comparisons"
+status: grounded
 ---
 
 # Multiple Comparisons - Bayesian Perspective

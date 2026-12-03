@@ -22,6 +22,7 @@ aliases:
   - Standardized Bias
   - Variance Ratio
   - QQ Plot Balance
+status: grounded
 ---
 
 # Covariate Balance Diagnostics

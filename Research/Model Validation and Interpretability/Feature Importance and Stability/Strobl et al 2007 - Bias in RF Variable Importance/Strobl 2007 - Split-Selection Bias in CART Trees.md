@@ -26,6 +26,7 @@ aliases:
   - Variable Selection Bias in Classification Trees
   - Cutpoint Multiple Testing Bias
   - Strobl 2007 Figure 10
+status: grounded
 ---
 
 # Strobl 2007 - Split-Selection Bias in CART Trees

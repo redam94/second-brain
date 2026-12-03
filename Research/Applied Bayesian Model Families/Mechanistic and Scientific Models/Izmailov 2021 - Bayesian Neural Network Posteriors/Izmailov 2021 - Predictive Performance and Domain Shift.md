@@ -18,6 +18,7 @@ used_by:
 aliases:
   - BNN in-domain gains and domain shift failure
   - CIFAR-10-C Bayesian neural network
+status: grounded
 ---
 
 # Izmailov 2021 - Predictive Performance and Domain Shift

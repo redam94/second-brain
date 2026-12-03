@@ -25,6 +25,7 @@ aliases:
   - Higgins-Thompson I2 and H2
   - Cochran Q heterogeneity test
   - tau-squared estimators
+status: grounded
 ---
 
 # Viechtbauer 2010 - tau2 Estimators, Q-Test and Heterogeneity Statistics

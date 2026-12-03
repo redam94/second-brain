@@ -23,6 +23,7 @@ aliases:
   - AI RMF Use-Case Profile
   - AI RMF Appendix D Attributes
   - Effectiveness of the AI RMF
+status: grounded
 ---
 
 # NIST AI RMF - Profiles, Effectiveness and Framework Attributes

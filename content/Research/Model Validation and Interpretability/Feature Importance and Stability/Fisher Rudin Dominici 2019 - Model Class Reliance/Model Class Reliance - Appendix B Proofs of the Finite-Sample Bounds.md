@@ -21,6 +21,7 @@ aliases:
   - MCR Appendix B Proofs
   - Proof of Theorem 25 (MCR)
   - Proof of Lemma 24 (MCR)
+status: grounded
 ---
 
 # Model Class Reliance - Appendix B Proofs of the Finite-Sample Bounds

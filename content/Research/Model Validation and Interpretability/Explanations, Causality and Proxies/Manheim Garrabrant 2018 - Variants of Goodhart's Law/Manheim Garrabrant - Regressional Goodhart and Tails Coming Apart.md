@@ -24,6 +24,7 @@ aliases:
   - Regressional Goodhart
   - Tails Come Apart
   - Why the Tails Come Apart
+status: grounded
 ---
 
 # Manheim Garrabrant - Regressional Goodhart and Tails Coming Apart

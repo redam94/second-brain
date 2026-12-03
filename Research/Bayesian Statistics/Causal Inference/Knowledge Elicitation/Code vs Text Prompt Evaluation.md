@@ -20,6 +20,7 @@ used_by:
 aliases:
   - code prompt results
   - LLM causal reasoning benchmark
+status: grounded
 ---
 
 # Code vs Text Prompt Evaluation: LLM Causal Reasoning Benchmarks

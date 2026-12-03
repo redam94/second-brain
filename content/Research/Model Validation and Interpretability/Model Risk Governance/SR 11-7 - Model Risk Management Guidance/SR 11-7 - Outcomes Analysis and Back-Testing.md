@@ -23,6 +23,7 @@ aliases:
   - Back-Testing (SR 11-7)
   - Parallel Outcomes Analysis
   - VaR Back-Testing Example
+status: grounded
 ---
 
 # SR 11-7 - Outcomes Analysis and Back-Testing

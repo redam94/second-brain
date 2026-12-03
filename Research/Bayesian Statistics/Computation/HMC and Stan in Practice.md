@@ -33,6 +33,7 @@ used_by:
   - "[[Computational Tools and Probabilistic Programming]]"
   - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
 date_updated: 2026-10-13
+status: grounded
 ---
 
 # HMC and Stan in Practice

@@ -19,6 +19,7 @@ aliases:
   - Rigging the lottery
   - Recommender benchmark inconsistency
   - ALE evaluation inconsistency
+status: grounded
 ---
 
 # Dehghani 2021 - Rigging the Lottery - RecSys and ALE

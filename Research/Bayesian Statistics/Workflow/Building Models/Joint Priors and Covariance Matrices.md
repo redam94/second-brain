@@ -28,6 +28,7 @@ aliases:
   - "Prior independence"
   - "Empirical Bayes as approximation"
   - "R2D2 prior"
+status: grounded
 ---
 
 # Joint Priors and Covariance Matrices

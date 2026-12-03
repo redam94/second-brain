@@ -19,6 +19,7 @@ aliases:
   - wave-particle duality
   - quantum entanglement phenomena
   - Bell theorem
+status: grounded
 ---
 
 # Quantum Mechanics - Key Phenomena

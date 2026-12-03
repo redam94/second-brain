@@ -25,6 +25,7 @@ used_by:
 aliases:
   - bayesmeta paper
   - Roever bayesmeta JSS 2020
+status: grounded
 ---
 
 # Roever 2020 - Bayesian Random-Effects Meta-Analysis with bayesmeta - Overview

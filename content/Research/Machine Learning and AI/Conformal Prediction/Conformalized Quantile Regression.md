@@ -26,6 +26,7 @@ aliases:
   - CQR
   - Conformal Quantile Regression
   - Split CQR
+status: grounded
 ---
 
 # Conformalized Quantile Regression

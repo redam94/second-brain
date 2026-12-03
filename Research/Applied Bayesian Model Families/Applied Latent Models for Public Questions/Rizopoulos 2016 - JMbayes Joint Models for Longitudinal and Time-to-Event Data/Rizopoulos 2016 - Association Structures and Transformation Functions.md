@@ -20,6 +20,7 @@ aliases:
   - "joint model association structures"
   - "current value slope cumulative effect"
   - "shared random effects parameterization"
+status: grounded
 ---
 
 # Rizopoulos 2016 - Association Structures and Transformation Functions

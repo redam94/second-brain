@@ -26,6 +26,7 @@ aliases:
   - MMM model uncertainty case study
   - Selection by predictive fit fails for MMM
   - Rashomon effect in media mix models
+status: grounded
 ---
 
 # Chan Perry 2017 - Five Plausible MMMs (Model Selection and Model Uncertainty)

@@ -29,6 +29,7 @@ aliases:
   - EI
   - KG
   - Portfolio of Acquisition Functions
+status: grounded
 ---
 # Acquisition Functions
 > [!summary]

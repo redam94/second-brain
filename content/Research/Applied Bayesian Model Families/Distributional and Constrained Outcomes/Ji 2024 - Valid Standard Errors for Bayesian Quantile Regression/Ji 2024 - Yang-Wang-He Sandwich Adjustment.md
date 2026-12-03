@@ -18,6 +18,7 @@ aliases:
   - Yang Wang He 2016 adjustment
   - Sriram sandwich likelihood
   - adjusted posterior covariance AL
+status: grounded
 ---
 
 # Ji 2024 - Yang-Wang-He Sandwich Adjustment

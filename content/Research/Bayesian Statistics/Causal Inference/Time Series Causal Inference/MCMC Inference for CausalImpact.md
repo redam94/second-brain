@@ -25,6 +25,7 @@ aliases:
   - Gibbs sampler CausalImpact
   - Kalman filter smoother BSTS
   - posterior inference BSTS
+status: grounded
 ---
 
 # MCMC Inference for CausalImpact

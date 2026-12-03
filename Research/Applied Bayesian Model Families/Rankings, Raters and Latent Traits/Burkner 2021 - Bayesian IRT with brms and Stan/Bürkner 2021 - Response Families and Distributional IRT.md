@@ -17,6 +17,7 @@ used_by:
 aliases:
   - IRT response distributions
   - distributional IRT
+status: grounded
 ---
 
 # Bürkner 2021 - Response Families and Distributional IRT

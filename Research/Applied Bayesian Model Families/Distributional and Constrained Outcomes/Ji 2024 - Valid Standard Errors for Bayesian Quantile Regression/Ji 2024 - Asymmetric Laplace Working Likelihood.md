@@ -21,6 +21,7 @@ aliases:
   - check function
   - pinball loss working likelihood
   - AL scale mixture representation
+status: grounded
 ---
 
 # Ji 2024 - Asymmetric Laplace Working Likelihood

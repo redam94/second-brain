@@ -36,6 +36,7 @@ used_by:
 aliases:
   - synthetic controls
   - Abadie-Diamond-Hainmueller
+status: grounded
 ---
 
 # Synthetic Control

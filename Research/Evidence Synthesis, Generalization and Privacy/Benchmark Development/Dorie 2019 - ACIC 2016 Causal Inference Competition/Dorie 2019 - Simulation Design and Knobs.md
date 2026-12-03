@@ -22,6 +22,7 @@ aliases:
   - ACIC 2016 data-generating process
   - ACIC simulation knobs
   - ACIC Table 2 settings
+status: grounded
 ---
 
 # Dorie 2019 - Simulation Design and Knobs

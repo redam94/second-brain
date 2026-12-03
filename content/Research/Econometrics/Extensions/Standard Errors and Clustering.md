@@ -32,6 +32,7 @@ used_by:
   - "[[SMM Weighting Matrix and Inference]]"
   - "[[Simulation-Based Estimation - Overview]]"
   - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
+status: grounded
 ---
 
 # Standard Errors and Clustering

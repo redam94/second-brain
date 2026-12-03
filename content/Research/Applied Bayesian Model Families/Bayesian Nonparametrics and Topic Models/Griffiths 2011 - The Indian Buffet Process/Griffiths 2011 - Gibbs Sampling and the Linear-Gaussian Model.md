@@ -18,6 +18,7 @@ aliases:
   - "IBP Gibbs sampler"
   - "linear-Gaussian binary feature model"
   - "infinite linear-Gaussian model"
+status: grounded
 ---
 
 # Griffiths 2011 - Gibbs Sampling and the Linear-Gaussian Model

@@ -26,6 +26,7 @@ used_by:
   - "[[Social Network Models]]"
   - "[[Riebler 2016 - Scaling and the BYM2 Construction]]"
   - "[[Hilbert Space Gaussian Processes]]"
+status: grounded
 ---
 
 # Spatial Models — Besag-York-Mollie (BYM)

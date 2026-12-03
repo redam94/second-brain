@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "order MCMC"
   - "ordering Metropolis sampler"
+status: grounded
 ---
 
 # Friedman 2000 - MCMC over Orderings and Computational Tricks

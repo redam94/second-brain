@@ -24,6 +24,7 @@ used_by:
 aliases:
   - "Meager 2019 overview"
   - "Understanding the Average Impact of Microcredit Expansions (Meager 2019)"
+status: grounded
 ---
 # Meager 2019 - Bayesian Hierarchical Analysis of Microcredit - Overview
 

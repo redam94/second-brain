@@ -22,6 +22,7 @@ used_by:
 aliases:
   - IntHout HKSJ paper
   - HKSJ outperforms DerSimonian-Laird
+status: grounded
 ---
 
 # IntHout 2014 - HKSJ vs DerSimonian-Laird Random-Effects Meta-Analysis - Overview

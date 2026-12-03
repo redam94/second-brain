@@ -24,6 +24,7 @@ aliases:
   - NFXP
   - BLP Best Practices
   - PyBLP Optimization
+status: grounded
 ---
 
 # Numerical Integration and Optimization in PyBLP

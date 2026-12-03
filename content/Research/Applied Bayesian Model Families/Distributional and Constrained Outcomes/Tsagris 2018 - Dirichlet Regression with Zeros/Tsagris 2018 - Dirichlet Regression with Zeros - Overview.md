@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Tsagris and Stewart ZADR
   - zero adjusted Dirichlet regression overview
+status: grounded
 ---
 
 # Tsagris 2018 - Dirichlet Regression with Zeros - Overview

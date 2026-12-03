@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "DP extensions"
   - "Teh 2010 reference list"
+status: grounded
 ---
 
 # Teh 2010 - Extensions and Reference Map

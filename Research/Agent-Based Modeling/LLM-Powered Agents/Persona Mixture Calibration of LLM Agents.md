@@ -27,6 +27,7 @@ aliases:
   - Theory-Grounded Agents
   - Calibrated Samples of AI Agents
   - Mixture of Personas
+status: grounded
 ---
 
 # Persona Mixture Calibration of LLM Agents

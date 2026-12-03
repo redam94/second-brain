@@ -17,6 +17,7 @@ used_by:
 aliases:
   - "Magnesium example funnel plot"
   - "Fixed versus random effects under asymmetry"
+status: grounded
 ---
 # Sterne 2011 - Magnesium Example, Model Choice and Adjustment
 

@@ -18,6 +18,7 @@ used_by:
 aliases:
   - private hyperparameter search
   - Gupta et al Theorem 10.2 use
+status: grounded
 ---
 
 # Abadi 2016 - Hyperparameter Tuning and Privacy Cost of Search

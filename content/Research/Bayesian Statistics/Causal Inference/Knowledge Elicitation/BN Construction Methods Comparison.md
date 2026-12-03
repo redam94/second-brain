@@ -20,6 +20,7 @@ used_by:
   - "[[Causal Discovery - Overview]]"
 aliases:
   - BN I BN II BN III comparison
+status: grounded
 ---
 
 # BN Construction Methods Comparison

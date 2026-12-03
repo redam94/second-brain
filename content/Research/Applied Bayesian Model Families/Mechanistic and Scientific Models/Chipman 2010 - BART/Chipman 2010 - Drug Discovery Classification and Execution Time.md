@@ -18,6 +18,7 @@ used_by:
 aliases:
   - BART drug discovery example
   - BART computational cost
+status: grounded
 ---
 
 # Chipman 2010 - Drug Discovery Classification and Execution Time

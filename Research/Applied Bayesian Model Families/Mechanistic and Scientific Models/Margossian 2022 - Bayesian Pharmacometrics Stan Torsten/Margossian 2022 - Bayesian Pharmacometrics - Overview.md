@@ -20,6 +20,7 @@ used_by:
 aliases:
   - Stan and Torsten tutorial overview
   - Bayesian pharmacometrics tutorial Part I
+status: grounded
 ---
 
 # Margossian 2022 - Bayesian Pharmacometrics - Overview

@@ -42,6 +42,7 @@ used_by:
   - "[[The Typical Set and the Log Posterior Density]]"
   - "[[Computational Tools and Probabilistic Programming]]"
   - "[[Bayesian Estimation and Priors for MMM]]"
+status: grounded
 ---
 
 # MCMC Basics

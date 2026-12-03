@@ -20,6 +20,7 @@ aliases:
   - Sobolev tests uniformity
   - smeariness
   - score matching directional
+status: grounded
 ---
 
 # Pewsey 2021 - Inference, Uniformity Tests and Smeariness

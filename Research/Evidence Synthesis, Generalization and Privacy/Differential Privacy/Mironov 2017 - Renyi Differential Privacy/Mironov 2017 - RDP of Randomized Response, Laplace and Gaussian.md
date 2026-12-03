@@ -20,6 +20,7 @@ aliases:
   - RDP of Gaussian mechanism
   - RDP Laplace mechanism curve
   - RDP randomized response
+status: grounded
 ---
 
 # Mironov 2017 - RDP of Randomized Response, Laplace and Gaussian

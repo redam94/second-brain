@@ -24,6 +24,7 @@ aliases:
   - Warped Bayesian Quadrature
   - Uncertainty Sampling
   - Model Evidence Integration
+status: grounded
 ---
 
 # Active Bayesian Quadrature and Bayesian Monte Carlo
