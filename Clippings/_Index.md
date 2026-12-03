@@ -4,14 +4,14 @@ tags:
   - type/index
   - source/ingested
 parent: "[[_Vault_Index|Vault]]"
-date_updated: 2026-04-09
-concept_count: 13
+date_updated: 2026-12-02
+concept_count: 20
 ---
 
 # Clippings
 
 > [!abstract] Routing Summary
-> This folder contains web articles, tutorials, and saved content — raw source material that has been ingested into Research notes. Contains 13 files.
+> This folder contains web articles, tutorials, and saved content — raw source material that has been ingested into Research notes. Contains 20 files. Each has a status (inbox, processed or archived) and, once processed, processed_into links to the notes written from it.
 > - Need a PyMC tutorial on a specific topic? Check the list below
 > - Need the processed/annotated version? Follow the link to the corresponding Research note
 
@@ -29,6 +29,13 @@ concept_count: 13
 - [[Social Networks]] — PyMC / Statistical Rethinking Lecture 15 on dyadic network models
 - [[The Besag-York-Mollie Model for Spatial Data]] — PyMC tutorial on BYM spatial model
 - [[Unlock the Secrets of Causal Inference with a Master Class in Directed Acyclic Graphs]] — Article on DAGs for causal inference
+- [[15 - Synthetic Control — Causal Inference for the Brave and True]]
+- [[19. Simulated Method of Moments Estimation — Computational Methods for Economists using Python]]
+- [[Gauge theory]]
+- [[How to use Bayesian propensity scores and inverse probability weights]] — For mathematical and philosophical reasons, propensity scores and inverse probability weights don’t work in Bayesian inference.
+- [[Quantum field theory]]
+- [[Quantum mechanics]]
+- [[These Are Not the Effects You Are Looking For]] — This blog post provides an overview of the logic of statistical control, the fallacy of mutual adjustment, and a simulation-based illustration of correct and in
 
 ## See Also
 

@@ -8,6 +8,11 @@ created: 2026-06-25
 description: "This blog post provides an overview of the logic of statistical control, the fallacy of mutual adjustment, and a simulation-based illustration of correct and incorrect approaches to the interpretation of multivariable regression models in the social sciences."
 tags:
   - "clippings"
+status: processed
+processed_into:
+  - "[[Logic of Regression Adjustment]]"
+  - "[[Nuisance Parameter Bias Simulation]]"
+  - "[[Table 2 Fallacy]]"
 ---
 Notes About Assumptions
 

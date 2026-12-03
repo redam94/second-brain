@@ -7,6 +7,9 @@ created: 2026-04-10
 description:
 tags:
   - "clippings"
+status: processed
+processed_into:
+  - "[[Synthetic Control]]"
 ---
 ## 15 - Synthetic Control
 

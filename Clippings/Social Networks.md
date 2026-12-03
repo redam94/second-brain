@@ -7,6 +7,9 @@ created: 2026-04-09
 description: "This notebook is part of the PyMC port of the Statistical Rethinking 2023 lecture series by Richard McElreath. Video - Lecture 15 - Social Networks# Lecture 15 - Social Networks What Motivates Shar..."
 tags:
   - "clippings"
+status: processed
+processed_into:
+  - "[[Social Network Models]]"
 ---
 ## Social Networks
 
