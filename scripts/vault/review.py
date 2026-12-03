@@ -28,7 +28,7 @@ from pathlib import Path
 import common
 
 #: Folders whose notes are reviewed. Notes/ is the owner's own writing.
-REVIEW_DIRS = ("Research", "Questions-and-Answers")
+REVIEW_DIRS = ("Research", "Synthesis", "Questions-and-Answers")
 #: Statuses still waiting for the owner's review.
 QUEUE_STATUSES = ("ingested", "grounded")
 #: Statuses "mark" can set.

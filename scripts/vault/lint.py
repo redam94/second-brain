@@ -55,9 +55,10 @@ NAMED_FIXES = ("dependency-inverse",)
 
 REQUIRED_RESEARCH = ("title", "tags", "source", "doc_type", "date_ingested", "depends_on", "used_by", "aliases")
 REQUIRED_NOTES = ("title", "tags")
+REQUIRED_SYNTHESIS = ("title", "tags", "doc_type", "sources")
 SOURCELESS_DOC_TYPES = ("concept-note", "synthesis")
 LIST_FIELDS = frozenset({"depends_on", "used_by", "aliases"})
-LINK_FIELDS = ("depends_on", "used_by", "source", "parent")
+LINK_FIELDS = ("depends_on", "used_by", "source", "sources", "parent")
 #: field -> the field its counterpart note must carry.
 STATUS_LINK_FIELDS = {"disputed_by": "disputed_by", "superseded_by": "supersedes", "supersedes": "superseded_by"}
 #: Note roles that have leaked into doc_type; --fix knows how to repair these.
@@ -263,6 +264,10 @@ def check_frontmatter_required(v: Vault) -> Iterator[Finding]:
             if n.is_index or n.is_generated:
                 continue
             required = [f for f in REQUIRED_RESEARCH if not (f == "source" and n.doc_type in SOURCELESS_DOC_TYPES)]
+        elif top == "Synthesis":
+            if n.is_index or n.is_generated:
+                continue
+            required = list(REQUIRED_SYNTHESIS)
         elif top == "Notes":
             required = list(REQUIRED_NOTES)
         else:

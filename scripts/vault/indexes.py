@@ -21,7 +21,7 @@ import common
 
 INDEX_NAME = "_Index"
 #: Folders whose indexes are checked.
-INDEX_DIRS = ("Research", "Questions-and-Answers")
+INDEX_DIRS = ("Research", "Synthesis", "Questions-and-Answers")
 TOPICS_DIR = "Research"
 BLOCK_NAME = "unlisted"
 BLOCK_HEADING = "## Also in this folder"

@@ -32,7 +32,7 @@ import yaml
 ROOT_MARKER = "_Vault_Index.md"
 
 #: Folders holding knowledge notes (linted, searched, indexed).
-KNOWLEDGE_DIRS = ("Research", "Questions-and-Answers", "Notes")
+KNOWLEDGE_DIRS = ("Research", "Synthesis", "Questions-and-Answers", "Notes")
 #: Folders holding captured material waiting to be processed.
 CAPTURE_DIRS = ("Clippings", "Inbox")
 #: Directory names never descended into when looking for notes.
