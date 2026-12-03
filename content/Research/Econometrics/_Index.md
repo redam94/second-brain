@@ -59,6 +59,12 @@ concept_count: 77
 - Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices — Duffie & Singleton (1993), Econometrica 61(4):929–952: foundational Simulated Moments Estimator (SME) theory for time-series Markov asset-pricing models — geometric ergodicity, AUC condition, consistency, asymptotic normality
 - PSM-Rosenbaum-Rubin-Stuart-Survey — Survey synthesis: Rosenbaum & Rubin (1983) Biometrika, Rosenbaum & Rubin (1985) AmStat, Stuart (2010) Statistical Science, Imbens (2004) RESTAT — classical propensity score matching framework, algorithms, and balance diagnostics
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Econometrics/Learning Path|Learning Path]] — A reading order for the 103 notes of [[Research/Econometrics/_Index|Econometrics]], in 16 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — Bayesian perspective on regression and inference

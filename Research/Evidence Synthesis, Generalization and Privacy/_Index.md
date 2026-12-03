@@ -47,6 +47,12 @@ concept_count: 190
 
 All 24 PDFs are in this folder's `raw/` directory. Planned but not ingested: Cole & Stuart 2010 and Stuart et al. 2011 (PMC-only, behind a bot check); Egger et al. 1997 was replaced by Sterne et al. 2011 for the same reason.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Evidence Synthesis, Generalization and Privacy/Learning Path|Learning Path]] — A reading order for the 190 notes of [[Research/Evidence Synthesis, Generalization and Privacy/_Index|Evidence Synthesis, Generalization and Privacy]], in 9 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — false discovery, overfitting and simulation-based validation

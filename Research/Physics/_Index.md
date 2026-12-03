@@ -48,6 +48,12 @@ concept_count: 14
 - [[raw/Quantum field theory]] — Wikipedia: Quantum field theory (2026-04-10)
 - [[raw/Gauge theory]] — Wikipedia: Gauge theory (2026-04-10)
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Physics/Learning Path|Learning Path]] — A reading order for the 14 notes of [[Research/Physics/_Index|Physics]], in 6 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — Probabilistic reasoning (conceptual bridge)

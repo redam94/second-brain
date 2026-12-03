@@ -48,6 +48,12 @@ concept_count: 29
 ## Sources
 All PDFs are in `Machine Learning and AI/raw/`; each sub-topic index lists its own sources with arXiv ids.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Machine Learning and AI/Learning Path|Learning Path]] — A reading order for the 29 notes of [[Research/Machine Learning and AI/_Index|Machine Learning and AI]], in 9 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 - [[Research/Econometrics/Causal Machine Learning/_Index|Causal Machine Learning]] — DML, Neyman orthogonality, causal forests / GRF, R-learner
 - [[Research/Bayesian Statistics/Computation/Variational Inference/_Index|Variational Inference]] — ELBO, CAVI, ADVI, VAEs, normalizing flows, PSIS diagnostics

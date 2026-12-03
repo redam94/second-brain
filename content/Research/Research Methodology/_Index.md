@@ -93,6 +93,12 @@ concept_count: 39
 - rohrer-murayama-2023 — "These Are Not the Effects You Are Looking For" (Rohrer & Murayama, 2023, AMPPS 6(1))
 - These Are Not the Effects You Are Looking For — A. Jordan Nafa (2022), blog post: Table 2 Fallacy, logic of statistical control, mutual adjustment, simulation study with R/Python/Stan demonstrating nuisance parameter bias (2026-06-26)
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Research Methodology/Learning Path|Learning Path]] — A reading order for the 42 notes of [[Research/Research Methodology/_Index|Research Methodology]], in 11 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — Bayesian alternatives to p-value-based inference

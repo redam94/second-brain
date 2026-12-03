@@ -47,6 +47,12 @@ Concepts that span multiple sub-topics:
 - Foster et al 2020 - Unified Stochastic Gradient BOED — Foster et al., *A Unified Stochastic Gradient Approach to Designing Bayesian-Optimal Experiments*, AISTATS 2020. arXiv:1911.00294.
 - Rainforth et al 2023 - Modern Bayesian Experimental Design — Rainforth, Foster, Ivanova, Bickford Smith, *Modern Bayesian Experimental Design*, Statistical Science 2023. arXiv:2302.14545.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Bayesian Experimental Design/Learning Path|Learning Path]] — A reading order for the 28 notes of [[Research/Bayesian Experimental Design/_Index|Bayesian Experimental Design]], in 8 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — inference, computation, and decision analysis that BED builds on
 - [[Research/Research Methodology/Experimental Design/_Index|Experimental Design (frequentist)]] — the classical power-analysis counterpart

@@ -52,6 +52,12 @@ concept_count: 217
 - How to use Bayesian propensity scores and inverse probability weights — Andrew Heiss (2021-12-18): Liao-Zigler Bayesian IPW in R/brms
 - Li et al. - 2022 - Bayesian causal inference a critical review — Li, Ding & Mealli (2022): Bayesian causal inference critical review, *Phil. Trans. R. Soc. A* 381
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Bayesian Statistics/Learning Path|Learning Path]] — A reading order for the 216 notes of [[Research/Bayesian Statistics/_Index|Bayesian Statistics]], in 29 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Research Methodology/_Index|Research Methodology]] — Multiple comparisons, causal inference in advertising

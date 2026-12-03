@@ -63,3 +63,9 @@ Calibration <------> Validation
 |------|-------|---------------|---------------|
 | 2026-04-11 | calibration_ABM.pdf | 5 concept notes (HM+ABC framework, History Matching, ABC, UQ, Case Studies) | Calibration and Validation _Index, Calibration Methods _Index |
 | 2026-04-10 | 3 PDFs (abm_consumer, abm_human_behaviour, abm_word_of_mouth) | 29 concept notes, 16 index files | — |
+
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Agent-Based Modeling/Learning Path|Learning Path]] — A reading order for the 47 notes of [[Research/Agent-Based Modeling/_Index|Agent-Based Modeling]], in 8 stages.
+<!-- vault:unlisted:end -->

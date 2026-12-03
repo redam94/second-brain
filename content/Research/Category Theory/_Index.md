@@ -46,3 +46,9 @@ date_updated: 2026-06-28
 
 ## Sources
 - 1612.09375v2 — *Basic Category Theory*, Tom Leinster, Cambridge University Press 2014
+
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Category Theory/Learning Path|Learning Path]] — A reading order for the 27 notes of [[Research/Category Theory/_Index|Category Theory]], in 10 stages.
+<!-- vault:unlisted:end -->

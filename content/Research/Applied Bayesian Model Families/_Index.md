@@ -51,6 +51,12 @@ concept_count: 361
 
 All primary-source PDFs are in this folder's `raw/` directory.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Applied Bayesian Model Families/Learning Path|Learning Path]] — A reading order for the 361 notes of [[Research/Applied Bayesian Model Families/_Index|Applied Bayesian Model Families]], in 8 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — core inference, computation and workflow notes these clusters build on

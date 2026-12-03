@@ -55,6 +55,12 @@ concept_count: 5
 ## Sources
 - 1803.01422-NOTEARS — Zheng, Aragam, Ravikumar & Xing, *DAGs with NO TEARS: Continuous Optimization for Structure Learning*, NeurIPS 2018 (arXiv:1803.01422). Code: <https://github.com/xunzheng/notears>.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Causal Discovery/Learning Path|Learning Path]] — A reading order for the 10 notes of [[Research/Causal Discovery/_Index|Causal Discovery]], in 4 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 - [[Confirmatory Factor Analysis and SEM]] — structural equation models in the Bayesian setting
 - [[Spurious Association and Confounds]] — DAG semantics for causal inference

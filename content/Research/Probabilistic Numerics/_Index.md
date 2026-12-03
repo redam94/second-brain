@@ -48,6 +48,12 @@ Concepts that span multiple sub-topics:
 ## Sources
 - ProbabilisticNumerics — Philipp Hennig, Michael A. Osborne, Hans P. Kersting, *Probabilistic Numerics: Computation as Machine Learning*, **Cambridge University Press**, 2022. (Draft/pre-publication copy, 412 pp.)
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Probabilistic Numerics/Learning Path|Learning Path]] — A reading order for the 36 notes of [[Research/Probabilistic Numerics/_Index|Probabilistic Numerics]], in 13 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 - [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — the inference, GP, and conjugate-prior foundations PN reuses
 - [[Research/Bayesian Experimental Design/_Index|Bayesian Experimental Design]] — the expected-information-gain logic mirrored in active evaluation and acquisition functions

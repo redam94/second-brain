@@ -80,3 +80,9 @@ concept_count: 86
 - [[raw/Vaver Koehler 2011 - Measuring Ad Effectiveness Using Geo Experiments.pdf]] — Vaver & Koehler (Google, 2011), "Measuring Ad Effectiveness Using Geo Experiments": geo-based regression (GBR) design, randomization, spend perturbation, power/sample-size formula
 - [[raw/Kerman Wang Vaver 2017 - Time-Based Regression Geo Experiments.pdf]] — Kerman, Wang & Vaver (Google, 2017), "Estimating Ad Effectiveness using Geo Experiments in a Time-Based Regression Framework": TBR estimator underlying Google's open-source Matched Markets tool
 - [[raw/Blake Nosko Tadelis 2015 - Consumer Heterogeneity and Paid Search Effectiveness.pdf]] — Blake, Nosko & Tadelis (Econometrica 83(1), 2015; NBER WP 20171): eBay brand-keyword shutdowns and non-brand DMA geo experiment on paid search effectiveness
+
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Market Response Models/Learning Path|Learning Path]] — A reading order for the 86 notes of [[Research/Market Response Models/_Index|Market Response Models]], in 15 stages.
+<!-- vault:unlisted:end -->

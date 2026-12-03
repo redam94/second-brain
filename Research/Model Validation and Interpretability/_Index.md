@@ -79,6 +79,12 @@ concept_count: 186
 - [[raw/Strobl et al 2008 - Figure 4 Peptide Binding.jpg]] — Strobl et al. (2008) Figure 4, peptide-binding application.
 - [[raw/Zhang Vaver 2017 - Introduction to the Aggregate Marketing System Simulator.pdf]] — Zhang & Vaver (2017), Google technical report on AMSS.
 
+<!-- vault:unlisted:start -->
+## Also in this folder
+
+- [[Research/Model Validation and Interpretability/Learning Path|Learning Path]] — A reading order for the 186 notes of [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]], in 8 stages.
+<!-- vault:unlisted:end -->
+
 ## See Also
 
 - [[Research/Market Response Models/User-Level Ad Experiments/_Index|User-Level Ad Experiments]] — RCT benchmarks (Gordon et al. 2019, Lewis & Rao 2015, Blake et al. 2015)
