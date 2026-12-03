@@ -15,6 +15,9 @@ depends_on:
 used_by:
   - "[[Allcott 2015 - Microdata Extrapolation and the Prediction Failure]]"
   - "[[Allcott 2015 - Metadata Analysis of Site Selection Mechanisms]]"
+  - "[[Allcott 2015 - Motivating Evidence from Microfinance and Clinical Trials]]"
+  - "[[Allcott 2015 - Opower Program, Selection Mechanisms and Data]]"
+  - "[[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]]"
 aliases:
   - "external unconfoundedness"
   - "site selection bias definition"

@@ -27,6 +27,8 @@ used_by:
   - "[[Strobl 2007 - RF Importance Measures and the cforest Alternative]]"
   - "[[Breiman 2001 - Occam Dilemma and Random Forests vs Single Trees]]"
   - "[[Model Validation and Interpretability - Overview]]"
+  - "[[Hooker Mentch Zhou 2021 - Extrapolation Mechanism in Forests and Neural Nets]]"
+  - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview]]"
 aliases:
   - Causal Forest
   - Causal Forests

@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Molina 2015 - Spatial and Spatio-Temporal Fay-Herriot Models]]"
   - "[[Molina 2015 - Bayesian Fay-Herriot, Surprise Maps and Variance Functions (Concept Note)]]"
+  - "[[Molina 2015 - Unit-Level BHF Model and EB for Nonlinear Parameters]]"
 aliases:
   - "Fay-Herriot model"
   - "EBLUP"

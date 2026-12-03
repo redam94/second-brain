@@ -28,6 +28,13 @@ used_by:
   - "[[Heath 2015 - Review of Expected Value of Information Methods - Overview]]"
   - "[[Vickers 2019 - Step-by-Step Guide to Decision Curve Analysis - Overview]]"
   - "[[Philip 2020 - Extreme Event Attribution Protocol - Overview]]"
+  - "[[Value of Information Concept Note - EVPI, EVPPI and EVSI]]"
+  - "[[Heath 2015 - Net Benefit, EVPI and EVPPI Definitions]]"
+  - "[[Hullman 2015 - Hypothetical Outcome Plots - Overview]]"
+  - "[[Kay 2016 - When-ish is My Bus - Overview]]"
+  - "[[Vickers 2019 - Net Benefit and Threshold Probability]]"
+  - "[[Dose-Response with Weather Covariates in Long-Term Field Trials (Concept Note)]]"
+  - "[[Population PK Dosing Decisions from the Posterior (Concept Note)]]"
 ---
 
 # Decision Analysis

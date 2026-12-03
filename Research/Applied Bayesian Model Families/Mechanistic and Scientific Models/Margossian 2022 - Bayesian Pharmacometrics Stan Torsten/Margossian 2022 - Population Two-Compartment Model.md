@@ -16,6 +16,7 @@ depends_on:
   - "[[Hierarchical Models]]"
 used_by:
   - "[[Population PK Dosing Decisions from the Posterior (Concept Note)]]"
+  - "[[Margossian 2022 - Nonlinear PKPD and ODE Solvers]]"
 aliases:
   - population PK model
   - nonlinear mixed-effects model Bayesian

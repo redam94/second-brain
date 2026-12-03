@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Krause 2008 - Entropy versus Mutual Information Criteria]]"
   - "[[Krause 2008 - Greedy Algorithm and the 1-1 over e Guarantee]]"
+  - "[[Value of Information Concept Note - Kriging with Known Measurement Error and EVSI for Monitor Siting]]"
 aliases:
   - GP posterior variance independent of observations
 ---

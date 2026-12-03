@@ -16,6 +16,8 @@ depends_on:
   - "[[Wang 2018 - Evaluation Protocol and Scoring]]"
 used_by:
   - "[[Wang 2018 - Diagnostic Results and Analysis]]"
+  - "[[Wang 2018 - Appendices and Implementation Details]]"
+  - "[[Wang 2018 - GLUE - Overview]]"
 aliases:
   - GLUE baselines
   - GLUE Table 4

@@ -23,6 +23,7 @@ used_by:
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Wasserman Zhou 2010 - Rate Tables, Simulation and Open Questions]]"
+  - "[[TBR Design Sensitivity and the Stationarity Assumption]]"
 aliases:
   - Geo-Based Regression
   - GBR

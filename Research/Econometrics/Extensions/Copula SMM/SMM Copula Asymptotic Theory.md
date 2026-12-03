@@ -20,6 +20,7 @@ depends_on:
 used_by:
   - "[[SMM Copula Specification Testing]]"
   - "[[SMM Copula Simulation and Application]]"
+  - "[[Practical Issues in Simulation Estimation]]"
 aliases:
   - SMM Copula Consistency
   - SMM Copula Asymptotic Normality

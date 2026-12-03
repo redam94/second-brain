@@ -22,6 +22,8 @@ used_by:
   - "[[Convergence and Priors in Bayesian Quadrature]]"
   - "[[Active Bayesian Quadrature and Bayesian Monte Carlo]]"
   - "[[Lessons from Integration]]"
+  - "[[Bayesian Optimisation]]"
+  - "[[Value Loss and Entropy Search]]"
 aliases:
   - BQ
   - Bayesian Quadrature Posterior

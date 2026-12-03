@@ -22,6 +22,7 @@ depends_on:
 used_by:
   - "[[LLM-BN Decision Support Application]]"
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
+  - "[[Liu 2025 - Overview]]"
 aliases:
   - dual-LLM elicitation
   - LLM causal structure discovery

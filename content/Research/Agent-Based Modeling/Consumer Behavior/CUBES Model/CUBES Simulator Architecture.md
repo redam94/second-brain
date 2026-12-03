@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[Behavioral Attitudes in CUBES]]"
   - "[[Genetic Algorithm Calibration for ABM]]"
+  - "[[Imitation and Conditioning Processes]]"
 aliases:
   - CUBES
   - CUstomer BEhavior Simulator

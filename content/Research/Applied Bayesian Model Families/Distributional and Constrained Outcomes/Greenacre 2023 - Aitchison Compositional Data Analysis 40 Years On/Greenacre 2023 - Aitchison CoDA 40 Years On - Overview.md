@@ -17,6 +17,7 @@ used_by:
   - "[[Greenacre 2023 - Tellus Application, Variable Selection and Correspondence Analysis]]"
   - "[[Greenacre 2023 - Wide Data, Zeros and Quasi-Coherence]]"
   - "[[Greenacre 2023 - Compositional Outcome Models in PyMC]]"
+  - "[[Tsagris 2018 - Dirichlet Regression with Zeros - Overview]]"
 aliases:
   - Greenacre Grunsky Bacon-Shone Erb Quinn 2023
   - Aitchison CoDA reappraisal

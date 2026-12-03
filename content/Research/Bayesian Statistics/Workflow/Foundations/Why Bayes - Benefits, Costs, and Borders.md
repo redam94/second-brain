@@ -18,6 +18,8 @@ used_by:
   - "[[Varieties of Bayesian Theory]]"
   - "[[From Inference to Data Analysis to Workflow]]"
   - "[[Generative and Partially Generative Models]]"
+  - "[[Statistical and Computational Workflow for Bayesians and Non-Bayesians]]"
+  - "[[There Is No Safe Haven]]"
 aliases:
   - "Why Bayes?"
   - "On the borders of Bayes"

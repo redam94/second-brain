@@ -21,6 +21,10 @@ used_by:
   - "[[Posterior Predictive Checking]]"
   - "[[Poststratification]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Designing Simulated-Data Experiments]]"
+  - "[[Simulating an Underlying Process, Data Collection, and Inference]]"
+  - "[[Using a Fitted Model for Decision Analysis - Classification Competition]]"
+  - "[[Visualizing High-Dimensional Inference]]"
 aliases:
   - "Simulate first summarize last"
   - "Propagating uncertainty"

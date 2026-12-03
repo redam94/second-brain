@@ -26,6 +26,9 @@ used_by:
   - "[[AMSS Ground Truth - Counterfactual Scenarios and Simulated ROAS]]"
   - "[[Chan Perry 2017 - MMM Data Limitations (156 Rows, Correlated Channels, Narrow Spend Range)]]"
   - "[[Blake 2015 - ROI Derivation from Experimental Log-Sales Effects]]"
+  - "[[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]"
+  - "[[Jin 2017 MMM - Simulated ROAS, mROAS and Optimization Results]]"
+  - "[[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]]"
 aliases:
   - ROAS
   - mROAS

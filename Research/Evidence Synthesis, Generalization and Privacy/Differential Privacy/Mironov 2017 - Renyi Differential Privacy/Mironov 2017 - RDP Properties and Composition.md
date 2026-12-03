@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Mironov 2017 - From RDP to Approximate DP and Advanced Composition]]"
   - "[[Mironov 2017 - RDP of Randomized Response, Laplace and Gaussian]]"
+  - "[[Mironov 2017 - Renyi Differential Privacy - Overview]]"
 aliases:
   - RDP post-processing and composition
   - RDP bad outcomes guarantee

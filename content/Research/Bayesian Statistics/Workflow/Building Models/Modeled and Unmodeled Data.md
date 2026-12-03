@@ -22,6 +22,8 @@ used_by:
   - "[[Designing Simulated-Data Experiments]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
+  - "[[Poststratification]]"
+  - "[[Simulation to Express Uncertainty]]"
 aliases:
   - "Five kinds of variable"
   - "Unmodeled parameters"

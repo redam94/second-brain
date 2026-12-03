@@ -27,6 +27,7 @@ used_by:
   - "[[From ITT to Treatment-on-the-Treated in Ad Experiments]]"
   - "[[User-Level Ad Experiments - Overview]]"
   - "[[Predicted Ghost Ads and Ghost Bids Mechanics]]"
+  - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
 ---
 
 # Local Average Treatment Effects

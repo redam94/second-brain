@@ -20,7 +20,8 @@ source_location: "Ch. 7, Sec. 7.3, pp. 309-314"
 depends_on:
   - "[[Multivariate Persistence and Cointegration]]"
   - "[[Reaction Functions and Competitive Dynamics]]"
-used_by: []
+used_by:
+  - "[[Granger 2003 - Granger Causality and Its Link to Cointegration]]"
 ---
 
 # Empirical Causal Ordering

@@ -29,6 +29,7 @@ used_by:
   - "[[Price and Distribution Effects]]"
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
+  - "[[Granger 2003 - Spurious Regression and Cointegration - Overview]]"
 ---
 
 # Multivariate Persistence and Cointegration

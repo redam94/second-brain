@@ -22,6 +22,8 @@ used_by:
   - "[[Further Topics in ODE Solvers]]"
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Chen 2018 - Adjoint Sensitivity Method]]"
+  - "[[Chen 2018 - Neural ODEs - Overview]]"
+  - "[[Perturbative ODE Solvers]]"
 aliases:
   - ODE Filter
   - EKF0

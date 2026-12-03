@@ -19,6 +19,8 @@ used_by:
   - "[[Classical Quadrature as Inference]]"
   - "[[Active Bayesian Quadrature and Bayesian Monte Carlo]]"
   - "[[Lessons from Integration]]"
+  - "[[Solving ODEs as Inference]]"
+  - "[[Kernel Quadrature and Kernel Means]]"
 aliases:
   - Numerical Integration
   - Quadrature Problem

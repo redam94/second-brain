@@ -26,6 +26,7 @@ used_by:
   - "[[Parameter Estimation in Market Response]]"
   - "[[Implementation of Market Response Models]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
+  - "[[Single Marketing Time Series]]"
 ---
 
 # Design of Dynamic Response Models

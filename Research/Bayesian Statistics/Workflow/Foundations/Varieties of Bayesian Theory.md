@@ -19,6 +19,10 @@ used_by:
   - "[[Stacking and Predictive Model Averaging]]"
   - "[[From Inference to Decision]]"
   - "[[Q - Does Peeking Matter for a Bayesian]]"
+  - "[[Statistical and Computational Workflow for Bayesians and Non-Bayesians]]"
+  - "[[Model Selection and Overfitting]]"
+  - "[[From Inference to Data Analysis to Workflow]]"
+  - "[[There Is No Safe Haven]]"
 aliases:
   - "M-open vs M-closed"
   - "M-closed framework"

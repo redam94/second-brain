@@ -20,6 +20,8 @@ depends_on:
 used_by:
   - "[[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]]"
   - "[[Bayesian Media Mix Modeling - Overview]]"
+  - "[[Morris et al 2019 - Applying ADEMP to Marketing-Model Validation]]"
+  - "[[AMSS Hidden-State Consumer Segmentation and Migration Formalism]]"
 aliases:
   - AMSS
   - Aggregate Marketing System Simulator (AMSS)

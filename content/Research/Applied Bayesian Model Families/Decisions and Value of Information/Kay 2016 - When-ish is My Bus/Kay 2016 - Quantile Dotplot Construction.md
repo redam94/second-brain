@@ -15,6 +15,7 @@ depends_on:
   - "[[Kay 2016 - Transit User Survey and Design Requirements]]"
 used_by:
   - "[[Kay 2016 - Experiment Beta Regression and Results]]"
+  - "[[Value of Information Concept Note - Showing Uncertainty and Choosing a Display]]"
 aliases:
   - Quantile dotplot
   - Wilkinson dotplot of quantiles

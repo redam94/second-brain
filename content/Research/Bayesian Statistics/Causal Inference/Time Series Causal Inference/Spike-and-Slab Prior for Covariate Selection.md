@@ -22,6 +22,7 @@ used_by:
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
   - "[[Stability Paths and the Stable-Variable Set]]"
   - "[[Stability Selection (Meinshausen Buhlmann 2010) - Bibliography and Cited Works]]"
+  - "[[CausalImpact Empirical Application]]"
 aliases:
   - spike-and-slab prior
   - Bayesian variable selection BSTS

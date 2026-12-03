@@ -36,6 +36,11 @@ used_by:
   - "[[De Blasi 2015 - Gibbs-Type Priors - Overview]]"
   - "[[Griffiths 2011 - The Indian Buffet Process - Overview]]"
   - "[[Concept - Latent Class and Dirichlet Process Models for Multiple Systems Estimation]]"
+  - "[[Blei 2003 - Latent Dirichlet Allocation - Overview]]"
+  - "[[Confirmatory Factor Analysis and SEM]]"
+  - "[[Copula Estimation]]"
+  - "[[Generalized Linear Models]]"
+  - "[[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]]"
 ---
 
 # Nonparametric Models Overview

@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Philip 2020 - Trend Models and Natural Variability]]"
   - "[[Philip 2020 - Bayesian GEV Attribution in PyMC]]"
+  - "[[Concept Notes - Log-Pearson III Flood Frequency and Historic Floods]]"
 aliases:
   - generalized extreme value
   - GEV

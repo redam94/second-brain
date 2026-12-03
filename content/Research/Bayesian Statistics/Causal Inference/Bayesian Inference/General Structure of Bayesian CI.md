@@ -18,6 +18,9 @@ used_by:
   - "[[Bayesian Outcome Models]]"
   - "[[Propensity Score in Bayesian CI]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
+  - "[[Instrumental Variables and Principal Stratification]]"
+  - "[[Sensitivity Analysis in Observational Studies]]"
+  - "[[Time-Varying Treatments and G-computation]]"
 aliases:
   - Bayesian causal inference structure
   - Bayesian factorization causal

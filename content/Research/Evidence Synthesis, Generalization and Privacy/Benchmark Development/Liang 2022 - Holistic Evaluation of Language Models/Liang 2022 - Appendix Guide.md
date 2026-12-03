@@ -12,7 +12,8 @@ folder: "Evidence Synthesis, Generalization and Privacy/Benchmark Development/Li
 doc_type: paper
 depends_on:
   - "[[Liang 2022 - HELM - Overview]]"
-used_by: []
+used_by:
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM appendices
   - HELM appendix map

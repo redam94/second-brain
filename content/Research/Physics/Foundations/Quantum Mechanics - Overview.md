@@ -15,6 +15,7 @@ used_by:
   - "[[Quantum Mechanics - Mathematical Formalism]]"
   - "[[Quantum Mechanics - Key Phenomena]]"
   - "[[Quantum Field Theory - Overview]]"
+  - "[[Gauge Theory - Overview]]"
 aliases:
   - QM overview
   - quantum theory

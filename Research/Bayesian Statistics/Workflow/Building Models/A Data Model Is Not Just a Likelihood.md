@@ -18,6 +18,9 @@ used_by:
   - "[[Generative and Partially Generative Models]]"
   - "[[Prior Predictive Checking]]"
   - "[[Incremental Development and Testing - Black Cat Adoptions]]"
+  - "[[Specifying the Data Model and the Prior]]"
+  - "[[Debugging a Model - World Cup Football]]"
+  - "[[Simulation-Based and Amortized Inference]]"
 aliases:
   - "Likelihood vs data model"
   - "Censoring and the likelihood"

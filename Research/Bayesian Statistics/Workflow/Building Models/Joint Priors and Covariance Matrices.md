@@ -20,6 +20,8 @@ used_by:
   - "[[Prior Predictive Checking]]"
   - "[[Bayesian Gaussian Graphical Models - G-Wishart and Neighbourhood Selection]]"
   - "[[Li 2019 - Graphical Horseshoe Estimator - Overview]]"
+  - "[[Big Data Need Big Models]]"
+  - "[[Model Expansion - Predictive Consistency and Coherence]]"
 aliases:
   - "Piranha principle"
   - "LKJ prior"

@@ -15,6 +15,7 @@ depends_on:
   - "[[Mean-Field Family and Coordinate Ascent VI (CAVI)]]"
 used_by:
   - "[[Blei 2003 - Smoothed LDA, Examples and Experiments]]"
+  - "[[Concept - Neural and Embedding Topic Models]]"
 aliases:
   - "LDA variational EM"
   - "LDA variational inference"

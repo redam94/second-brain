@@ -25,6 +25,7 @@ used_by:
   - "[[Variational Inference - Overview]]"
   - "[[Diagnosing Variational Inference (PSIS k-hat and VSBC)]]"
   - "[[The ELBO and KL Divergence Minimization]]"
+  - "[[Nested Estimation and Nested Monte Carlo]]"
 ---
 
 # Introduction to Bayesian Computation

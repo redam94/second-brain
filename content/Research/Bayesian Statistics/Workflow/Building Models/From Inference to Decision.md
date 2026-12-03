@@ -23,6 +23,8 @@ used_by:
   - "[[Q - Does Peeking Matter for a Bayesian]]"
   - "[[Q - Optimizing Media Spend on CLV with Delayed Feedback]]"
   - "[[Vickers 2019 - Net Benefit and Threshold Probability]]"
+  - "[[Heath 2015 - Review of Expected Value of Information Methods - Overview]]"
+  - "[[Approximate Algorithms and Approximate Models]]"
 aliases:
   - "ORBITA"
   - "Heart stents study"

@@ -18,6 +18,7 @@ used_by:
   - "[[Word of Mouth Mechanisms]]"
   - "[[Opinion Leaders and Social Influence]]"
   - "[[Market Share Equilibrium and Lock-In]]"
+  - "[[Behavioral Primitives and Thresholds]]"
 aliases:
   - Imitation process
   - Conditioning process

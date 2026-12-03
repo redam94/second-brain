@@ -16,6 +16,7 @@ depends_on:
   - "[[Deng 2009 - Dataset Properties and Comparison with Other Datasets]]"
 used_by:
   - "[[Wang 2018 - GLUE - Overview]]"
+  - "[[Deng 2009 - ImageNet - Overview]]"
 aliases:
   - ImageNet applications
   - tree-max classifier

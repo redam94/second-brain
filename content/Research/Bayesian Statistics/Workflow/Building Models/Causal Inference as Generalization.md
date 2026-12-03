@@ -20,6 +20,7 @@ depends_on:
 used_by:
   - "[[From Inference to Decision]]"
   - "[[Statistical and Scientific Inference]]"
+  - "[[Comparing Models Visually]]"
 aliases:
   - "SATE and PATE"
   - "Sample average treatment effect"

@@ -22,6 +22,12 @@ used_by:
   - "[[Influence of Likelihood and Prior]]"
   - "[[Prior Specification for Regression Models - Sleep Study]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
+  - "[[Specifying the Data Model and the Prior]]"
+  - "[[Tail Behavior and Prior-Likelihood Conflict]]"
+  - "[[Models for Regression Coefficients - Student Grades]]"
+  - "[[Failure Modes and Steps Forward]]"
+  - "[[Initial Values, Adaptation, and Warmup]]"
+  - "[[Modeling Ideas to Address Computing Problems]]"
 aliases:
   - "Weakly informative priors"
   - "Noninformative priors"

@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Paun 2018 - Partially Pooled Models Hierarchical D&S ItemDiff LogRndEff]]"
   - "[[Hui-Walter and Latent Class Models for Diagnostic Tests (Concept Note)]]"
+  - "[[Paun 2018 - Evaluation Protocol and Results Tables]]"
 aliases:
   - Dawid-Skene model
   - MACE annotation model

@@ -35,6 +35,9 @@ used_by:
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
   - "[[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]]"
   - "[[Abadi 2016 - MNIST and CIFAR-10 Experiments]]"
+  - "[[Cross Validation Checking]]"
+  - "[[Model Selection Using Predictive Performance]]"
+  - "[[Model Selection and Exploratory Analysis]]"
 ---
 
 # Overfitting and Information Criteria

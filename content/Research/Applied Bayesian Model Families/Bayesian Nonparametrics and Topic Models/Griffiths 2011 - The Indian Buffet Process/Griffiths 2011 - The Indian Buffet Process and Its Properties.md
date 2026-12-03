@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Griffiths 2011 - Gibbs Sampling and the Linear-Gaussian Model]]"
   - "[[Griffiths 2011 - Applications of the IBP]]"
+  - "[[Griffiths 2011 - Two-Parameter IBP, Stick-Breaking and Beta Process]]"
 aliases:
   - "Indian buffet process"
   - "IBP"

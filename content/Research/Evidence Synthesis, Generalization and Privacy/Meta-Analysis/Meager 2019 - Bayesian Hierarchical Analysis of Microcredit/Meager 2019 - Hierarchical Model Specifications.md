@@ -17,6 +17,7 @@ used_by:
   - "[[Meager 2019 - Bayesian Estimation, Priors and Computation]]"
   - "[[Meager 2019 - Pooling Factors and Measuring External Validity]]"
   - "[[Meager 2019 - Average Treatment Effects - Results]]"
+  - "[[Meager 2019 - Covariates - Prior Business Experience and Site-Level Ridge]]"
 aliases:
   - "Rubin 1981 hierarchical model for site effects"
   - "Full-data hierarchical models with control means and covariates"

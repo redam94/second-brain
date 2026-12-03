@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Teh 2010 - DP Mixture Models and Applications]]"
   - "[[Griffiths 2011 - Two-Parameter IBP, Stick-Breaking and Beta Process]]"
+  - "[[Concept - DP Mixtures for Image Segmentation]]"
 aliases:
   - "Sethuraman construction"
   - "GEM distribution"

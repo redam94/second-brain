@@ -15,6 +15,7 @@ depends_on:
   - "[[Blei 2003 - Related Models and the Topic Simplex]]"
 used_by:
   - "[[Blei 2003 - LDA Beyond Text Baskets and Sessions]]"
+  - "[[Concept - Topic Model Evaluation and Stability]]"
 aliases:
   - "LDA perplexity experiments"
   - "LDA smoothing"

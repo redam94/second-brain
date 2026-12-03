@@ -20,6 +20,7 @@ used_by:
   - "[[Fitting Simpler Models for Computational Purposes]]"
   - "[[Sampling Problems with Latent Variables - No Vehicles in the Park]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
+  - "[[Incremental Development and Testing - Black Cat Adoptions]]"
 aliases:
   - "Meeting in the middle"
   - "QR decomposition"

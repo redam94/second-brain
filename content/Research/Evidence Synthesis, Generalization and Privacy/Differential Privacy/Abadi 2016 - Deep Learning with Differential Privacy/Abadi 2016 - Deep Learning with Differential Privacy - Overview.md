@@ -17,6 +17,8 @@ depends_on:
 used_by:
   - "[[Mironov 2017 - Renyi Differential Privacy - Overview]]"
   - "[[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]"
+  - "[[Abadi 2016 - DP Background and Gaussian Mechanism]]"
+  - "[[Abadi 2016 - Related Work, Limitations and Marketing Relevance]]"
 aliases:
   - Abadi et al 2016 overview
   - DP-SGD paper overview

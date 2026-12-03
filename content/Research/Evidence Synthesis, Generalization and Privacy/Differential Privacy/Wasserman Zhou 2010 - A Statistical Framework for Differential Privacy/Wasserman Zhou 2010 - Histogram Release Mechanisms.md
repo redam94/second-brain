@@ -16,6 +16,7 @@ depends_on:
   - "[[Dwork 2006 - Sensitivity and the Laplace Mechanism]]"
 used_by:
   - "[[Wasserman Zhou 2010 - Rate Tables, Simulation and Open Questions]]"
+  - "[[Wasserman Zhou 2010 - Orthogonal Series Density Estimation]]"
 aliases:
   - Smoothed histogram release
   - Perturbed histogram release

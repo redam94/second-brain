@@ -17,6 +17,7 @@ used_by:
   - "[[Caron 2012 - Bradley-Terry Likelihood and Latent Exponential Augmentation]]"
   - "[[Caron 2012 - Home Advantage, Ties and Team Comparisons]]"
   - "[[Caron 2012 - Plackett-Luce Model for Full Rankings]]"
+  - "[[Elo, Glicko and TrueSkill - Dynamic Skill Ratings (Concept Note)]]"
 aliases:
   - Caron and Doucet Generalized Bradley-Terry
 ---

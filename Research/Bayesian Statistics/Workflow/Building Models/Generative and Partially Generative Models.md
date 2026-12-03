@@ -19,6 +19,9 @@ used_by:
   - "[[Modeled and Unmodeled Data]]"
   - "[[Causal Inference as Generalization]]"
   - "[[Statistical and Scientific Inference]]"
+  - "[[Joint Priors and Covariance Matrices]]"
+  - "[[Prior Distributions]]"
+  - "[[Simulation-Based and Amortized Inference]]"
 aliases:
   - "Ladder of generativity"
   - "Partially generative models"

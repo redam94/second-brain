@@ -27,6 +27,12 @@ used_by:
   - "[[AMSS Traditional Media Module (Reach, Frequency, Hill Effect)]]"
   - "[[Chan Perry 2017 - MMM Data Limitations (156 Rows, Correlated Channels, Narrow Spend Range)]]"
   - "[[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]]"
+  - "[[Jin 2017 MMM - Prior Sensitivity Experiments on Beta and Half-Saturation]]"
+  - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
+  - "[[Jin 2017 MMM - Sample Size vs Bias Study (Two vs Sixty Years)]]"
+  - "[[Jin 2017 MMM - Simulation Design, Signal Strength and Priors]]"
+  - "[[Chan Perry 2017 - MMM Data Sources and the Additive Regression Specification]]"
+  - "[[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]]"
 aliases:
   - Hill Function
   - Shape Effect

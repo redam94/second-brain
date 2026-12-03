@@ -14,6 +14,7 @@ depends_on:
   - "[[Hullman 2015 - Hypothetical Outcome Plots - Overview]]"
 used_by:
   - "[[Hullman 2015 - Study Design and Distribution Tables]]"
+  - "[[Value of Information Concept Note - Showing Uncertainty and Choosing a Display]]"
 aliases:
   - Hypothetical outcome plot definition
   - Error bar misinterpretation

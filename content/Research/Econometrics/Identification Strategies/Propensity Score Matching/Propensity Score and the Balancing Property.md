@@ -20,6 +20,7 @@ used_by:
   - "[[Common Support and Overlap]]"
   - "[[Conformal Inference for Counterfactuals and ITEs]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
+  - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
 aliases:
   - Propensity Score
   - Rosenbaum-Rubin Theorem

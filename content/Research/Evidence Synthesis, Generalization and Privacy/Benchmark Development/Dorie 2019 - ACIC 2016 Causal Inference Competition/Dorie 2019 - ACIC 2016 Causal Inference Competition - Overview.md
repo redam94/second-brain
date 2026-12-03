@@ -16,6 +16,7 @@ used_by:
   - "[[Dorie 2019 - Simulation Design and Knobs]]"
   - "[[Dorie 2019 - Evaluation Metrics and Results by Method]]"
   - "[[Dorie 2019 - Discussion, Lessons and Marketing Measurement Relevance]]"
+  - "[[Dorie 2019 - Motivation and Shortcomings of Method Comparisons]]"
 aliases:
   - ACIC 2016 competition
   - Is Your SATT Where It's At

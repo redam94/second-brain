@@ -24,6 +24,7 @@ used_by:
   - "[[Design of Dynamic Response Models]]"
   - "[[Parameter Estimation in Market Response]]"
   - "[[Implementation of Market Response Models]]"
+  - "[[Carryover Effects and Distributed Lags]]"
 ---
 
 # Design of Static Response Models

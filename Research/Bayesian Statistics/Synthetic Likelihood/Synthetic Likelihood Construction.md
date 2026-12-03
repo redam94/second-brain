@@ -18,6 +18,8 @@ depends_on:
 used_by:
   - "[[Nicholson's Blowfly Application]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[Chaos, Rough Likelihoods and Data Assimilation (Concept Note)]]"
+  - "[[Synthetic Likelihood - Overview]]"
 aliases:
   - synthetic likelihood estimator
   - log synthetic likelihood

@@ -18,6 +18,8 @@ used_by:
   - "[[Viechtbauer 2010 - Fitting Models with rma, Moderators and Knapp-Hartung]]"
   - "[[IntHout 2014 - HKSJ and DerSimonian-Laird Formal Specification]]"
   - "[[Roever 2020 - Posterior Predictive Checks and Frequentist Connection]]"
+  - "[[IntHout 2014 - HKSJ vs DerSimonian-Laird Random-Effects Meta-Analysis - Overview]]"
+  - "[[Viechtbauer 2010 - Technical Details, Validation and Package Comparison]]"
 aliases:
   - DerSimonian-Laird estimator
   - Higgins-Thompson I2 and H2

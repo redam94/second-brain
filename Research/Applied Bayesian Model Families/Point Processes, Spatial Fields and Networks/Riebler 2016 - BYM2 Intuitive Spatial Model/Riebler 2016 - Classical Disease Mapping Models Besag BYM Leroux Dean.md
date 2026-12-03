@@ -13,6 +13,7 @@ doc_type: paper
 depends_on:
 used_by:
   - "[[Riebler 2016 - Scaling and the BYM2 Construction]]"
+  - "[[Riebler 2016 - BYM2 Intuitive Spatial Model - Overview]]"
 aliases:
   - "Besag model"
   - "Leroux model"

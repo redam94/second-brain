@@ -25,6 +25,7 @@ depends_on:
 used_by:
   - "[[Dillon et al - Non-Confounding Redundancy and the Control-or-Drop Rule]]"
   - "[[Dillon et al - Unobserved Confounding and Quasi-Experimental Remedies]]"
+  - "[[Dillon et al - Summary, Limitations and Marketing Implications]]"
 aliases:
   - Double ML for SHAP Drivers
   - LinearDML Ad Spend Example

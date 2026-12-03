@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[MacKenzie 2002 - Simulation Study and Maryland Anuran Results]]"
   - "[[MacKenzie 2002 - Extensions, Design Guidance and PyMC Sketch]]"
+  - "[[Concept - Marginalising Latent Discrete Counts for HMC]]"
+  - "[[MacKenzie 2002 - Site Occupancy with Imperfect Detection - Overview]]"
 aliases:
   - single-season occupancy likelihood
   - MacKenzie occupancy likelihood

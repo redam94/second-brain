@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
   - "[[Liang 2022 - Findings 14 to 25 Targeted Evaluations and Prompting]]"
+  - "[[Liang 2022 - Findings 1 to 13 Core Scenarios]]"
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM 30 models
   - HELM 5-shot prompting

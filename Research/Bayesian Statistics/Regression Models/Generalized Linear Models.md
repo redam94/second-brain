@@ -28,6 +28,12 @@ used_by:
   - "[[Moderation Analysis]]"
   - "[[Reward Modeling from Human Preferences]]"
   - "[[Stasinopoulos 2007 - GAMLSS Model Framework]]"
+  - "[[Stasinopoulos 2007 - GAMLSS in R - Overview]]"
+  - "[[Factor Analysis and PPCA]]"
+  - "[[Social Network Models]]"
+  - "[[Hierarchical Linear Models]]"
+  - "[[Bioassay - A First Probabilistic Program]]"
+  - "[[Multiple-Choice Exam - A Full Workflow Walkthrough]]"
 ---
 
 # Generalized Linear Models

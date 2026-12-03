@@ -16,6 +16,7 @@ used_by:
   - "[[Rizopoulos 2016 - Association Structures and Transformation Functions]]"
   - "[[Rizopoulos 2016 - Dynamic Predictions and Bayesian Model Averaging]]"
   - "[[Rizopoulos 2016 - JMbayes Joint Models Overview]]"
+  - "[[Rizopoulos 2016 - PBC Basic Joint Model and Extended Longitudinal Outcomes]]"
 aliases:
   - "joint model longitudinal survival"
   - "shared random effects hazard"

@@ -16,6 +16,7 @@ used_by:
   - "[[Bareinboim 2016 - SCM Principles and Confounding Bias]]"
   - "[[Bareinboim 2016 - Sample Selection Bias and Recoverability]]"
   - "[[Bareinboim 2016 - Transportability and Data Fusion]]"
+  - "[[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]"
 aliases:
   - Causal inference and the data-fusion problem
   - Bareinboim Pearl PNAS 2016

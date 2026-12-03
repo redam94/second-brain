@@ -17,6 +17,8 @@ depends_on:
 used_by:
   - "[[Chipman 2010 - Backfitting MCMC and Posterior Inference]]"
   - "[[Chipman 2010 - Probit BART for Classification]]"
+  - "[[Chipman 2010 - Extensions, Discussion and Practical Use]]"
+  - "[[Chipman 2010 - Predictive Bake-Off and Friedman Simulations]]"
 aliases:
   - BART prior
   - BART regularization prior

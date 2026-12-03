@@ -27,6 +27,7 @@ used_by:
   - "[[Social Network Models]]"
   - "[[Bürkner 2021 - Bayesian IRT with brms Overview]]"
   - "[[Bürkner 2021 - Covariates and Differential Item Functioning]]"
+  - "[[DAG Structure Learning Problem]]"
 ---
 
 # Confirmatory Factor Analysis and Structural Equation Models

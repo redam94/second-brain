@@ -19,6 +19,8 @@ used_by:
   - "[[Choosing an Initial Model]]"
   - "[[Topology of Models]]"
   - "[[Statistical and Scientific Inference]]"
+  - "[[Statistical and Computational Workflow for Bayesians and Non-Bayesians]]"
+  - "[[Computational Tools and Probabilistic Programming]]"
 aliases:
   - "Figure 2.1"
   - "The Bayesian workflow diagram"

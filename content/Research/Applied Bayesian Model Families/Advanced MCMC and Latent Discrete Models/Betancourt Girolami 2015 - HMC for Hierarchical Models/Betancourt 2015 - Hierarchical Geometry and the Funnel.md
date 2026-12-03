@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Betancourt 2015 - Gibbs, Random-Walk Metropolis and Reparameterisation]]"
   - "[[Betancourt 2015 - Euclidean HMC Weaknesses - Step Size and Density Variation]]"
+  - "[[Stochastic Volatility and the Inference Frontier]]"
 aliases:
   - "Funnel distribution"
   - "Hierarchical model pathologies"

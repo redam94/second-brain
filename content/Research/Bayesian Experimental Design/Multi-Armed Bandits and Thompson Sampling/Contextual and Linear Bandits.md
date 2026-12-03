@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Regret Bounds for Thompson Sampling]]"
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
+  - "[[Approximate Thompson Sampling and Practical Extensions]]"
 aliases:
   - Contextual Bandit
   - Linear Bandit

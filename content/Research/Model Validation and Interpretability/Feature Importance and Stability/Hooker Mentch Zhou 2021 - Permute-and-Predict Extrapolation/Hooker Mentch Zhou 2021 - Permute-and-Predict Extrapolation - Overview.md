@@ -18,6 +18,8 @@ depends_on:
 used_by:
   - "[[Problems with Shapley-Value Feature Importance]]"
   - "[[Feature Relevance as a Causal Problem]]"
+  - "[[Hooker Mentch Zhou 2021 - References and Acknowledgments]]"
+  - "[[Strobl 2008 - Permutation Importance Null Hypotheses]]"
 aliases:
   - Unrestricted Permutation Forces Extrapolation
   - There Is No Free Variable Importance

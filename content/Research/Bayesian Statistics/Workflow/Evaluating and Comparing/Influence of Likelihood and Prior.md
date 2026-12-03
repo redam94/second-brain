@@ -24,6 +24,8 @@ used_by:
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
   - "[[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]"
   - "[[Jin 2017 MMM - Sample Size vs Bias Study (Two vs Sixty Years)]]"
+  - "[[Building Up to a Hierarchical Model - Coronavirus Testing]]"
+  - "[[Predictive Model Checking and Comparison - Clinical Trial]]"
 aliases:
   - "Power scaling"
   - "priorsense"

@@ -22,6 +22,9 @@ used_by:
   - "[[Causal Machine Learning - Overview]]"
   - "[[DML Estimators for ATE and the Interactive Model]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
+  - "[[Do-Calculus in Summary Causal DAGs]]"
+  - "[[Zeng 2025 - Overview]]"
+  - "[[Propensity Score Matching - Balancing Theorem and Failure Modes]]"
 aliases:
   - IPW estimator
   - doubly robust estimator

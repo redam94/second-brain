@@ -29,6 +29,9 @@ used_by:
   - "[[Meager 2019 - Conclusion, Limitations and Marketing Analogues]]"
   - "[[Dwork 2006 - Sensitivity and the Laplace Mechanism]]"
   - "[[Unidentified Parameters - Keeping the Answer on the Question]]"
+  - "[[Jin 2017 MMM - Prior Sensitivity Experiments on Beta and Half-Saturation]]"
+  - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
+  - "[[Jin 2017 MMM - Sample Size vs Bias Study (Two vs Sixty Years)]]"
 aliases:
   - MMM Priors
   - MMM MCMC Estimation

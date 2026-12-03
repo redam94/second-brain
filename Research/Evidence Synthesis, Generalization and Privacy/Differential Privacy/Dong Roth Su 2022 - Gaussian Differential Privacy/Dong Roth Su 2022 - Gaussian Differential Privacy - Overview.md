@@ -16,6 +16,7 @@ depends_on:
   - "[[Dong Roth Su 2022 - Composition Theorem and Central Limit Theorems]]"
 used_by:
   - "[[Abowd 2022 - Why Differential Privacy, zCDP and Curator Models]]"
+  - "[[Dong Roth Su 2022 - Trade-off Functions and f-DP]]"
 aliases:
   - GDP paper overview
   - f-DP paper overview

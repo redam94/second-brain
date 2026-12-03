@@ -16,6 +16,8 @@ used_by:
   - "[[Dong Roth Su 2022 - Gaussian Differential Privacy Definition and Gaussian Mechanism]]"
   - "[[Dong Roth Su 2022 - Composition Theorem and Central Limit Theorems]]"
   - "[[Dong Roth Su 2022 - Privacy Amplification by Subsampling]]"
+  - "[[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]"
+  - "[[Dong Roth Su 2022 - Post-Processing, Blackwell, Primal-Dual and Group Privacy]]"
 aliases:
   - trade-off function
   - f-differential privacy definition

@@ -30,6 +30,8 @@ used_by:
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
   - "[[Izmailov 2021 - Cheaper Approximations versus HMC]]"
   - "[[Blei 2003 - Variational Inference and Parameter Estimation]]"
+  - "[[Chen 2018 - Latent ODE Time-Series Model]]"
+  - "[[Izmailov 2021 - Bayesian Neural Network Posteriors - Overview]]"
 aliases:
   - Variational Inference Overview
   - Variational Bayes

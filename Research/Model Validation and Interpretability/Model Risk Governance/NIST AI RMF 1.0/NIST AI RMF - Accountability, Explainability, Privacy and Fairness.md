@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[NIST AI RMF - MEASURE Function]]"
   - "[[NIST AI RMF - Applying the Framework to Marketing Analytics Models]]"
+  - "[[NIST AI RMF - How AI Risks Differ and Human-AI Interaction]]"
 aliases:
   - AI RMF Transparency vs Explainability vs Interpretability
   - AI RMF Accountable and Transparent

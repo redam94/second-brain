@@ -20,6 +20,7 @@ used_by:
   - "[[Simmons 2011 - Table 1 Simulations of Four Researcher Degrees of Freedom]]"
   - "[[Simmons 2011 - Six Disclosure Requirements and Four Reviewer Guidelines]]"
   - "[[Simmons 2011 - Criticisms, Nonsolutions and Concluding Remarks]]"
+  - "[[Simmons 2011 - Chronological Rejuvenation Demonstration Studies]]"
 aliases:
   - Simmons 2011 introduction
   - Flexibility-ambiguity problem

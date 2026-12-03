@@ -14,6 +14,7 @@ depends_on:
   - "[[Linear-Gaussian State-Space Models]]"
 used_by:
   - "[[McGough 2020 - NobBS Model and Priors]]"
+  - "[[Gostic 2020 - Rt Estimation Pipeline and Right-Truncation Bias]]"
 aliases:
   - "reporting triangle"
   - "right truncation"

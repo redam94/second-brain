@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[Liang 2022 - Findings 14 to 25 Targeted Evaluations and Prompting]]"
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM findings 1-13
   - HELM instruction tuning finding

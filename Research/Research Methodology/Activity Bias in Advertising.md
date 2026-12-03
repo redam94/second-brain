@@ -34,6 +34,7 @@ used_by:
   - "[[Blake 2015 - SEM Mechanics and the Endogeneity of Click-Priced Spend]]"
   - "[[Gordon et al 2019 - Facebook Experiment Design and Exposure Endogeneity]]"
   - "[[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]]"
+  - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
 ---
 
 # Activity Bias in Advertising

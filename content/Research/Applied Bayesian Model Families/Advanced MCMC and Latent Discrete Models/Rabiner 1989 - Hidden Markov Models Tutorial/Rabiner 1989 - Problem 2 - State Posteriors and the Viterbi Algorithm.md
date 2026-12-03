@@ -14,6 +14,7 @@ depends_on:
   - "[[Rabiner 1989 - Problem 1 - Forward and Backward Algorithms]]"
 used_by:
   - "[[Rabiner 1989 - Problem 3 - Baum-Welch Reestimation]]"
+  - "[[Bayesian HMMs - Label Switching, Non-Homogeneous Transitions and Dwell Times]]"
 aliases:
   - "Viterbi algorithm"
   - "State posterior gamma"

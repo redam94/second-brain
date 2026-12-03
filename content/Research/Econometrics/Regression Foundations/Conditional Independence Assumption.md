@@ -31,6 +31,15 @@ used_by:
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[Strobl 2008 - Permutation Importance Null Hypotheses]]"
+  - "[[Differences-in-Differences]]"
+  - "[[Propensity Score Matching - Balancing Theorem and Failure Modes]]"
+  - "[[Propensity Score and the Balancing Property]]"
+  - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
+  - "[[Dillon et al - Observed Confounding and Double ML for Ad Spend]]"
+  - "[[Dillon et al - When SHAP Recovers Causal Effects]]"
+  - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
+  - "[[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]]"
+  - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
 ---
 
 # Conditional Independence Assumption

@@ -14,6 +14,7 @@ depends_on:
   - "[[Andrews Kasy 2019 - Setting and the Truncated Sampling Model]]"
 used_by:
   - "[[Andrews Kasy 2019 - Estimation and Replication Applications in Economics and Psychology]]"
+  - "[[Andrews Kasy 2019 - Relation to Existing Approaches and Meta-Regressions]]"
 aliases:
   - "Identification of publication probability from replications"
   - "Replication asymmetry identification (Theorem 1)"

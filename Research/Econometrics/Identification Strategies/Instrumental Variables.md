@@ -32,6 +32,14 @@ used_by:
   - "[[Q - A Unified View of Sensitivity to Assumption Violations]]"
   - "[[From ITT to Treatment-on-the-Treated in Ad Experiments]]"
   - "[[Predicted Ghost Ads and Ghost Bids Mechanics]]"
+  - "[[Mostly Harmless Econometrics - Overview]]"
+  - "[[Plausible GMM - Institutions and GDP Application]]"
+  - "[[Plausible Moment Restriction Model]]"
+  - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
+  - "[[Blake 2015 - Non-Brand Traffic Substitution (Clicks vs Visits)]]"
+  - "[[Blake 2015 - OLS vs IV Spend Elasticities and the Endogeneity Gap]]"
+  - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
+  - "[[Observational vs Experimental Methods in Advertising]]"
 ---
 
 # Instrumental Variables

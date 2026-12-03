@@ -22,6 +22,9 @@ used_by:
   - "[[Morris et al 2019 - Worked Example Exponential vs Weibull vs Cox]]"
   - "[[Morris et al 2019 - Applying ADEMP to Marketing-Model Validation]]"
   - "[[Morris et al 2019 - Reporting, Tables and Zip and Lollipop Plots]]"
+  - "[[Morris et al 2019 - Coding Simulations with Seeds, RNG States and Streams]]"
+  - "[[Morris et al 2019 - Estimates Data Checks, n_sim Choice and Analysis Remarks]]"
+  - "[[Morris et al 2019 - Protocols, Code Release, Consortia and Limits]]"
 aliases:
   - ADEMP framework
   - Simulation study design

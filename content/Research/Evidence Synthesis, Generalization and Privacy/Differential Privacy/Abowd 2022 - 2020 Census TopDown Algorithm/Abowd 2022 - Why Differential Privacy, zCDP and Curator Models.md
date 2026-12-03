@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Abowd 2022 - Discrete Gaussian, Queries and the Optimization Problem]]"
   - "[[Abowd 2022 - Privacy-Loss Budget Allocation and Tuning]]"
+  - "[[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]]"
+  - "[[Abowd 2022 - Policy Constraints, Invariants and the Redistricting Schema]]"
 aliases:
   - zero-concentrated DP in the census
   - census trusted curator model

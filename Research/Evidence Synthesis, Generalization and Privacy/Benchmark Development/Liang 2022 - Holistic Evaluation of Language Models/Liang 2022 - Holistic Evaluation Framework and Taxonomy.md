@@ -17,6 +17,8 @@ used_by:
   - "[[Liang 2022 - Core Scenarios and Dataset Selection]]"
   - "[[Liang 2022 - The Seven Metrics]]"
   - "[[Liang 2022 - Models and Adaptation via Prompting]]"
+  - "[[Liang 2022 - HELM - Overview]]"
+  - "[[Liang 2022 - Related Work, Missing Pieces and Limitations]]"
 aliases:
   - HELM taxonomy
   - HELM scenarios metrics adaptation

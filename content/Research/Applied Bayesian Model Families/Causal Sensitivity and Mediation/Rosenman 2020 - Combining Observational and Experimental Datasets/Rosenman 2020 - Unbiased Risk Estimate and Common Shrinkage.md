@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Rosenman 2020 - Variance-Weighted Shrinkage and Practical Estimation]]"
   - "[[Rosenman 2020 - Sensitivity Analysis and Implied Gamma]]"
+  - "[[Rosenman 2020 - Hierarchical Bias Model Sketch for Few Holdouts]]"
+  - "[[Rosenman 2020 - Simulation Results]]"
 aliases:
   - kappa 1 estimator
   - common shrinkage factor

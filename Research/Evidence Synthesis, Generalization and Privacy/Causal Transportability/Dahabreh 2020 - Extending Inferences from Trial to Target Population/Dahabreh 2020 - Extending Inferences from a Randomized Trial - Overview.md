@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Dahabreh 2020 - Identifiability Conditions and Identification]]"
   - "[[Dahabreh 2020 - Outcome Model, Inverse Odds Weighting and Doubly Robust Estimators]]"
+  - "[[Dahabreh 2020 - Trial Participation Process, Designs and Estimands]]"
 aliases:
   - "Extending inferences from a randomized trial overview"
   - "Dahabreh Robertson Steingrimsson Stuart Hernan 2020"

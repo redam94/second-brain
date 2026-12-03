@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Code Prompts for Causal Structure]]"
   - "[[Code vs Text Prompt Evaluation]]"
+  - "[[LLM Expert Elicitation for Bayesian Networks]]"
 aliases:
   - αNLG task
   - TimeTravel task

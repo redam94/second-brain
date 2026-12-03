@@ -19,6 +19,9 @@ used_by:
   - "[[Failure Modes and Steps Forward]]"
   - "[[Modeling Ideas to Address Computing Problems]]"
   - "[[Fitting Simpler Models for Computational Purposes]]"
+  - "[[Model Building - Time-Series Decomposition for Birthdays]]"
+  - "[[Approximate Algorithms and Approximate Models]]"
+  - "[[Statistical Modeling as Software Development]]"
 aliases:
   - "Fail fast"
   - "Death Star ellipse"

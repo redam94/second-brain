@@ -18,6 +18,7 @@ used_by:
   - "[[Pullbacks]]"
   - "[[Colimits]]"
   - "[[Synthesis/Limits via Representables]]"
+  - "[[Cartesian Closed Categories]]"
 aliases:
   - product
   - binary product

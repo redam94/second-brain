@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Banbura et al 2013 - Now-casting and the Real-Time Data Flow - Overview]]"
+  - "[[Banbura 2013 - Factor Models, Estimation and the Ragged Edge]]"
 aliases:
   - prediction error decomposition
   - energy function

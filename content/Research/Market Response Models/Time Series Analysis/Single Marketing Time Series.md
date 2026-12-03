@@ -32,6 +32,12 @@ used_by:
   - "[[Granger 2003 - Spurious Regression from Yule to Granger-Newbold]]"
   - "[[Bergmeir 2018 - Sunspot Example with Ljung-Box Residual Filter]]"
   - "[[Model Validation and Interpretability - Overview]]"
+  - "[[Bergmeir 2018 - Lag-Embedded K-Fold CV vs h-Block CV]]"
+  - "[[Bergmeir 2018 - Theorem 1 Validity of K-Fold CV for Autoregressive Models]]"
+  - "[[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview]]"
+  - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
+  - "[[Granger 2003 - Econometrics, Integrated Series and the String-of-Pearls Picture]]"
+  - "[[Granger 2003 - Spurious Regression and Cointegration - Overview]]"
 ---
 
 # Single Marketing Time Series

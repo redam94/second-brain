@@ -35,6 +35,7 @@ used_by:
   - "[[McGough 2020 - Reporting Triangle and Chain-Ladder Setup]]"
   - "[[Rizopoulos 2016 - JMbayes Joint Models Overview]]"
   - "[[Reinhart 2018 - Likelihood, EM and Bayesian Estimation]]"
+  - "[[Delayed and Censored Feedback - Overview]]"
 ---
 
 # Survival Analysis

@@ -20,6 +20,7 @@ used_by:
   - "[[Fixed-Effects Model]]"
   - "[[Estimands in Longitudinal Research]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Cross-Lagged and Dynamic Panel Models]]"
 aliases:
   - within-persons causal inference
   - between-persons causal inference

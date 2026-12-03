@@ -16,6 +16,8 @@ used_by:
   - "[[Abadi 2016 - Moments Accountant Theorems and Proofs]]"
   - "[[Abadi 2016 - MNIST and CIFAR-10 Experiments]]"
   - "[[Dong Roth Su 2022 - Noisy SGD Privacy Analysis]]"
+  - "[[Abadi 2016 - Deep Learning with Differential Privacy - Overview]]"
+  - "[[Abadi 2016 - Hyperparameter Tuning and Privacy Cost of Search]]"
 aliases:
   - DP-SGD
   - Differentially private SGD Algorithm 1

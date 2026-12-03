@@ -14,6 +14,7 @@ depends_on:
   - "[[Bürkner 2021 - IRT Model Classes 1PL 2PL and Extensions]]"
 used_by:
   - "[[Bürkner 2021 - brms Specification Stan Code and Post-Processing]]"
+  - "[[Item Response Theory Norms and You Are Here Placement (Concept Note)]]"
 aliases:
   - IRT priors partial pooling
   - IRT identification weak vs strong

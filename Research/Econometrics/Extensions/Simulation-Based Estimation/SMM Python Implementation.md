@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[SMM Copula Simulation and Application]]"
   - "[[Q - Using SMM to Calibrate Agent Based Models]]"
+  - "[[Brock-Mirman Model - SMM Estimation Exercise]]"
 aliases:
   - SMM code
   - SMM scipy

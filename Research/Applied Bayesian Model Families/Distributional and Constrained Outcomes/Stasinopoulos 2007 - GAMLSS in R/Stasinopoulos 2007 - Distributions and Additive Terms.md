@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Stasinopoulos 2007 - Fitting Algorithms and Model Selection]]"
   - "[[Stasinopoulos 2007 - Centile Curves, LMS and Residual Diagnostics]]"
+  - "[[Stasinopoulos 2007 - Bayesian P-Splines and Distributional Regression in PyMC]]"
+  - "[[Stasinopoulos 2007 - Lice, CD4 and Claims Examples]]"
 aliases:
   - gamlss.family distributions
   - GAMLSS P-splines

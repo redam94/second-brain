@@ -14,6 +14,8 @@ depends_on:
   - "[[Gostic 2020 - Instantaneous vs Case Reproductive Number and the Three Estimators]]"
 used_by:
   - "[[Gostic 2020 - Observation Process, Smoothing Windows and Recommendations]]"
+  - "[[Gostic 2020 - Instantaneous vs Case Reproductive Number and the Three Estimators]]"
+  - "[[Nowcasting Concepts - Delay Hazard Models and the Renewal Equation]]"
 aliases:
   - "renewal equation"
   - "generation interval misspecification"

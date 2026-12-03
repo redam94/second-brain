@@ -33,6 +33,7 @@ used_by:
   - "[[Meager 2019 - Pooling Factors and Measuring External Validity]]"
   - "[[Roever 2020 - Prediction, Shrinkage and Credible Intervals]]"
   - "[[Molina 2015 - Fay-Herriot Area-Level Model and EBLUP]]"
+  - "[[Relating a Model to Subject-Matter Assumptions]]"
 aliases:
   - "Shrinkage as multiple comparisons correction"
   - "Partial pooling z-score reduction"

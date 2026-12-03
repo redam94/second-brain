@@ -18,6 +18,9 @@ used_by:
   - "[[Numerical Integration and Optimization in PyBLP]]"
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
   - "[[Market Structure Analysis - IIA, Nested Logit and Choice Maps (Concept Note)]]"
+  - "[[Elrod and Keane 1995 - Factor-Analytic Probit Market Structure - Overview]]"
+  - "[[BLP Demand Estimation - Overview]]"
+  - "[[Supply Side and Markups]]"
 aliases:
   - Mixed Logit
   - Random Coefficients Logit

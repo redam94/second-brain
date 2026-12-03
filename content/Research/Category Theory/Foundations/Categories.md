@@ -14,6 +14,13 @@ used_by:
   - "[[Functors]]"
   - "[[Natural Transformations]]"
   - "[[Adjunctions/Adjoint Functors]]"
+  - "[[Adjunctions via Initial Objects]]"
+  - "[[Functor Categories]]"
+  - "[[Colimits]]"
+  - "[[Products and Equalizers]]"
+  - "[[Pullbacks]]"
+  - "[[Representable Functors]]"
+  - "[[Universal Properties - Introduction]]"
 aliases:
   - category
   - small category

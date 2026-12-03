@@ -21,6 +21,10 @@ used_by:
   - "[[Stacking and Predictive Model Averaging]]"
   - "[[LOO Model Checking and Comparison - Roaches]]"
   - "[[Breiman 2001 - Statistical Modeling The Two Cultures - Overview]]"
+  - "[[Debugging a Model - World Cup Football]]"
+  - "[[Models for Regression Coefficients - Student Grades]]"
+  - "[[Posterior Predictive Checking - Stochastic Learning in Dogs]]"
+  - "[[Predictive Model Checking and Comparison - Clinical Trial]]"
 aliases:
   - "elpd"
   - "elpd_loo"

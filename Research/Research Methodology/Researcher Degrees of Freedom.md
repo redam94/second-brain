@@ -51,6 +51,13 @@ used_by:
   - "[[Andrews Kasy 2019 - Identification of and Correction for Publication Bias - Overview]]"
   - "[[Dehghani 2021 - Stateful Benchmarks and Adaptive Overfitting]]"
   - "[[Wang 2018 - Appendices and Implementation Details]]"
+  - "[[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]]"
+  - "[[SR 11-7 - Model Risk Management Guidance - Overview]]"
+  - "[[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]"
+  - "[[Simmons 2011 - Ambiguity, Motivated Reasoning and the Cost of False Positives]]"
+  - "[[Simmons 2011 - Table 1 Simulations of Four Researcher Degrees of Freedom]]"
+  - "[[Multiple Testing Corrections]]"
+  - "[[Pre-analysis Plans and the Open Science Ecosystem]]"
 ---
 
 # Researcher Degrees of Freedom

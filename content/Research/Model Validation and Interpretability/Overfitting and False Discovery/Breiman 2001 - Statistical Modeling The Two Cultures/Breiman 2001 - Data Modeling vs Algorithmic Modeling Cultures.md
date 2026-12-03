@@ -21,6 +21,9 @@ used_by:
   - "[[Breiman 2001 - Occam Dilemma and Random Forests vs Single Trees]]"
   - "[[Breiman 2001 - Bellman, Blessing of Dimensionality and Support Vector Machines]]"
   - "[[Breiman 2001 - Information from a Black Box - Hepatitis, Liver and Microarray Examples]]"
+  - "[[Breiman 2001 - Consulting Projects and Perceptions on Statistical Analysis]]"
+  - "[[Breiman 2001 - Discussion by Cox, Efron, Hoadley and Parzen and Rejoinder]]"
+  - "[[Breiman 2001 - Final Remarks and Glossary of Algorithmic Terms]]"
 aliases:
   - Data modeling culture
   - Algorithmic modeling culture

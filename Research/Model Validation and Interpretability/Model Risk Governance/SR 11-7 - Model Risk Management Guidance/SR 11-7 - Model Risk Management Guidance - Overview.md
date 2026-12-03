@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[NIST AI RMF 1.0 - Overview]]"
   - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
+  - "[[SR 11-7 - Model Definition, Model Risk and Effective Challenge]]"
 aliases:
   - SR 11-7
   - SR Letter 11-7

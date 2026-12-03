@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Liang 2022 - The Seven Metrics]]"
   - "[[Liang 2022 - Findings 1 to 13 Core Scenarios]]"
+  - "[[Liang 2022 - HELM - Overview]]"
+  - "[[Liang 2022 - Targeted Evaluations]]"
 aliases:
   - HELM 16 core scenarios
   - HELM datasets

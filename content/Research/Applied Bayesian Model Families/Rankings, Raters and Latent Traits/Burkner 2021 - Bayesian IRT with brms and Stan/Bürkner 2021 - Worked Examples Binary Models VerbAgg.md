@@ -15,6 +15,7 @@ depends_on:
   - "[[Bürkner 2021 - Covariates and Differential Item Functioning]]"
 used_by:
   - "[[Bürkner 2021 - Bayesian IRT with brms Overview]]"
+  - "[[Bürkner 2021 - Worked Examples Ordinal and Response-Time Models]]"
 aliases:
   - VerbAgg IRT example
   - brms 1PL 2PL covariate DIF example

@@ -21,6 +21,10 @@ used_by:
   - "[[Bioassay - A First Probabilistic Program]]"
   - "[[Modeling as Software Development]]"
   - "[[Approximate Algorithms and Approximate Models]]"
+  - "[[How to Get the Most Out of Bayesian Data Analysis]]"
+  - "[[Expressing a Bayesian Model with Probability Distributions]]"
+  - "[[Statistical Modeling as Software Development]]"
+  - "[[Software Assisted Workflow]]"
 aliases:
   - "Probabilistic programming languages"
   - "PPL"

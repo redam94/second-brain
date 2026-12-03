@@ -19,6 +19,7 @@ used_by:
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
   - "[[Permute-and-Predict Extrapolation in Variable Importance]]"
   - "[[Hooker Mentch Zhou 2021 - Partial Dependence Alternatives and Conclusions]]"
+  - "[[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]]"
 aliases:
   - Sobol Indices
   - Sobol Sensitivity Indices

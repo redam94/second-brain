@@ -21,6 +21,7 @@ depends_on:
 used_by:
   - "[[Gordon et al 2019 - Sensitivity to Unobservables and Bias-Reduction Ratio]]"
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
+  - "[[Gordon et al 2019 - Conclusions, Caveats and Related Literature]]"
 aliases:
   - Gordon 2019 Figure 10
   - Gordon 2019 Table 5

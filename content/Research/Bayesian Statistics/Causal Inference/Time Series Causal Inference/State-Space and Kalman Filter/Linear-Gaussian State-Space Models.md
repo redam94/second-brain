@@ -22,6 +22,13 @@ used_by:
   - "[[Banbura 2013 - Sensor Fusion in State-Space Form (Concept Note)]]"
   - "[[Linzer 2013 - Reverse Random-Walk Model and Priors]]"
   - "[[Elo, Glicko and TrueSkill - Dynamic Skill Ratings (Concept Note)]]"
+  - "[[Banbura 2013 - Mixed Frequency State Space and Mariano-Murasawa Aggregation]]"
+  - "[[Banbura et al 2013 - Now-casting and the Real-Time Data Flow - Overview]]"
+  - "[[Gostic 2020 - Practical Considerations for Measuring Rt - Overview]]"
+  - "[[Linzer 2013 - Dynamic Bayesian Forecasting of Presidential Elections - Overview]]"
+  - "[[McGough 2020 - Nowcasting by Bayesian Smoothing - Overview]]"
+  - "[[McGough 2020 - Reporting Triangle and Chain-Ladder Setup]]"
+  - "[[Model Building with Latent Variables - Animal Movement]]"
 aliases:
   - state-space model
   - probabilistic state space model

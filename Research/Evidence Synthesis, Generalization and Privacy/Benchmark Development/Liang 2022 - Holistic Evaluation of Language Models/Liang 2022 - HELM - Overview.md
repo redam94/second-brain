@@ -21,7 +21,10 @@ depends_on:
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
   - "[[Liang 2022 - Related Work, Missing Pieces and Limitations]]"
   - "[[Liang 2022 - Appendix Guide]]"
-used_by: []
+used_by:
+  - "[[Liang 2022 - Appendix Guide]]"
+  - "[[Liang 2022 - Holistic Evaluation Framework and Taxonomy]]"
+  - "[[Liang 2022 - Related Work, Missing Pieces and Limitations]]"
 aliases:
   - HELM
   - Holistic Evaluation of Language Models

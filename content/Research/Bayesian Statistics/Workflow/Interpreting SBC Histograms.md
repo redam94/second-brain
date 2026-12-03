@@ -18,6 +18,7 @@ used_by:
   - "[[SBC Case Studies]]"
   - "[[Simulation-Based Calibration - Overview]]"
   - "[[Q - Four Meanings of Calibration]]"
+  - "[[Simulation-Based Calibration Checking in Model Development Workflow]]"
 aliases:
   - SBC Histogram Shapes
   - Reading SBC Diagnostics

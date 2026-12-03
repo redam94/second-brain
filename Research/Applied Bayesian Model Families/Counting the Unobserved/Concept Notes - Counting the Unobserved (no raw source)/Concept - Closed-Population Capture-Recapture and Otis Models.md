@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[MacKenzie 2002 - Occupancy Model and Likelihood]]"
   - "[[Silverman 2020 - Poisson Log-Linear Model for Multiple Lists]]"
+  - "[[Concept - Unseen Species and Latent Class Links]]"
 aliases:
   - Lincoln-Petersen estimator
   - Otis models M0 Mt Mb Mh

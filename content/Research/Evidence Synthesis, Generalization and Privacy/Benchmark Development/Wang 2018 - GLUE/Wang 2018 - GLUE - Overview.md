@@ -19,6 +19,8 @@ depends_on:
   - "[[Wang 2018 - Appendices and Implementation Details]]"
 used_by:
   - "[[Liang 2022 - HELM - Overview]]"
+  - "[[Wang 2018 - Diagnostic Dataset]]"
+  - "[[Wang 2018 - Task Suite and Selection Criteria]]"
 aliases:
   - GLUE benchmark overview
   - General Language Understanding Evaluation

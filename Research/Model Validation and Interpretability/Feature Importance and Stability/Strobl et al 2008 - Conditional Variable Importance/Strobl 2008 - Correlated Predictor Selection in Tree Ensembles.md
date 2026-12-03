@@ -22,6 +22,7 @@ used_by:
   - "[[Strobl 2008 - Simulation Results for Conditional Importance]]"
   - "[[Strobl 2008 - Digitized Figure Data for Selection Rates and Importance]]"
   - "[[Strobl 2008 - Discussion, mtry Guidance and Limitations]]"
+  - "[[Conditional Permutation Importance (Strobl 2008 Algorithm)]]"
 aliases:
   - Strobl 2008 Simulation Design
   - Strobl 2008 Selection Rates

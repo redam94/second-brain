@@ -16,6 +16,7 @@ depends_on:
   - "[[HMC and Stan in Practice]]"
 used_by:
   - "[[Izmailov 2021 - Mixing Diagnostics and Posterior Geometry]]"
+  - "[[Izmailov 2021 - Priors, Prior Predictive and Cold Posteriors]]"
 aliases:
   - full-batch HMC
   - HMC trajectory length rule for BNNs

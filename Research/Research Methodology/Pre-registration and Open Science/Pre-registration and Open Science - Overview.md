@@ -21,6 +21,7 @@ used_by:
   - "[[Ioannidis 2005 - Remedies, Limitations and Later Critiques]]"
   - "[[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]"
   - "[[Morris et al 2019 - Protocols, Code Release, Consortia and Limits]]"
+  - "[[Gelman Loken 2013 - Way Forward - Preregistration, Replication and Analyzing All Comparisons]]"
 aliases:
   - "Preregistration Overview"
   - "The Preregistration Revolution"

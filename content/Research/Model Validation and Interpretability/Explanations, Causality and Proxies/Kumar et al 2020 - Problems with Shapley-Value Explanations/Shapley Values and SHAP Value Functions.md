@@ -22,6 +22,7 @@ used_by:
   - "[[Kumar et al - Shapley Values in Normative Model Evaluation]]"
   - "[[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]]"
   - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
+  - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]"
 aliases:
   - Shapley value
   - Shapley values

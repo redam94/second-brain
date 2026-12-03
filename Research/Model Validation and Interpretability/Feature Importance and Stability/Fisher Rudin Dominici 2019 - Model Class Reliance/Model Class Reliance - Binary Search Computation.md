@@ -20,6 +20,7 @@ used_by:
   - "[[Model Class Reliance - Appendix C Proofs of the Binary Search Lemmas]]"
   - "[[Model Class Reliance for Linear and RKHS Model Classes]]"
   - "[[Model Class Reliance - Recidivism Case Study]]"
+  - "[[Model Class Reliance - Toy Example and Bootstrap Coverage Simulations]]"
 aliases:
   - MCR Binary Search
   - Dinkelbach Search for Model Reliance

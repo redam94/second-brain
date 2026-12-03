@@ -20,6 +20,7 @@ used_by:
   - "[[Failure Modes and Steps Forward]]"
   - "[[Variational Inference and Pathfinder]]"
   - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
+  - "[[Fit Fast, Fail Fast]]"
 aliases:
   - "Stan initialization"
   - "uniform(-2,2)"

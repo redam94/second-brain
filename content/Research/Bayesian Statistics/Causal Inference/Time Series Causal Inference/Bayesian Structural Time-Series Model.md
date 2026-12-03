@@ -28,6 +28,7 @@ used_by:
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Granger 2003 - Cointegration and the Error-Correction Representation]]"
   - "[[Banbura et al 2013 - Now-casting and the Real-Time Data Flow - Overview]]"
+  - "[[Time-Based Regression Estimator for Geo Experiments]]"
 aliases:
   - structural time-series model
   - BSTS model

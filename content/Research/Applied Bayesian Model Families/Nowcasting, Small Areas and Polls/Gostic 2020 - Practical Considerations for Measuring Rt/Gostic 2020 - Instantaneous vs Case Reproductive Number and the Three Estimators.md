@@ -14,6 +14,7 @@ depends_on:
   - "[[Gostic 2020 - Generation Interval and the Renewal Equation]]"
 used_by:
   - "[[Gostic 2020 - Rt Estimation Pipeline and Right-Truncation Bias]]"
+  - "[[Gostic 2020 - Generation Interval and the Renewal Equation]]"
 aliases:
   - "Cori estimator"
   - "instantaneous reproductive number"

@@ -24,6 +24,8 @@ used_by:
   - "[[Synthetic Control Extensions]]"
   - "[[SDID vs DiD vs Synthetic Control]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Generalized Synthetic Control Method]]"
+  - "[[Xu 2016 - Overview]]"
 aliases:
   - "linear factor model synthetic control"
   - "synthetic control bias bound"

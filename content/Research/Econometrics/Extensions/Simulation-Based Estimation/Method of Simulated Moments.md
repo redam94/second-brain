@@ -25,6 +25,12 @@ used_by:
   - "[[Q - Using SMM to Calibrate Agent Based Models]]"
   - "[[BLP Demand Estimation - Overview]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[SMM Copula Asymptotic Theory]]"
+  - "[[Brock-Mirman Model - SMM Estimation Exercise]]"
+  - "[[Simulated Moments Estimation - Overview]]"
+  - "[[Simulated Moments Estimator Definition]]"
+  - "[[Plausible Moment Restriction Model]]"
+  - "[[Quasi-Bayes for Plausible Moment Restrictions]]"
 aliases:
   - MSM
   - SMM

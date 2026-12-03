@@ -20,6 +20,9 @@ used_by:
   - "[[Model Class Reliance - Outer and Inner Finite-Sample Bounds]]"
   - "[[Model Class Reliance for Linear and RKHS Model Classes]]"
   - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
+  - "[[Model Class Reliance - Appendix B Proofs of the Finite-Sample Bounds]]"
+  - "[[Model Class Reliance - Binary Search Computation]]"
+  - "[[Model Class Reliance - Toy Example and Bootstrap Coverage Simulations]]"
 aliases:
   - Model Reliance
   - MR (Model Reliance)

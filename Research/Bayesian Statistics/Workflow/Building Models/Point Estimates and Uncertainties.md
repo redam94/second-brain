@@ -18,6 +18,7 @@ used_by:
   - "[[Visualizing High-Dimensional Inference]]"
   - "[[How Many Digits to Report]]"
   - "[[Approximate Algorithms and Approximate Models]]"
+  - "[[From Inference to Decision]]"
 aliases:
   - "mad sd"
   - "Shortest probability interval"

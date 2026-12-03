@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Simulated Moments Estimator Definition]]"
   - "[[SME Consistency]]"
+  - "[[Geometric Ergodicity and Uniform LLN]]"
 aliases:
   - stochastic growth asset-pricing model
   - Brock-Michener model with taste shocks

@@ -14,6 +14,7 @@ depends_on:
   - "[[Betancourt 2015 - Hierarchical Geometry and the Funnel]]"
 used_by:
   - "[[Betancourt 2015 - Euclidean HMC Weaknesses - Step Size and Density Variation]]"
+  - "[[Betancourt 2015 - One-Way Normal Experiments and Stan Models]]"
 aliases:
   - "Betancourt non-centred reparameterisation"
   - "Centred vs non-centred parameterisation"

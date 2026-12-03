@@ -17,6 +17,7 @@ used_by:
   - "[[Wasserman Zhou 2010 - Differential Privacy as a Hypothesis-Testing Constraint]]"
   - "[[Wasserman Zhou 2010 - Histogram Release Mechanisms]]"
   - "[[Wasserman Zhou 2010 - Exponential Mechanism and Small Ball Probabilities]]"
+  - "[[Wasserman Zhou 2010 - Informative Mechanisms and the Impossibility Theorem]]"
 aliases:
   - Data release mechanism Q_n
   - Sanitized database (Wasserman Zhou)

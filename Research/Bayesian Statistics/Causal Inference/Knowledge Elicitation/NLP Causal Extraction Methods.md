@@ -16,6 +16,7 @@ depends_on:
   - "[[Causal Model - Cause Precondition Effect]]"
 used_by:
   - "[[Interactive Knowledge Elicitation Method]]"
+  - "[[Liu 2025 - Overview]]"
 aliases:
   - Method A causal extraction
   - Method B causal extraction

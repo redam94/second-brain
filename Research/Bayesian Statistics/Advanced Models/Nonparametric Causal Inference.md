@@ -25,6 +25,7 @@ used_by:
   - "[[Q - Which Heterogeneous Treatment Effect Method Answers Which Question]]"
   - "[[Dorie 2019 - Evaluation Metrics and Results by Method]]"
   - "[[Chipman 2010 - BART - Overview]]"
+  - "[[Bayesian Inverse Probability Weighting]]"
 ---
 
 # Bayesian Non-parametric Causal Inference

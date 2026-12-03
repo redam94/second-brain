@@ -16,6 +16,7 @@ depends_on:
   - "[[Stasinopoulos 2007 - Fitting Algorithms and Model Selection]]"
 used_by:
   - "[[Stasinopoulos 2007 - Bayesian P-Splines and Distributional Regression in PyMC]]"
+  - "[[Concept Notes - Usual Intake from Repeated Short-Term Measurements]]"
 aliases:
   - LMS method
   - Box-Cox Cole-Green centiles

@@ -19,6 +19,7 @@ used_by:
   - "[[The Computational Revolution in EIG Estimation]]"
   - "[[Convergence Rates and Estimator Selection]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
+  - "[[Variational NMC Estimator]]"
 aliases:
   - NMC
   - Nested Monte Carlo

@@ -22,6 +22,7 @@ used_by:
   - "[[Stability Selection PFER Bound (Theorem 1) and Its Proof]]"
   - "[[Randomised Lasso Consistency under Stability Selection (Theorem 2)]]"
   - "[[Stability Selection - Discussion, Limitations and Practice]]"
+  - "[[Stability Selection (Meinshausen Buhlmann 2010) - Bibliography and Cited Works]]"
 aliases:
   - Stability Selection
   - Meinshausen-Buhlmann Stability Selection

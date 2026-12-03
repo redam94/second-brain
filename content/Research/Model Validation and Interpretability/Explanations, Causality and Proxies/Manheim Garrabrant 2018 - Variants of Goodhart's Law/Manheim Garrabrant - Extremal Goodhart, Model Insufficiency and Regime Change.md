@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Manheim Garrabrant - Non-Causal Goodhart Effects in Causal Systems]]"
   - "[[Manheim Garrabrant - Goodhart Variants in Marketing Measurement and Model Validation]]"
+  - "[[Manheim Garrabrant - Adversarial Goodhart, Campbell's Law and Cobra Effects]]"
 aliases:
   - Extremal Goodhart
   - Model Insufficiency Goodhart

@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Deng 2009 - Dataset Properties and Comparison with Other Datasets]]"
   - "[[Deng 2009 - Applications and Future Work]]"
+  - "[[Deng 2009 - ImageNet - Overview]]"
 aliases:
   - ImageNet construction
   - ImageNet AMT adaptive consensus

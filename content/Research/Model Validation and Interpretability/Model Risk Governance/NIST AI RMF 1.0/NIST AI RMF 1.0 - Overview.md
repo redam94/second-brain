@@ -16,6 +16,8 @@ depends_on:
   - "[[SR 11-7 - Model Risk Management Guidance - Overview]]"
 used_by:
   - "[[NIST AI RMF - Applying the Framework to Marketing Analytics Models]]"
+  - "[[NIST AI RMF - AI Lifecycle, AI Actors and TEVV]]"
+  - "[[NIST AI RMF - Framing AI Risk and Measurement Challenges]]"
 aliases:
   - NIST AI Risk Management Framework
   - NIST AI RMF

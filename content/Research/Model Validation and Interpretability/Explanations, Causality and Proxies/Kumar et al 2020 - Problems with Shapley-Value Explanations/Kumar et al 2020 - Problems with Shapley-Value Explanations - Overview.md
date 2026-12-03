@@ -19,6 +19,9 @@ used_by:
   - "[[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]]"
   - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
   - "[[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]]"
+  - "[[Dillon et al - SHAP Plots vs True Causal Effects]]"
+  - "[[Janzing 2020 - Baseline Attribution Axioms and Integrated Gradients]]"
+  - "[[Shapley Values and SHAP Value Functions]]"
 aliases:
   - Kumar et al 2020
   - Kumar et al 2020 Shapley Critique

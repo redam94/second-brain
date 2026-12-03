@@ -18,6 +18,7 @@ used_by:
   - "[[High-Dimensional Design Applications]]"
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
   - "[[Q - Does Peeking Matter for a Bayesian]]"
+  - "[[Modern Bayesian Experimental Design - Overview]]"
 aliases:
   - BAD
   - Bayesian Adaptive Design

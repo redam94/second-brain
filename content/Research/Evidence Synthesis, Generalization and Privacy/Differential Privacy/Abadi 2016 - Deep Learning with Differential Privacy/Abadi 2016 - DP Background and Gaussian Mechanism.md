@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Abadi 2016 - DP-SGD Algorithm and Implementation]]"
   - "[[Abadi 2016 - Moments Accountant Theorems and Proofs]]"
+  - "[[Abadi 2016 - Deep Learning with Differential Privacy - Overview]]"
 aliases:
   - Abadi Gaussian mechanism background
   - Abadi approximate DP definition

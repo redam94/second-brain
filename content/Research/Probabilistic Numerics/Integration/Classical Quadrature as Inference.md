@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Convergence and Priors in Bayesian Quadrature]]"
   - "[[Lessons from Integration]]"
+  - "[[Classical ODE Solvers as Regression]]"
 aliases:
   - Bayesian Trapezoidal Rule
   - Trapezoid as Inference

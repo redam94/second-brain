@@ -31,6 +31,7 @@ used_by:
   - "[[Blake 2015 - ROI Derivation from Experimental Log-Sales Effects]]"
   - "[[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]"
   - "[[Model Validation and Interpretability - Overview]]"
+  - "[[AMSS Motivation - Virtual Experiments for Marketing Measurement]]"
 aliases:
   - Unfavorable Economics of Measuring Returns to Advertising
   - Lewis and Rao 2015

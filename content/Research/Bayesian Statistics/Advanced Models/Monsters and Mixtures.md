@@ -32,6 +32,9 @@ used_by:
   - "[[Concept - Label Switching and Label-Invariant Summaries]]"
   - "[[Teh 2010 - DP Mixture Models and Applications]]"
   - "[[Hui-Walter and Latent Class Models for Diagnostic Tests (Concept Note)]]"
+  - "[[Teh 2010 - Dirichlet Process - Overview]]"
+  - "[[Luria-Delbruck and Telegraph Models as Compound Count Likelihoods (Concept Note)]]"
+  - "[[Paun 2018 - Comparing Bayesian Models of Annotation - Overview]]"
 ---
 
 # Monsters and Mixtures

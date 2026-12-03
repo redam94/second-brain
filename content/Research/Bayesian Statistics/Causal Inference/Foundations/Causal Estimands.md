@@ -20,6 +20,14 @@ used_by:
   - "[[Q - Which Heterogeneous Treatment Effect Method Answers Which Question]]"
   - "[[Dorie 2019 - Estimands, Ignorability and Design Choices]]"
   - "[[Degtiar 2023 - Populations, Estimands and External Validity Bias]]"
+  - "[[Bayesian Outcome Models]]"
+  - "[[Li et al 2022 - Overview]]"
+  - "[[Instrumental Variables and Principal Stratification]]"
+  - "[[Künzel 2019 - Overview]]"
+  - "[[Metalearners for CATE]]"
+  - "[[Dillon et al - Non-Confounding Redundancy and the Control-or-Drop Rule]]"
+  - "[[Morris et al 2019 - ADEMP Planning of Aims, DGMs, Estimands and Methods]]"
+  - "[[Estimands in Longitudinal Research]]"
 aliases:
   - treatment effect
   - ATE

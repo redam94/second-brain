@@ -29,6 +29,9 @@ used_by:
   - "[[Chan Perry 2017 - Challenges in Media Mix Modeling - Overview]]"
   - "[[Model Validation and Interpretability - Overview]]"
   - "[[Abowd 2022 - Conclusion, Limitations and Marketing Relevance]]"
+  - "[[Geo-Experiment Methodology - Overview]]"
+  - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
+  - "[[Chan Perry 2017 - Opportunities (Better Data, Bayesian, Category, Geo, Controls, Graphs)]]"
 aliases:
   - MMM
   - Media Mix Model

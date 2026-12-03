@@ -22,6 +22,9 @@ used_by:
   - "[[Persona Mixture Calibration of LLM Agents]]"
   - "[[Q - Optimizing Media Spend on CLV with Delayed Feedback]]"
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
+  - "[[Organizational Simulation]]"
+  - "[[ABM Calibration Overview]]"
+  - "[[Social Network Formation in Consumer Markets]]"
 aliases:
   - Agent heterogeneity
   - Individual differences in ABM

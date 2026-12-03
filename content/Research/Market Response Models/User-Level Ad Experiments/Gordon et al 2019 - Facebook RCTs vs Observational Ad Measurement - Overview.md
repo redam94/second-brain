@@ -20,6 +20,7 @@ used_by:
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[User-Level Ad Experiments - Overview]]"
   - "[[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]]"
+  - "[[Gordon et al 2019 - Reference List and Cited Literature]]"
 aliases:
   - Gordon Zettelmeyer Bhargava Chapsky 2019
   - A Comparison of Approaches to Advertising Measurement

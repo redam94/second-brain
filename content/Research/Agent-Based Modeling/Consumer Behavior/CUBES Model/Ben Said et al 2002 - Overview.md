@@ -15,6 +15,7 @@ depends_on:
   - "[[ABM Methodology and Principles]]"
 used_by:
   - "[[Market Share Equilibrium and Lock-In]]"
+  - "[[CUBES Simulator Architecture]]"
 aliases:
   - Ben Said 2002
   - CUBES paper

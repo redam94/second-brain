@@ -19,6 +19,9 @@ used_by:
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Rabiner 1989 - Problem 1 - Forward and Backward Algorithms]]"
   - "[[Elo, Glicko and TrueSkill - Dynamic Skill Ratings (Concept Note)]]"
+  - "[[Rabiner 1989 - HMM Tutorial - Overview]]"
+  - "[[Rabiner 1989 - Markov Chains, HMM Definition and the Three Problems]]"
+  - "[[Weng and Lin 2011 - Bayesian Online Ranking Overview]]"
 aliases:
   - Kalman filter
   - predict-update recursion

@@ -21,6 +21,8 @@ used_by:
   - "[[Dwork 2006 - Sensitivity in General Metric Spaces]]"
   - "[[Dwork 2006 - Interactive versus Non-Interactive Separation Results]]"
   - "[[Dwork 2006 - Proof of the Separation Lemma]]"
+  - "[[Dwork Roth 2014 - Algorithmic Foundations of Differential Privacy Ch 1-3 - Overview]]"
+  - "[[Wasserman Zhou 2010 - A Statistical Framework for Differential Privacy - Overview]]"
 aliases:
   - Dwork McSherry Nissim Smith 2006
   - Calibrating Noise to Sensitivity in Private Data Analysis

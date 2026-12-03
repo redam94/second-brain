@@ -18,6 +18,10 @@ used_by:
   - "[[Product Adoption and Diffusion Models]]"
   - "[[LLM-Powered Agents - Overview]]"
   - "[[Generative Agents Architecture - Memory, Reflection and Planning]]"
+  - "[[Flow Simulation Applications]]"
+  - "[[Market and Financial Simulation]]"
+  - "[[Organizational Simulation]]"
+  - "[[Operational Risk Modeling with ABM]]"
 aliases:
   - Emergence
   - Emergent behavior

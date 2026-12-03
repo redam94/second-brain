@@ -22,6 +22,8 @@ used_by:
   - "[[Predictive Model Checking and Comparison - Clinical Trial]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
   - "[[Roever 2020 - Priors for the Effect and Heterogeneity]]"
+  - "[[Tail Behavior and Prior-Likelihood Conflict]]"
+  - "[[Models for Regression Coefficients - Student Grades]]"
 aliases:
   - "Zero-centered priors"
   - "Meta-analytic prior"

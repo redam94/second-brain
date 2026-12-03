@@ -21,6 +21,8 @@ used_by:
   - "[[Theory of ODE Filters and Smoothers]]"
   - "[[Classical ODE Solvers as Regression]]"
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
+  - "[[Classical Quadrature as Inference]]"
+  - "[[Probabilistic Step-Size Selection and Line Searches]]"
 aliases:
   - Linear SDE
   - Integrated Wiener Process

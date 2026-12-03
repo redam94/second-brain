@@ -21,6 +21,7 @@ used_by:
   - "[[Approximate Thompson Sampling and Practical Extensions]]"
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
   - "[[Q - Does Peeking Matter for a Bayesian]]"
+  - "[[UCB and Greedy Algorithms for Bandits]]"
 aliases:
   - Beta-Bernoulli Bandit
   - BernTS

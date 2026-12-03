@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[ABM in Marketing Strategy]]"
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
+  - "[[Consumer Utility Function Components]]"
 aliases:
   - Karakaya 2011
   - Marketing strategies WOM ABM

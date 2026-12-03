@@ -20,6 +20,7 @@ used_by:
   - "[[Bayesian Inverse Probability Weighting]]"
   - "[[Nuisance Parameter Bias Simulation]]"
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
+  - "[[Simmons 2011 - Chronological Rejuvenation Demonstration Studies]]"
 aliases:
   - regression adjustment
   - statistical control

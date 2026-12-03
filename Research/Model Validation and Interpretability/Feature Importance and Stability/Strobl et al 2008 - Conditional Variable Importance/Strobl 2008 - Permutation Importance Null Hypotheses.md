@@ -21,6 +21,8 @@ depends_on:
 used_by:
   - "[[Conditional Permutation Importance (Strobl 2008 Algorithm)]]"
   - "[[Strobl 2008 - Simulation Results for Conditional Importance]]"
+  - "[[Strobl 2008 - Digitized Figure Data for Selection Rates and Importance]]"
+  - "[[Strobl 2008 - Peptide-Binding Application]]"
 aliases:
   - Strobl 2008 Types of Independence
   - Marginal Permutation Null Hypothesis

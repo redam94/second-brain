@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Simpson 2016 - Convergence Theory]]"
   - "[[Simpson 2016 - Examples BCI Sampling Effort and Ocean]]"
+  - "[[Simpson 2016 - Matern SPDE and GMRF Representation]]"
 aliases:
   - "off-grid LGCP likelihood"
   - "pseudo-Poisson likelihood for LGCP"

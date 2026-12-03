@@ -24,6 +24,7 @@ depends_on:
 used_by:
   - "[[Posterior Sampling and Summarization]]"
   - "[[Gelman Loken 2013 - Garden of Forking Paths - Overview]]"
+  - "[[HMC and Stan in Practice]]"
 ---
 
 # Garden of Forking Data

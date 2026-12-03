@@ -21,6 +21,7 @@ used_by:
   - "[[Pearl 2014 - Appendix Derivations of Transport Formulas]]"
   - "[[Pearl 2014 - Conclusions, Extensions and Limits]]"
   - "[[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]]"
+  - "[[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]]"
 aliases:
   - Pearl Bareinboim transportability overview
   - External Validity From Do-Calculus to Transportability

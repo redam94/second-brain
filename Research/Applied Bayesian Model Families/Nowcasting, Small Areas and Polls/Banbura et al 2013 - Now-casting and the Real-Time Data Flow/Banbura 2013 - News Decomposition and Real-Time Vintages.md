@@ -14,6 +14,7 @@ depends_on:
   - "[[Banbura 2013 - Factor Models, Estimation and the Ragged Edge]]"
 used_by:
   - "[[Banbura 2013 - Sensor Fusion in State-Space Form (Concept Note)]]"
+  - "[[Banbura 2013 - Partial Models and the Empirical GDP Application]]"
 aliases:
   - "model-based news"
   - "nowcast revision decomposition"

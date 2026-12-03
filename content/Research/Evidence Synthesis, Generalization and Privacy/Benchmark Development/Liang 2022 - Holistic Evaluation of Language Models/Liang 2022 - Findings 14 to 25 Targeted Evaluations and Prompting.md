@@ -16,6 +16,7 @@ depends_on:
   - "[[Liang 2022 - Targeted Evaluations]]"
 used_by:
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM findings 14-25
   - HELM multiple choice adaptation sensitivity

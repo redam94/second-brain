@@ -22,6 +22,11 @@ used_by:
   - "[[Q - Four Meanings of Calibration]]"
   - "[[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]"
   - "[[Value of Information Concept Note - Showing Uncertainty and Choosing a Display]]"
+  - "[[Margossian 2022 - Posterior Predictive Checks and LOO]]"
+  - "[[Debugging a Model - World Cup Football]]"
+  - "[[Posterior Predictive Checking - Stochastic Learning in Dogs]]"
+  - "[[Predictive Model Checking and Comparison - Clinical Trial]]"
+  - "[[Model Selection Using Predictive Performance]]"
 aliases:
   - "PPC"
   - "Posterior predictive check"

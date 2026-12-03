@@ -25,6 +25,7 @@ used_by:
   - "[[Gordon et al 2019 - Propensity Estimation, Bootstrap Inference and Balance Diagnostics]]"
   - "[[Gordon et al 2019 - Observational Lift Estimates by Study and Method]]"
   - "[[Gordon et al 2019 - Sensitivity to Unobservables and Bias-Reduction Ratio]]"
+  - "[[Gordon et al 2019 - RCT ITT and ATT Lifts for 15 Studies]]"
 aliases:
   - Gordon 2019 Estimators
   - EM PSM STRAT RA IPWRA STRATREG

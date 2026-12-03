@@ -14,6 +14,7 @@ depends_on:
   - "[[Linear-Gaussian State-Space Models]]"
 used_by:
   - "[[Banbura 2013 - Factor Models, Estimation and the Ragged Edge]]"
+  - "[[Banbura 2013 - Sensor Fusion in State-Space Form (Concept Note)]]"
 aliases:
   - "Mariano-Murasawa aggregation"
   - "temporal aggregation in nowcasting"

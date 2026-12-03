@@ -17,6 +17,7 @@ used_by:
   - "[[Heath 2015 - Nested Monte Carlo and Restrictive EVPPI Approximations]]"
   - "[[Heath 2015 - Regression-Based EVPPI (GAM and Gaussian Process)]]"
   - "[[Value of Information Concept Note - EVPI, EVPPI and EVSI]]"
+  - "[[Heath 2015 - Single-Parameter EVPPI Strong-Oakley and Sadatsafavi]]"
 aliases:
   - EVPPI definition
   - Known-distribution net benefit

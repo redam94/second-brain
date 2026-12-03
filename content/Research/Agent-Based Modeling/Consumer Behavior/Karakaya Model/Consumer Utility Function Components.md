@@ -19,6 +19,7 @@ used_by:
   - "[[Logit Purchase Decision Model]]"
   - "[[Word of Mouth Mechanisms]]"
   - "[[ABM in Marketing Strategy]]"
+  - "[[Population Initialization and Parameter Sensitivity]]"
 aliases:
   - Consumer utility in ABM
   - Karakaya utility function

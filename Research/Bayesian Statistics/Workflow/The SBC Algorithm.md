@@ -19,6 +19,8 @@ used_by:
   - "[[Simulation-Based Calibration - Overview]]"
   - "[[Benchmarking and Diagnosing SBI (SBC, Coverage, C2ST)]]"
   - "[[Morris et al 2019 - Estimates Data Checks, n_sim Choice and Analysis Remarks]]"
+  - "[[Simulation-Based Calibration Checking in Model Development Workflow]]"
+  - "[[SBC in the Workflow]]"
 aliases:
   - SBC Algorithm
   - Algorithm 1

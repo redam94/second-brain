@@ -29,6 +29,7 @@ used_by:
   - "[[Chan Perry 2017 - Five Plausible MMMs (Model Selection and Model Uncertainty)]]"
   - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
   - "[[Model Validation and Interpretability - Overview]]"
+  - "[[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]"
 aliases:
   - BIC Model Selection MMM
   - Shampoo Advertiser MMM

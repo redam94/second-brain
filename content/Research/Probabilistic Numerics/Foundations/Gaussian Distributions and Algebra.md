@@ -23,6 +23,10 @@ used_by:
   - "[[First- and Second-Order Optimisation Methods]]"
   - "[[ODE Filters and Smoothers]]"
   - "[[Janzing 2020 - KernelSHAP vs SHAPR Experiments]]"
+  - "[[Computation as Probabilistic Inference]]"
+  - "[[Gaussian Priors over Matrices and the Symmetric Kronecker Product]]"
+  - "[[The Linear Algebra Problem and Evaluation Strategies]]"
+  - "[[Probabilistic Step-Size Selection and Line Searches]]"
 aliases:
   - Gaussian Algebra
   - Normal Distribution

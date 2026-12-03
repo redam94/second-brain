@@ -19,6 +19,7 @@ used_by:
   - "[[Approximate Algorithms and Approximate Models]]"
   - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
   - "[[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]"
+  - "[[Sampling Problems with Latent Variables - No Vehicles in the Park]]"
 aliases:
   - "Convergence troubleshooting"
   - "Stacking chains"

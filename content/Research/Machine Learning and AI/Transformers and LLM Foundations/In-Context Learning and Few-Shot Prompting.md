@@ -24,6 +24,10 @@ used_by:
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
   - "[[Liang 2022 - Models and Adaptation via Prompting]]"
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
+  - "[[Chain-of-Thought Prompting]]"
+  - "[[LLM Reasoning, Retrieval and Agents - Overview]]"
+  - "[[RLHF and Instruction Tuning]]"
+  - "[[ReAct - Reasoning and Acting Agents]]"
 aliases:
   - In-Context Learning
   - Few-Shot Prompting

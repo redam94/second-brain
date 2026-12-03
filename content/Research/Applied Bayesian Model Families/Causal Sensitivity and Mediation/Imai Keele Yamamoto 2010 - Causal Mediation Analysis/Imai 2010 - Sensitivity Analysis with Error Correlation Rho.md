@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Imai 2010 - Bayesian Mediation Sketch for Halo Effects]]"
   - "[[Imai 2010 - Media Framing Application and Simulation]]"
+  - "[[Unidentified Parameters - Partial Identification and Bayesian Updating]]"
 aliases:
   - mediation sensitivity analysis
   - rho sensitivity parameter

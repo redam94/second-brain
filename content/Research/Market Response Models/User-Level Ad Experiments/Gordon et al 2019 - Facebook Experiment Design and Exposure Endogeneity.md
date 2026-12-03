@@ -21,6 +21,7 @@ used_by:
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
   - "[[Gordon et al 2019 - Propensity Estimation, Bootstrap Inference and Balance Diagnostics]]"
   - "[[Gordon et al 2019 - Facebook RCTs vs Observational Ad Measurement - Overview]]"
+  - "[[Gordon et al 2019 - Study Sample, Covariate Sets and Randomization Check]]"
 aliases:
   - Gordon 2019 Experiment Design
   - Three Sources of Exposure Endogeneity

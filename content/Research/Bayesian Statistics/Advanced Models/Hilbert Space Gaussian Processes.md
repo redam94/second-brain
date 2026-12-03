@@ -28,6 +28,8 @@ used_by:
   - "[[Simpson 2016 - Off-Grid Poisson-Form Likelihood]]"
   - "[[Stasinopoulos 2007 - Bayesian P-Splines and Distributional Regression in PyMC]]"
   - "[[Pewsey 2021 - Circular Models in PyMC]]"
+  - "[[Value of Information Concept Note - Adaptive Sampling and Acting on a Noisy Belief]]"
+  - "[[Model Building - Time-Series Decomposition for Birthdays]]"
 ---
 
 # Hilbert Space Gaussian Processes (HSGPs)

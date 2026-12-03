@@ -17,6 +17,8 @@ depends_on:
 used_by:
   - "[[Liang 2022 - Findings 1 to 13 Core Scenarios]]"
   - "[[Liang 2022 - Experiments Meta-Analysis and Prompting Ablations]]"
+  - "[[Liang 2022 - HELM - Overview]]"
+  - "[[Liang 2022 - Targeted Evaluations]]"
 aliases:
   - HELM metrics
   - HELM accuracy calibration robustness fairness bias toxicity efficiency

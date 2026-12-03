@@ -13,6 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Hoff 2002 - Likelihood Estimation and Procrustes MCMC]]"
 used_by:
+  - "[[Hoff 2002 - Discussion Extensions and Stochastic Blockmodel Contrast]]"
 aliases:
   - "Sampson monks latent space"
   - "Florentine families latent space"

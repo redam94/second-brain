@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[NIST AI RMF - MEASURE Function]]"
   - "[[NIST AI RMF - MANAGE Function]]"
+  - "[[NIST AI RMF - Applying the Framework to Marketing Analytics Models]]"
 aliases:
   - AI RMF MAP Function
   - AI RMF Table 2

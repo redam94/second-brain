@@ -16,6 +16,7 @@ used_by:
   - "[[Dehghani 2021 - Task Selection Bias Case Studies]]"
   - "[[Dehghani 2021 - Stateful Benchmarks and Adaptive Overfitting]]"
   - "[[Dehghani 2021 - Guidelines, Statistical Testing and Living Benchmarks]]"
+  - "[[Dehghani 2021 - Life of a Benchmark]]"
 aliases:
   - Benchmark Lottery
   - Dehghani benchmark lottery

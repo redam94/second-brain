@@ -15,6 +15,7 @@ depends_on:
   - "[[Dehghani 2021 - Community Bias and the GLUE Example]]"
 used_by:
   - "[[Dehghani 2021 - Guidelines, Statistical Testing and Living Benchmarks]]"
+  - "[[Dehghani 2021 - Rigging the Lottery - RecSys and ALE]]"
 aliases:
   - Stateful benchmarks
   - Adaptive overfitting on benchmarks

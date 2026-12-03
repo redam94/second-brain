@@ -26,6 +26,7 @@ used_by:
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[Q - Budget Allocation Under Power Laws from Chinchilla to Media Mix]]"
   - "[[Kumar et al - Shapley Values as Contrastive and Actionable Explanations]]"
+  - "[[Shape (Saturation) Effects]]"
 ---
 
 # Shape of the Marketing Response Function

@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Concept - DP Mixtures for Image Segmentation]]"
   - "[[Concept - Label Switching and Label-Invariant Summaries]]"
+  - "[[De Blasi 2015 - Mixture Models and the Prior on the Number of Clusters]]"
 aliases:
   - "DP mixture model"
   - "infinite mixture model"

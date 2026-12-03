@@ -20,6 +20,7 @@ used_by:
   - "[[Janzing 2020 - Irrelevant-Feature Example and Failure of Sensitivity]]"
   - "[[Janzing 2020 - Inputs as Causes - Interventional Equals Marginal Expectation]]"
   - "[[Janzing 2020 - KernelSHAP vs SHAPR Experiments]]"
+  - "[[Janzing 2020 - Symmetry Axiom Objection and Reply]]"
 aliases:
   - Observational vs interventional SHAP value function
   - Marginal expectation value function (Janzing)

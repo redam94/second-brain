@@ -34,6 +34,14 @@ used_by:
   - "[[Neural Likelihood Estimation and Sequential Neural Likelihood]]"
   - "[[Neural Simulation-Based Inference - Overview]]"
   - "[[Neural Ratio Estimation]]"
+  - "[[Chipman 2010 - Backfitting MCMC and Posterior Inference]]"
+  - "[[Caron 2012 - Bayesian Inference for Generalized Bradley-Terry Models - Overview]]"
+  - "[[Missing Data Models]]"
+  - "[[Synthetic Likelihood Construction]]"
+  - "[[Chains, Iterations, and Effective Sample Size]]"
+  - "[[The Typical Set and the Log Posterior Density]]"
+  - "[[Computational Tools and Probabilistic Programming]]"
+  - "[[Bayesian Estimation and Priors for MMM]]"
 ---
 
 # MCMC Basics

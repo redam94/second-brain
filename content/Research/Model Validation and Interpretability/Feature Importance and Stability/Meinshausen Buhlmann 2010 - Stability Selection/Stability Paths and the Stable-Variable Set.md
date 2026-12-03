@@ -20,6 +20,7 @@ used_by:
   - "[[Stability Selection PFER Bound (Theorem 1) and Its Proof]]"
   - "[[Stability Selection for Gaussian Graphical Models and Computational Cost]]"
   - "[[Randomised Lasso and the Irrepresentable Condition]]"
+  - "[[Randomised Lasso Consistency under Stability Selection (Theorem 2)]]"
 aliases:
   - Stability Path
   - Selection Probability (Stability Selection)

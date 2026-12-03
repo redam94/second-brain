@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[MacKenzie 2002 - Simulation Study and Maryland Anuran Results]]"
   - "[[MacKenzie 2002 - Extensions, Design Guidance and PyMC Sketch]]"
+  - "[[Barker 2018 - Reliability of N-Mixture Models - Overview]]"
+  - "[[MacKenzie 2002 - Occupancy Model and Likelihood]]"
 aliases:
   - MacKenzie occupancy paper overview
 ---

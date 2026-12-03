@@ -20,6 +20,7 @@ used_by:
   - "[[Value Loss and Entropy Search]]"
   - "[[Acquisition Functions]]"
   - "[[Further Topics in Global Optimisation]]"
+  - "[[Multi-Armed Bandits and Thompson Sampling - Overview]]"
 aliases:
   - Global Optimisation
   - Exploration-Exploitation Trade-off

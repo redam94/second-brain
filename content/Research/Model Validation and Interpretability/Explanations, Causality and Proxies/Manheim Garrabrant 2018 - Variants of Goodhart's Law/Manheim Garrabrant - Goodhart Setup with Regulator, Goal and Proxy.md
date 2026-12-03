@@ -19,6 +19,7 @@ used_by:
   - "[[Manheim Garrabrant - Causal Goodhart via Shared Cause, Intermediary and Metric Manipulation]]"
   - "[[Manheim Garrabrant - Non-Causal Goodhart Effects in Causal Systems]]"
   - "[[Manheim Garrabrant - Adversarial Goodhart, Campbell's Law and Cobra Effects]]"
+  - "[[Manheim Garrabrant 2018 - Variants of Goodhart's Law - Overview]]"
 aliases:
   - Goodhart Effect Definition
   - Regulator-Proxy Model of Goodhart's Law

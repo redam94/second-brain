@@ -17,6 +17,7 @@ used_by:
   - "[[Roever 2020 - Prediction, Shrinkage and Credible Intervals]]"
   - "[[Roever 2020 - DIRECT Algorithm Implementation and Calibration]]"
   - "[[Roever 2020 - Posterior Predictive Checks and Frequentist Connection]]"
+  - "[[Roever 2020 - Pediatric Liver Transplant Worked Example]]"
 aliases:
   - marginal posterior of heterogeneity
   - conditional posterior of the effect given tau

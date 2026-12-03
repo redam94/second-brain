@@ -15,6 +15,7 @@ depends_on:
   - "[[Hoffman 2022 - Ensemble-Chain Adaptation and Parallelism]]"
 used_by:
   - "[[Hoffman 2022 - MEADS - Experiments and Ablations]]"
+  - "[[Hoffman 2022 - Appendix - Hogwild Counterexample and Hessian Identity Proof]]"
 aliases:
   - "MEADS algorithm"
   - "Max-eigenvalue adaptation of damping and step size"

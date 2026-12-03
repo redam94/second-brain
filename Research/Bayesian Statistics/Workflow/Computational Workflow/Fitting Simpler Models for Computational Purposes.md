@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[Comparing Models Visually]]"
   - "[[Debugging a Model - World Cup Football]]"
+  - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
 aliases:
   - "Model simplification"
   - "Pinning parameters"

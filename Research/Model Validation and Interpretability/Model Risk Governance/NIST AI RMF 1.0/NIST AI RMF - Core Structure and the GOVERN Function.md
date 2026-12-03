@@ -20,6 +20,8 @@ used_by:
   - "[[NIST AI RMF - MAP Function]]"
   - "[[NIST AI RMF - MEASURE Function]]"
   - "[[NIST AI RMF - MANAGE Function]]"
+  - "[[NIST AI RMF - Applying the Framework to Marketing Analytics Models]]"
+  - "[[NIST AI RMF - Profiles, Effectiveness and Framework Attributes]]"
 aliases:
   - GOVERN MAP MEASURE MANAGE
   - AI RMF Core

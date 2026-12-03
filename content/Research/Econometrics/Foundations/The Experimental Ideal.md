@@ -34,6 +34,21 @@ used_by:
   - "[[Dillon et al - Unobserved Confounding and Quasi-Experimental Remedies]]"
   - "[[Allcott 2015 - Model of External Validity and Site Selection Bias]]"
   - "[[Pearl 2014 - Selection Diagrams and Definition of Transportability]]"
+  - "[[Difference-in-Differences with Multiple Time Periods - Overview]]"
+  - "[[Directed Acyclic Graphs]]"
+  - "[[Research Questions in Econometrics]]"
+  - "[[Bayesian Difference in Differences]]"
+  - "[[DAGs and Causal Identification]]"
+  - "[[Local Average Treatment Effects]]"
+  - "[[Synthetic Control Requirements]]"
+  - "[[Synthetic Control]]"
+  - "[[Regression and the CEF]]"
+  - "[[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]"
+  - "[[Dillon et al - Prediction Tasks vs Causal Tasks]]"
+  - "[[Dillon et al - When SHAP Recovers Causal Effects]]"
+  - "[[Survival Analysis]]"
+  - "[[Garden of Forking Paths]]"
+  - "[[Researcher Degrees of Freedom]]"
 ---
 
 # The Experimental Ideal

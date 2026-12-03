@@ -22,6 +22,10 @@ used_by:
   - "[[Strobl 2008 - Permutation Importance Null Hypotheses]]"
   - "[[Hooker Mentch Zhou 2021 - Relearning Hypothesis Tests and Bike-Share Application]]"
   - "[[Out-of-Sample Validation for Time-Series Models]]"
+  - "[[Model Reliance - Permutation Importance as a U-Statistic]]"
+  - "[[Strobl 2007 - RF Importance Measures and the cforest Alternative]]"
+  - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview]]"
+  - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
 aliases:
   - Permutation Test
   - Exact Inference

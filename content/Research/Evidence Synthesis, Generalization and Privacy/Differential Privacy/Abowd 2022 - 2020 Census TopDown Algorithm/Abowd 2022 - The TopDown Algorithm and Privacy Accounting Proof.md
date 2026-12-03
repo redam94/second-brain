@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Abowd 2022 - Least Squares and Rounder Estimators]]"
   - "[[Abowd 2022 - Privacy-Loss Budget Allocation and Tuning]]"
+  - "[[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]]"
+  - "[[Abowd 2022 - Geography Spines, Computing Environment and Block-by-Block Baseline]]"
 aliases:
   - TopDown Algorithm
   - TDA measurement and estimation phases

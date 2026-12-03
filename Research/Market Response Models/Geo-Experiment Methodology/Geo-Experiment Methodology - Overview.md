@@ -33,6 +33,7 @@ used_by:
   - "[[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]]"
   - "[[Meager 2019 - Conclusion, Limitations and Marketing Analogues]]"
   - "[[Roever 2020 - Prediction, Shrinkage and Credible Intervals]]"
+  - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
 aliases:
   - Geo Experiments
   - Matched Market Testing

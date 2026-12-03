@@ -14,6 +14,7 @@ depends_on:
   - "[[IntHout 2014 - Simulation Design]]"
 used_by:
   - "[[IntHout 2014 - Discussion, Limitations and Recommendations]]"
+  - "[[IntHout 2014 - Cochrane Empirical Comparison]]"
 aliases:
   - DL type I error inflation
   - HKSJ error rates

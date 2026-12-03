@@ -14,6 +14,7 @@ depends_on:
   - "[[Aleshin-Guendel 2020 - Identifiability of Latent Class MSE Models - Overview]]"
 used_by:
   - "[[Aleshin-Guendel 2020 - Mixed-Moments Theorem]]"
+  - "[[Concept - Latent Class and Dirichlet Process Models for Multiple Systems Estimation]]"
 aliases:
   - Mth model definition
   - multiple-systems identifiability definition

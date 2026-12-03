@@ -12,7 +12,8 @@ folder: "Applied Bayesian Model Families/Causal Sensitivity and Mediation/Franks
 doc_type: paper
 depends_on:
   - "[[Franks 2019 - Calibrating Sensitivity Parameters]]"
-used_by: []
+used_by:
+  - "[[Franks 2019 - Discussion Limits and Bayesian Sketch]]"
 aliases:
   - NHANES anti-hypertensive sensitivity
   - JTPA job training quantile sensitivity

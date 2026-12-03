@@ -23,6 +23,7 @@ used_by:
   - "[[Granger 2003 - Spurious Regression from Yule to Granger-Newbold]]"
   - "[[Granger 2003 - Granger Causality and Its Link to Cointegration]]"
   - "[[Granger 2003 - Spurious Regression Monte Carlo in Python]]"
+  - "[[Granger 2003 - Forecasting, Decision Science and Aggregation]]"
 aliases:
   - Granger Representation Theorem (Granger 2003 note)
   - Cointegration (Granger Nobel Lecture)

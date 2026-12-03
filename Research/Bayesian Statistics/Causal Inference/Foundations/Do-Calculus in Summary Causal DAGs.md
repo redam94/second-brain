@@ -18,6 +18,8 @@ depends_on:
 used_by:
   - "[[Pearl 2014 - Threats vs Licenses and SCM Preliminaries]]"
   - "[[Bareinboim 2016 - SCM Principles and Confounding Bias]]"
+  - "[[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]]"
+  - "[[Janzing 2020 - Inputs as Causes - Interventional Equals Marginal Expectation]]"
 aliases:
   - do-calculus summary DAG
   - ATE on summary DAG

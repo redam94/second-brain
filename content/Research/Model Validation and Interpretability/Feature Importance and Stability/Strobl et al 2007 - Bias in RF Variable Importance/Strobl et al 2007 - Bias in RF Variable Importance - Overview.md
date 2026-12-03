@@ -21,6 +21,9 @@ used_by:
   - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
   - "[[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]]"
   - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]"
+  - "[[Conditional Permutation Importance (Strobl 2008 Algorithm)]]"
+  - "[[Strobl 2008 - Correlated Predictor Selection in Tree Ensembles]]"
+  - "[[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]]"
 aliases:
   - Strobl et al 2007
   - Bias in Random Forest Variable Importance

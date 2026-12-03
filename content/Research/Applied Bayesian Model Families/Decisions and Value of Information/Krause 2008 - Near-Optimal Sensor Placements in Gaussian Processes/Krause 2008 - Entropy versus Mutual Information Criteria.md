@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Krause 2008 - Greedy Algorithm and the 1-1 over e Guarantee]]"
   - "[[Krause 2008 - Related Work and Why Other Criteria Lack Guarantees]]"
+  - "[[Krause 2008 - Experiments and Empirical Findings]]"
 aliases:
   - Mutual information sensor criterion
   - Entropy criterion boundary effect

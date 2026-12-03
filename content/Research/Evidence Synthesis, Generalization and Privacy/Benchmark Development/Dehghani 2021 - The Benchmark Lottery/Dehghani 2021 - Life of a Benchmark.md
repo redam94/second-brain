@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Dehghani 2021 - Task Selection Bias Case Studies]]"
   - "[[Dehghani 2021 - Guidelines, Statistical Testing and Living Benchmarks]]"
+  - "[[Dehghani 2021 - The Benchmark Lottery - Overview]]"
 aliases:
   - Benchmark life cycle
   - Benchmark maturity and renewal

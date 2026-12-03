@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[McGough 2020 - Evaluation Design and Results]]"
   - "[[McGough 2020 - Delay Dynamics, Moving Windows and Limitations]]"
+  - "[[Nowcasting Concepts - Delay Hazard Models and the Renewal Equation]]"
 aliases:
   - "NobBS model"
   - "Nowcasting by Bayesian Smoothing model"

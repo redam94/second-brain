@@ -14,6 +14,7 @@ depends_on:
   - "[[Hoffman 2021 - ChEES Criterion and Algorithm 1]]"
 used_by:
   - "[[Hoffman 2021 - Jitter Ablations, Discussion and Many-Chain Practice]]"
+  - "[[Stochastic Volatility and the Inference Frontier]]"
 aliases:
   - "ChEES-HMC Table 1"
   - "ESS per gradient benchmark"

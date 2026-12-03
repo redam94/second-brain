@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Degtiar 2023 - Doubly Robust and Combined Methods]]"
   - "[[Degtiar 2023 - Marketing Application Transporting Experiment Results]]"
+  - "[[Degtiar 2023 - Recommendations, Summary-Level Methods and Comparison Tables]]"
 aliases:
   - Response surface modeling generalizability
   - Standardization outcome regression generalizability

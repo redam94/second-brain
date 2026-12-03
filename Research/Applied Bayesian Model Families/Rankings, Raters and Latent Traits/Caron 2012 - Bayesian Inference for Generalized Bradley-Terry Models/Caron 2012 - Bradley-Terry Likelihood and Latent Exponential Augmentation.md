@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Caron 2012 - Home Advantage, Ties and Team Comparisons]]"
   - "[[Caron 2012 - Plackett-Luce Model for Full Rankings]]"
+  - "[[Weng and Lin 2011 - Bayesian Online Ranking Overview]]"
 aliases:
   - Bradley-Terry EM and Gibbs
   - BT latent Gamma augmentation

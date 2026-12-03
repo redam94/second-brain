@@ -13,6 +13,7 @@ doc_type: paper
 depends_on:
 used_by:
   - "[[Friedman 2000 - Closed Form for a Known Ordering]]"
+  - "[[Friedman 2000 - Being Bayesian about Network Structure - Overview]]"
 aliases:
   - "Bayesian network structure posterior"
   - "structure modularity"

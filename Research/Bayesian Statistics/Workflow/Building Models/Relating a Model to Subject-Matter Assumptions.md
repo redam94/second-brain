@@ -20,6 +20,7 @@ used_by:
   - "[[Specifying the Data Model and the Prior]]"
   - "[[Poststratification]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
+  - "[[Constructing Priors for Effect Sizes]]"
 aliases:
   - "8 schools"
   - "Eight schools model"

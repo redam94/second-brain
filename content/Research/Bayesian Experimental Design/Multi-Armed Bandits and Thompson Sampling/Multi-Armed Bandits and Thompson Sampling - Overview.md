@@ -17,6 +17,8 @@ depends_on:
 used_by:
   - "[[Q - BED vs Bayesian Optimization vs Bandits for Media Experimentation]]"
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
+  - "[[Value of Information Concept Note - Adaptive Sampling and Acting on a Noisy Belief]]"
+  - "[[Bernoulli Bandit and Thompson Sampling Algorithm]]"
 aliases:
   - Thompson Sampling
   - Multi-Armed Bandits

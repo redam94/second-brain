@@ -17,6 +17,7 @@ depends_on:
   - "[[Liang 2022 - Findings 1 to 13 Core Scenarios]]"
 used_by:
   - "[[Liang 2022 - Findings 14 to 25 Targeted Evaluations and Prompting]]"
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM meta-analysis
   - HELM win rate

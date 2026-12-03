@@ -23,6 +23,11 @@ used_by:
   - "[[Compute-Optimal Training (Chinchilla)]]"
   - "[[In-Context Learning and Few-Shot Prompting]]"
   - "[[Q - In-Context Learning as Amortized Bayesian Inference]]"
+  - "[[Chain-of-Thought Prompting]]"
+  - "[[LLM Reasoning, Retrieval and Agents - Overview]]"
+  - "[[RLHF and Instruction Tuning]]"
+  - "[[Retrieval-Augmented Generation (RAG)]]"
+  - "[[Time-Series Foundation Models (Chronos)]]"
 aliases:
   - Transformer and LLM Foundations
   - LLM Foundations Overview

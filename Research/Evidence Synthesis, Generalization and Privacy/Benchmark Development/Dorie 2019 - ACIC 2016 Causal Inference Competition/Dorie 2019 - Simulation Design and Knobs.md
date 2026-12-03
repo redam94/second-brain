@@ -17,6 +17,7 @@ used_by:
   - "[[Dorie 2019 - Predicting Performance and Variance Decomposition]]"
   - "[[Dorie 2019 - Toy ACIC-Style Simulation in Python]]"
   - "[[Dorie 2019 - Evaluation Metrics and Results by Method]]"
+  - "[[Dorie 2019 - Submitted Methods and Taxonomy]]"
 aliases:
   - ACIC 2016 data-generating process
   - ACIC simulation knobs

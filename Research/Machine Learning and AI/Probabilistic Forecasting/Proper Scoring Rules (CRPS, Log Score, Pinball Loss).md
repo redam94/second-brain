@@ -25,6 +25,7 @@ used_by:
   - "[[Out-of-Sample Validation for Time-Series Models]]"
   - "[[Liang 2022 - The Seven Metrics]]"
   - "[[McGough 2020 - Evaluation Design and Results]]"
+  - "[[McGough 2020 - Nowcasting by Bayesian Smoothing - Overview]]"
 aliases:
   - Proper Scoring Rules
   - Strictly Proper Scoring Rules

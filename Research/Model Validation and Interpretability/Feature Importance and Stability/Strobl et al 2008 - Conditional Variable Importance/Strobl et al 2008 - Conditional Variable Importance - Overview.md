@@ -21,6 +21,7 @@ used_by:
   - "[[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]]"
   - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]"
   - "[[Janzing et al 2020 - Feature Relevance as a Causal Problem - Overview]]"
+  - "[[_Index]]"
 aliases:
   - Conditional Variable Importance
   - Conditional Variable Importance for Random Forests

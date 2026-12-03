@@ -28,6 +28,10 @@ used_by:
   - "[[SDID Inference - Bootstrap, Jackknife and Placebo]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Method of Simulated Moments]]"
+  - "[[SMM Weighting Matrix and Inference]]"
+  - "[[Simulation-Based Estimation - Overview]]"
+  - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
 ---
 
 # Standard Errors and Clustering

@@ -17,6 +17,7 @@ used_by:
   - "[[Gebru 2021 - Questions II - Preprocessing, Uses, Distribution and Maintenance]]"
   - "[[Gebru 2021 - Example Datasheet for the Movie Review Polarity Dataset]]"
   - "[[Gebru 2021 - Impact, Challenges and a Marketing Measurement Datasheet]]"
+  - "[[Gebru 2021 - Motivation, Objectives and Development Process]]"
 aliases:
   - Datasheets for Datasets
   - Gebru et al datasheets

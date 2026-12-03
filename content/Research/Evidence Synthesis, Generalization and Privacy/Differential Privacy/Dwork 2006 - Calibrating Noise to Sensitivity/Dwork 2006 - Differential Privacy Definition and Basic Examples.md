@@ -16,6 +16,7 @@ used_by:
   - "[[Dwork 2006 - Postprocessing, Composition and Group Privacy]]"
   - "[[Dwork 2006 - Sensitivity and the Laplace Mechanism]]"
   - "[[Dwork 2006 - Interactive versus Non-Interactive Separation Results]]"
+  - "[[Wasserman Zhou 2010 - Setup, Data Release Mechanisms and Differential Privacy]]"
 aliases:
   - epsilon-differential privacy definition (DMNS 2006)
   - epsilon-indistinguishability

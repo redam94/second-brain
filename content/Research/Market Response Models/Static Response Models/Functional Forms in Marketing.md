@@ -33,6 +33,7 @@ used_by:
   - "[[Price and Distribution Effects]]"
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[Q - Budget Allocation Under Power Laws from Chinchilla to Media Mix]]"
+  - "[[Carryover Effects and Distributed Lags]]"
 ---
 
 # Functional Forms in Marketing

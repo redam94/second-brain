@@ -25,6 +25,7 @@ used_by:
   - "[[Markets Data and Sales Drivers]]"
   - "[[Optimal Marketing Decisions and Forecasting]]"
   - "[[Implementation of Market Response Models]]"
+  - "[[Functional Forms in Marketing]]"
 ---
 
 # Response Models for Marketing Management

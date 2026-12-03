@@ -37,6 +37,13 @@ used_by:
   - "[[IntHout 2014 - Simulation Results and Error Rates]]"
   - "[[Wasserman Zhou 2010 - Differential Privacy as a Hypothesis-Testing Constraint]]"
   - "[[Dong Roth Su 2022 - Trade-off Functions and f-DP]]"
+  - "[[Dwork 2006 - Calibrating Noise to Sensitivity - Overview]]"
+  - "[[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]]"
+  - "[[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]"
+  - "[[Ioannidis 2005 - PPV of Research Findings and the 2x2 Framework]]"
+  - "[[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]"
+  - "[[Riley 2020 - Precision Criteria for Overall Risk, MAPE and Residual SD]]"
+  - "[[Type S and Type M Errors]]"
 ---
 
 # Power Analysis and Sample Size

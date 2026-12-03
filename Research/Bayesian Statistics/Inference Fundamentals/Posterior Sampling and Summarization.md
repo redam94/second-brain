@@ -24,6 +24,8 @@ depends_on:
 used_by:
   - "[[Bayesian Workflow - Overview]]"
   - "[[Q - Differences Between Frequentist and Bayesian Statistics]]"
+  - "[[Point Estimates and Uncertainties]]"
+  - "[[Simulation to Express Uncertainty]]"
 ---
 
 # Posterior Sampling and Summarization

@@ -25,6 +25,7 @@ used_by:
   - "[[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]"
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Intent-to-Treat, PSA and Ghost Ad Designs]]"
+  - "[[Blake 2015 - Working Paper vs Econometrica Version Differences]]"
 aliases:
   - Blake Nosko Tadelis 2015
   - eBay Paid Search Experiment

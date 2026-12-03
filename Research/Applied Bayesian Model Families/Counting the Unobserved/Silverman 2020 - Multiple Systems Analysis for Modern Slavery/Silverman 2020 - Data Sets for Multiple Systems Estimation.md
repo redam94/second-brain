@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Silverman 2020 - Frequentist Model Selection Results]]"
   - "[[Silverman 2020 - Bayesian-Threshold Results and Conclusions]]"
+  - "[[Silverman 2020 - Poisson Log-Linear Model for Multiple Lists]]"
 aliases:
   - UK Netherlands New Orleans Kosovo MSE data
 ---

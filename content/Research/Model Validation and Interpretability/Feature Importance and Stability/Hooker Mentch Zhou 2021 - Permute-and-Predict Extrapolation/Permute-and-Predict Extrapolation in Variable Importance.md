@@ -21,6 +21,7 @@ used_by:
   - "[[Hooker Mentch Zhou 2021 - Extrapolation Mechanism in Forests and Neural Nets]]"
   - "[[Hooker Mentch Zhou 2021 - Conditional and Relearning Importance Measures]]"
   - "[[Problems with Shapley-Value Feature Importance]]"
+  - "[[Hooker Mentch Zhou 2021 - Partial Dependence Alternatives and Conclusions]]"
 aliases:
   - Permute-and-Predict
   - PaP Methods

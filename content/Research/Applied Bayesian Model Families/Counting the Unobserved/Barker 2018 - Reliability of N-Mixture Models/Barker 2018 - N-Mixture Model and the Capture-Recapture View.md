@@ -14,6 +14,8 @@ depends_on:
   - "[[Barker 2018 - Reliability of N-Mixture Models - Overview]]"
 used_by:
   - "[[Barker 2018 - Poisson Alternative and Model Discrimination]]"
+  - "[[Concept - Closed-Population Capture-Recapture and Otis Models]]"
+  - "[[Concept - Marginalising Latent Discrete Counts for HMC]]"
 aliases:
   - N-mixture model definition
   - latent multinomial view of counts

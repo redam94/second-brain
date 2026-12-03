@@ -19,6 +19,8 @@ used_by:
   - "[[Teh 2010 - Stick-Breaking Construction]]"
   - "[[Teh 2010 - DP Mixture Models and Applications]]"
   - "[[Teh 2010 - Extensions and Reference Map]]"
+  - "[[De Blasi 2015 - Gibbs-Type Priors - Overview]]"
+  - "[[Griffiths 2011 - The Indian Buffet Process - Overview]]"
 aliases:
   - "Teh Dirichlet Process Encyclopedia Entry"
 ---

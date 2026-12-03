@@ -15,6 +15,7 @@ depends_on:
   - "[[Liang 2022 - The Seven Metrics]]"
 used_by:
   - "[[Liang 2022 - Findings 14 to 25 Targeted Evaluations and Prompting]]"
+  - "[[Liang 2022 - HELM - Overview]]"
 aliases:
   - HELM targeted evaluations
   - HELM language knowledge reasoning disinformation copyright

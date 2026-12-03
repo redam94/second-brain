@@ -21,6 +21,7 @@ used_by:
   - "[[What to Do About Convergence Problems]]"
   - "[[Model Building - Time-Series Decomposition for Birthdays]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
+  - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
 aliases:
   - "VI"
   - "ADVI"

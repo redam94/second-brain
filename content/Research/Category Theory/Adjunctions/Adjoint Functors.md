@@ -19,6 +19,10 @@ used_by:
   - "[[Synthesis/Adjoints and Limits]]"
   - "[[Synthesis/Adjoint Functor Theorems]]"
   - "[[Monads - Overview]]"
+  - "[[Adjunctions Induce Monads]]"
+  - "[[Algebras for a Monad - Eilenberg-Moore and Kleisli]]"
+  - "[[Beck's Monadicity Theorem]]"
+  - "[[Cartesian Closed Categories]]"
 aliases:
   - adjunction
   - adjoint functor

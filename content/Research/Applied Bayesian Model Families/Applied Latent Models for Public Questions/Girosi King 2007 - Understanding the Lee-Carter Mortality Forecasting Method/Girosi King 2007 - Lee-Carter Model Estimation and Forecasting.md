@@ -17,6 +17,7 @@ used_by:
   - "[[Girosi King 2007 - Universal Increasing Nonsmoothness of Age Profiles]]"
   - "[[Girosi King 2007 - Second-Stage Reestimation and Wilmoth Estimators]]"
   - "[[Girosi King 2007 - Understanding the Lee-Carter Method - Overview]]"
+  - "[[Concept Note - Abridged Life Tables Years of Life Lost and the Counterfactual Path]]"
 aliases:
   - "Lee-Carter model"
   - "Lee-Carter SVD estimation"

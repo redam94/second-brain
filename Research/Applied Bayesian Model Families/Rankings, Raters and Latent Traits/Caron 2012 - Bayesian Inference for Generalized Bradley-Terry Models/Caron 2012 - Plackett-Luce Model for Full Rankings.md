@@ -14,6 +14,7 @@ depends_on:
   - "[[Caron 2012 - Bradley-Terry Likelihood and Latent Exponential Augmentation]]"
 used_by:
   - "[[Caron 2012 - Experiments NASCAR and Chess]]"
+  - "[[Caron 2012 - Identifiability, Hyperparameters and Further Extensions]]"
 aliases:
   - Plackett-Luce EM and Gibbs
   - exploded logit ranking model

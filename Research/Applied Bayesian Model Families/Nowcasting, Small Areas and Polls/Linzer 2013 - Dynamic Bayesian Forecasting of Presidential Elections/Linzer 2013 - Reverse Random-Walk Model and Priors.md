@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Linzer 2013 - Forecast Computation and Electoral College Simulation]]"
   - "[[Linzer 2013 - 2008 Application and Results]]"
+  - "[[Linzer 2013 - Extensions - House Effects, Correlated Errors and Election-Night Updating (Concept Note)]]"
 aliases:
   - "reverse random walk"
   - "Linzer model"

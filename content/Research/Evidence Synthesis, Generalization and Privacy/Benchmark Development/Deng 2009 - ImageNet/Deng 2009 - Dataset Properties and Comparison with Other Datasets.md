@@ -16,6 +16,7 @@ depends_on:
   - "[[Deng 2009 - Construction Pipeline and AMT Quality Control]]"
 used_by:
   - "[[Deng 2009 - Applications and Future Work]]"
+  - "[[Deng 2009 - ImageNet - Overview]]"
 aliases:
   - ImageNet properties scale hierarchy accuracy diversity
   - ImageNet vs TinyImage ESP LabelMe Lotus Hill

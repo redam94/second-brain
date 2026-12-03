@@ -17,6 +17,7 @@ depends_on:
   - "[[Randomised Lasso Consistency under Stability Selection (Theorem 2)]]"
 used_by:
   - "[[Stability Selection Simulation Study - Designs A-G and Results]]"
+  - "[[Stability Selection Figs 5-6 - Per-Cell Power Readings]]"
 aliases:
   - ROMP
   - Randomised OMP

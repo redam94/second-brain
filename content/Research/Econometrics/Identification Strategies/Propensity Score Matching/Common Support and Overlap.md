@@ -20,6 +20,8 @@ used_by:
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
   - "[[Chan Perry 2017 - Why Experiments and Matching Fall Short for MMM Questions]]"
   - "[[Gordon et al 2019 - Propensity Estimation, Bootstrap Inference and Balance Diagnostics]]"
+  - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
+  - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
 aliases:
   - Common Support
   - Overlap

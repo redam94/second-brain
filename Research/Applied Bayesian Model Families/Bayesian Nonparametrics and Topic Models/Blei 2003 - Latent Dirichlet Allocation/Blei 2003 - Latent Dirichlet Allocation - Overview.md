@@ -19,6 +19,7 @@ used_by:
   - "[[Blei 2003 - Variational Inference and Parameter Estimation]]"
   - "[[Blei 2003 - Smoothed LDA, Examples and Experiments]]"
   - "[[Blei 2003 - LDA Beyond Text Baskets and Sessions]]"
+  - "[[Arora 2012 - Practical Provable Topic Modeling - Overview]]"
 aliases:
   - "LDA paper overview"
   - "Latent Dirichlet Allocation Blei Ng Jordan"

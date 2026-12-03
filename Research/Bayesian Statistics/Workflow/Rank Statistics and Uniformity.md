@@ -18,6 +18,8 @@ used_by:
   - "[[Interpreting SBC Histograms]]"
   - "[[Simulation-Based Calibration - Overview]]"
   - "[[Q - Four Meanings of Calibration]]"
+  - "[[Simulation-Based Calibration Checking in Model Development Workflow]]"
+  - "[[SBC in the Workflow]]"
 aliases:
   - Rank Statistic
   - SBC Uniformity Theorem

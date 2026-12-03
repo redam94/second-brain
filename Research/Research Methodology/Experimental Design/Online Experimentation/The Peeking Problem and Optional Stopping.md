@@ -22,6 +22,7 @@ used_by:
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
   - "[[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]"
+  - "[[Simmons 2011 - Optional Stopping Simulations (Figures 1-2)]]"
 aliases:
   - Peeking Problem
   - Optional Stopping

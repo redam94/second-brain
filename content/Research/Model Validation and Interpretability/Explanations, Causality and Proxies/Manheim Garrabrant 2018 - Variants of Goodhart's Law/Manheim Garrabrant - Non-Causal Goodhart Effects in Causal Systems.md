@@ -19,6 +19,7 @@ depends_on:
   - "[[Manheim Garrabrant - Causal Goodhart via Shared Cause, Intermediary and Metric Manipulation]]"
 used_by:
   - "[[Manheim Garrabrant - Adversarial Goodhart, Campbell's Law and Cobra Effects]]"
+  - "[[Manheim Garrabrant - Goodhart Variants in Marketing Measurement and Model Validation]]"
 aliases:
   - Ignored Shared Cause
   - Ignored Intermediary

@@ -22,6 +22,8 @@ used_by:
   - "[[Asymptotics and Frequentist Connections]]"
   - "[[BDA3 - Overview]]"
   - "[[Q - Differences Between Frequentist and Bayesian Statistics]]"
+  - "[[Introduction to Bayesian Computation]]"
+  - "[[Hierarchical Models]]"
 ---
 
 # Multiparameter Models

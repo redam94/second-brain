@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Pearl 2014 - Selection Diagrams and Definition of Transportability]]"
   - "[[Pearl 2014 - S-Admissibility and the Graphical Criterion]]"
+  - "[[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]]"
 aliases:
   - LA to NYC transport example
   - Age, language and biomarker transport examples

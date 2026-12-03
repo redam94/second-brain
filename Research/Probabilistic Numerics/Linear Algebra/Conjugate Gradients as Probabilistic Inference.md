@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Computational Constraints on Probabilistic Solvers]]"
   - "[[Uncertainty Calibration for Linear Solvers]]"
+  - "[[First- and Second-Order Optimisation Methods]]"
 aliases:
   - CG as Inference
   - BayesCG

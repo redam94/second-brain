@@ -15,7 +15,8 @@ depends_on:
   - "[[Random Coefficients Logit Model]]"
   - "[[The BLP Contraction Mapping]]"
   - "[[GMM Estimation and Instruments for Price Endogeneity]]"
-used_by: []
+used_by:
+  - "[[BLP Demand Estimation - Overview]]"
 aliases:
   - PyBLP Integration
   - Quadrature vs Monte Carlo

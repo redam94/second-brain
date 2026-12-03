@@ -24,6 +24,21 @@ used_by:
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
   - "[[Chan Perry 2017 - Opportunities (Better Data, Bayesian, Category, Geo, Controls, Graphs)]]"
   - "[[Pearl 2014 - Selection Diagrams and Definition of Transportability]]"
+  - "[[Summary Causal DAGs]]"
+  - "[[Zeng 2025 - Overview]]"
+  - "[[Causal Model - Cause Precondition Effect]]"
+  - "[[Code Prompts for Causal Structure]]"
+  - "[[LLM Expert Elicitation for Bayesian Networks]]"
+  - "[[Causal Discovery - Overview]]"
+  - "[[Markov and Faithfulness Assumptions]]"
+  - "[[Identifying Assumptions for Staggered DiD]]"
+  - "[[Bareinboim 2016 - SCM Principles and Confounding Bias]]"
+  - "[[Pearl 2014 - Threats vs Licenses and SCM Preliminaries]]"
+  - "[[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]]"
+  - "[[Dillon et al - Subscriber Retention Data-Generating Process]]"
+  - "[[Manheim Garrabrant - Causal Goodhart via Shared Cause, Intermediary and Metric Manipulation]]"
+  - "[[Cross-Lagged and Dynamic Panel Models]]"
+  - "[[Fixed-Effects Model]]"
 aliases:
   - DAGs
   - directed acyclic graph

@@ -17,6 +17,7 @@ used_by:
   - "[[Arora 2012 - Recover Algorithms RecoverKL and RecoverL2]]"
   - "[[Arora 2012 - FastAnchorWords Algorithm and Guarantees]]"
   - "[[Arora 2012 - Experiments and Evaluation Metrics]]"
+  - "[[Concept - Short-Text Topic Models GSDMM and BTM]]"
 aliases:
   - "Arora anchor words overview"
   - "A Practical Algorithm for Topic Modeling with Provable Guarantees"

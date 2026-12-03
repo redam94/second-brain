@@ -20,6 +20,7 @@ used_by:
   - "[[The Local Optimisation Problem]]"
   - "[[Solving ODEs as Inference]]"
   - "[[Probabilistic Numerics - Overview]]"
+  - "[[Gaussian Distributions and Algebra]]"
 aliases:
   - PN Thesis
   - Computation as Inference

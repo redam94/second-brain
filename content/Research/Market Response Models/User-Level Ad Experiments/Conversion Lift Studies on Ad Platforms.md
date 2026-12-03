@@ -28,6 +28,7 @@ used_by:
   - "[[Degtiar 2023 - Marketing Application Transporting Experiment Results]]"
   - "[[Dwork Roth 2014 - Randomized Response]]"
   - "[[Abowd 2022 - Conclusion, Limitations and Marketing Relevance]]"
+  - "[[Gordon et al 2019 - Facebook RCTs vs Observational Ad Measurement - Overview]]"
 aliases:
   - Conversion Lift
   - Facebook Conversion Lift

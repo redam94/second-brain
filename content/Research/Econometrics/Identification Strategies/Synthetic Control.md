@@ -25,6 +25,14 @@ used_by:
   - "[[SDID Estimator - Unit and Time Weights]]"
   - "[[Synthetic Difference-in-Differences - Overview]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Abadie 2021 - Overview]]"
+  - "[[Generalized Synthetic Control Method]]"
+  - "[[Synthetic Control Bias Theory]]"
+  - "[[Synthetic Control Extensions]]"
+  - "[[Synthetic Control Inference and Diagnostics]]"
+  - "[[Synthetic Control Requirements]]"
+  - "[[Xu 2016 - Overview]]"
+  - "[[Geo-Experiment Methodology - Overview]]"
 aliases:
   - synthetic controls
   - Abadie-Diamond-Hainmueller

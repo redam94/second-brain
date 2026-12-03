@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Allcott 2015 - Microdata Extrapolation and the Prediction Failure]]"
   - "[[Allcott 2015 - Metadata Analysis of Site Selection Mechanisms]]"
+  - "[[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]]"
 aliases:
   - "Opower Home Energy Report setting"
   - "utility-level site selection mechanisms"

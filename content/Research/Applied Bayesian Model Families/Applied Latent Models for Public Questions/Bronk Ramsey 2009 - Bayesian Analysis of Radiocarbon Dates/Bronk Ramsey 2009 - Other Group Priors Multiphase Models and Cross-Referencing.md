@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices]]"
   - "[[Bronk Ramsey 2009 - Bayesian Analysis of Radiocarbon Dates - Overview]]"
+  - "[[Bronk Ramsey 2009 - Deposition Models and Sequences]]"
 aliases:
   - "ramped exponential normal phase priors"
   - "multiphase radiocarbon models"

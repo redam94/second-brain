@@ -16,6 +16,7 @@ used_by:
   - "[[Cinelli Hazlett 2020 - Robustness Value and Extreme Scenarios]]"
   - "[[Cinelli Hazlett 2020 - Bounding Confounder Strength with Observed Covariates]]"
   - "[[Cinelli Hazlett 2020 - Multiple and Nonlinear Confounders]]"
+  - "[[Cinelli Hazlett 2020 - Planted Confounders and Bayesian Sketch]]"
 aliases:
   - partial R2 omitted variable bias
   - bias factor

@@ -14,7 +14,8 @@ doc_type: paper
 depends_on:
   - "[[Random Coefficients Logit Model]]"
   - "[[GMM Estimation and Instruments for Price Endogeneity]]"
-used_by: []
+used_by:
+  - "[[BLP Demand Estimation - Overview]]"
 aliases:
   - BLP Supply Side
   - Bertrand Markups

@@ -21,6 +21,9 @@ used_by:
   - "[[Bergmeir 2018 - Proof of Theorem 1 and Lemma 1]]"
   - "[[Bergmeir 2018 - Conclusions, Decision Rule and Scope Limits]]"
   - "[[Out-of-Sample Validation for Time-Series Models]]"
+  - "[[Bergmeir 2018 - Monte Carlo Design and MAPAE-MPAE Metrics]]"
+  - "[[Bergmeir 2018 - Monte Carlo Results for AR and MLP Forecasters]]"
+  - "[[Bergmeir 2018 - Sunspot Example with Ljung-Box Residual Filter]]"
 aliases:
   - Cross-Validation for Time Series Prediction
   - K-Fold CV for Autoregressive Models

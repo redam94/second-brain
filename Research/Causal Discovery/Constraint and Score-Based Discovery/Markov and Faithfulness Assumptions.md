@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[PC Algorithm and Constraint-Based Discovery]]"
   - "[[GES and Score-Based Discovery]]"
+  - "[[Functional Causal Models (LiNGAM, ANM)]]"
 aliases:
   - Causal Markov Assumption
   - Causal Faithfulness Assumption

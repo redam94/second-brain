@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[GMM Estimation and Instruments for Price Endogeneity]]"
   - "[[Numerical Integration and Optimization in PyBLP]]"
+  - "[[BLP Demand Estimation - Overview]]"
 aliases:
   - BLP Contraction
   - Berry Inversion

@@ -19,6 +19,7 @@ used_by:
   - "[[Statistical and Scientific Inference]]"
   - "[[Models for Regression Coefficients - Student Grades]]"
   - "[[Model Building - Time-Series Decomposition for Birthdays]]"
+  - "[[Model Building and Expansion - Golf Putting]]"
 aliases:
   - "Continuous model expansion"
   - "Predictively consistent priors"

@@ -17,6 +17,8 @@ used_by:
   - "[[Abadi 2016 - MNIST and CIFAR-10 Experiments]]"
   - "[[Mironov 2017 - Renyi Divergence and the RDP Definition]]"
   - "[[Dong Roth Su 2022 - Noisy SGD Privacy Analysis]]"
+  - "[[Abadi 2016 - Deep Learning with Differential Privacy - Overview]]"
+  - "[[Abadi 2016 - Hyperparameter Tuning and Privacy Cost of Search]]"
 aliases:
   - moments accountant
   - Abadi Theorem 1

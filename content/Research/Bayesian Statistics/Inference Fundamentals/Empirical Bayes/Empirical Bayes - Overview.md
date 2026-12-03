@@ -21,6 +21,10 @@ used_by:
   - "[[Q - In-Context Learning as Amortized Bayesian Inference]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
+  - "[[Empirical Bayes Interpretation of Shrinkage]]"
+  - "[[James-Stein Estimator]]"
+  - "[[Robbins Formula and Poisson Empirical Bayes]]"
+  - "[[Stein's Paradox and Risk Dominance]]"
 aliases:
   - Empirical Bayes
   - EB

@@ -17,6 +17,7 @@ used_by:
   - "[[Synthetic Likelihood Construction]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
   - "[[Chaos, Rough Likelihoods and Data Assimilation (Concept Note)]]"
+  - "[[Synthetic Likelihood - Overview]]"
 aliases:
   - Ricker map
   - phase-insensitive statistics

@@ -14,6 +14,7 @@ depends_on:
   - "[[Linzer 2013 - Reverse Random-Walk Model and Priors]]"
 used_by:
   - "[[Linzer 2013 - 2008 Application and Results]]"
+  - "[[Linzer 2013 - Extensions - House Effects, Correlated Errors and Election-Night Updating (Concept Note)]]"
 aliases:
   - "electoral college simulation"
   - "state win probability"

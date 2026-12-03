@@ -32,6 +32,13 @@ used_by:
   - "[[Hooker Mentch Zhou 2021 - Conditional and Relearning Importance Measures]]"
   - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
   - "[[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]]"
+  - "[[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]]"
+  - "[[Cinelli Hazlett 2020 - Traditional OVB and Sensitivity Contours]]"
+  - "[[Gordon et al 2019 - Sensitivity to Unobservables and Bias-Reduction Ratio]]"
+  - "[[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]]"
+  - "[[Blake 2015 - OLS vs IV Spend Elasticities and the Endogeneity Gap]]"
+  - "[[Blake 2015 - SEM Mechanics and the Endogeneity of Click-Priced Spend]]"
+  - "[[Chan Perry 2017 - Selection Bias in MMM (Ad Targeting, Seasonality, Funnels, Endogenous Controls)]]"
 ---
 
 # Omitted Variables Bias

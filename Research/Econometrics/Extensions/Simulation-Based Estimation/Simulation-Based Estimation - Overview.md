@@ -20,6 +20,7 @@ used_by:
   - "[[Efficient Method of Moments]]"
   - "[[SMM Estimator for Copulas]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[Simulated Moments Estimation - Overview]]"
 aliases:
   - Simulation-Based Inference
   - Simulation Estimation

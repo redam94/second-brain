@@ -18,6 +18,7 @@ used_by:
   - "[[Classic Linear Solvers - A Review]]"
   - "[[Probabilistic Linear Solvers - Algorithmic Scaffold]]"
   - "[[Conjugate Gradients as Probabilistic Inference]]"
+  - "[[Gaussian Priors over Matrices and the Symmetric Kronecker Product]]"
 aliases:
   - The Linear Algebra Problem
   - Evaluation Strategies for Linear Solvers

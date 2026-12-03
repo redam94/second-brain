@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Bürkner 2021 - Priors Hierarchical Pooling and Identification]]"
   - "[[Item Response Theory Norms and You Are Here Placement (Concept Note)]]"
+  - "[[Bürkner 2021 - Covariates and Differential Item Functioning]]"
 aliases:
   - Rasch model
   - 1PL 2PL 3PL

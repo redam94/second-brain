@@ -20,6 +20,7 @@ used_by:
   - "[[Permutation Tests and Exact Inference]]"
   - "[[Switchback Experiment Design and Analysis]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Gordon et al 2019 - Study Sample, Covariate Sets and Randomization Check]]"
 aliases:
   - Randomization-Based Inference
   - Randomization Inference Overview

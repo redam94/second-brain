@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Dorie 2019 - Estimands, Ignorability and Design Choices]]"
   - "[[Dorie 2019 - Discussion, Lessons and Marketing Measurement Relevance]]"
+  - "[[Dorie 2019 - ACIC 2016 Causal Inference Competition - Overview]]"
 aliases:
   - Shortcomings of causal method comparisons
   - File drawer effect in method comparison

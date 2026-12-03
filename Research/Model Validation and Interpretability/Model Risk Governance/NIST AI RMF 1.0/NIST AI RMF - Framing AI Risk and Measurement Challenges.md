@@ -20,6 +20,7 @@ used_by:
   - "[[NIST AI RMF - MAP Function]]"
   - "[[NIST AI RMF - MEASURE Function]]"
   - "[[NIST AI RMF - MANAGE Function]]"
+  - "[[NIST AI RMF - Trustworthy AI Characteristics, Tradeoffs and Validity]]"
 aliases:
   - AI RMF Risk Definition
   - AI RMF Risk Tolerance

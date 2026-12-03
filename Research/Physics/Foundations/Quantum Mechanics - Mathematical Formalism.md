@@ -16,6 +16,7 @@ used_by:
   - "[[Quantum Mechanics - Key Phenomena]]"
   - "[[QED and Renormalization]]"
   - "[[Gauge Theory - Overview]]"
+  - "[[Quantum Field Theory - Overview]]"
 aliases:
   - Hilbert space formalism
   - quantum operators

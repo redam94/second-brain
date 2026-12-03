@@ -19,6 +19,8 @@ used_by:
   - "[[Statistical and Scientific Inference]]"
   - "[[Choosing an Initial Model]]"
   - "[[Gelman Loken 2013 - Garden of Forking Paths - Overview]]"
+  - "[[Tail Behavior and Prior-Likelihood Conflict]]"
+  - "[[Simulated-Data Experimentation as Virtual Replication]]"
 aliases:
   - "No safe haven"
   - "Convincing evidence"

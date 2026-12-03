@@ -28,6 +28,7 @@ used_by:
   - "[[Carryover Effects and Distributed Lags]]"
   - "[[Single Marketing Time Series]]"
   - "[[Marketing Generalizations Overview]]"
+  - "[[Aggregation of Relations]]"
 ---
 
 # Markets Data and Sales Drivers

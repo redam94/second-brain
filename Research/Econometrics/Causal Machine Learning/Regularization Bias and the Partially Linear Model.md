@@ -25,6 +25,8 @@ used_by:
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
   - "[[Randomised Lasso and the Irrepresentable Condition]]"
   - "[[Dillon et al - Observed Confounding and Double ML for Ad Spend]]"
+  - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
+  - "[[Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso]]"
 aliases:
   - Partially Linear Regression Model
   - PLR Model

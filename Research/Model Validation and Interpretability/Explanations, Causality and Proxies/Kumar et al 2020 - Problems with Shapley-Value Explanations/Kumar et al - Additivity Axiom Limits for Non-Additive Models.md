@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Kumar et al - Shapley Values as Contrastive and Actionable Explanations]]"
   - "[[Kumar et al 2020 - Problems with Shapley-Value Explanations - Overview]]"
+  - "[[Kumar et al - Shapley Values in Normative Model Evaluation]]"
 aliases:
   - Kumar multiplicative-model Shapley result
   - Shapley values uninformative for multiplicative models

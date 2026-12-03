@@ -19,6 +19,7 @@ used_by:
   - "[[Hoffman 2021 - ChEES Criterion and Algorithm 1]]"
   - "[[Hoffman 2021 - Experiments - ESS per Gradient and GPU Throughput]]"
   - "[[Hoffman 2021 - Jitter Ablations, Discussion and Many-Chain Practice]]"
+  - "[[Hoffman 2022 - MEADS - Overview]]"
 aliases:
   - "ChEES-HMC overview"
   - "Hoffman Radul Sountsov 2021"

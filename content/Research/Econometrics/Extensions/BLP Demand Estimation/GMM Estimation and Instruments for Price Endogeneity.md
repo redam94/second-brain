@@ -17,6 +17,8 @@ depends_on:
   - "[[Instrumental Variables]]"
 used_by:
   - "[[Supply Side and Markups]]"
+  - "[[BLP Demand Estimation - Overview]]"
+  - "[[Numerical Integration and Optimization in PyBLP]]"
 aliases:
   - BLP GMM
   - BLP Instruments

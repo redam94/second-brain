@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Dorie 2019 - Predicting Performance and Variance Decomposition]]"
   - "[[Dorie 2019 - Discussion, Lessons and Marketing Measurement Relevance]]"
+  - "[[Dorie 2019 - Toy ACIC-Style Simulation in Python]]"
 aliases:
   - ACIC 2016 results
   - ACIC RMSE bias coverage results

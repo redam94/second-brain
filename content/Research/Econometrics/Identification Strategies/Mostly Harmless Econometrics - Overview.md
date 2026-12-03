@@ -29,6 +29,7 @@ used_by:
   - "[[The Experimental Ideal]]"
   - "[[Standard Errors and Clustering]]"
   - "[[Quantile Regression]]"
+  - "[[The Selection Problem]]"
 ---
 
 # Mostly Harmless Econometrics

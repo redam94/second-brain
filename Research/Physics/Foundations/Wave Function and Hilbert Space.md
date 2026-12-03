@@ -17,6 +17,7 @@ used_by:
   - "[[Uncertainty Principle]]"
   - "[[Quantum Entanglement]]"
   - "[[Canonical Quantization of Fields]]"
+  - "[[Quantum Field Theory - Overview]]"
 aliases:
   - quantum state
   - Born rule

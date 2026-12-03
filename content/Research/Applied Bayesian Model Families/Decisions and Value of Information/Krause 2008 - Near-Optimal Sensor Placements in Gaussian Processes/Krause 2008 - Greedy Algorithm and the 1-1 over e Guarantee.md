@@ -17,6 +17,8 @@ used_by:
   - "[[Krause 2008 - Costs, Online Bounds and Exact Optimisation]]"
   - "[[Krause 2008 - Lazy Evaluation and Local Kernels]]"
   - "[[Krause 2008 - Robust Placements]]"
+  - "[[Krause 2008 - Experiments and Empirical Findings]]"
+  - "[[Krause 2008 - Related Work and Why Other Criteria Lack Guarantees]]"
 aliases:
   - Greedy submodular sensor selection
   - Nemhauser guarantee for mutual information

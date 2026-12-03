@@ -16,6 +16,8 @@ depends_on:
 used_by:
   - "[[Wang 2018 - Evaluation Protocol and Scoring]]"
   - "[[Wang 2018 - Baselines and Benchmark Results]]"
+  - "[[Wang 2018 - Diagnostic Dataset]]"
+  - "[[Wang 2018 - GLUE - Overview]]"
 aliases:
   - GLUE tasks
   - GLUE task selection

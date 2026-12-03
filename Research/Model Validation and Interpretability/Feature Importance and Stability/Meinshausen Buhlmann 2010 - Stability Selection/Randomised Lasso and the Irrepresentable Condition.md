@@ -21,6 +21,7 @@ used_by:
   - "[[Randomised Lasso Consistency under Stability Selection (Theorem 2)]]"
   - "[[Randomised Orthogonal Matching Pursuit (ROMP) for Stability Selection]]"
   - "[[Stability Selection Simulation Study - Designs A-G and Results]]"
+  - "[[Stability Selection Figs 5-6 - Per-Cell Power Readings]]"
 aliases:
   - Randomised Lasso
   - Randomized Lasso

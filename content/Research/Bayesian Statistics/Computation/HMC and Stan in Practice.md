@@ -25,6 +25,13 @@ used_by:
   - "[[Betancourt 2015 - HMC for Hierarchical Models - Overview]]"
   - "[[Izmailov 2021 - Full-Batch HMC for Neural Networks]]"
   - "[[Margossian 2022 - Stan Workflow and MCMC Diagnostics]]"
+  - "[[Marginalising Discrete Latents - Why NUTS Cannot Sample Discrete Parameters]]"
+  - "[[Izmailov 2021 - Bayesian Neural Network Posteriors - Overview]]"
+  - "[[Margossian 2022 - Bayesian Pharmacometrics - Overview]]"
+  - "[[Bürkner 2021 - Bayesian IRT with brms Overview]]"
+  - "[[The Typical Set and the Log Posterior Density]]"
+  - "[[Computational Tools and Probabilistic Programming]]"
+  - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
 date_updated: 2026-10-13
 ---
 

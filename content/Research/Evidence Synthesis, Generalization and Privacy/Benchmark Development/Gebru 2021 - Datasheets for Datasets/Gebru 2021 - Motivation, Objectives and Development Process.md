@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Gebru 2021 - Questions I - Motivation, Composition and Collection Process]]"
   - "[[Gebru 2021 - Impact, Challenges and a Marketing Measurement Datasheet]]"
+  - "[[Gebru 2021 - Datasheets for Datasets - Overview]]"
 aliases:
   - Datasheets objectives and development
   - Datasheets stakeholder groups

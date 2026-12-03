@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[De Blasi 2015 - Subclasses Pitman-Yor NGG and Finite-Species Priors]]"
   - "[[De Blasi 2015 - Mixture Models and the Prior on the Number of Clusters]]"
+  - "[[De Blasi 2015 - Species Sampling and Unseen Species Prediction]]"
 aliases:
   - "Gibbs-type prior"
   - "Gibbs-type EPPF"

@@ -21,6 +21,7 @@ used_by:
   - "[[Strobl 2007 - Split-Selection Bias in CART Trees]]"
   - "[[Strobl 2007 - Bootstrap-Induced Association]]"
   - "[[Strobl 2007 - Conclusions, Scope and Practical Guidance]]"
+  - "[[Strobl 2007 - C-to-U RNA Editing Application]]"
 aliases:
   - Strobl 2007 Table 3 Correct Identification Rates
   - Strobl 2007 Table 4 Misclassification

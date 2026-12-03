@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Synthesis/Adjoints and Limits]]"
   - "[[Adjunctions Induce Monads]]"
+  - "[[Monads - Overview]]"
 aliases:
   - unit of adjunction
   - counit of adjunction

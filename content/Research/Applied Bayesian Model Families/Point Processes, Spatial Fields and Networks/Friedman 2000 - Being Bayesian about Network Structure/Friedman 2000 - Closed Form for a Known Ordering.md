@@ -14,6 +14,7 @@ depends_on:
   - "[[Friedman 2000 - Bayesian Structure Learning Framework]]"
 used_by:
   - "[[Friedman 2000 - MCMC over Orderings and Computational Tricks]]"
+  - "[[Bayesian Causal Discovery - BGe Score, Interventions and Sachs Data]]"
 aliases:
   - "ordering sum over DAGs"
   - "Buntine decomposition"

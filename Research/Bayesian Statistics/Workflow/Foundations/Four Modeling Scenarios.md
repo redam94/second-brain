@@ -19,6 +19,8 @@ used_by:
   - "[[Designing Simulated-Data Experiments]]"
   - "[[Modeling as Software Development]]"
   - "[[Simulated-Data Experimentation as Virtual Replication]]"
+  - "[[Choosing an Initial Model]]"
+  - "[[Multiple-Choice Exam - A Full Workflow Walkthrough]]"
 aliases:
   - "Ladder of modeling scenarios"
   - "Scenario 1 2 3 4"

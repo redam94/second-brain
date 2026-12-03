@@ -16,6 +16,8 @@ depends_on:
 used_by:
   - "[[Dwork 2006 - Low-Sensitivity Functions and Applications]]"
   - "[[Dwork 2006 - Sensitivity in General Metric Spaces]]"
+  - "[[Dwork 2006 - Interactive versus Non-Interactive Separation Results]]"
+  - "[[Wasserman Zhou 2010 - Histogram Release Mechanisms]]"
 aliases:
   - Laplace mechanism (DMNS 2006 proof)
   - L1 sensitivity (DMNS 2006)

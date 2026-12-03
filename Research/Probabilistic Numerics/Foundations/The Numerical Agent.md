@@ -19,6 +19,11 @@ used_by:
   - "[[Value Loss and Entropy Search]]"
   - "[[Acquisition Functions]]"
   - "[[Probabilistic Numerics - Overview]]"
+  - "[[Solving ODEs as Inference]]"
+  - "[[The Integration Problem]]"
+  - "[[The Linear Algebra Problem and Evaluation Strategies]]"
+  - "[[The Global Optimisation Problem]]"
+  - "[[The Local Optimisation Problem]]"
 aliases:
   - Numerical Solver as Agent
   - Decision-Theoretic View of Numerics

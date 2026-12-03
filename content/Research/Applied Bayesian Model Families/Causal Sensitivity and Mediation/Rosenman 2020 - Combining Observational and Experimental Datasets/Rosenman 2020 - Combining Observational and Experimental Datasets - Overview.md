@@ -15,6 +15,7 @@ depends_on:
   - "[[Empirical Bayes Interpretation of Shrinkage]]"
 used_by:
   - "[[Rosenman 2020 - Hierarchical Bias Model Sketch for Few Holdouts]]"
+  - "[[Rosenman 2020 - Setup Assumptions and Bias Structure]]"
 aliases:
   - Rosenman Basse Owen Baiocchi 2020
   - Combining observational and experimental datasets using shrinkage estimators

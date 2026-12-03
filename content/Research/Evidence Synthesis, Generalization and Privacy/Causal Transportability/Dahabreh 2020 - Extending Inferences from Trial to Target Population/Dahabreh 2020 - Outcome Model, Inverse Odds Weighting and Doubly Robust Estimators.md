@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Dahabreh 2020 - Simulation Study of Estimators]]"
   - "[[Dahabreh 2020 - CASS Coronary Surgery Application]]"
+  - "[[Dahabreh 2020 - Practical Issues, Diagnostics and Discussion]]"
 aliases:
   - "OM IOW DR estimators for transporting trial effects"
   - "inverse odds of trial participation weighting"

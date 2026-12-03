@@ -18,6 +18,10 @@ used_by:
   - "[[Relating a Model to Subject-Matter Assumptions]]"
   - "[[Prior Distributions]]"
   - "[[Topology of Models]]"
+  - "[[A Data Model Is Not Just a Likelihood]]"
+  - "[[Expressing a Bayesian Model with Probability Distributions]]"
+  - "[[Model Building and Expansion - Golf Putting]]"
+  - "[[Big Data Need Big Models]]"
 aliases:
   - "Model components as placeholders"
   - "Modular model building"

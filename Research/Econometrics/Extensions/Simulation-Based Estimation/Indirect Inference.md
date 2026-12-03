@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Efficient Method of Moments]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[Practical Issues in Simulation Estimation]]"
 aliases:
   - Indirect Inference Estimator
   - Minimum Distance Estimator (Simulation)

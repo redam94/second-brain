@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Izmailov 2021 - Full-Batch HMC for Neural Networks]]"
   - "[[Izmailov 2021 - Priors, Prior Predictive and Cold Posteriors]]"
+  - "[[Universal Differential Equations and Scientific ML (Concept Note)]]"
 aliases:
   - What are BNN posteriors really like overview
   - Bayesian deep learning HMC benchmark

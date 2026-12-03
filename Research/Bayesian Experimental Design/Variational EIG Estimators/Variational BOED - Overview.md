@@ -20,6 +20,7 @@ used_by:
   - "[[Variational NMC Estimator]]"
   - "[[Implicit Likelihood Estimator]]"
   - "[[Unified SGD BOED - Overview]]"
+  - "[[Convergence Rates and Estimator Selection]]"
 aliases:
   - Variational Bayesian Optimal Experimental Design
   - Foster 2019

@@ -24,6 +24,7 @@ used_by:
   - "[[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]]"
   - "[[Ji 2024 - Gibbs Posterior and Learning-Rate Calibration]]"
   - "[[Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices]]"
+  - "[[SBC in the Workflow]]"
 aliases:
   - SBC
   - Simulation-Based Calibration

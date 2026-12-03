@@ -29,6 +29,12 @@ used_by:
   - "[[Hoffman 2021 - ChEES-HMC - Overview]]"
   - "[[Hoffman 2022 - MEADS - Overview]]"
   - "[[Betancourt 2015 - HMC for Hierarchical Models - Overview]]"
+  - "[[Marginalising Discrete Latents - Why NUTS Cannot Sample Discrete Parameters]]"
+  - "[[Hoffman 2021 - HMC Background and the GPU Problem for NUTS]]"
+  - "[[Hoffman 2022 - GHMC and Neal Persistent Slice Sampling]]"
+  - "[[Hierarchical Linear Models]]"
+  - "[[Chains, Iterations, and Effective Sample Size]]"
+  - "[[Effective Sample Size and Monte Carlo Standard Error]]"
 ---
 
 # Efficient MCMC

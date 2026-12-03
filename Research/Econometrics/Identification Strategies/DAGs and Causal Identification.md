@@ -25,6 +25,12 @@ used_by:
   - "[[Manheim Garrabrant - Causal Goodhart via Shared Cause, Intermediary and Metric Manipulation]]"
   - "[[Pearl 2014 - Selection Diagrams and Definition of Transportability]]"
   - "[[Bareinboim 2016 - Sample Selection Bias and Recoverability]]"
+  - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
+  - "[[Janzing 2020 - Conditional vs Marginal Dropping of Features]]"
+  - "[[Chan Perry 2017 - Selection Bias in MMM (Ad Targeting, Seasonality, Funnels, Endogenous Controls)]]"
+  - "[[Logic of Regression Adjustment]]"
+  - "[[Nuisance Parameter Bias Simulation]]"
+  - "[[Table 2 Fallacy]]"
 aliases:
   - DAG
   - d-separation

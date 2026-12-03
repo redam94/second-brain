@@ -28,6 +28,7 @@ used_by:
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
+  - "[[Lewis Rao 2015 - Table I Summary of the 25 Yahoo Display Experiments]]"
 aliases:
   - PSA Tests
   - Placebo Ad Experiments

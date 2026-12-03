@@ -18,6 +18,9 @@ used_by:
   - "[[Functor Categories]]"
   - "[[Adjunctions/Adjoint Functors]]"
   - "[[Representables/Yoneda Lemma]]"
+  - "[[Units and Counits]]"
+  - "[[General Limits]]"
+  - "[[Monads and the Monad Laws]]"
 aliases:
   - natural transformation
   - natural isomorphism

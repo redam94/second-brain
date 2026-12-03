@@ -19,6 +19,7 @@ used_by:
   - "[[Choosing the Global Scale and Effective Nonzeros]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]]"
+  - "[[Regularized Horseshoe (Finnish Horseshoe)]]"
 aliases:
   - Global-Local Priors
   - Scale Mixture of Gaussians

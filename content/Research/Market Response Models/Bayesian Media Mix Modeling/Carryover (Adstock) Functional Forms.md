@@ -26,6 +26,9 @@ used_by:
   - "[[AMSS Natural Migration, Satiation and Lagged-Effect Mechanics]]"
   - "[[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]]"
   - "[[Chan Perry 2017 - MMM Data Sources and the Additive Regression Specification]]"
+  - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
+  - "[[Jin 2017 MMM - Sample Size vs Bias Study (Two vs Sixty Years)]]"
+  - "[[Jin 2017 MMM - Simulation Design, Signal Strength and Priors]]"
 aliases:
   - Adstock
   - Geometric Adstock

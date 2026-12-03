@@ -24,6 +24,11 @@ used_by:
   - "[[Q - Budget Allocation Under Power Laws from Chinchilla to Media Mix]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
   - "[[Krause 2008 - Entropy versus Mutual Information Criteria]]"
+  - "[[Krause 2008 - Near-Optimal Sensor Placements in Gaussian Processes - Overview]]"
+  - "[[Bayesian Experimental Design - Overview]]"
+  - "[[Modern Bayesian Experimental Design - Overview]]"
+  - "[[Regret Bounds for Thompson Sampling]]"
+  - "[[Variational Posterior Estimator (Barber-Agakov)]]"
 aliases:
   - EIG
   - Expected Information Gain

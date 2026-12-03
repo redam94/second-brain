@@ -20,6 +20,8 @@ depends_on:
 used_by:
   - "[[Variational Inference - Overview]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
+  - "[[Chen 2018 - Continuous Normalizing Flows]]"
+  - "[[Chen 2018 - Neural ODEs - Overview]]"
 aliases:
   - Planar Flow
   - Radial Flow

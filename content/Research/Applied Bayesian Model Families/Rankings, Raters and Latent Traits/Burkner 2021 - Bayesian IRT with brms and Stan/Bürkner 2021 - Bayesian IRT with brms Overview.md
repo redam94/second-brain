@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Bürkner 2021 - IRT Model Classes 1PL 2PL and Extensions]]"
   - "[[Item Response Theory Norms and You Are Here Placement (Concept Note)]]"
+  - "[[Bürkner 2021 - Response Families and Distributional IRT]]"
 aliases:
   - Bayesian Item Response Modeling in R with brms and Stan
   - brms IRT framework

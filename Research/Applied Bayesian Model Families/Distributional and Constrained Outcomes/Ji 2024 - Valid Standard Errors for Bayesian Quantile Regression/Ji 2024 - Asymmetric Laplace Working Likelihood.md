@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Ji 2024 - Yang-Wang-He Sandwich Adjustment]]"
   - "[[Ji 2024 - Gibbs Posterior and Learning-Rate Calibration]]"
+  - "[[Ji 2024 - Infinitesimal Jackknife Standard Errors]]"
 aliases:
   - asymmetric Laplace likelihood
   - check function

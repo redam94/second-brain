@@ -17,6 +17,7 @@ used_by:
   - "[[Dong Roth Su 2022 - Composition of Approximate DP and Berry-Esseen]]"
   - "[[Dong Roth Su 2022 - Privacy Amplification by Subsampling]]"
   - "[[Dong Roth Su 2022 - Noisy SGD Privacy Analysis]]"
+  - "[[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]"
 aliases:
   - f-DP composition theorem
   - tensor product of trade-off functions

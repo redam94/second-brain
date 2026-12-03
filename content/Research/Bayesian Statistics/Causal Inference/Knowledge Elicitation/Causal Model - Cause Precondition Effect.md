@@ -16,6 +16,7 @@ depends_on:
   - "[[Directed Acyclic Graphs]]"
 used_by:
   - "[[Interactive Knowledge Elicitation Method]]"
+  - "[[NLP Causal Extraction Methods]]"
 aliases:
   - cause-precondition-effect model
   - three-element causal model

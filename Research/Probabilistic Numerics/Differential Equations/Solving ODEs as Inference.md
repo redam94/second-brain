@@ -20,6 +20,7 @@ used_by:
   - "[[ODE Filters and Smoothers]]"
   - "[[Perturbative ODE Solvers]]"
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
+  - "[[Further Topics in ODE Solvers]]"
 aliases:
   - Initial Value Problem
   - IVP as Regression

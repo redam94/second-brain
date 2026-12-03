@@ -16,6 +16,7 @@ depends_on:
   - "[[Abadi 2016 - Hyperparameter Tuning and Privacy Cost of Search]]"
 used_by:
   - "[[Dong Roth Su 2022 - Noisy SGD Privacy Analysis]]"
+  - "[[Abadi 2016 - Related Work, Limitations and Marketing Relevance]]"
 aliases:
   - Abadi MNIST CIFAR results
   - DP-SGD empirical results

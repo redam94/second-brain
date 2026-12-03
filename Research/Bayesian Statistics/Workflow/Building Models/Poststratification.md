@@ -26,6 +26,9 @@ used_by:
   - "[[Q - When Can LLM Silicon Samples Replace Consumer Data in an ABM]]"
   - "[[Molina 2015 - Unit-Level BHF Model and EB for Nonlinear Parameters]]"
   - "[[Simoiu 2017 - North Carolina Traffic Stops and the Three Tests]]"
+  - "[[Molina Marhuenda 2015 - sae Small Area Estimation - Overview]]"
+  - "[[Building Up to a Hierarchical Model - Coronavirus Testing]]"
+  - "[[Big Data Need Big Models]]"
 aliases:
   - "MRP"
   - "Multilevel regression and poststratification"

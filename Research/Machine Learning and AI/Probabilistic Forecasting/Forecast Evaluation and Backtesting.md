@@ -32,6 +32,7 @@ used_by:
   - "[[Morris et al 2019 - Performance Measures and Monte Carlo Standard Errors]]"
   - "[[SR 11-7 - Outcomes Analysis and Back-Testing]]"
   - "[[NIST AI RMF - MEASURE Function]]"
+  - "[[SR 11-7 - Model Risk Management Guidance - Overview]]"
 aliases:
   - Backtesting
   - Rolling-Origin Evaluation

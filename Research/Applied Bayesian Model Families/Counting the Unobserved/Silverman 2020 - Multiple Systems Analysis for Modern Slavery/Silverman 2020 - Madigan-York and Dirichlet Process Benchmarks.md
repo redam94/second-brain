@@ -14,6 +14,7 @@ depends_on:
   - "[[Silverman 2020 - Poisson Log-Linear Model for Multiple Lists]]"
 used_by:
   - "[[Silverman 2020 - Bayesian-Threshold Method]]"
+  - "[[Aleshin-Guendel 2020 - Identifiability of Latent Class MSE Models - Overview]]"
 aliases:
   - Madigan York graphical model MSE
   - LCMCR benchmark on modern slavery data

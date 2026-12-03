@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Elrod and Keane 1995 - Empirical Assessment on Detergent Panel Data]]"
   - "[[Market Structure Analysis - IIA, Nested Logit and Choice Maps (Concept Note)]]"
+  - "[[Elrod and Keane 1995 - Simulated Moments and Panel Estimation]]"
 aliases:
   - factor-analytic probit
   - equisimilar probit

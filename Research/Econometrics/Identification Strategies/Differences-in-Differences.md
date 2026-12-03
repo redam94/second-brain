@@ -37,6 +37,17 @@ used_by:
   - "[[Event Study Designs and Dynamic Treatment Effects]]"
   - "[[Synthetic Difference-in-Differences - Overview]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Brodersen 2015 - Overview]]"
+  - "[[Difference-in-Differences with Multiple Time Periods - Overview]]"
+  - "[[Abadie 2021 - Overview]]"
+  - "[[Mostly Harmless Econometrics - Overview]]"
+  - "[[Synthetic Control Bias Theory]]"
+  - "[[Synthetic Control]]"
+  - "[[Xu 2016 - Overview]]"
+  - "[[Geo-Experiment Methodology - Overview]]"
+  - "[[Blake 2015 - Brand Keyword Experiments and Paid-Organic Substitution]]"
+  - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
+  - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
 ---
 
 # Differences-in-Differences

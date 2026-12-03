@@ -17,6 +17,7 @@ used_by:
   - "[[Viechtbauer 2010 - Fitting Models with rma, Moderators and Knapp-Hartung]]"
   - "[[Viechtbauer 2010 - BCG Vaccine Worked Example]]"
   - "[[Roever 2020 - Normal-Normal Hierarchical Model and Likelihood]]"
+  - "[[Viechtbauer 2010 - Effect Size Measures and escalc]]"
 aliases:
   - random-effects meta-analysis model
   - mixed-effects meta-regression model

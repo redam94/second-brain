@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Dong Roth Su 2022 - Composition Theorem and Central Limit Theorems]]"
   - "[[Dong Roth Su 2022 - Noisy SGD Privacy Analysis]]"
+  - "[[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]"
+  - "[[Dong Roth Su 2022 - Post-Processing, Blackwell, Primal-Dual and Group Privacy]]"
 aliases:
   - Gaussian differential privacy
   - mu-GDP

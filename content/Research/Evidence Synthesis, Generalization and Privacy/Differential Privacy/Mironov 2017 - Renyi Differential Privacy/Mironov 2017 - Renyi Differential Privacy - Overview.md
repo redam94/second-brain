@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Dong Roth Su 2022 - Gaussian Differential Privacy - Overview]]"
   - "[[Abowd 2022 - 2020 Census TopDown Algorithm - Overview]]"
+  - "[[Mironov 2017 - Renyi Divergence and the RDP Definition]]"
 aliases:
   - RDP paper overview
   - Mironov RDP overview

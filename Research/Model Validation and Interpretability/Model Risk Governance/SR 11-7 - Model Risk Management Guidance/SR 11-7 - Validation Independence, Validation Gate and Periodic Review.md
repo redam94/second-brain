@@ -20,6 +20,7 @@ used_by:
   - "[[SR 11-7 - Ongoing Monitoring, Process Verification, Overrides and Benchmarking]]"
   - "[[SR 11-7 - Outcomes Analysis and Back-Testing]]"
   - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
+  - "[[SR 11-7 - Governance Roles, Policies, Internal Audit and External Resources]]"
 aliases:
   - Model Validation (SR 11-7)
   - Independence of Model Validation

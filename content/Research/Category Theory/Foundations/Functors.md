@@ -16,6 +16,11 @@ used_by:
   - "[[Functor Categories]]"
   - "[[Representables/Representable Functors]]"
   - "[[Adjunctions/Adjoint Functors]]"
+  - "[[Functors and Limits]]"
+  - "[[General Limits]]"
+  - "[[Products and Equalizers]]"
+  - "[[Monads and the Monad Laws]]"
+  - "[[Yoneda Embedding and Consequences]]"
 aliases:
   - functor
   - covariant functor

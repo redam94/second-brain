@@ -21,6 +21,8 @@ used_by:
   - "[[What to Do About Convergence Problems]]"
   - "[[Sampling Problems with Latent Variables - No Vehicles in the Park]]"
   - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
+  - "[[Model Building with Latent Variables - Animal Movement]]"
+  - "[[Using a Fitted Model for Decision Analysis - Classification Competition]]"
 aliases:
   - "Divergences"
   - "The funnel"

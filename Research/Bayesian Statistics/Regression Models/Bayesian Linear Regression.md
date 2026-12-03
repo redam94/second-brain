@@ -27,6 +27,17 @@ used_by:
   - "[[Overfitting and Information Criteria]]"
   - "[[Q - Differences Between Frequentist and Bayesian Statistics]]"
   - "[[Horseshoe and Regularized Horseshoe Priors]]"
+  - "[[Bayesian Inverse Probability Weighting]]"
+  - "[[Hilbert Space Gaussian Processes]]"
+  - "[[Nonparametric Causal Inference]]"
+  - "[[Data Collection Models]]"
+  - "[[Model Checking]]"
+  - "[[Model Comparison]]"
+  - "[[Counterfactual Inference]]"
+  - "[[Moderation Analysis]]"
+  - "[[Global-Local Shrinkage Priors]]"
+  - "[[The Horseshoe Prior]]"
+  - "[[Spurious Association and Confounds]]"
 ---
 
 # Bayesian Linear Regression

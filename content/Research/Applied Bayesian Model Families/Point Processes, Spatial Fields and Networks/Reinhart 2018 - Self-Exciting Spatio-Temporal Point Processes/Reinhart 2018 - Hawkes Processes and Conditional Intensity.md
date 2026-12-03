@@ -14,6 +14,7 @@ depends_on:
 used_by:
   - "[[Reinhart 2018 - Likelihood, EM and Bayesian Estimation]]"
   - "[[Reinhart 2018 - ETAS Earthquake Models and Omori Law]]"
+  - "[[Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes - Overview]]"
 aliases:
   - "Hawkes process"
   - "conditional intensity function"

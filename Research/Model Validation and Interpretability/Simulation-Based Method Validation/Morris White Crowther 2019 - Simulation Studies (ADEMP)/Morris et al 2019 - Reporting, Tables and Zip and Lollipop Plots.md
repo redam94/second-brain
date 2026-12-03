@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Morris et al 2019 - Worked Example Exponential vs Weibull vs Cox]]"
   - "[[Morris et al 2019 - Applying ADEMP to Marketing-Model Validation]]"
+  - "[[Morris et al 2019 - Protocols, Code Release, Consortia and Limits]]"
 aliases:
   - Zip plot
   - Zipper plot

@@ -37,6 +37,8 @@ used_by:
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Granger 2003 - Spurious Regression and Cointegration - Overview]]"
   - "[[AMSS MMM Evaluation - Simple Scenario and Lagged-Effects Study]]"
+  - "[[Carryover (Adstock) Functional Forms]]"
+  - "[[Reaction Functions and Competitive Dynamics]]"
 ---
 
 # Carryover Effects and Distributed Lags

@@ -14,6 +14,7 @@ depends_on:
   - "[[Hullman 2015 - Results and Mean Absolute Error]]"
 used_by:
   - "[[Hullman 2015 - Hypothetical Outcome Plots - Overview]]"
+  - "[[Hullman 2015 - Precision of Inference from HOPs]]"
 aliases:
   - HOP limitations
   - HOP viewer strategies

@@ -21,6 +21,7 @@ used_by:
   - "[[ODE Filters and Smoothers]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
+  - "[[Bayesian Quadrature]]"
 aliases:
   - Hyperparameter Inference
   - Marginal Likelihood

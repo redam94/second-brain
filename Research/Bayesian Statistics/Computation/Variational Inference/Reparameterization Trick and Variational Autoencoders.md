@@ -22,6 +22,7 @@ used_by:
   - "[[Normalizing Flows for Variational Inference]]"
   - "[[Q - In-Context Learning as Amortized Bayesian Inference]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
+  - "[[Concept - Neural and Embedding Topic Models]]"
 aliases:
   - Reparameterization Trick
   - Pathwise Gradient Estimator

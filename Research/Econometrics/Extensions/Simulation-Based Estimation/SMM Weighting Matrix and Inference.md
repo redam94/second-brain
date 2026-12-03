@@ -20,6 +20,7 @@ used_by:
   - "[[Practical Issues in Simulation Estimation]]"
   - "[[Q - Using SMM to Calibrate Agent Based Models]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[Brock-Mirman Model - SMM Estimation Exercise]]"
 aliases:
   - SMM optimal weighting matrix
   - two-step SMM

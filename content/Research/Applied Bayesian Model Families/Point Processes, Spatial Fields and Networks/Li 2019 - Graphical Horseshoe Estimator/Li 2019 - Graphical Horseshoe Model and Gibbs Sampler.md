@@ -14,6 +14,8 @@ depends_on:
 used_by:
   - "[[Li 2019 - Kullback-Leibler Risk Bound and Bias Theory]]"
   - "[[Li 2019 - Simulation Study and Gene Expression Application]]"
+  - "[[Li 2019 - Graphical Horseshoe Estimator - Overview]]"
+  - "[[Bayesian Gaussian Graphical Models - G-Wishart and Neighbourhood Selection]]"
 aliases:
   - "graphical horseshoe prior"
   - "graphical lasso"

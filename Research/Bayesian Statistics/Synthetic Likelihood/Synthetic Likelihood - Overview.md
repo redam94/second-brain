@@ -20,6 +20,7 @@ used_by:
   - "[[Neural Simulation-Based Inference - Overview]]"
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
   - "[[Chaos, Rough Likelihoods and Data Assimilation (Concept Note)]]"
+  - "[[Chaos and Phase-Insensitive Statistics]]"
 aliases:
   - synthetic likelihood
   - Wood 2010

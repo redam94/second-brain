@@ -17,6 +17,7 @@ used_by:
   - "[[The SBC Algorithm]]"
   - "[[Q - Does Peeking Matter for a Bayesian]]"
   - "[[Q - Four Meanings of Calibration]]"
+  - "[[Interpreting SBC Histograms]]"
 aliases:
   - Data-Averaged Posterior
   - Self-Consistency of the Bayesian Joint Distribution

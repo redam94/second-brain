@@ -20,6 +20,7 @@ used_by:
   - "[[Stacking and Predictive Model Averaging]]"
   - "[[Model Expansion - Predictive Consistency and Coherence]]"
   - "[[Q - A Unified View of Sensitivity to Assumption Violations]]"
+  - "[[Challenge of Multimodality - Differential Equation for Planetary Motion]]"
 aliases:
   - "Model topology"
   - "Partial ordering of models"

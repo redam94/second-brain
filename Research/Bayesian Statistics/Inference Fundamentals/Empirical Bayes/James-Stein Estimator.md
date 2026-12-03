@@ -20,6 +20,8 @@ used_by:
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Manheim Garrabrant - Regressional Goodhart and Tails Coming Apart]]"
   - "[[Rosenman 2020 - Unbiased Risk Estimate and Common Shrinkage]]"
+  - "[[Rosenman 2020 - Combining Observational and Experimental Datasets - Overview]]"
+  - "[[Empirical Bayes - Overview]]"
 aliases:
   - James-Stein
   - James-Stein Estimator

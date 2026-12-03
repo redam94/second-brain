@@ -14,6 +14,7 @@ depends_on:
   - "[[Rosenman 2020 - Unbiased Risk Estimate and Common Shrinkage]]"
 used_by:
   - "[[Rosenman 2020 - Sensitivity Analysis and Implied Gamma]]"
+  - "[[Rosenman 2020 - Simulation Results]]"
 aliases:
   - kappa 2 estimator
   - variance-weighted shrinkage

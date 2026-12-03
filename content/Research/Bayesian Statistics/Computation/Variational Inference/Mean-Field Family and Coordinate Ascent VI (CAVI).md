@@ -21,6 +21,7 @@ used_by:
   - "[[Automatic Differentiation Variational Inference (ADVI)]]"
   - "[[Diagnosing Variational Inference (PSIS k-hat and VSBC)]]"
   - "[[Q - Variational Bounds Compared from the ELBO to EIG Estimators]]"
+  - "[[Blei 2003 - Variational Inference and Parameter Estimation]]"
 aliases:
   - CAVI
   - Coordinate Ascent Variational Inference

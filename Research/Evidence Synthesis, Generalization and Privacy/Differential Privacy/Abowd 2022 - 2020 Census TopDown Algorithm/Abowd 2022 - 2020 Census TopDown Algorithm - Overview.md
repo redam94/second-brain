@@ -15,6 +15,7 @@ depends_on:
   - "[[Abowd 2022 - The TopDown Algorithm and Privacy Accounting Proof]]"
 used_by:
   - "[[Abadi 2016 - Deep Learning with Differential Privacy - Overview]]"
+  - "[[Abowd 2022 - Why Differential Privacy, zCDP and Curator Models]]"
 aliases:
   - Census TopDown Algorithm overview
   - 2020 Census DAS overview

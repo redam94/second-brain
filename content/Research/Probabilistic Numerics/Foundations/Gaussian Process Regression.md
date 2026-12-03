@@ -25,6 +25,19 @@ used_by:
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
   - "[[Model Class Reliance for Linear and RKHS Model Classes]]"
   - "[[Krause 2008 - GP Model and Posterior Variance]]"
+  - "[[Value of Information Concept Note - When an Exact Gaussian Process Earns Its Price]]"
+  - "[[Krause 2008 - Near-Optimal Sensor Placements in Gaussian Processes - Overview]]"
+  - "[[Chipman 2010 - BART - Overview]]"
+  - "[[Classical ODE Solvers as Regression]]"
+  - "[[Bayesian Filtering and Smoothing]]"
+  - "[[Hierarchical Inference in Gaussian Models]]"
+  - "[[Active Bayesian Quadrature and Bayesian Monte Carlo]]"
+  - "[[The Integration Problem]]"
+  - "[[Acquisition Functions]]"
+  - "[[Probabilistic Step-Size Selection and Line Searches]]"
+  - "[[The Global Optimisation Problem]]"
+  - "[[The Local Optimisation Problem]]"
+  - "[[Value Loss and Entropy Search]]"
 aliases:
   - GP Regression
   - Gaussian Process

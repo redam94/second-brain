@@ -15,6 +15,9 @@ depends_on:
 used_by:
   - "[[Rabiner 1989 - Problem 2 - State Posteriors and the Viterbi Algorithm]]"
   - "[[Rabiner 1989 - Problem 3 - Baum-Welch Reestimation]]"
+  - "[[Bayesian HMMs - Label Switching, Non-Homogeneous Transitions and Dwell Times]]"
+  - "[[Marginalising Discrete Latents - Why NUTS Cannot Sample Discrete Parameters]]"
+  - "[[Rabiner 1989 - Implementation Issues - Scaling, Multiple Sequences and Initialisation]]"
 aliases:
   - "Rabiner forward algorithm"
   - "Rabiner backward algorithm"

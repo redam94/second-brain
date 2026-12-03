@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Franks 2019 - Tukey Factorization and Marginal Contrast Estimands]]"
   - "[[Franks 2019 - Discussion Limits and Bayesian Sketch]]"
+  - "[[Franks 2019 - Identified Sensitivity Parameters and Latent Confounder Pitfalls]]"
 aliases:
   - Franks D'Amour Feller 2019
   - Tukey's factorization sensitivity analysis

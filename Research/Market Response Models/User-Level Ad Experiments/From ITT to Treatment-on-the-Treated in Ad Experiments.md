@@ -29,6 +29,7 @@ used_by:
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Gordon et al 2019 - RCT ITT and ATT Lifts for 15 Studies]]"
+  - "[[Identity Fragmentation and the Privacy-Era Limits of User-Level Tests]]"
 aliases:
   - ITT to ATT Scaling
   - Treatment on the Treated in Advertising

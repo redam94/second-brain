@@ -21,6 +21,9 @@ used_by:
   - "[[Gamma-Gamma Model of Monetary Value]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]]"
+  - "[[Rosenman 2020 - Combining Observational and Experimental Datasets - Overview]]"
+  - "[[Empirical Bayes - Overview]]"
+  - "[[Riley et al 2020 - Sample Size for Prediction Models - Overview]]"
 aliases:
   - Parametric Empirical Bayes
   - Estimating the Prior

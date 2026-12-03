@@ -16,6 +16,9 @@ depends_on:
 used_by:
   - "[[Chaos, Rough Likelihoods and Data Assimilation (Concept Note)]]"
   - "[[Universal Differential Equations and Scientific ML (Concept Note)]]"
+  - "[[Jump-Diffusion and Stochastic Differential Equation Models (Concept Note)]]"
+  - "[[Luria-Delbruck and Telegraph Models as Compound Count Likelihoods (Concept Note)]]"
+  - "[[Surplus-Production State-Space Models for Fisheries (Concept Note)]]"
 aliases:
   - ODE PDE likelihood
   - mechanistic model as regression function

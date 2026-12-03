@@ -30,6 +30,15 @@ used_by:
   - "[[Standard Errors and Clustering]]"
   - "[[Q - Differences Between Frequentist and Bayesian Statistics]]"
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
+  - "[[Discrete Choice Models]]"
+  - "[[The Experimental Ideal]]"
+  - "[[Bayesian Difference in Differences]]"
+  - "[[Differences-in-Differences]]"
+  - "[[Mostly Harmless Econometrics - Overview]]"
+  - "[[Regression Discontinuity Designs]]"
+  - "[[Hooker Mentch Zhou 2021 - Conditional and Relearning Importance Measures]]"
+  - "[[Survival Analysis]]"
+  - "[[Observational vs Experimental Methods in Advertising]]"
 ---
 
 # Regression and the CEF

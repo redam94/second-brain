@@ -21,6 +21,8 @@ used_by:
   - "[[Simulation-Based Calibration - Overview]]"
   - "[[Dorie 2019 - Simulation Design and Knobs]]"
   - "[[IntHout 2014 - Simulation Design]]"
+  - "[[Morris et al 2019 - Full Reference List and Further Reading]]"
+  - "[[Morris et al 2019 - Motivation and Review of Simulation Practice]]"
 aliases:
   - Simulation Studies for Evaluating Statistical Methods (ADEMP)
   - ADEMP

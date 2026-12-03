@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[Breiman 2001 - Information from a Black Box - Hepatitis, Liver and Microarray Examples]]"
   - "[[Fisher Rudin Dominici 2019 - Model Class Reliance - Overview]]"
+  - "[[Breiman 2001 - Occam Dilemma and Random Forests vs Single Trees]]"
 aliases:
   - Breiman Rashomon effect (original statement)
   - Breiman 2001 Pictures 1-3

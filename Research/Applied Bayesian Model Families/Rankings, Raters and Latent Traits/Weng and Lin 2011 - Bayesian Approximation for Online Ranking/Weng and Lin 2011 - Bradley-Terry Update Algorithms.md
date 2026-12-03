@@ -14,6 +14,8 @@ depends_on:
   - "[[Weng and Lin 2011 - Update Rules Derivation and Error Correction]]"
 used_by:
   - "[[Weng and Lin 2011 - Halo 2 Experiments and Results]]"
+  - "[[Weng and Lin 2011 - Glicko Derivation and Comparison with Elo]]"
+  - "[[Weng and Lin 2011 - Thurstone-Mosteller and Plackett-Luce Update Rules]]"
 aliases:
   - Weng-Lin Bradley-Terry full pair
   - online Bradley-Terry update rule

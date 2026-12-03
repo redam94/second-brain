@@ -22,6 +22,10 @@ depends_on:
 used_by:
   - "[[Social Network Models]]"
   - "[[Pair-Copula Constructions]]"
+  - "[[Dependence Measures for Copulas]]"
+  - "[[SMM Estimator for Copulas]]"
+  - "[[Simulation-Based Estimation - Overview]]"
+  - "[[Hooker Mentch Zhou 2021 - Linear Simulation Design and Theorem 1]]"
 ---
 
 # Bayesian Copula Estimation

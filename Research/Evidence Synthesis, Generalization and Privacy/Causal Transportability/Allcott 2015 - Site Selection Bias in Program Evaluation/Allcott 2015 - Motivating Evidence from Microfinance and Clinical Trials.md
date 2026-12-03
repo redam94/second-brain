@@ -14,6 +14,7 @@ depends_on:
   - "[[Allcott 2015 - Model of External Validity and Site Selection Bias]]"
 used_by:
   - "[[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]]"
+  - "[[Allcott 2015 - Model of External Validity and Site Selection Bias]]"
 aliases:
   - "RCT partner representativeness microfinance hospitals"
 ---

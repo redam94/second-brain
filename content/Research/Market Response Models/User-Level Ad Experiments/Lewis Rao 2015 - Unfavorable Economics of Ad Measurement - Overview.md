@@ -22,6 +22,8 @@ used_by:
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Lewis Rao 2015 - Reference List and Cited Literature]]"
+  - "[[Lewis Rao 2015 - Table I Summary of the 25 Yahoo Display Experiments]]"
+  - "[[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]]"
 aliases:
   - Lewis Rao 2015 Overview
   - On the Near Impossibility of Measuring the Returns to Advertising

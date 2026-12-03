@@ -27,6 +27,8 @@ used_by:
   - "[[Global-Local Shrinkage Priors]]"
   - "[[Q - Partial Pooling Across Statistics and ML and When It Hurts]]"
   - "[[Betancourt 2015 - Gibbs, Random-Walk Metropolis and Reparameterisation]]"
+  - "[[Generalized Linear Models]]"
+  - "[[Prior Specification for Regression Models - Sleep Study]]"
 ---
 
 # Hierarchical Linear Models

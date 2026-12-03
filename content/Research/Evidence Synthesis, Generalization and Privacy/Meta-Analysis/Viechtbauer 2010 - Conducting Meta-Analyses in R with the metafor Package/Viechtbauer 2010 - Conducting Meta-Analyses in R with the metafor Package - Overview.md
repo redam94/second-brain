@@ -22,6 +22,7 @@ used_by:
   - "[[Viechtbauer 2010 - Publication Bias, Trim-and-Fill and Cumulative Meta-Analysis]]"
   - "[[Viechtbauer 2010 - LRT, Permutation Tests, BLUPs and Model Fit]]"
   - "[[Viechtbauer 2010 - Technical Details, Validation and Package Comparison]]"
+  - "[[Roever 2020 - Bayesian Random-Effects Meta-Analysis with bayesmeta - Overview]]"
 aliases:
   - metafor package paper
   - Viechtbauer metafor JSS 2010

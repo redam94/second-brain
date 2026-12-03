@@ -20,6 +20,8 @@ used_by:
   - "[[Common Support and Overlap]]"
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
+  - "[[Gordon et al 2019 - Facebook RCTs vs Observational Ad Measurement - Overview]]"
+  - "[[Chan Perry 2017 - Why Experiments and Matching Fall Short for MMM Questions]]"
 aliases:
   - PSM
   - Matching Methods

@@ -19,6 +19,9 @@ used_by:
   - "[[Effective Sample Size and Monte Carlo Standard Error]]"
   - "[[How Many Digits to Report]]"
   - "[[Fit Fast, Fail Fast]]"
+  - "[[Sampling Problems with Latent Variables - No Vehicles in the Park]]"
+  - "[[Failure Modes and Steps Forward]]"
+  - "[[What to Do About Convergence Problems]]"
 aliases:
   - "R-hat"
   - "Rhat"

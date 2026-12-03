@@ -13,6 +13,8 @@ doc_type: paper
 depends_on:
 used_by:
   - "[[Hoff 2002 - Likelihood Estimation and Procrustes MCMC]]"
+  - "[[Hoff 2002 - Latent Space Models Overview]]"
+  - "[[Network Outcome Models - Stochastic Block Models and Network Checks]]"
 aliases:
   - "latent distance model"
   - "latent position model"

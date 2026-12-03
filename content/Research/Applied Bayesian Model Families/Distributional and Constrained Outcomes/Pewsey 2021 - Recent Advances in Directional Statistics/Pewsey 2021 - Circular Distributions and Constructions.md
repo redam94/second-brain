@@ -15,6 +15,8 @@ depends_on:
 used_by:
   - "[[Pewsey 2021 - Circular Regression and Serial Dependence]]"
   - "[[Pewsey 2021 - Circular Models in PyMC]]"
+  - "[[Pewsey 2021 - Directional Statistics - Spherical, Toroidal and Other Topics]]"
+  - "[[Pewsey 2021 - Inference, Uniformity Tests and Smeariness]]"
 aliases:
   - von Mises distribution
   - wrapped normal

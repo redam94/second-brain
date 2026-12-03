@@ -19,6 +19,8 @@ used_by:
   - "[[Functors and Limits]]"
   - "[[Synthesis/Limits via Representables]]"
   - "[[Synthesis/Adjoints and Limits]]"
+  - "[[Adjoint Functor Theorems]]"
+  - "[[Limits in Presheaf Categories]]"
 aliases:
   - limit
   - cone

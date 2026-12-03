@@ -21,6 +21,9 @@ used_by:
   - "[[Solving ODEs as Inference]]"
   - "[[Classical ODE Solvers as Regression]]"
   - "[[Q - The Kalman Filter Across BSTS State-Space Models and ODE Solvers]]"
+  - "[[Hierarchical Inference in Gaussian Models]]"
+  - "[[Classical Quadrature as Inference]]"
+  - "[[First- and Second-Order Optimisation Methods]]"
 aliases:
   - Filtering and Smoothing
   - Message Passing on Chains

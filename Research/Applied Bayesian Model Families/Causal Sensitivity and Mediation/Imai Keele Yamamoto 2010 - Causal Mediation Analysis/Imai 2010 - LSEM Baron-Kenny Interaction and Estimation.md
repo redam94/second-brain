@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Imai 2010 - Sensitivity Analysis with Error Correlation Rho]]"
   - "[[Imai 2010 - Bayesian Mediation Sketch for Halo Effects]]"
+  - "[[Imai 2010 - Media Framing Application and Simulation]]"
 aliases:
   - Baron and Kenny causal interpretation
   - product of coefficients ACME

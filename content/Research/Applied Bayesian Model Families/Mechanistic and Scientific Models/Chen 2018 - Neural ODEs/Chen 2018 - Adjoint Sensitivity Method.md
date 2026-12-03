@@ -16,6 +16,10 @@ depends_on:
 used_by:
   - "[[Chen 2018 - ODE-Nets for Supervised Learning]]"
   - "[[Likelihoods Built on Differential Equations (Concept Note)]]"
+  - "[[Chen 2018 - Continuous Normalizing Flows]]"
+  - "[[Chen 2018 - Latent ODE Time-Series Model]]"
+  - "[[Chen 2018 - Scope, Limitations and Statistical Use]]"
+  - "[[Margossian 2022 - Nonlinear PKPD and ODE Solvers]]"
 aliases:
   - adjoint method
   - continuous backpropagation

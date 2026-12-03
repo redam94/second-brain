@@ -21,6 +21,8 @@ depends_on:
 used_by:
   - "[[Lewis Rao 2015 - Table III Power and Experiment Size Multipliers]]"
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
+  - "[[Lewis Rao 2015 - Robustness, Scale, Targeting and Measurement Technology]]"
+  - "[[Lewis Rao 2015 - Table II Estimation Protocol, Windows and ROI Standard Errors]]"
 aliases:
   - Lewis-Rao R-squared of a profitable campaign
   - Lewis-Rao representative campaign calibration

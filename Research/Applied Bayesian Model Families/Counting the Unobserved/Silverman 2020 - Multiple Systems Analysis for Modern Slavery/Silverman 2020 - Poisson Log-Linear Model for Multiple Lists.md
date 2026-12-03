@@ -15,6 +15,9 @@ depends_on:
 used_by:
   - "[[Silverman 2020 - Frequentist Model Selection Results]]"
   - "[[Silverman 2020 - Bayesian-Threshold Method]]"
+  - "[[Silverman 2020 - Existence, Identifiability and Empty Overlaps]]"
+  - "[[Silverman 2020 - Madigan-York and Dirichlet Process Benchmarks]]"
+  - "[[Silverman 2020 - Multiple Systems Analysis for Modern Slavery - Overview]]"
 aliases:
   - Cormack log-linear capture-recapture
   - dark figure Poisson model

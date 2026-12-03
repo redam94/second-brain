@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[SR 11-7 - Conceptual Soundness, Sensitivity Analysis and Stress Testing]]"
   - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
+  - "[[SR 11-7 - Validation Independence, Validation Gate and Periodic Review]]"
 aliases:
   - SR 11-7 Model Development Standards
   - Asymmetry of User Challenge

@@ -20,6 +20,7 @@ used_by:
   - "[[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]]"
   - "[[Riley 2020 - References, Supplements and Back Matter]]"
   - "[[Riley 2020 - Four-Step Procedure, pmsampsize and Worked Examples]]"
+  - "[[Riley 2020 - Precision Criteria for Overall Risk, MAPE and Residual SD]]"
 aliases:
   - 10 EPV rule
   - 10 events per variable

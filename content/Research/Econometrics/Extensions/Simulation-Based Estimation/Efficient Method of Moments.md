@@ -17,6 +17,7 @@ depends_on:
   - "[[Simulation-Based Estimation - Overview]]"
 used_by:
   - "[[Q - Choosing a Simulation-Based Inference Method for ABM Calibration]]"
+  - "[[Practical Issues in Simulation Estimation]]"
 aliases:
   - EMM
   - SNP Approach

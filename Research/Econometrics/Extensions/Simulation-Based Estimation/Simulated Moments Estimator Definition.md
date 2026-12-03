@@ -17,6 +17,7 @@ used_by:
   - "[[SME Consistency]]"
   - "[[SME Asymptotic Distribution]]"
   - "[[SME Extensions and Applications]]"
+  - "[[Geometric Ergodicity and Uniform LLN]]"
 aliases:
   - SME definition
   - simulated state process

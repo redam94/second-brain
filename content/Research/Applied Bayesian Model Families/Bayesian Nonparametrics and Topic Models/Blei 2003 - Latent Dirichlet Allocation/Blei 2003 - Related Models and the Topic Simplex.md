@@ -14,6 +14,7 @@ depends_on:
   - "[[Blei 2003 - LDA Generative Model and Exchangeability]]"
 used_by:
   - "[[Blei 2003 - Smoothed LDA, Examples and Experiments]]"
+  - "[[Concept - Short-Text Topic Models GSDMM and BTM]]"
 aliases:
   - "pLSI versus LDA"
   - "mixture of unigrams"

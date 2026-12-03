@@ -17,6 +17,9 @@ depends_on:
 used_by:
   - "[[Wang 2018 - GLUE - Overview]]"
   - "[[Liang 2022 - HELM - Overview]]"
+  - "[[Deng 2009 - Applications and Future Work]]"
+  - "[[Deng 2009 - Construction Pipeline and AMT Quality Control]]"
+  - "[[Deng 2009 - Dataset Properties and Comparison with Other Datasets]]"
 aliases:
   - ImageNet 2009 overview
   - Deng et al. ImageNet paper

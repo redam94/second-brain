@@ -21,6 +21,7 @@ used_by:
   - "[[Strobl 2007 - Null and Power Case Results]]"
   - "[[Strobl 2007 - Split-Selection Bias in CART Trees]]"
   - "[[Strobl 2007 - Bootstrap-Induced Association]]"
+  - "[[Strobl 2007 - C-to-U RNA Editing Application]]"
 aliases:
   - Strobl 2007 Gini Importance Definition
   - Strobl 2007 Selection Frequency Importance

@@ -17,6 +17,7 @@ used_by:
   - "[[Pre-registration vs Registered Reports]]"
   - "[[Limits and Objections to Pre-registration]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
+  - "[[Pre-analysis Plans and the Open Science Ecosystem]]"
 aliases:
   - "Confirmatory vs Exploratory"
   - "Prediction and Postdiction"

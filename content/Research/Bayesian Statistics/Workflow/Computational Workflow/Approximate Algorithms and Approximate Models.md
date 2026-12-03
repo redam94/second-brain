@@ -19,6 +19,10 @@ used_by:
   - "[[Approximations Based on Joint and Conditional Posterior Modes]]"
   - "[[Variational Inference and Pathfinder]]"
   - "[[Fitting Simpler Models for Computational Purposes]]"
+  - "[[Model Building - Time-Series Decomposition for Birthdays]]"
+  - "[[Sampling Problems with Latent Variables - No Vehicles in the Park]]"
+  - "[[Divide-and-Conquer Algorithms]]"
+  - "[[Simulation-Based and Amortized Inference]]"
 aliases:
   - "Approximate inference"
   - "Speed accuracy tradeoff"

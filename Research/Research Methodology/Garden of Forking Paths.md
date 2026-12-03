@@ -41,6 +41,9 @@ used_by:
   - "[[Chan Perry 2017 - Five Plausible MMMs (Model Selection and Model Uncertainty)]]"
   - "[[Model Validation and Interpretability - Overview]]"
   - "[[Dehghani 2021 - Stateful Benchmarks and Adaptive Overfitting]]"
+  - "[[Simmons 2011 - Ambiguity, Motivated Reasoning and the Cost of False Positives]]"
+  - "[[Multiple Comparisons - Bayesian Perspective]]"
+  - "[[Pre-registration and Open Science - Overview]]"
 ---
 
 # The Garden of Forking Paths

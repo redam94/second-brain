@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Dwork Roth 2014 - Report Noisy Max and the Exponential Mechanism]]"
   - "[[Dwork Roth 2014 - Sparse Vector Technique]]"
+  - "[[Dwork Roth 2014 - Advanced Composition and the Gaussian Mechanism]]"
 aliases:
   - Laplace mechanism (Dwork Roth Ch 3)
   - l1 sensitivity (Dwork Roth)

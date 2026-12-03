@@ -33,6 +33,15 @@ used_by:
   - "[[Simmons Nelson Simonsohn 2011 - False-Positive Psychology - Overview]]"
   - "[[Dehghani 2021 - Guidelines, Statistical Testing and Living Benchmarks]]"
   - "[[Dwork Roth 2014 - Laplace Mechanism]]"
+  - "[[Blake 2015 - Consumer and Product Heterogeneity in Paid Search Response]]"
+  - "[[Meinshausen Buhlmann 2010 - Stability Selection - Overview]]"
+  - "[[Ioannidis 2005 - Multiple Independent Teams and PPV Erosion]]"
+  - "[[Ioannidis 2005 - Why Most Published Findings Are False - Overview]]"
+  - "[[Simmons 2011 - Table 1 Simulations of Four Researcher Degrees of Freedom]]"
+  - "[[Type S and Type M Errors]]"
+  - "[[Gelman Loken 2013 - Four Testing Procedures and the Data-Contingent Decision Variable]]"
+  - "[[Gelman Loken 2013 - Garden of Forking Paths - Overview]]"
+  - "[[Multiple Comparisons - Bayesian Perspective]]"
 ---
 
 # Multiple Testing Corrections

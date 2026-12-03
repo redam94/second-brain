@@ -22,6 +22,8 @@ used_by:
   - "[[Models for Regression Coefficients - Student Grades]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
   - "[[Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices]]"
+  - "[[Chipman 2010 - Sum-of-Trees Model and Regularization Prior]]"
+  - "[[Izmailov 2021 - Priors, Prior Predictive and Cold Posteriors]]"
 aliases:
   - "Prior predictive check"
   - "Prior predictive simulation"

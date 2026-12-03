@@ -18,6 +18,19 @@ used_by:
   - "[[Heterogeneity in Agent Models]]"
   - "[[Agent Decision Rules and Bounded Rationality]]"
   - "[[LLM-Powered Agents - Overview]]"
+  - "[[Flow Simulation Applications]]"
+  - "[[Market and Financial Simulation]]"
+  - "[[Organizational Simulation]]"
+  - "[[Operational Risk Modeling with ABM]]"
+  - "[[ABM Calibration Overview]]"
+  - "[[HM-ABC Calibration Framework]]"
+  - "[[Uncertainty Quantification for ABM Calibration]]"
+  - "[[ABM Validation Challenges]]"
+  - "[[Ben Said et al 2002 - Overview]]"
+  - "[[CUBES Simulator Architecture]]"
+  - "[[Consumer Utility Function Components]]"
+  - "[[Karakaya et al 2011 - Overview]]"
+  - "[[Social Network Formation in Consumer Markets]]"
 aliases:
   - ABM
   - Agent-Based Modeling

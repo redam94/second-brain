@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[ODE Filters and Smoothers]]"
   - "[[Theory of ODE Filters and Smoothers]]"
+  - "[[Perturbative ODE Solvers]]"
 aliases:
   - Runge-Kutta as Regression
   - Nordsieck Methods

@@ -14,6 +14,7 @@ depends_on:
   - "[[Krause 2008 - Greedy Algorithm and the 1-1 over e Guarantee]]"
 used_by:
   - "[[Krause 2008 - Experiments and Empirical Findings]]"
+  - "[[Value of Information Concept Note - When an Exact Gaussian Process Earns Its Price]]"
 aliases:
   - Lazy greedy sensor placement
   - Local kernel truncation

@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Modeling as Software Development]]"
   - "[[Simulation-Based Calibration Checking in Model Development Workflow]]"
+  - "[[Statistical Modeling as Software Development]]"
 aliases:
   - "Simulation-based calibration checking"
   - "Posterior SBC"
