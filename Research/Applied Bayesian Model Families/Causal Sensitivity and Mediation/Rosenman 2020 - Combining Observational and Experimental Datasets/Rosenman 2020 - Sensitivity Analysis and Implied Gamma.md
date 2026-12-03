@@ -45,7 +45,9 @@ For a posited $\Gamma$ and each stratum $k$:
 2. Bias estimates: subtract the point estimate and take absolute values to get $\widehat{\text{Bias}}_{lk}(\Gamma)$ and $\widehat{\text{Bias}}_{rk}(\Gamma)$.
 3. Bootstrap the observational units within the stratum, recompute extremes per replicate, and use the variance across replicates for each bound: $\widehat{\text{Var}}_{lk}(\Gamma),\widehat{\text{Var}}_{rk}(\Gamma)$.
 4. Take the worse bound:
-$$d_k^2\widehat{\text{Bias}}_k^2(\Gamma)+d_k\widehat{\text{Var}}_k(\Gamma)=\max\{d_k^2\widehat{\text{Bias}}^2_{lk}+d_k\widehat{\text{Var}}_{lk},\ d_k^2\widehat{\text{Bias}}^2_{rk}+d_k\widehat{\text{Var}}_{rk}\}.$$
+$$
+d_k^2\widehat{\text{Bias}}_k^2(\Gamma)+d_k\widehat{\text{Var}}_k(\Gamma)=\max\{d_k^2\widehat{\text{Bias}}^2_{lk}+d_k\widehat{\text{Var}}_{lk},\ d_k^2\widehat{\text{Bias}}^2_{rk}+d_k\widehat{\text{Var}}_{rk}\}.
+$$
 5. Plug into $\lambda_{opt}$ to get $\lambda(\Gamma)$.
 
 > [!definition] Implied $\Gamma$ algorithm (shared $\Gamma$ across strata)

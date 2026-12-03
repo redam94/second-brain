@@ -79,7 +79,9 @@ Hoadley (Bell Labs, Bellcore, then seven years in Fair, Isaac's research group) 
 
 > [!example] Segmented scorecards: a 1960s algorithmic culture (pp. 220-221)
 > **Problem (simplified behaviour scoring for credit-card accounts).** Inputs $\mathbf x$: monthly bills and payments over the last 12 months (dimension 24). Output: binary indicator of no severe delinquency over the next 6 months. Target:
-> $$f(\mathbf x)=\log\frac{\Pr(y=1\mid\mathbf x)}{\Pr(y=0\mid\mathbf x)}.$$
+> $$
+> f(\mathbf x)=\log\frac{\Pr(y=1\mid\mathbf x)}{\Pr(y=0\mid\mathbf x)}.
+> $$
 > **Algorithm.**
 > 1. Transform $\mathbf x$ into many interpretable **characteristics**: first derive time series (e.g. months delinquent, a nonlinear function), then define characteristics as operators on them (e.g. number of times in the last six months more than two months delinquent). Thousands result; a subset passes a screen.
 > 2. **Segment** the population on screened characteristics — informally, but effectively the leaves of a shallow-to-medium tree built by binary splits, like CART with a different purity index.
@@ -92,7 +94,9 @@ Hoadley (Bell Labs, Bellcore, then seven years in Fair, Isaac's research group) 
 
 > [!definition] Divergence and fitting (p. 221)
 > Scorecards were fit, under constraints, by maximising the **divergence** of the score $S$ between the two outcome groups:
-> $$\text{Div}=\frac{2\,\big[E(S\mid y=1)-E(S\mid y=0)\big]^2}{V(S\mid y=1)+V(S\mid y=0)},$$
+> $$
+> \text{Div}=\frac{2\,\big[E(S\mid y=1)-E(S\mid y=0)\big]^2}{V(S\mid y=1)+V(S\mid y=0)},
+> $$
 > with a heuristic nonlinear-programming algorithm, then a linear transformation to the log-odds scale. Characteristic selection used the change in divergence when adding or removing a candidate, judged informally on test-sample performance. "There were no formal tests of fit and no tests of score weight statistical significance." Divergence was justified by approximate normality of the score — assumptions on the output, not the inputs — via a central limit theorem for sums of dependent dummy-weighted variables. Hoadley argues this belies Breiman's claim that pre-1980s algorithmic methods were primitive; he presented it as "Credit Scoring—A Parallel Universe of Prediction and Classification." At a recent ASA meeting he "heard talks on treed regression, which looked like segmented scorecards to me" (pp. 220-221) — the academic algorithmic culture rediscovering the industry one.
 >
 > **Margin link.** Good classifiers have large **margin** $M$ (positive when classification is correct, negative otherwise). Because "margin is a random variable, the precise definition of large margin is tricky. It does not mean that $E(M)$ is large" (p. 221). Putting on his data-modelling hat, Hoadley defines "large margin" as large $E(M)/\sqrt{V(M)}$; with that definition, large margin means large divergence.
@@ -151,7 +155,9 @@ Hoadley also notes that applying discriminant analysis to hundreds of very non-n
 > - **Quantile-quartile function**: $Q/Q(u)=(Q(u)-QM)/QD$. Summary: $QM$, $QD$, $Q/Q(0.5)$ (skewness), $Q/Q(0.1)$ (left tail), $Q/Q(0.9)$ (right tail). It takes universal values at $u=0.25, 0.75$; values with $Q/Q(u)>1$ are outliers as defined by Tukey EDA (the source prints "Values Q/Q(u) > 1"; reading this as $|Q/Q(u)|>1$, so that the lower tail also counts, is our interpretation, since $Q/Q(0.25)=-0.25$ and $Q/Q(0.75)=0.25$ make the bound symmetric about $QM$).
 > - **Comparison distribution and density** for continuous $F,G$ with $G\ll F$ ($f(x)=0\Rightarrow g(x)=0$): $D(u;F,G)=G(F^{-1}(u))$, $d(u;F,G)=D'(u;F,G)=g(F^{-1}(u))/f(F^{-1}(u))$. Discrete case: $d(u;F,G)=p_G(F^{-1}(u))/p_F(F^{-1}(u))$.
 > - **Dependence density** for bivariate $(X,Y)$: $d(t,u)=d(u;F_Y,F_{Y\mid X=Q_X(t)})$; if jointly continuous,
-> $$d(t,u)=\frac{f_{X,Y}(Q_X(t),Q_Y(u))}{f_X(Q_X(t))\,f_Y(Q_Y(u))}.$$
+> $$
+> d(t,u)=\frac{f_{X,Y}(Q_X(t),Q_Y(u))}{f_X(Q_X(t))\,f_Y(Q_Y(u))}.
+> $$
 > Independence $F_{X,Y}=F_XF_Y$ holds iff $d(t,u)=1$ for all $t,u$.
 > - **Conditional quantiles**: $Q_{Y\mid X=x}(u)=Q_Y\big(D^{-1}(u;F_Y,F_{Y\mid X=x})\big)$, i.e. $Q_Y(s)$ where $u=D(s;F_Y,F_{Y\mid X=x})$.
 > - **Two-sample comparison** with binary $X$ indicating population and $F_Y$ the pooled distribution: $d_1(u)=d(u;F_Y,F_{Y\mid X=1})=P(X=1\mid Y=Q_Y(u))/P(X=1)$.

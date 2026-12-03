@@ -47,7 +47,9 @@ The Monte Carlo study showed that CV *estimates* error well. This section shows 
 
 - **Series.** Yearly sunspot numbers, 1700-1988, 289 observations (Tong 1993; R `sunspot.year`).
 - **Transform.** Following Tong (1993):
-$$y_t=2\bigl(1+x_t\bigr)^{0.5}-1,$$
+$$
+y_t=2\bigl(1+x_t\bigr)^{0.5}-1,
+$$
   where $x_t$ is the original series and $y_t$ the transformed one (a square-root-type variance-stabilising transform).
 - **Splits** (same proportions as the Monte Carlo):
   - out-set = last 30% = **86 values** (30% of 289 = 86.7, so 86);
@@ -84,7 +86,9 @@ $$y_t=2\bigl(1+x_t\bigr)^{0.5}-1,$$
 
 > [!definition] Ljung-Box statistic (standard definition; not written out in the paper)
 > For residuals $e_1,\dots,e_N$ with sample autocorrelations $\hat\rho_k$,
-> $$Q_{\mathrm{LB}}=N(N+2)\sum_{k=1}^{L}\frac{\hat\rho_k^2}{N-k}\ \overset{H_0}{\sim}\ \chi^2_{L-\mathrm{df}},$$
+> $$
+> Q_{\mathrm{LB}}=N(N+2)\sum_{k=1}^{L}\frac{\hat\rho_k^2}{N-k}\ \overset{H_0}{\sim}\ \chi^2_{L-\mathrm{df}},
+> $$
 > where $H_0$ says the residuals are uncorrelated up to lag $L$. The paper uses $L=20$ and $\mathrm{df}=0$.
 ^def-ljung-box
 

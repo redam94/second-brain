@@ -35,7 +35,9 @@ aliases:
 ^def-lda-variational-family
 
 > [!theorem] Coordinate updates (Eqs. 6-8, Appendix A.3)
-> $$\phi_{ni}\propto\beta_{iw_n}\exp\{E_q[\log\theta_i\mid\gamma]\},\qquad\gamma_i=\alpha_i+\sum_{n=1}^N\phi_{ni},\qquad E_q[\log\theta_i\mid\gamma]=\Psi(\gamma_i)-\Psi\Big(\sum_{j=1}^k\gamma_j\Big).$$
+> $$
+> \phi_{ni}\propto\beta_{iw_n}\exp\{E_q[\log\theta_i\mid\gamma]\},\qquad\gamma_i=\alpha_i+\sum_{n=1}^N\phi_{ni},\qquad E_q[\log\theta_i\mid\gamma]=\Psi(\gamma_i)-\Psi\Big(\sum_{j=1}^k\gamma_j\Big).
+> $$
 
 ^thm-lda-updates
 

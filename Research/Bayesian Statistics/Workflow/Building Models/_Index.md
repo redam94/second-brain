@@ -3,7 +3,7 @@ title: "Index: Building Models"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 19
 ---
@@ -75,7 +75,7 @@ concept_count: 19
 
 ## See Also
 - [[Foundations/_Index|Foundations]] — the framing these chapters build on
-- [[Evaluating and Comparing/_Index|Evaluating and Comparing]] — what to do once the model is fit
+- [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]] — what to do once the model is fit
 - [[Prior Specification for Regression Models - Sleep Study]] — the case study for Chapter 5's prior material
 - [[Models for Regression Coefficients - Student Grades]] — R2D2 and horseshoe priors in practice
 - [[Using a Fitted Model for Decision Analysis - Classification Competition]] — the case study for Chapter 7's decision material

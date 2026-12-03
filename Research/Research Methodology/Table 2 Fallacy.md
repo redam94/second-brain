@@ -47,7 +47,9 @@ The fallacy is pernicious because it appears rigorous. The model is correctly sp
 
 When the goal is to estimate the causal effect of $X$ on $Y$, we select a **valid adjustment set** $\mathcal{Z} = \{z_1, z_2, z_3\}$ that satisfies the backdoor criterion relative to the path $X \to Y$ (see [[DAGs and Causal Identification]]). Under this condition and the Stable Unit Treatment Value Assumption (SUTVA), regression adjustment consistently estimates:
 
-$$\text{PATE} = \int E[Y(X=1, Z)] - E[Y(X=0, Z)] \, dZ$$
+$$
+\text{PATE} = \int E[Y(X=1, Z)] - E[Y(X=0, Z)] \, dZ
+$$
 
 Critically, $\mathcal{Z}$ is a *sacrifice* made to block backdoor paths into $X$. Its members are chosen to satisfy the backdoor criterion for $X \to Y$ — not for $z_k \to Y$.
 

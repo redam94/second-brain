@@ -55,14 +55,18 @@ Experiments were run in R (R Core Team 2014) and follow the design of Bergmeir, 
 ^alg-inset-outset
 
 > [!definition] Out-set prediction error (§4.1, eq. (5), p. 7)
-> $$\mathrm{PE}(\hat\theta,\tilde{\mathbf x})=\frac1n\sum_{t=1}^{n}\{y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\}^2,$$
+> $$
+> \mathrm{PE}(\hat\theta,\tilde{\mathbf x})=\frac1n\sum_{t=1}^{n}\{y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\}^2,
+> $$
 > where $T$ is the end of the in-set and $\{y_{T+t},\mathbf x_{T+t}\}$, $t=1,\dots,n$, is the out-set. Here $n$ denotes the out-set length.
 ^def-outset-pe
 
 > [!definition] MAPAE and MPAE (§4.1, pp. 7-8)
 > Over $m$ series in the Monte Carlo study:
-> $$\mathrm{MAPAE}=\frac1m\sum_{j=1}^{m}\Bigl|\widehat{\mathrm{PE}}_j(\hat\theta_{-t},\mathbf x_t)-\mathrm{PE}_j(\hat\theta,\tilde{\mathbf x})\Bigr|,\qquad
-> \mathrm{MPAE}=\frac1m\sum_{j=1}^{m}\Bigl(\widehat{\mathrm{PE}}_j(\hat\theta_{-t},\mathbf x_t)-\mathrm{PE}_j(\hat\theta,\tilde{\mathbf x})\Bigr).$$
+> $$
+> \mathrm{MAPAE}=\frac1m\sum_{j=1}^{m}\Bigl|\widehat{\mathrm{PE}}_j(\hat\theta_{-t},\mathbf x_t)-\mathrm{PE}_j(\hat\theta,\tilde{\mathbf x})\Bigr|,\qquad
+> \mathrm{MPAE}=\frac1m\sum_{j=1}^{m}\Bigl(\widehat{\mathrm{PE}}_j(\hat\theta_{-t},\mathbf x_t)-\mathrm{PE}_j(\hat\theta,\tilde{\mathbf x})\Bigr).
+> $$
 > - **MAPAE** ("mean absolute predictive accuracy error") is an MAE of the error estimate and measures the size of the gap, i.e. precision.
 > - **MPAE** ("mean of the predictive accuracy error") detects bias. Negative values mean the procedure *underestimates* future error, i.e. it is optimistic.
 ^def-mapae
@@ -78,8 +82,10 @@ Experiments were run in R (R Core Team 2014) and follow the design of Bergmeir, 
 ### §4.2 Error measures (p. 8)
 
 > [!definition] RMSE and MAE versions of PE (eq. (6)-(7), p. 8)
-> $$\mathrm{PE}_{\mathrm{RMSE}}(\hat\theta,\tilde{\mathbf x})=\sqrt{\frac1n\sum_{t=1}^{n}\{y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\}^2},\qquad
-> \mathrm{PE}_{\mathrm{MAE}}(\hat\theta,\tilde{\mathbf x})=\frac1n\sum_{t=1}^{n}\bigl|y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\bigr| .$$
+> $$
+> \mathrm{PE}_{\mathrm{RMSE}}(\hat\theta,\tilde{\mathbf x})=\sqrt{\frac1n\sum_{t=1}^{n}\{y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\}^2},\qquad
+> \mathrm{PE}_{\mathrm{MAE}}(\hat\theta,\tilde{\mathbf x})=\frac1n\sum_{t=1}^{n}\bigl|y_{T+t}-g(\mathbf x_{T+t},\hat\theta)\bigr| .
+> $$
 > - **RMSE** is used instead of MSE because it is on the data's scale. Since the square root is a bijection on $[0,\infty)$, "the developed theory holds also for the RMSE".
 > - **MAE** is added to explore whether the findings extend beyond the squared-error theory.
 ^def-error-measures

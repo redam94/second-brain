@@ -70,7 +70,9 @@ extensions in [[Statistical and Scientific Inference]].
 > distribution — operationally a matrix of simulations, each row one draw from the vector of 50 state
 > outcomes — from which any derived quantity follows. Writing $\tilde{y}_j$ for the Republican share
 > of the two-party vote in state $j$ and $E_j$ for its electoral votes:
-> $$\sum_{j=1}^{50} E_j \, \mathbf{1}_{\tilde{y}_j > 0.5}$$
+> $$
+> \sum_{j=1}^{50} E_j \, \mathbf{1}_{\tilde{y}_j > 0.5}
+> $$
 > is computed directly from the simulation draws.
 >
 > **The two steps of Bayesian inference:** (a) obtain the posterior of the parameters given data;
@@ -179,7 +181,9 @@ evidence about the model, the [[Failure Modes and Steps Forward|folk theorem]] m
 ### Figure 2.2 — the meta-workflow of statistical methodology
 
 > [!definition] The codification pipeline (Ch. 2.2, p. 19, Fig. 2.2)
-> $$\text{Example} \;\cdots\; \text{Case study} \;\cdots\; \text{Workflow} \;\cdots\; \text{Method} \;\cdots\; \text{Theory}$$
+> $$
+> \text{Example} \;\cdots\; \text{Case study} \;\cdots\; \text{Workflow} \;\cdots\; \text{Method} \;\cdots\; \text{Theory}
+> $$
 > New ideas first appear in **examples**, get formalized into **case studies**, are codified as
 > **workflows**, given general implementation as algorithms or **methods**, and finally become the
 > subject of **theories**.

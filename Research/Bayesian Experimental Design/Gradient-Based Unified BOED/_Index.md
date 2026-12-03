@@ -40,6 +40,6 @@ concept_count: 4
 - [[../raw/Foster et al 2020 - Unified Stochastic Gradient BOED.pdf]] — Foster, A., Jankowiak, M., O'Meara, M., Teh, Y.W., Rainforth, T. (2020), *A Unified Stochastic Gradient Approach to Designing Bayesian-Optimal Experiments*, **AISTATS 2020**, PMLR 108. arXiv:1911.00294.
 
 ## See Also
-- [[Variational EIG Estimators/_Index|Variational EIG Estimators]] — Foster 2019, the estimation predecessor
-- [[Modern BED Review/_Index|Modern BED Review]] — Rainforth 2023's framing of this unified approach
+- [[Research/Bayesian Experimental Design/Variational EIG Estimators/_Index|Variational EIG Estimators]] — Foster 2019, the estimation predecessor
+- [[Research/Bayesian Experimental Design/Modern BED Review/_Index|Modern BED Review]] — Rainforth 2023's framing of this unified approach
 - [[Optimization and Gradient Schemes for BED]] — the review's view of stochastic-gradient design

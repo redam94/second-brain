@@ -31,7 +31,9 @@ aliases:
 
 **Research question.** What do the true posteriors of Bayesian neural networks look like and how well do practical approximations (mean-field VI, SGLD/SGHMC, deep ensembles) reproduce the Bayesian model average
 
-$$p(y\mid x,\mathcal D)=\int p(y\mid x,w)\,p(w\mid\mathcal D)\,dw\tag{1}$$
+$$
+p(y\mid x,\mathcal D)=\int p(y\mid x,w)\,p(w\mid\mathcal D)\,dw\tag{1}
+$$
 
 (the paper's eq. 1)? **Method.** Full-batch HMC, an asymptotically exact sampler needing the density and its gradient, with up to $10^5$ leapfrog steps per iteration.
 

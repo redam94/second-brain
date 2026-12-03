@@ -38,7 +38,9 @@ Alternatives to the AL (nonparametric likelihoods: Kottas and Krnjajić 2009, Re
 ^def-check-loss
 
 > [!definition] Asymmetric Laplace density
-> $$f_\text{ALD}(y_i\mid\mu_i,\sigma,\tau)=\frac{\tau(1-\tau)}{\sigma}\exp\left\{-\rho_\tau\!\left(\frac{y_i-\mu_i}{\sigma}\right)\right\},\quad\mu_i=x_i'\beta(\tau).$$
+> $$
+> f_\text{ALD}(y_i\mid\mu_i,\sigma,\tau)=\frac{\tau(1-\tau)}{\sigma}\exp\left\{-\rho_\tau\!\left(\frac{y_i-\mu_i}{\sigma}\right)\right\},\quad\mu_i=x_i'\beta(\tau).
+> $$
 > For fixed $\sigma$, maximising the likelihood in $\beta$ is exactly minimising $\sum\rho_\tau(y_i-\mu_i)$. The AL is right-skewed for $\tau<0.5$ and left-skewed for $\tau>0.5$, i.e. its skewness depends on the quantile you happen to ask about - impossible for one data-generating process (Koenker and Machado 1999: "rather implausible"; Sriram et al. 2013 "misspecified"; Sriram 2015, Yang et al. 2016 "working likelihood"; Geraci 2019 "pseudo-likelihood").
 ^def-ald
 

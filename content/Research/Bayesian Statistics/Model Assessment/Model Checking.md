@@ -13,7 +13,7 @@ folder: "Bayesian Statistics/Model Assessment"
 aliases:
   - "Posterior predictive checks"
   - "Bayesian p-value"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.6:141-164"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

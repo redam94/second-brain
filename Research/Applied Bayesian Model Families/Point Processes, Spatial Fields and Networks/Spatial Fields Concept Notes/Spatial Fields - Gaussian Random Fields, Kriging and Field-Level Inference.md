@@ -41,7 +41,9 @@ Covers the geostatistics background shared by [[Simpson 2016 - Going Off Grid - 
 
 > [!theorem] Kriging (simple kriging = GRF conditioning)
 > With data $y=Z(X)+\varepsilon$, $\varepsilon\sim N(0,\sigma^2I)$ (known measurement error), prediction at $s_*$:
-> $$\mathbb E[Z(s_*)\mid y]=m(s_*)+k_*^\top(K+\sigma^2I)^{-1}(y-m),\quad \mathrm{Var}=c(s_*,s_*)-k_*^\top(K+\sigma^2I)^{-1}k_*.$$
+> $$
+> \mathbb E[Z(s_*)\mid y]=m(s_*)+k_*^\top(K+\sigma^2I)^{-1}(y-m),\quad \mathrm{Var}=c(s_*,s_*)-k_*^\top(K+\sigma^2I)^{-1}k_*.
+> $$
 > Ordinary/universal kriging adds an unknown constant or trend with a flat prior, equivalent to a GP with a vague mean prior.
 
 ^thm-kriging
@@ -83,4 +85,4 @@ with pm.Model():
 - Marketing measurement: geo-experiments with spatially correlated outcomes; kriging/Matern GPs can model residual spatial correlation between DMAs, and EVSI-style reasoning guides which markets to measure next (analogy; see [[Hilbert Space Gaussian Processes]]).
 
 ## See Also
-[[Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]] | [[Spatial Models - BYM]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]] | [[Spatial Models - BYM]]

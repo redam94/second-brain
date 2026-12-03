@@ -70,7 +70,9 @@ The boxed Summary points (p. 1) contain **nine** bullets, paraphrased here in or
 ### From EPV to EPP
 
 > [!definition] Definition: Events per candidate predictor parameter, EPP (p. 2)
-> $$\text{EPP} = \frac{\text{number of outcome events}}{P},$$
+> $$
+> \text{EPP} = \frac{\text{number of outcome events}}{P},
+> $$
 > where $P$ is the number of **candidate predictor parameters**: every $\beta$ term considered for inclusion, not every predictor and not only the final model's terms.
 > - A categorical predictor with $k$ categories contributes $k-1$ parameters (e.g. tumour grade I/II/III gives 2).
 > - A non-linear effect of a continuous predictor (age, blood pressure) contributes 2 or more (spline or polynomial terms).

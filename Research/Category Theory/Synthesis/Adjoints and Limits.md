@@ -41,7 +41,9 @@ The connection between adjunctions and limits is the central theorem of Chapter 
 ^adjoints-limits
 
 *Proof (for limits)*: For any $A \in \mathcal{A}$:
-$$\mathcal{A}(A, G(\lim D)) \cong \mathcal{B}(FA, \lim D) \cong \lim_I \mathcal{B}(FA, DI) \cong \lim_I \mathcal{A}(A, GDI) \cong \mathcal{A}(A, \lim(GD))$$
+$$
+\mathcal{A}(A, G(\lim D)) \cong \mathcal{B}(FA, \lim D) \cong \lim_I \mathcal{B}(FA, DI) \cong \lim_I \mathcal{A}(A, GDI) \cong \mathcal{A}(A, \lim(GD))
+$$
 By the Yoneda lemma, $G(\lim D) \cong \lim(GD)$.
 
 ### Examples and Applications

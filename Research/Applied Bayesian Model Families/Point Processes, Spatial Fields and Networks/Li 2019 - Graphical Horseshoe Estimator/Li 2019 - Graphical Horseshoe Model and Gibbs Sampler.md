@@ -37,14 +37,18 @@ Competitors: graphical lasso (GL): maximise $\log\det\Omega-\text{tr}(S\Omega/n)
 ^def-precision-partial-correlation
 
 > [!definition] Graphical horseshoe (GHS) prior (Sec. 2.1)
-> $$\omega_{ii}\propto1,\quad \omega_{ij}\mid\lambda_{ij},\tau\sim N(0,\lambda_{ij}^2\tau^2)\ (i<j),\quad \lambda_{ij}\sim C^+(0,1),\ \tau\sim C^+(0,1),\quad \Omega\in\mathcal S_p.$$
+> $$
+> \omega_{ii}\propto1,\quad \omega_{ij}\mid\lambda_{ij},\tau\sim N(0,\lambda_{ij}^2\tau^2)\ (i<j),\quad \lambda_{ij}\sim C^+(0,1),\ \tau\sim C^+(0,1),\quad \Omega\in\mathcal S_p.
+> $$
 > $\lambda_{ij}$ local, $\tau$ global shrinkage. Density has a spike at the origin (shrinks noise) and heavy Cauchy-type tails (leaves signals nearly unshrunk). The induced marginal prior is proper.
 
 ^def-graphical-horseshoe
 
 > [!theorem] Full conditionals (eq. 2 and Makalic-Schmidt augmentation)
 > Posterior given scales: $p(\Omega\mid Y,\Lambda,\tau)\propto|\Omega|^{n/2}\exp\{-\tfrac12\text{tr}(S\Omega)\}\prod_{i<j}\exp(-\omega_{ij}^2/2\lambda_{ij}^2\tau^2)\mathbb 1_{\Omega\in\mathcal S_p}$, $S=Y^\top Y$. Partition the last column: $\beta=\omega_{(-p)p}$, $\gamma=\omega_{pp}-\beta^\top\Omega_{(-p)(-p)}^{-1}\beta$ (constant Jacobian). Then
-> $$\gamma\sim\text{Gamma}\big(n/2+1,\ \text{rate }s_{pp}/2\big),\quad \beta\sim N(-Cs_{(-p)p},C),\ C=\{s_{pp}\Omega_{(-p)(-p)}^{-1}+(\Lambda^*\tau^2)^{-1}\}^{-1}.$$
+> $$
+> \gamma\sim\text{Gamma}\big(n/2+1,\ \text{rate }s_{pp}/2\big),\quad \beta\sim N(-Cs_{(-p)p},C),\ C=\{s_{pp}\Omega_{(-p)(-p)}^{-1}+(\Lambda^*\tau^2)^{-1}\}^{-1}.
+> $$
 > Augmentation: $x^2\mid a\sim\text{IG}(\tfrac12,1/a)$, $a\sim\text{IG}(\tfrac12,1)$ implies $x\sim C^+(0,1)$, so $\lambda_{ij}^2\mid\nu_{ij}\sim\text{IG}(\tfrac12,1/\nu_{ij})$, $\nu_{ij}\sim\text{IG}(\tfrac12,1)$, giving $\lambda_{ij}^2\mid\cdot\sim\text{IG}(1,1/\nu_{ij}+\omega_{ij}^2/2\tau^2)$, $\nu_{ij}\mid\cdot\sim\text{IG}(1,1+1/\lambda_{ij}^2)$, $\tau^2\mid\cdot\sim\text{IG}\big(\tfrac{p(p-1)/2+1}{2},\ 1/\xi+\sum_{i<j}\omega_{ij}^2/2\lambda_{ij}^2\big)$, $\xi\mid\cdot\sim\text{IG}(1,1+1/\tau^2)$.
 
 ^thm-ghs-conditionals

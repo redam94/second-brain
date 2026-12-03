@@ -57,17 +57,23 @@ The paper opens by noting that machine-learning models are "algebraically comple
 ### The three PaP tools
 
 > [!definition] Definition: Permutation variable importance (Breiman 2001) (§1, p. 2)
-> $$\mathrm{VI}^\pi_j=\sum_{i=1}^N L\big(y_i,f(x_i^{\pi,j})\big)-L\big(y_i,f(x_i)\big).$$
+> $$
+> \mathrm{VI}^\pi_j=\sum_{i=1}^N L\big(y_i,f(x_i^{\pi,j})\big)-L\big(y_i,f(x_i)\big).
+> $$
 > It measures the increase in loss when $x_{ij}$ is replaced by a value drawn at random from the **marginal** distribution of feature $j$. Breiman designed it for random forests using **out-of-bag (OOB)** loss: importance is averaged over trees and each tree is scored on the data it did not see. The OOB version is written $\mathrm{VI}^o_j$ in §2. For other learners, training or test loss can be used. Fisher et al. (2019) average over **all** permutations and derive U-statistic concentration bounds; they also give a conditional-permutation version.
 ^def-vi-perm
 
 > [!definition] Definition: Partial dependence function (Friedman 2001) (§1, p. 2)
-> $$\mathrm{PD}_j(x)=\frac1N\sum_{i=1}^N f\big(x_i^{x,j}\big),$$
+> $$
+> \mathrm{PD}_j(x)=\frac1N\sum_{i=1}^N f\big(x_i^{x,j}\big),
+> $$
 > the average prediction when the $j$th feature of every observation is set to $x$. Multivariate versions are defined in the same way.
 ^def-pdp
 
 > [!definition] Definition: Individual conditional expectation curve (Goldstein et al. 2015) (§1, p. 2)
-> $$\mathrm{ICE}_{i,j}(x)=f\big(x_i^{x,j}\big),$$
+> $$
+> \mathrm{ICE}_{i,j}(x)=f\big(x_i^{x,j}\big),
+> $$
 > the prediction for observation $i$ traced out as feature $j$ varies. $\mathrm{PD}_j$ is the average of the ICE curves. ICE shows how the effect of $x_j$ changes with the other inputs. For large $N$, a random subset of curves is plotted. Goldstein et al. note that ICE plots can help **detect** extrapolation.
 ^def-ice
 
@@ -84,9 +90,13 @@ The paper opens by noting that machine-learning models are "algebraically comple
 
 > [!definition] Definition: Population targets of PaP diagnostics (§1, p. 3)
 > For a fixed $f$, as $N\to\infty$, permutation importance targets
-> $$\mathrm{VI}^\pi_j(f)=E_{y,x}\big[L(y,f_{-j}(x_{-j}))-L(y,f(x))\big],\qquad f_{-j}(x_{-j})=\int f(x)\,p_j(x_j)\,dx_j,$$
+> $$
+> \mathrm{VI}^\pi_j(f)=E_{y,x}\big[L(y,f_{-j}(x_{-j}))-L(y,f(x))\big],\qquad f_{-j}(x_{-j})=\int f(x)\,p_j(x_j)\,dx_j,
+> $$
 > where $p_j$ is the **marginal** density of $x_j$. Partial dependence targets
-> $$f_j(x_j)=\int f(x)\,p_{-j}(x_{-j})\,dx_{-j}.$$
+> $$
+> f_j(x_j)=\int f(x)\,p_{-j}(x_{-j})\,dx_{-j}.
+> $$
 > Both integrate against **marginal** densities, so they put weight on $(x_j,x_{-j})$ combinations that the joint distribution rarely or never produces.
 ^def-pap-targets
 
@@ -132,7 +142,9 @@ Full definitions and theorems: [[Hooker Mentch Zhou 2021 - Conditional and Relea
 ### Related frameworks (§1, p. 5)
 
 > [!definition] Definition: Functional ANOVA decomposition (§1, eq. (1), p. 5)
-> $$f(x)=f_0+f_1(x_1)+\dots+f_p(x_p)+\sum_{i<j}f_{ij}(x_i,x_j)+\dots$$
+> $$
+> f(x)=f_0+f_1(x_1)+\dots+f_p(x_p)+\sum_{i<j}f_{ij}(x_i,x_j)+\dots
+> $$
 > Each effect $f_u$ for an index set $u$ is defined by averaging over the remaining features. When features are **independent**, PaP importance equals a **Sobol index** (Sobol 1993; Roosen 1995). Hooker (2007) generalized the expansion to arbitrary feature distributions in order to **avoid extrapolation**.
 ^def-fanova
 

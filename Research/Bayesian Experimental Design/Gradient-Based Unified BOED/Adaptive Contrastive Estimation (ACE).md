@@ -38,7 +38,9 @@ The [[Variational Posterior Estimator (Barber-Agakov)|Barber–Agakov bound]] $I
 
 > [!definition] Definition: ACE lower bound (Foster 2020, Eq. 11)
 > With $\theta_0\sim p(\theta)$, $y\sim p(y\mid\theta_0,\xi)$, and contrastive samples $\theta_{1:L}\sim q_\phi(\theta\mid y)$:
-> $$I_{ACE}(\xi,\phi,L) = \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^{L}\frac{p(\theta_\ell)\,p(y\mid\theta_\ell,\xi)}{q_\phi(\theta_\ell\mid y)}}\right],$$
+> $$
+> I_{ACE}(\xi,\phi,L) = \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^{L}\frac{p(\theta_\ell)\,p(y\mid\theta_\ell,\xi)}{q_\phi(\theta_\ell\mid y)}}\right],
+> $$
 > expectation over $p(\theta_0)\,p(y\mid\theta_0,\xi)\,q_\phi(\theta_{1:L}\mid y)$. The denominator is a self-normalized importance estimate of the marginal $p(y\mid\xi)$ using the contrasts plus $\theta_0$.
 ^def-ace
 

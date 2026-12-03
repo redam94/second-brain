@@ -33,7 +33,9 @@ This note defines the data-generating process, derives the truncated likelihood,
 
 > [!definition] Definition 1 - Truncated sampling process
 > The triples $(\Theta_i^*,X_i^*,D_i)$ are jointly i.i.d. across latent studies $i$ with
-> $$\Theta_i^*\sim\mu,\qquad X_i^*\mid\Theta_i^*\sim f_{X^*|\Theta^*}(x\mid\Theta_i^*),\qquad D_i\mid X_i^*,\Theta_i^*\sim\text{Bernoulli}\big(p(X_i^*)\big).$$
+> $$
+> \Theta_i^*\sim\mu,\qquad X_i^*\mid\Theta_i^*\sim f_{X^*|\Theta^*}(x\mid\Theta_i^*),\qquad D_i\mid X_i^*,\Theta_i^*\sim\text{Bernoulli}\big(p(X_i^*)\big).
+> $$
 > $D_i=1$ means the study is published. Let $I_0=0$, $I_j=\min\{i>I_{j-1}:D_i=1\}$ and $\Theta_j=\Theta^*_{I_j}$; we observe i.i.d. draws $X_j=X^*_{I_j}$. The density $f_{X^*|\Theta^*}$ is known and continuous; $\Theta^*,X^*$ are scalar; $p$ is the conditional publication probability and reflects both researcher and journal decisions (not disentangled).
 
 ^def-truncated-sampling
@@ -42,7 +44,9 @@ The case where all latent studies estimate the same parameter is nested by takin
 
 > [!theorem] Lemma 1 - Truncated likelihood
 > Under Definition 1, the density of a published $X$ given its true effect $\Theta=\theta$ is
-> $$f_{X|\Theta}(x|\theta)=f_{X^*|\Theta^*,D}(x|\theta,1)=\frac{p(x)}{E[p(X_i^*)\mid\Theta_i^*=\theta]}\,f_{X^*|\Theta^*}(x|\theta).\tag{1}$$
+> $$
+> f_{X|\Theta}(x|\theta)=f_{X^*|\Theta^*,D}(x|\theta,1)=\frac{p(x)}{E[p(X_i^*)\mid\Theta_i^*=\theta]}\,f_{X^*|\Theta^*}(x|\theta).\tag{1}
+> $$
 > *Proof sketch:* Bayes' rule: $f(x|\theta,D=1)=P(D=1|x,\theta)f(x|\theta)/P(D=1|\theta)$ and $P(D=1|x,\theta)=p(x)$ because $D\perp\Theta^*\mid X^*$.
 
 ^thm-truncated-likelihood
@@ -96,7 +100,9 @@ for th in [0, 0.5, 1, 2, 3]:
 > [!definition] Observability variants
 > **Truncated (baseline):** observe $X^*$ only when $D=1$ - likelihood (1).
 > **Censoring:** the existence of unpublished studies is known (e.g. from pre-registrations) without their results. Observe i.i.d. $(Y,D)$ with $Y=D\cdot X^*$; likelihood
-> $$f_{Y,D|\Theta^*}(x,d|\theta^*)=d\cdot p(x)f_{X^*|\Theta^*}(x|\theta)+(1-d)\big(1-E[D_i|\Theta_i^*=\theta^*]\big).$$
+> $$
+> f_{Y,D|\Theta^*}(x,d|\theta^*)=d\cdot p(x)f_{X^*|\Theta^*}(x|\theta)+(1-d)\big(1-E[D_i|\Theta_i^*=\theta^*]\big).
+> $$
 > **Unpublished results observed** (as in Franco, Malhotra and Simonovits 2014): likelihood $f_{X^*,D|\Theta^*}(x,d|\theta)=p(x)^d(1-p(x))^{1-d}f_{X^*|\Theta^*}(x|\theta)$.
 > In both richer cases the truncated likelihood (1) arises as a limited-information (conditional) likelihood, conditioning on publication decisions (and, in the third case, on unpublished results), so identification and inference remain valid; extra information can only add insight.
 

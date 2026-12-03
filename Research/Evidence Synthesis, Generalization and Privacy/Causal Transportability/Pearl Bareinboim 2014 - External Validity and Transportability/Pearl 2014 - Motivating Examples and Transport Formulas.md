@@ -37,7 +37,9 @@ Notation used throughout: $\Pi$ = study population (Los Angeles, experiment avai
 An LA randomized trial estimates the age-specific effects $P(y\mid do(x),Z=z)$. NYC is older: $P(x,y,z)\neq P^*(x,y,z)$, in particular $P(z)\neq P^*(z)$. Natural inclination: age-specific effects are invariant across cities.
 
 > [!theorem] Transport formula for pre-treatment $Z$ (Eq. 3.1)
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z)\qquad(3.1)$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z)\qquad(3.1)
+> $$
 > It combines **experimental** results from LA, $P(y\mid do(x),z)$, with the **observational** aspect $P^*(z)$ of NYC to produce an *experimental* claim about NYC.
 ^thm-transport-3-1
 
@@ -57,7 +59,9 @@ Two readings of the *same* inequality $P(z)\neq P^*(z)$:
 Because age is unmeasured, (i) cannot be distinguished from (ii) in the probability distribution $P$. **Every distribution compatible with Fig. 3(b) is also compatible with Fig. 3(a), yet the two processes dictate different transport formulas.** Hence "the choice of the proper transport formula depends on the causal context in which population differences are embedded."
 
 **Why $Z$-specific effects are not invariant here.** Using Fig. 3(b), the $Z$-specific effect in NYC is
-$$P^*(y\mid do(x),z)=\sum_{\text{age}}P^*(y\mid do(x),z,\text{age})P^*(\text{age}\mid do(x),z)=\sum_{\text{age}}P^*(y\mid do(x),\text{age})P^*(\text{age}\mid z)=\sum_{\text{age}}P(y\mid do(x),\text{age})P^*(\text{age}\mid z).$$
+$$
+P^*(y\mid do(x),z)=\sum_{\text{age}}P^*(y\mid do(x),z,\text{age})P^*(\text{age}\mid do(x),z)=\sum_{\text{age}}P^*(y\mid do(x),\text{age})P^*(\text{age}\mid z)=\sum_{\text{age}}P(y\mid do(x),\text{age})P^*(\text{age}\mid z).
+$$
 If the populations differ in the relation between age and skill, $P(\text{age}\mid z)\neq P^*(\text{age}\mid z)$, the skill-specific causal effect differs as well. Intuition: a NYC person at skill level $z$ is probably in a different age group from a Los Angeles person at the same skill; since age, not skill, shapes treatment response, LA residents respond differently from NYC residents at the same skill. The essential difference between Examples 1 and 2: **age is exogenous; skills are indicative of earlier factors (age, education, ethnicity) capable of modifying the effect.**
 
 ### Example 3: $Z$ = post-treatment biomarker, surrogate endpoint (Fig. 3c)
@@ -65,14 +69,18 @@ If the populations differ in the relation between age and skill, $P(\text{age}\m
 $Z$ is $X$-dependent, standing on the causal path from $X$ to $Y$ (a disease biomarker); the drug affects $Y$ both directly and through $Z$; $X$ and $Y$ are confounded. Assume the disparity $P(z\mid x)\neq P^*(z\mid x)$ is found, and the $z$-specific effect $P(y\mid do(x),z)$ is estimated in LA for all $x,z$. Can the (average or $z$-specific) effect in NYC be estimated?
 
 Here (3.1) is wrong: the overall effect (in LA and NYC) is no longer a simple average of $z$-specific effects. The correct weighting is
-$$P^*(y\mid do(x))=\sum_z P^*(y\mid do(x),z)\,P^*(z\mid do(x))\qquad(3.3)$$
+$$
+P^*(y\mid do(x))=\sum_z P^*(y\mid do(x),z)\,P^*(z\mid do(x))\qquad(3.3)
+$$
 which reduces to (3.1) only when $Z$ is unaffected by $X$. (3.2) is also wrong because $Z$ lies on the causal path and affects the relation of $X$ and $Y$.
 
 **Surrogate framing.** Use $Z$ as a *surrogate endpoint* for an outcome $Y$ that is expensive to measure (Prentice 1989; Ellenberg and Hamilton 1989). Instead of two locations, take two studies at the same place at different times. In study 1, $P(y,z\mid do(x))$ is measured and $Z$ proves a good surrogate. Once $Z$ is proclaimed a surrogate, manufacturers look for direct means of controlling it (e.g. cholesterol-reducing substances), so both $P(z)$ and $P(z\mid do(x))$ change to $P^*(z)$ and $P^*(z\mid do(x))$. We want the drug effect $P^*(y\mid do(x))$ in the new population as cheaply as possible, by an observational study estimating $P^*(z,x)$, acknowledging confounding between $X$ and $Y$.
 
 > [!theorem] Transport formula for post-treatment $Z$ (Eq. 3.4)
 > Assuming (graphically) that the disparity stems only from a difference in people's susceptibility to $X$ (the way $Z$ is affected by $X$), not from a change in some unobservable confounder,
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad(3.4)$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad(3.4)
+> $$
 > This differs from both (3.1) and (3.2): the $z$-specific effects are reweighted by the *conditional* $P^*(z\mid x)$ estimated in the target. Proven in Sec. 5 (Example 8, [[Pearl 2014 - S-Admissibility and the Graphical Criterion]]).
 ^thm-transport-3-4
 

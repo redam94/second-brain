@@ -35,9 +35,13 @@ The section develops "an exponential scheme based on density estimation" and com
 ### Set-up (pp. 15-16)
 
 Let $\{1,\psi_1,\psi_2,\dots\}$ be an orthonormal basis for $L_2(0,1)=\{f:\int_0^1f^2<\infty\}$ and suppose $p\in L_2(0,1)$:
-$$p(x)=1+\sum_{j=1}^\infty\beta_j\psi_j(x),\qquad\beta_j=\int_0^1\psi_j(x)p(x)\,dx.$$
+$$
+p(x)=1+\sum_{j=1}^\infty\beta_j\psi_j(x),\qquad\beta_j=\int_0^1\psi_j(x)p(x)\,dx.
+$$
 Assume the basis is uniformly bounded:
-$$c_0\equiv\sup_x\sup_j|\psi_j(x)|<\infty.\tag{13}$$
+$$
+c_0\equiv\sup_x\sup_j|\psi_j(x)|<\infty.\tag{13}
+$$
 (Lemma 9.3 uses the cosine basis $\psi_j(x)=\sqrt2\cos(\pi jx)$, so $c_0=\sqrt2$.)
 
 > [!definition] Sobolev ellipsoid (p. 16)
@@ -45,19 +49,27 @@ $$c_0\equiv\sup_x\sup_j|\psi_j(x)|<\infty.\tag{13}$$
 ^def-wz-sobolev
 
 The minimax rate in $L_2$ norm for $\mathcal{P}(\gamma,C)$ is $n^{-2\gamma/(2\gamma+1)}$ (Efromovich 1999): $\inf_{\hat p}\sup_{P\in\mathcal{P}(\gamma,C)}\mathbb{E}\int(\hat p-p)^2\ge c_1n^{-2\gamma/(2\gamma+1)}$. It is achieved by the projection estimator
-$$\hat p(x)=1+\sum_{j=1}^{m_n}\hat\beta_j\psi_j(x),\quad m_n=n^{1/(2\gamma+1)},\ \hat\beta_j=n^{-1}\sum_{i=1}^n\psi_j(X_i).\tag{14}$$
+$$
+\hat p(x)=1+\sum_{j=1}^{m_n}\hat\beta_j\psi_j(x),\quad m_n=n^{1/(2\gamma+1)},\ \hat\beta_j=n^{-1}\sum_{i=1}^n\psi_j(X_i).\tag{14}
+$$
 For $u\in L_2(0,1)$ write $\|u\|_{\ell_2}=\big(\int_0^1|u(x)|^2dx\big)^{1/2}$.
 
 ### Exponential mechanism on the series loss
 
 Take the loss
-$$\xi(X,Z)=\Big(\int(\hat p_X(x)-\hat p^*_Z(x))^2dx\Big)^{1/2}=\|\hat p_X-\hat p^*\|_{\ell_2},\tag{15}$$
+$$
+\xi(X,Z)=\Big(\int(\hat p_X(x)-\hat p^*_Z(x))^2dx\Big)^{1/2}=\|\hat p_X-\hat p^*\|_{\ell_2},\tag{15}
+$$
 where $\hat p_X$ is (14) from the data and, from the released sample $Z$,
-$$\hat p^*(x)=1+\sum_{j=1}^{m_k}\hat\beta^*_j\psi_j(x),\quad m_k=k^{1/(2\gamma+1)},\ \hat\beta^*_j=k^{-1}\sum_{i=1}^k\psi_j(Z_i).\tag{16}$$
+$$
+\hat p^*(x)=1+\sum_{j=1}^{m_k}\hat\beta^*_j\psi_j(x),\quad m_k=k^{1/(2\gamma+1)},\ \hat\beta^*_j=k^{-1}\sum_{i=1}^k\psi_j(Z_i).\tag{16}
+$$
 
 > [!theorem] Lemma 6.1 (p. 17)
 > Under this scheme $\Delta\le\dfrac{2c_0^2m_n}{n}$. Hence the exponential-mechanism density satisfies
-> $$g(z\mid x)=\exp\!\Big(-\frac{\alpha\|\hat p^*-\hat p\|_{\ell_2}}{\Delta}\Big)\le\exp\!\Big(-\frac{\alpha n\|\hat p^*-\hat p\|_{\ell_2}}{2c_0^2m_n}\Big)\ \text{almost surely.}\tag{17}$$
+> $$
+> g(z\mid x)=\exp\!\Big(-\frac{\alpha\|\hat p^*-\hat p\|_{\ell_2}}{\Delta}\Big)\le\exp\!\Big(-\frac{\alpha n\|\hat p^*-\hat p\|_{\ell_2}}{2c_0^2m_n}\Big)\ \text{almost surely.}\tag{17}
+> $$
 ^lem-wz-series-sensitivity
 
 (The printed exponent in (17) is $\alpha\|\cdot\|/\Delta$ whereas definition (9) has $\alpha\|\cdot\|/(2\Delta)$; with the factor 2 the privacy parameter is $\alpha$, without it $2\alpha$. This affects only constants, not rates.)
@@ -67,7 +79,9 @@ $$\hat p^*(x)=1+\sum_{j=1}^{m_k}\hat\beta^*_j\psi_j(x),\quad m_k=k^{1/(2\gamma+1
 
 > [!theorem] Theorem 6.2 - exponential mechanism rate (p. 17)
 > Let $Z=(Z_1,\dots,Z_k)$ be drawn from $g_x(z)$ in (17). Assume $\gamma>1$. If $k\asymp\sqrt n$ then
-> $$\rho^2(p,\hat p^*)=O_P\big(n^{-\gamma/(2\gamma+1)}\big).$$
+> $$
+> \rho^2(p,\hat p^*)=O_P\big(n^{-\gamma/(2\gamma+1)}\big).
+> $$
 ^thm-wz-series-exponential
 
 The sanitized estimator converges at a slower rate than the minimax rate $n^{-2\gamma/(2\gamma+1)}$ (the exponent halves).
@@ -90,7 +104,9 @@ The sanitized estimator converges at a slower rate than the minimax rate $n^{-2\
 
 > [!theorem] Theorem 6.3 - perturbation attains the minimax rate (p. 17)
 > Let $Z=(Z_1,\dots,Z_k)$ be drawn from $\hat q$, assume $\gamma>1$ and choose $k\ge n$. Then
-> $$\rho^2(p,\hat p_Z)=O_P\big(n^{-2\gamma/(2\gamma+1)}\big),$$
+> $$
+> \rho^2(p,\hat p_Z)=O_P\big(n^{-2\gamma/(2\gamma+1)}\big),
+> $$
 > where $\hat p_Z$ is the orthogonal series density estimator based on $Z$.
 ^thm-wz-series-perturbed
 

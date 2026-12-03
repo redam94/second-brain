@@ -102,7 +102,9 @@ aliases:
 
 > [!definition] Moving vs. removing (Ch. 8.4, p. 149)
 > **Moving** — the classical definition. The influence of $y_i$ on an estimate $\hat\theta$ is
-> $$\frac{d\hat\theta}{dy_i}$$
+> $$
+> \frac{d\hat\theta}{dy_i}
+> $$
 > the change if the point is shifted up or down with all others fixed. "**For discrete data it would make
 > sense to replace the derivative with a finite difference such as
 > $\hat\theta(y_i=1) - \hat\theta(y_i=0)$.** In a model with correlated data such as a time series or
@@ -156,7 +158,9 @@ aliases:
 > "An alternative approach to importance weighting is to frame the removal of data points as **a gradient
 > in a larger model space.** Suppose we have a simple independent likelihood $\prod_{i=1}^n p(y_i|\theta)$
 > and we work with the more general form
-> $$\prod_{i=1}^n p(y_i \mid \theta)^{\alpha_i}$$
+> $$
+> \prod_{i=1}^n p(y_i \mid \theta)^{\alpha_i}
+> $$
 > which reduces to the original likelihood when $\alpha_i = 1$ for all $i$. **Leave-one-out cross
 > validation corresponds to setting $\alpha_i = 0$ for one observation at a time.**
 >

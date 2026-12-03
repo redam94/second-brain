@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Friedman 2000 - Bayesian Structure Learning Framework]]"
 used_by:
-  - "[[Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]"
 aliases:
   - "Friedman Koller 2000"
   - "order MCMC overview"
@@ -53,4 +53,4 @@ Code: [[Friedman 2000 - Closed Form for a Known Ordering]].
 - Existing vault: [[Causal Discovery - Overview]], [[PC Algorithm and Constraint-Based Discovery]], [[GES and Score-Based Discovery]], [[NOTEARS - Overview]], [[Markov and Faithfulness Assumptions]], [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]] (frequentist stability alternative).
 
 ## See Also
-[[Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]

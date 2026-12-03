@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature: Otis et al. 1978; Seber 1982; 
 source_location: "n/a (synthesis; cross-checked against Barker 2018 Sec. 2, Aleshin-Guendel 2020 Sec. 1-2, Silverman 2020 Sec. 3)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Counting the Unobserved/Concept Notes - Counting the Unobserved (no raw source)"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Barker 2018 - N-Mixture Model and the Capture-Recapture View]]"
 used_by:
@@ -37,7 +37,9 @@ Occupancy, N-mixture and multiple-systems estimation are all closed-population c
 
 > [!definition] Two-sample setup and Lincoln-Petersen
 > Sample 1 marks $n_1$ individuals; sample 2 captures $n_2$, of which $m$ are marked. If captures are independent and individuals are equally catchable, the marked fraction in sample 2 estimates the marked fraction in the population: $m/n_2\approx n_1/N$, so
-> $$\hat N_{LP}=\frac{n_1n_2}{m}.$$
+> $$
+> \hat N_{LP}=\frac{n_1n_2}{m}.
+> $$
 > The less biased **Chapman** estimator is $\hat N_C=\frac{(n_1+1)(n_2+1)}{m+1}-1$ with variance estimate $\frac{(n_1+1)(n_2+1)(n_1-m)(n_2-m)}{(m+1)^2(m+2)}$ (finite for $m=0$, unlike LP).
 ^def-lincoln-petersen
 

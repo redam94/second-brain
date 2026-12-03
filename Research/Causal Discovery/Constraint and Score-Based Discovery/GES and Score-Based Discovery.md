@@ -37,7 +37,9 @@ Where constraint-based methods grow from CI tests, score-based methods define a 
 
 > [!definition] Score function
 > A score $\text{Score}(\mathcal{G}, D)$ rates how well structure $\mathcal{G}$ explains data $D$, trading fit against complexity. The paper highlights **BIC**:
-> $$ \text{BIC} = -2\,\log \hat{L} + k \log n, $$
+> $$
+> \text{BIC} = -2\,\log \hat{L} + k \log n,
+> $$
 > where $\hat L$ is the maximized likelihood, $k$ the number of free parameters, and $n$ the sample size; lower BIC is better. Other quasi-Bayesian scores or the $Z$-score of a hypothesis test can be used. The BIC penalty has an **adjustable** coefficient forcing sparsity, and there is no consensus on its setting in finite samples. ^score-function
 
 > [!theorem] GES — two-phase greedy search

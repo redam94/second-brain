@@ -35,7 +35,9 @@ Setup: consecutive vintages $\Omega_v\subset\Omega_{v+1}$; $\Omega_{v+1}\setminu
 
 > [!theorem] Nowcast revision as weighted news
 > By the projection property of conditional expectation,
-> $$E[y_{t,1}\mid\Omega_{v+1}]-E[y_{t,1}\mid\Omega_v]=D_{v+1}A_{v+1}=\sum_j\delta_{v+1,j}\big(y_{t_j,n_j}-E[y_{t_j,n_j}\mid\Omega_v]\big),$$
+> $$
+> E[y_{t,1}\mid\Omega_{v+1}]-E[y_{t,1}\mid\Omega_v]=D_{v+1}A_{v+1}=\sum_j\delta_{v+1,j}\big(y_{t_j,n_j}-E[y_{t_j,n_j}\mid\Omega_v]\big),
+> $$
 > with $D_{v+1}=E[y_{t,1}A_{v+1}']\,E[A_{v+1}A_{v+1}']^{-1}$. Components for a diagonal $\Sigma_G$: $E[y_{t,1}a_{v+1,j}]=\zeta_1E[(X_t-E[X_t|\Omega_v])(X_{t_j}-E[X_{t_j}|\Omega_v])']\zeta_{n_j}'$ and $E[a_{v+1,j}a_{v+1,l}]=\zeta_{n_j}E[(X_{t_j}-\cdot)(X_{t_l}-\cdot)']\zeta_{n_l}'+\Sigma_{G,jl}\mathbf 1_{j=l}$; the Kalman filter and smoother supply the moments. If there is no news the nowcast is not revised. Filter uncertainty decreases with the release and that reduction decomposes along the same lines. ^thm-news
 
 Contrast with the "change in overall contribution" measure of Bańbura & Rünstler (2011): that also changes when correlated predictors are exploited without new information, so news is the better tool for attributing revisions. Partial models (bridge, MIDAS) have no joint model and cannot produce news.

@@ -45,11 +45,15 @@ The concept predates cointegration by over a decade (mid-1960s). It grew out of 
 
 > [!definition] Granger causality (formalisation of the two components)
 > Let $\Omega_t$ be **all** information in the universe up to time $t$, and $\Omega_t \setminus X_t$ that information with the past of $X$ removed. $X$ **Granger-causes** $Y$ if, for some set $A$,
-> $$\Pr(Y_{t+1} \in A \mid \Omega_t) \ne \Pr(Y_{t+1} \in A \mid \Omega_t \setminus X_t).$$
+> $$
+> \Pr(Y_{t+1} \in A \mid \Omega_t) \ne \Pr(Y_{t+1} \in A \mid \Omega_t \setminus X_t).
+> $$
 > Component 1 (temporal precedence) is built in by conditioning only on the past; component 2 ("unique ... in no other variable") is the removal of $X$'s past from an otherwise complete information set.
 >
 > **Operational (testable) version.** Replace $\Omega_t$ by a finite information set $\mathcal{I}_t = \{Y_{t-j}, X_{t-j}, W_{t-j}\}_{j\ge1}$ and replace the distribution by the conditional mean, giving the familiar test in a VAR: $H_0$: all coefficients on lagged $X$ are zero in
-> $$Y_t = c + \sum_{j=1}^{p} a_j Y_{t-j} + \sum_{j=1}^{p} b_j X_{t-j} + \sum_{j=1}^{p} \mathbf{c}_j' \mathbf{W}_{t-j} + \varepsilon_t,$$
+> $$
+> Y_t = c + \sum_{j=1}^{p} a_j Y_{t-j} + \sum_{j=1}^{p} b_j X_{t-j} + \sum_{j=1}^{p} \mathbf{c}_j' \mathbf{W}_{t-j} + \varepsilon_t,
+> $$
 > tested by an $F$ or Wald test of $b_1=\dots=b_p=0$. See [[Empirical Causal Ordering#^def-granger|Granger causality in Empirical Causal Ordering]].
 
 ^def-granger-causality-2003

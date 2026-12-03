@@ -30,7 +30,9 @@ aliases:
 ## Overview
 
 The paper's starting observation (credited to Wasserman-Zhou and Kairouz-Oh-Viswanath): DP is most naturally defined through the attacker's hypothesis testing problem
-$$H_0:\ \text{the underlying dataset is }S\quad\text{vs}\quad H_1:\ \text{the underlying dataset is }S'.$$
+$$
+H_0:\ \text{the underlying dataset is }S\quad\text{vs}\quad H_1:\ \text{the underlying dataset is }S'.
+$$
 Rejecting $H_0$ corresponds to detecting the *absence* of Alice (the one individual in $S$ but not $S'$). For an $(\varepsilon,\delta)$-DP mechanism, any test at significance level $\alpha$ has power at most $e^\varepsilon\alpha+\delta$, only slightly above $\alpha$ for small $\varepsilon,\delta$, so every test is essentially powerless.
 
 ## Main Content
@@ -41,7 +43,9 @@ A rejection rule $0\le\phi\le1$ has type I error $\alpha_\phi=\mathbb E_P[\phi]$
 
 > [!definition] Definition 2.1 (trade-off function)
 > For distributions $P,Q$ on the same space, $T(P,Q):[0,1]\to[0,1]$,
-> $$T(P,Q)(\alpha)=\inf\{\beta_\phi:\alpha_\phi\le\alpha\},$$
+> $$
+> T(P,Q)(\alpha)=\inf\{\beta_\phi:\alpha_\phi\le\alpha\},
+> $$
 > the infimum over all measurable rejection rules. By the Neyman-Pearson lemma (Theorem A.1) the minimum is attained by the likelihood ratio test. The greater $T(P,Q)$, the harder it is to distinguish $P$ from $Q$.
 ^def-tradeoff-function
 
@@ -62,7 +66,9 @@ The definition is parameterized by a *function* rather than a pair of reals, avo
 ^thm-symmetrization
 
 > [!definition] The $(\varepsilon,\delta)$ trade-off function
-> $$f_{\varepsilon,\delta}(\alpha)=\max\big\{0,\ 1-\delta-e^{\varepsilon}\alpha,\ e^{-\varepsilon}(1-\delta-\alpha)\big\},\qquad0\le\alpha\le1.$$
+> $$
+> f_{\varepsilon,\delta}(\alpha)=\max\big\{0,\ 1-\delta-e^{\varepsilon}\alpha,\ e^{-\varepsilon}(1-\delta-\alpha)\big\},\qquad0\le\alpha\le1.
+> $$
 > It is piecewise linear with intercept $1-\delta$, slopes $-e^{\pm\varepsilon}$ and is symmetric about $y=x$ (Figure 3, left).
 ^def-f-eps-delta
 

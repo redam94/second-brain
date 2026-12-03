@@ -36,7 +36,9 @@ Section 2 motivates a GP over the geometric disk model with the Intel Berkeley d
 
 > [!theorem] Conditional distribution (Eqs. 1-2)
 > Given $X_A=x_A$, the value at $y\in V$ is Gaussian with
-> $$\mu_{y\mid A}=\mu_y+\Sigma_{yA}\Sigma_{AA}^{-1}(x_A-\mu_A),\qquad \sigma^2_{y\mid A}=K(y,y)-\Sigma_{yA}\Sigma_{AA}^{-1}\Sigma_{Ay}.$$
+> $$
+> \mu_{y\mid A}=\mu_y+\Sigma_{yA}\Sigma_{AA}^{-1}(x_A-\mu_A),\qquad \sigma^2_{y\mid A}=K(y,y)-\Sigma_{yA}\Sigma_{AA}^{-1}\Sigma_{Ay}.
+> $$
 > $\sigma^2_{y\mid A}$ does not depend on $x_A$. *Consequence* (stated in Sec. 3.1 and Sec. 10): a sequential closed-loop design is equivalent to an open-loop design when the kernel is known.
 ^thm-gp-conditional
 

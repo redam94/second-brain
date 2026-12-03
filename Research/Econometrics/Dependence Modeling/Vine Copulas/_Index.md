@@ -1,7 +1,7 @@
 ---
 title: "Index: Vine Copulas"
 tags: [type/index, source/ingested]
-parent: "[[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]"
+parent: "[[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]"
 date_updated: 2026-06-28
 concept_count: 5
 ---
@@ -41,4 +41,4 @@ concept_count: 5
 ## See Also
 
 - [[Factor Copulas - Overview|Factor Copulas]] — the alternative latent-factor high-dimensional copula architecture.
-- [[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]
+- [[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]

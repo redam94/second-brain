@@ -45,7 +45,9 @@ For interpretation take $s(Y(t))=Y(t)$, so $f(T=1|Y(t),X)=\text{logit}^{-1}(\alp
 Latent-variable form of the logistic treatment model: $Z=m(X)+\epsilon$, $\epsilon\sim\text{Logistic}(0,1)$, $T=1\{Z\ge0\}$ with $m(X)=\text{logit}(e(X))$. Because $\text{Var}(\epsilon)=\pi^2/3$, $\text{Var}(Z)=\text{Var}(m(X))+\pi^2/3$. Following Imbens (2003)'s "implicit $R^2$":
 
 > [!definition] Variance explained by $X$ and partial variance explained by $Y(t)$ (Eqs. 15-16)
-> $$\rho_X^2=\frac{\text{Var}(m(X))}{\text{Var}(m(X))+\pi^2/3},\qquad \rho^2_{Y(t)|X}=\frac{\rho^2_{X,Y(t)}-\rho_X^2}{1-\rho_X^2},$$
+> $$
+> \rho_X^2=\frac{\text{Var}(m(X))}{\text{Var}(m(X))+\pi^2/3},\qquad \rho^2_{Y(t)|X}=\frac{\rho^2_{X,Y(t)}-\rho_X^2}{1-\rho_X^2},
+> $$
 > the fraction of *previously unexplained* latent variance in $T$ that adding $Y(t)$ to the predictors explains. Both lie in $[0,1]$.
 ^def-implicit-r2
 
@@ -55,7 +57,9 @@ Latent-variable form of the logistic treatment model: $Z=m(X)+\epsilon$, $\epsil
 
 > [!theorem] Proposition 3 (calibration identity)
 > Suppose $\text{logit}\,e(X,Y(t))$ is linear in $Y(t)$ as in (7), $m(X)=\text{logit}\,e(X)$ and $\sigma_{rt}=\sqrt{E[\text{Var}(Y(t)|X)]}$. Then
-> $$\rho^2_{Y(t)|X}=\frac{\sigma_{rt}^2\gamma_t^2}{\text{Var}(m(X))+\pi^2/3+\sigma_{rt}^2\gamma_t^2}\quad(17),\qquad |\gamma_t|=\frac1{\sigma_{rt}}\sqrt{\frac{\rho^2_{Y(t)|X}}{1-\rho^2_{Y(t)|X}}\Big(\text{Var}(m(X))+\frac{\pi^2}{3}\Big)}\quad(18).$$
+> $$
+> \rho^2_{Y(t)|X}=\frac{\sigma_{rt}^2\gamma_t^2}{\text{Var}(m(X))+\pi^2/3+\sigma_{rt}^2\gamma_t^2}\quad(17),\qquad |\gamma_t|=\frac1{\sigma_{rt}}\sqrt{\frac{\rho^2_{Y(t)|X}}{1-\rho^2_{Y(t)|X}}\Big(\text{Var}(m(X))+\frac{\pi^2}{3}\Big)}\quad(18).
+> $$
 ^prop-calibration-identity
 
 *Proof (Appendix A).* Write $Y(t)=\mu_t(X)+R(t)$, $\tilde R(t)=R(t)/\sigma_{rt}$ (unit-scaled residual), $\tilde\gamma_t=\sigma_{rt}\gamma_t$, $\alpha_t^*(X)=\alpha_t(X)+\gamma_t\mu_t(X)$. Then $m(X,Y(t))=\alpha^*_t(X)+\tilde\gamma_t\tilde R(t)$, and since $\tilde R(t)$ is orthogonal to $\alpha_t^*(X)$ with unit variance, $\text{Var}(m(X,\tilde R(t)))=\text{Var}(m(X))+\tilde\gamma_t^2$. So $\rho^2_{X,Y(t)}=\frac{\text{Var}(m(X))+\tilde\gamma_t^2}{\text{Var}(m(X))+\tilde\gamma_t^2+\pi^2/3}$; substituting in (16) gives $\rho^2_{Y(t)|X}=1-\frac{\text{Var}(m(X))+\pi^2/3}{\text{Var}(m(X))+\pi^2/3+\tilde\gamma_t^2}$. Solving for $|\tilde\gamma_t|$ gives $|\tilde\gamma_t|=\sqrt{\frac{\rho_*^2}{1-\rho_*^2}(\text{Var}(m(X))+\pi^2/3)}$, then divide by $\sigma_{rt}$.

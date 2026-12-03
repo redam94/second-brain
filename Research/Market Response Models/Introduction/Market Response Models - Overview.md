@@ -9,12 +9,13 @@ tags:
   - topic/econometrics
   - topic/marketing
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_ingested: 2026-04-11
 date_updated: 2026-04-11
 source: "Hanssens, Parsons & Schultz (2001) Market Response Models: Econometric and Time Series Analysis, 2nd Ed."
 chapter: "1-10 (full book)"
-status: complete
-doc_type: overview
+status: ingested
+doc_type: concept-note
 source_location: "full book, pp. 3-425"
 depends_on: []
 used_by:
@@ -32,19 +33,27 @@ used_by:
 > [!definition] Market Response Model
 > A **market response model** is a mathematical function that maps marketing inputs (advertising, price, distribution, promotion) to market outputs (sales, market share). The canonical form is:
 >
-> $$Q_t = f(A_t, E_t)$$
+> $$
+> Q_t = f(A_t, E_t)
+> $$
 >
 > where $Q_t$ = unit sales, $A_t$ = marketing effort (advertising, price, promotion, distribution), $E_t$ = environmental factors (competition, macro economy, season).
 > ^def-mrm
 
 The decision (spending) rule is modeled symmetrically:
 
-$$A_t = f(P_{t-1}, Q_{t-1})$$
+$$
+A_t = f(P_{t-1}, Q_{t-1})
+$$
 
 Together these form a **simultaneous system**. The full structural model (Eq 1.1/1.2 in the book) is:
 
-$$Q_t = \gamma_{12} A_t + \beta_{11} Y_t + \beta_{12} N_t + \beta_{13} + u_{1t}$$
-$$A_t = \beta_{21} R_{t-1} + u_{2t}$$
+$$
+Q_t = \gamma_{12} A_t + \beta_{11} Y_t + \beta_{12} N_t + \beta_{13} + u_{1t}
+$$
+$$
+A_t = \beta_{21} R_{t-1} + u_{2t}
+$$
 
 where $Y_t$ = income, $N_t$ = competitor advertising, $R_{t-1}$ = lagged sales revenue.
 

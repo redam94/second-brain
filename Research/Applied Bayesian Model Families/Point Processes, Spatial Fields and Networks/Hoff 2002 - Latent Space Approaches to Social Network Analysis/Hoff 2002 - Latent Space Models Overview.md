@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Hoff 2002 - Distance and Projection Models]]"
 used_by:
-  - "[[Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]"
 aliases:
   - "Hoff Raftery Handcock 2002"
   - "latent space model overview"
@@ -54,4 +54,4 @@ See [[Hoff 2002 - Likelihood Estimation and Procrustes MCMC]] (code) and [[Hoff 
 - Existing vault: [[Social Network Models]] (basic network modelling in PyMC), [[Reinhart 2018 - Crime, Epidemic and Network Applications]] (events on networks).
 
 ## See Also
-[[Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]

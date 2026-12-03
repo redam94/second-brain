@@ -60,7 +60,9 @@ Handled by dummy coding, manually or via `factor()`. Fitting separate random-eff
 > By default tests of individual coefficients use $z$ (normal), and the omnibus uses $\chi^2_m$. With `knha=TRUE` the standard errors are adjusted to account for the uncertainty in $\hat\tau^2$; coefficient tests and CIs use the $t$-distribution with $k-p$ df and the omnibus test uses $F_{m,\,k-p}$ ($p$ = number of coefficients including intercept). Only meant for random/mixed-effects models.
 >
 > Formula (Knapp and Hartung 2003; not printed in the metafor paper, but verified against its output below): with $W=\text{diag}(1/(v_i+\hat\tau^2))$, $\hat\beta=(X^\top WX)^{-1}X^\top Wy$ and residuals $r=y-X\hat\beta$,
-> $$\widehat{\text{Var}}_{KH}(\hat\beta)=s^2\,(X^\top WX)^{-1},\qquad s^2=\frac{r^\top W r}{k-p}.$$
+> $$
+> \widehat{\text{Var}}_{KH}(\hat\beta)=s^2\,(X^\top WX)^{-1},\qquad s^2=\frac{r^\top W r}{k-p}.
+> $$
 > For the intercept-only case this is $\widehat{\text{Var}}(\hat\mu)=\dfrac{\sum w_i^*(y_i-\hat\mu)^2}{(k-1)\sum w_i^*}$, the HKSJ variance ([[IntHout 2014 - HKSJ and DerSimonian-Laird Formal Specification]]).
 ^def-knapp-hartung
 

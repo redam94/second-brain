@@ -73,7 +73,9 @@ The paper opens the measurement problem with the line attributed to the 19th-cen
 
 > [!definition] Consumer-side (click-priced) spend endogeneity (§1, p. 2)
 > Under pay-per-click pricing, realised spend is
-> $$\text{Spend}_{it}=\sum_{q}\text{CPC}_q\cdot\text{Clicks}_{iqt},$$
+> $$
+> \text{Spend}_{it}=\sum_{q}\text{CPC}_q\cdot\text{Clicks}_{iqt},
+> $$
 > and $\text{Clicks}_{iqt}$ is a choice made by consumers whose purchase intent also drives $\text{Sales}_{it}$. Spend therefore rises with intent *mechanically*, whatever the ad's causal effect. A print ad's cost, by contrast, does not depend on reader response. The consumers who click "may already be informed about the advertiser's product" (p. 2) and would have reached the site through another channel.
 ^def-click-endogeneity
 

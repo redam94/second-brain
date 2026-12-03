@@ -13,7 +13,7 @@ date_ingested: 2026-04-08
 folder: "Bayesian Statistics/Model Assessment"
 aliases:
   - "Bayes factors"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.7:165-196"
 depends_on:
   - "[[Model Checking]]"
@@ -37,7 +37,9 @@ used_by:
 
 The gold standard is the **expected log pointwise predictive density (ELPD)**:
 
-$$\text{elpd} = \sum_{i=1}^n \int p_t(\tilde{y}_i) \log p(\tilde{y}_i \mid y)\, d\tilde{y}_i$$
+$$
+\text{elpd} = \sum_{i=1}^n \int p_t(\tilde{y}_i) \log p(\tilde{y}_i \mid y)\, d\tilde{y}_i
+$$
 
 where $p_t$ is the true data-generating distribution. This must be estimated since $p_t$ is unknown.
 
@@ -46,7 +48,9 @@ where $p_t$ is the true data-generating distribution. This must be estimated sin
 - **AIC**: $-2\log p(y \mid \hat{\theta}) + 2k$ — penalizes by number of parameters $k$
 - **DIC**: replaces $k$ with effective number of parameters $p_D$
 - **WAIC** (Widely Applicable IC): fully Bayesian, computed from the posterior:
-  $$\widehat{\text{elpd}}_{\text{WAIC}} = \sum_{i=1}^n \left(\log \frac{1}{S}\sum_{s=1}^S p(y_i \mid \theta^s) - V_s[\log p(y_i \mid \theta^s)]\right)$$
+  $$
+  \widehat{\text{elpd}}_{\text{WAIC}} = \sum_{i=1}^n \left(\log \frac{1}{S}\sum_{s=1}^S p(y_i \mid \theta^s) - V_s[\log p(y_i \mid \theta^s)]\right)
+  $$
 
 ## Cross-Validation
 
@@ -56,7 +60,9 @@ where $p_t$ is the true data-generating distribution. This must be estimated sin
 
 ## Bayes Factors
 
-$$\text{BF}_{12} = \frac{p(y \mid M_1)}{p(y \mid M_2)} = \frac{\int p(y \mid \theta_1, M_1) p(\theta_1 \mid M_1)\, d\theta_1}{\int p(y \mid \theta_2, M_2) p(\theta_2 \mid M_2)\, d\theta_2}$$
+$$
+\text{BF}_{12} = \frac{p(y \mid M_1)}{p(y \mid M_2)} = \frac{\int p(y \mid \theta_1, M_1) p(\theta_1 \mid M_1)\, d\theta_1}{\int p(y \mid \theta_2, M_2) p(\theta_2 \mid M_2)\, d\theta_2}
+$$
 
 > [!warning]
 > Bayes factors are sensitive to the prior, especially for vague priors. BDA3 generally recommends predictive approaches (LOO, WAIC) over Bayes factors for model comparison.

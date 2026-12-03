@@ -32,7 +32,9 @@ With constant $p$ (or covariate-explained $p$), replicate counts give a minimum 
 
 > [!definition] Poisson count model for relative abundance (Eq. 7-9)
 > $n_{ij}\sim\text{Poisson}(\mu_{ij})$ with $\mu_{ij}=pN_i=e^{\alpha_p+\alpha_N+z_i\beta_N}$ ($p<1$ is relaxed: without marking, multiple counting makes $E[n_i]<N_i$ unnecessary). With $t_i=\sum_jn_{ij}$ and $T=\sum_it_i$ the likelihood factorises as
-> $$[\{n_{ij}\}\mid\{\mu_{ij}\}]=\underbrace{\prod_i\frac{t_i!}{\prod_jn_{ij}!}\left(\tfrac1J\right)^{t_i}}_{[\{n_{ij}\}\mid\{t_i\}]}\times\underbrace{\frac{T!}{\prod_it_i!}\prod_i\left(\frac{\xi_i}{\sum_h\xi_h}\right)^{t_i}}_{[\{t_i\}\mid T,\beta_N]}\times\underbrace{\frac{e^{-\phi}\phi^T}{T!}}_{[T\mid\phi]},$$
+> $$
+> [\{n_{ij}\}\mid\{\mu_{ij}\}]=\underbrace{\prod_i\frac{t_i!}{\prod_jn_{ij}!}\left(\tfrac1J\right)^{t_i}}_{[\{n_{ij}\}\mid\{t_i\}]}\times\underbrace{\frac{T!}{\prod_it_i!}\prod_i\left(\frac{\xi_i}{\sum_h\xi_h}\right)^{t_i}}_{[\{t_i\}\mid T,\beta_N]}\times\underbrace{\frac{e^{-\phi}\phi^T}{T!}}_{[T\mid\phi]},
+> $$
 > where $\xi_i=e^{z_i\beta_N}$ and $\phi=Je^{\alpha_p}\sum_iN_i$. The intercepts $\alpha_p$ and $\alpha_N$ are **confounded** in $\phi$. The partial likelihood $[\{t_i\}\mid T,\beta_N]$ gives MLEs of $\beta_N$ (the relative abundances).
 ^def-poisson-relative-abundance
 

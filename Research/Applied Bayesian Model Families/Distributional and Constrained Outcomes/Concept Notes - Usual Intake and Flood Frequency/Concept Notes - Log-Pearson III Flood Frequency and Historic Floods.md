@@ -35,7 +35,9 @@ Motivating PyMC example **E113**: "Is the 100-year flood still a 100-year flood?
 
 > [!definition] Log-Pearson III
 > $Y=\log_{10}Q$ follows a Pearson III (shifted gamma) distribution with mean $m$, standard deviation $s$ and skew $\gamma$:
-> $$f_Y(y)=\frac{|\beta|}{\Gamma(\alpha)}\{\beta(y-\tau)\}^{\alpha-1}e^{-\beta(y-\tau)},\quad \alpha=\frac4{\gamma^2},\ \beta=\frac{2}{s\gamma},\ \tau=m-\frac{2s}{\gamma}.$$
+> $$
+> f_Y(y)=\frac{|\beta|}{\Gamma(\alpha)}\{\beta(y-\tau)\}^{\alpha-1}e^{-\beta(y-\tau)},\quad \alpha=\frac4{\gamma^2},\ \beta=\frac{2}{s\gamma},\ \tau=m-\frac{2s}{\gamma}.
+> $$
 > For $\gamma>0$ the support is $y>\tau$ (lower bound); for $\gamma<0$ it is $y<\tau$ (upper bound, $\beta<0$). $\gamma\to0$ gives the log-normal. The $T$-year flow is $\hat Q_T=10^{m+K_T(\gamma)s}$ with frequency factor $K_T$ (Wilson-Hilferty approximation: $K=\frac2\gamma\{(1+\frac{\gamma z}{6}-\frac{\gamma^2}{36})^3-1\}$, $z=\Phi^{-1}(1-1/T)$).
 ^def-lp3
 

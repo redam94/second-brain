@@ -105,12 +105,16 @@ For one or more studies assume outcome $Y$, treatment $A\in\{0,1\}$, baseline co
 "Selected" or "sampled" is used for simplicity, although for transportability subjects are not sampled into the study from the target.
 
 > [!definition] Population average treatment effect (PATE)
-> $$\tau=E_X\big(E(Y\mid S=1,A=1,X)-E(Y\mid S=1,A=0,X)\big)=E(Y^1-Y^0),\qquad\hat\tau=\frac1n\sum_{i=1}^n(\hat Y_i^1-\hat Y_i^0).$$
+> $$
+> \tau=E_X\big(E(Y\mid S=1,A=1,X)-E(Y\mid S=1,A=0,X)\big)=E(Y^1-Y^0),\qquad\hat\tau=\frac1n\sum_{i=1}^n(\hat Y_i^1-\hat Y_i^0).
+> $$
 > The average outcome had everyone in the *target* been assigned $A=1$ versus $A=0$. The first equality holds under the identifying assumptions of [[Degtiar 2023 - Identifying Assumptions]], and the outer expectation is over the **target** covariate distribution.
 ^def-pate
 
 > [!definition] Sample average treatment effect (SATE)
-> $$\tau_s=E(Y^1-Y^0\mid S=1),\qquad\hat\tau_s=\frac1{n_s}\sum_{j:S_j=1}(\hat Y_j^1-\hat Y_j^0).$$
+> $$
+> \tau_s=E(Y^1-Y^0\mid S=1),\qquad\hat\tau_s=\frac1{n_s}\sum_{j:S_j=1}(\hat Y_j^1-\hat Y_j^0).
+> $$
 > What a study directly estimates, since outcomes are observed only in the study sample.
 ^def-sate
 

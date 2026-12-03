@@ -35,11 +35,15 @@ Two layers of uncertainty need separating: (i) **between-patient variability** (
 
 > [!definition] Exposure target and PTA
 > Let $E(D,\vartheta)$ be an exposure summary (e.g., average steady-state concentration $C_{ss,avg}=D/(\tau\,CL)$ for dose $D$ every $\tau$ hours; peak or trough concentration; AUC$=D/CL$ per dose). With window $[L,U]$,
-> $$\text{PTA}(D)=\Pr\big(L\le E(D,\vartheta)\le U\big)=\iint\mathbb I\{L\le E(D,\vartheta)\le U\}\,p(\vartheta\mid\vartheta_{pop},\Omega)\,p(\vartheta_{pop},\Omega\mid y)\,d\vartheta\,d(\vartheta_{pop},\Omega).$$
+> $$
+> \text{PTA}(D)=\Pr\big(L\le E(D,\vartheta)\le U\big)=\iint\mathbb I\{L\le E(D,\vartheta)\le U\}\,p(\vartheta\mid\vartheta_{pop},\Omega)\,p(\vartheta_{pop},\Omega\mid y)\,d\vartheta\,d(\vartheta_{pop},\Omega).
+> $$
 ^def-pta
 
 > [!definition] Expected-utility dosing rule
-> $$D^*=\arg\max_D\ \mathbb E\big[u(E(D,\vartheta))\big],$$
+> $$
+> D^*=\arg\max_D\ \mathbb E\big[u(E(D,\vartheta))\big],
+> $$
 > with a utility penalising sub-therapeutic exposure (failure) and toxic exposure asymmetrically. Posterior draws give the Monte Carlo estimate by averaging $u$ over simulated patients. Changing the loss changes the optimal dose; report the PTA curve in addition to $D^*$.
 ^def-eu-dosing
 

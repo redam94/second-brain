@@ -28,7 +28,9 @@ aliases:
 
 Allow $Z$ to be an $n\times k$ matrix with coefficient vector $\hat\gamma$ in the full model
 
-$$Y=\hat\tau D+X\hat\beta+Z\hat\gamma+\hat\varepsilon_{full}.\qquad(23)$$
+$$
+Y=\hat\tau D+X\hat\beta+Z\hat\gamma+\hat\varepsilon_{full}.\qquad(23)
+$$
 
 ## Main Content
 

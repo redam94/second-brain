@@ -31,11 +31,11 @@ aliases:
 | Chapter | Title | Notes Location |
 |---------|-------|---------------|
 | 1 | Categories, functors, natural transformations | [[Foundations/_Index\|Foundations]] |
-| 2 | Adjoints | [[Adjunctions/_Index\|Adjunctions]] |
+| 2 | Adjoints | [[Research/Category Theory/Adjunctions/_Index\|Adjunctions]] |
 | 3 | Interlude on sets | [[Foundations/_Index\|Foundations]] (size) |
-| 4 | Representables | [[Representables/_Index\|Representables]] |
-| 5 | Limits | [[Limits and Colimits/_Index\|Limits and Colimits]] |
-| 6 | Adjoints, representables, limits | [[Synthesis/_Index\|Synthesis]] |
+| 4 | Representables | [[Research/Category Theory/Representables/_Index\|Representables]] |
+| 5 | Limits | [[Research/Category Theory/Limits and Colimits/_Index\|Limits and Colimits]] |
+| 6 | Adjoints, representables, limits | [[Research/Category Theory/Synthesis/_Index\|Synthesis]] |
 | App | Proof of GAFT | [[Synthesis/Adjoint Functor Theorems]] |
 
 ## The Central Thesis
@@ -70,10 +70,10 @@ Categories/Functors/Nat. Trans.
 ## Sub-folder Index
 
 - [[Foundations/_Index|Foundations]] — Categories, functors, natural transformations, functor categories, size
-- [[Adjunctions/_Index|Adjunctions]] — Definition, units/counits, adjunctions via initial objects
-- [[Representables/_Index|Representables]] — Representable functors, Yoneda lemma, Yoneda embedding
-- [[Limits and Colimits/_Index|Limits and Colimits]] — Products, equalizers, pullbacks, general limits, colimits, functors and limits
-- [[Synthesis/_Index|Synthesis]] — Limits via representables, adjoints and limits, adjoint functor theorems, cartesian closed categories
+- [[Research/Category Theory/Adjunctions/_Index|Adjunctions]] — Definition, units/counits, adjunctions via initial objects
+- [[Research/Category Theory/Representables/_Index|Representables]] — Representable functors, Yoneda lemma, Yoneda embedding
+- [[Research/Category Theory/Limits and Colimits/_Index|Limits and Colimits]] — Products, equalizers, pullbacks, general limits, colimits, functors and limits
+- [[Research/Category Theory/Synthesis/_Index|Synthesis]] — Limits via representables, adjoints and limits, adjoint functor theorems, cartesian closed categories
 
 ## See Also
 

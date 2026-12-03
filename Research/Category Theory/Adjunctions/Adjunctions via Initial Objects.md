@@ -63,7 +63,9 @@ The comma category formulation of adjunctions makes the universal-property aspec
 > 2. For each $A \in \mathcal{A}$, the pair $(FA, \eta_A)$ is an **initial object** of the comma category $(A \downarrow G)$.
 >
 > Explicitly: condition 2 says that for every $g: A \to GB$, there is a unique $\tilde{g}: FA \to B$ such that $G\tilde{g} \circ \eta_A = g$:
-> $$\forall\, g: A \to GB,\; \exists!\, \tilde{g}: FA \to B \text{ s.t. } G\tilde{g} \circ \eta_A = g$$
+> $$
+> \forall\, g: A \to GB,\; \exists!\, \tilde{g}: FA \to B \text{ s.t. } G\tilde{g} \circ \eta_A = g
+> $$
 ^adj-initial-thm
 
 This is the **universal property of the unit**: $\eta_A: A \to GFA$ is the initial map from $A$ into a $G$-image.

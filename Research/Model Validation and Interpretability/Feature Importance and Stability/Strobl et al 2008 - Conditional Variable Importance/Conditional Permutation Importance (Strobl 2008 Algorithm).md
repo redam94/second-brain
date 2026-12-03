@@ -52,7 +52,9 @@ Proposal: for each tree, define the grid from **the partition of the feature spa
 
 > [!definition] Tree-induced conditional permutation grid (§2.5, paras. 2-3)
 > Fix tree $t$ and the conditioning set $Z$. For each $Z_k \in Z$, collect all cutpoints $c_{k,1}, \dots, c_{k,m_k}$ at which tree $t$ splits on $Z_k$ (anywhere in the tree). The grid is the **cross-product of the intervals or category subsets** these cutpoints create on each $Z_k$:
-> $$\mathcal{G}^{(t)}(Z) = \Big\{ \textstyle\prod_{k} A_{k,\ell_k} \Big\},\qquad A_{k,\ell}\ \text{the cells of } Z_k \text{ cut at } c_{k,1},\dots,c_{k,m_k}.$$
+> $$
+> \mathcal{G}^{(t)}(Z) = \Big\{ \textstyle\prod_{k} A_{k,\ell_k} \Big\},\qquad A_{k,\ell}\ \text{the cells of } Z_k \text{ cut at } c_{k,1},\dots,c_{k,m_k}.
+> $$
 > - **Binary splitting** (as in CART and conditional-inference trees): a categorical variable with $k$ categories is divided into at most $k$ subsets, possibly fewer.
 > - **Continuous variables**: each binary split adds a cutpoint, which gives a coarser or finer grid on that variable.
 > - **Deliberate departure from the tree structure.** In the tree, a cutpoint applies only *within its node*, so it cuts part of the space, not all of it. For ease of computation the grid treats **every cutpoint as a bisector of the entire sample space**. CARTscans makes the same simplification.
@@ -67,10 +69,14 @@ Proposal: for each tree, define the grid from **the partition of the feature spa
 >
 > For each tree $t = 1,\dots,ntree$:
 > 1. **OOB accuracy before permutation** (as in Eq. 1):
-> $$\mathrm{acc}^{(t)} = \frac{\sum_{i\in\overline{\mathcal B}^{(t)}} I\big(y_i = \hat y_i^{(t)}\big)}{|\overline{\mathcal B}^{(t)}|}.$$
+> $$
+> \mathrm{acc}^{(t)} = \frac{\sum_{i\in\overline{\mathcal B}^{(t)}} I\big(y_i = \hat y_i^{(t)}\big)}{|\overline{\mathcal B}^{(t)}|}.
+> $$
 > 2. **Build the grid.** For every $Z_k \in Z$, extract the cutpoints at which tree $t$ splits $Z_k$, and bisect the sample space at each cutpoint. This gives cells $\mathcal G^{(t)}(Z)$.
 > 3. **Permute within cells.** "Within this grid permute the values of $X_j$" (step 3, verbatim wording). This gives $\mathbf{x}_{i,\pi_j\mid Z}$. Recompute the accuracy:
-> $$\mathrm{acc}^{(t)}_{\pi_j\mid Z} = \frac{\sum_{i\in\overline{\mathcal B}^{(t)}} I\big(y_i = \hat y_{i,\pi_j\mid Z}^{(t)}\big)}{|\overline{\mathcal B}^{(t)}|},\qquad \hat y_{i,\pi_j\mid Z}^{(t)} = f^{(t)}(\mathbf{x}_{i,\pi_j\mid Z}).$$
+> $$
+> \mathrm{acc}^{(t)}_{\pi_j\mid Z} = \frac{\sum_{i\in\overline{\mathcal B}^{(t)}} I\big(y_i = \hat y_{i,\pi_j\mid Z}^{(t)}\big)}{|\overline{\mathcal B}^{(t)}|},\qquad \hat y_{i,\pi_j\mid Z}^{(t)} = f^{(t)}(\mathbf{x}_{i,\pi_j\mid Z}).
+> $$
 > 4. **Tree importance:** $VI^{(t)}_{\text{cond}}(X_j) = \mathrm{acc}^{(t)} - \mathrm{acc}^{(t)}_{\pi_j\mid Z}$.
 >
 > **Output:** $VI_{\text{cond}}(X_j) = \frac{1}{ntree}\sum_t VI^{(t)}_{\text{cond}}(X_j)$.

@@ -57,9 +57,13 @@ The uncertain aspects of $Ax=b$ can be located differently:
 
 > [!theorem] Duality of noise-free inference on A and H
 > In the **noise-free** case, the observations $Z=AD$ can be written as linear maps of either $A$ or $H$:
-> $$Z=AD\iff D=HZ.$$
+> $$
+> Z=AD\iff D=HZ.
+> $$
 > Inference on $A$ transforms directly into inference on $H$ by simultaneously exchanging
-> $$S\leftrightarrow Y\qquad\text{and}\qquad A\leftrightarrow H.$$
+> $$
+> S\leftrightarrow Y\qquad\text{and}\qquad A\leftrightarrow H.
+> $$
 > (Here $S=[s_1,\dots,s_M]$ collects the rescaled directions and $Y=AS=[y_1,\dots,y_M]$ the observations.) One therefore studies inference on $A$ and reads off $H$ by the exchange.
 
 ^thm-duality
@@ -67,12 +71,18 @@ The uncertain aspects of $Ax=b$ can be located differently:
 ### General Gaussian inference on A
 
 With a general Gaussian prior $p(A)=\mathcal{N}(A;A_0,\Sigma_0)$, the noise-free observation $Y=AS$ is a Dirac likelihood, the limit of a Gaussian:
-$$p(S,Y\mid A)=\delta\big(\vec{Y}-(I\otimes S^\top)\vec{A}\big)=\lim_{\beta\to0}\mathcal{N}\big(\vec{Y};(I\otimes S^\top)\vec{A},\beta\Lambda\big).$$
+$$
+p(S,Y\mid A)=\delta\big(\vec{Y}-(I\otimes S^\top)\vec{A}\big)=\lim_{\beta\to0}\mathcal{N}\big(\vec{Y};(I\otimes S^\top)\vec{A},\beta\Lambda\big).
+$$
 Because $Y$ is a *linear* projection of $A$ (via the Kronecker map $I\otimes S^\top$), the posterior is Gaussian, $p(A\mid Y,S)=\mathcal{N}(A;A_M,\Sigma_M)$ (19.4), with
 
 > [!theorem] General Gaussian posterior
-> $$\vec{A}_M=\vec{A}_0+\Sigma_0(I\otimes S)\underbrace{\big((I\otimes S^\top)\Sigma_0(I\otimes S)\big)^{-1}}_{\text{via Gram }G_M}\big(\vec{Y}-(I\otimes S^\top)\vec{A}_0\big), \tag{19.5}$$
-> $$\Sigma_M=\Sigma_0-\Sigma_0(I\otimes S)\big((I\otimes S^\top)\Sigma_0(I\otimes S)\big)^{-1}(I\otimes S^\top)\Sigma_0. \tag{19.6}$$
+> $$
+> \vec{A}_M=\vec{A}_0+\Sigma_0(I\otimes S)\underbrace{\big((I\otimes S^\top)\Sigma_0(I\otimes S)\big)^{-1}}_{\text{via Gram }G_M}\big(\vec{Y}-(I\otimes S^\top)\vec{A}_0\big), \tag{19.5}
+> $$
+> $$
+> \Sigma_M=\Sigma_0-\Sigma_0(I\otimes S)\big((I\otimes S^\top)\Sigma_0(I\otimes S)\big)^{-1}(I\otimes S^\top)\Sigma_0. \tag{19.6}
+> $$
 > The posterior is always **consistent**: the marginal over the projection is $p(AS)=\mathcal{N}(\vec{AS};Y,0)$ (19.7), so every sample obeys $\tilde A S=Y$, and if invertible also $\tilde A^{-1}Y=S$ (required by Algorithm 17.2). This holds for the posterior mean $A_M$ too.
 
 ^thm-general-posterior
@@ -84,14 +94,20 @@ Problem: the Gram matrix $G_M=(I\otimes S^\top)\Sigma_0(I\otimes S)$ is $NM\time
 With $\Sigma_0=V_0\otimes W_0$ (spd $V_0,W_0$; see [[Gaussian Priors over Matrices and the Symmetric Kronecker Product#^def-kron-cov]]), the posterior collapses to a rank-$\le M$ outer-product update:
 
 > [!theorem] Kronecker posterior mean and covariance
-> $$A_M=A_0+\underbrace{(Y-A_0 S)}_{=:\Delta_M}\underbrace{(S^\top W_0 S)^{-1}}_{M\times M}\ \underbrace{S^\top W_0}_{M\times N}, \tag{19.10}$$
-> $$\Sigma_M=V_0\otimes\underbrace{\big(W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0\big)}_{=:W_M}. \tag{19.11}$$
+> $$
+> A_M=A_0+\underbrace{(Y-A_0 S)}_{=:\Delta_M}\underbrace{(S^\top W_0 S)^{-1}}_{M\times M}\ \underbrace{S^\top W_0}_{M\times N}, \tag{19.10}
+> $$
+> $$
+> \Sigma_M=V_0\otimes\underbrace{\big(W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0\big)}_{=:W_M}. \tag{19.11}
+> $$
 > Symbols: $\Delta_M$ = residual between prediction $A_0 S$ and observation $Y$; $S^\top W_0 S$ = predictive covariance between the rows of the residual; $S^\top W_0$ = predictive covariance between residual rows and rows of $A$. All objects are stored in $\mathcal{O}(NM^2)$ and involve a single $M\times M$ inverse.
 
 ^thm-kron-posterior
 
 The estimator required by Algorithm 17.2 is $H_i=A_i^{-1}$. Thanks to the low-rank structure, the mean's inverse is available via the matrix inversion lemma (15.9):
-$$A_M^{-1}=A_0^{-1}+(S-A_0^{-1}Y)(S^\top W_0 A_0^{-1}Y)^{-1}S^\top W_0 A_0^{-1}. \tag{19.12}$$
+$$
+A_M^{-1}=A_0^{-1}+(S-A_0^{-1}Y)(S^\top W_0 A_0^{-1}Y)^{-1}S^\top W_0 A_0^{-1}. \tag{19.12}
+$$
 
 > [!theorem] Lemma 19.3 (existence of the inverse-of-the-mean estimator)
 > If $A_0$ and $W_0$ are spd, and the search directions $S$ are linearly independent, then for spd $A$ the inverse (19.12) exists.
@@ -106,11 +122,19 @@ This gives the **first concrete realisation of Algorithm 17.2**: set the prior $
 Symmetry $A_{ij}-A_{ji}=0$ is a linear constraint; the Gaussian family is closed under it. Using the symmetric Kronecker product covariance $W_0\otimes_{\!\ominus}W_0$ (see [[Gaussian Priors over Matrices and the Symmetric Kronecker Product#^def-symkron]]) and prior $p(A)=\mathcal{N}(A;A_0,W_0\otimes_{\!\ominus}W_0)$ (19.20, symmetric $A_0$), conditioning on $Y=AS$ gives:
 
 > [!theorem] Symmetric Gaussian posterior
-> $$A_M=A_0+(Y-A_0 S)(S^\top W_0 S)^{-1}S^\top W_0+W_0 S(S^\top W_0 S)^{-1}(Y-A_0 S)^\top$$
-> $$\qquad-W_0 S(S^\top W_0 S)^{-1}S^\top(Y-A_0 S)(S^\top W_0 S)^{-1}S^\top W_0, \tag{19.21}$$
-> $$\Sigma_M=W_M\otimes_{\!\ominus}W_M,\qquad W_M:=W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0. \tag{19.22}$$
+> $$
+> A_M=A_0+(Y-A_0 S)(S^\top W_0 S)^{-1}S^\top W_0+W_0 S(S^\top W_0 S)^{-1}(Y-A_0 S)^\top
+> $$
+> $$
+> \qquad-W_0 S(S^\top W_0 S)^{-1}S^\top(Y-A_0 S)(S^\top W_0 S)^{-1}S^\top W_0, \tag{19.21}
+> $$
+> $$
+> \Sigma_M=W_M\otimes_{\!\ominus}W_M,\qquad W_M:=W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0. \tag{19.22}
+> $$
 > $A_M$ is symmetric when $A_0$ is (since $S^\top Y=S^\top AS$ is symmetric), and the term added to $A_0$ has rank at most $2M$. Introducing $U:=W_0 S(S^\top W_0 S)^{-1}$ and $V:=(I-\tfrac12 U S^\top)(Y-A_0 S)$ (19.23), it is a **rank-$2M$** update
-> $$A_M=A_0+UV^\top+VU^\top=A_0+\begin{bmatrix}U&V\end{bmatrix}\begin{bmatrix}0&I_M\\ I_M&0\end{bmatrix}\begin{bmatrix}U^\top\\ V^\top\end{bmatrix},$$
+> $$
+> A_M=A_0+UV^\top+VU^\top=A_0+\begin{bmatrix}U&V\end{bmatrix}\begin{bmatrix}0&I_M\\ I_M&0\end{bmatrix}\begin{bmatrix}U^\top\\ V^\top\end{bmatrix},
+> $$
 > whose inverse follows from the matrix inversion lemma, inverting only a $2M\times 2M$ matrix (19.24) — cost at most $\mathcal{O}(M^3)$ (plus $\mathcal{O}(NM^2)$ to multiply).
 
 ^thm-sym-posterior

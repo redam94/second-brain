@@ -12,7 +12,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Bayes' theorem"
   - "Bayesian inference"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.1, pp. 3-28"
 depends_on:
   - "[[raw/BDA3.pdf]]"

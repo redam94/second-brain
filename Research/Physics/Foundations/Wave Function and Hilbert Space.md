@@ -38,7 +38,9 @@ Classical physics describes a particle by its exact position and momentum. Quant
 
 > [!definition] Quantum State
 > The state of a quantum mechanical system is a vector $\psi$ belonging to a separable complex Hilbert space $\mathcal{H}$. The state is normalized:
-> $$\langle \psi, \psi \rangle = 1$$
+> $$
+> \langle \psi, \psi \rangle = 1
+> $$
 > and is defined up to a global phase: $\psi$ and $e^{i\alpha}\psi$ represent the same physical system.
 ^def-quantum-state
 
@@ -76,7 +78,9 @@ This collapse is the source of the measurement problem in quantum foundations.
 ### Superposition
 
 A quantum state may be a **linear combination** (superposition) of eigenstates:
-$$\psi = \sum_n c_n \phi_n, \quad \sum_n |c_n|^2 = 1$$
+$$
+\psi = \sum_n c_n \phi_n, \quad \sum_n |c_n|^2 = 1
+$$
 where $|c_n|^2$ is the probability of measuring eigenvalue $\lambda_n$.
 
 ## Connections

@@ -35,15 +35,21 @@ The goal is a non-negative integer $\hat x$ consistent with all constraints. Int
 ### Basic least squares (7.1.1)
 
 $W$ is the diagonal matrix of inverse variances of the DP noise. For a single node $\gamma$:
-$$\tilde x_\gamma\leftarrow\arg\min_{x_\gamma}(Qx_\gamma-\tilde M_\gamma)^\top W(Qx_\gamma-\tilde M_\gamma)\quad\text{s.t. }x_\gamma\ge0,\ C^{\text{eq}}x_\gamma=c^{\text{eq}},\ C^ux_\gamma\le c^u.\tag{7.1}$$
+$$
+\tilde x_\gamma\leftarrow\arg\min_{x_\gamma}(Qx_\gamma-\tilde M_\gamma)^\top W(Qx_\gamma-\tilde M_\gamma)\quad\text{s.t. }x_\gamma\ge0,\ C^{\text{eq}}x_\gamma=c^{\text{eq}},\ C^ux_\gamma\le c^u.\tag{7.1}
+$$
 For the joint solution over the children of $\gamma$ (with $I_{c^*}$ the identity of size $c^*$):
-$$\tilde x_{\text{children}(\gamma)}\leftarrow\arg\min(Qx_{\text{ch}}-\tilde M_{\text{ch}})^\top W(Qx_{\text{ch}}-\tilde M_{\text{ch}})\ \text{s.t. }x_{\text{ch}}\ge0,\ C^{\text{eq}}x_{\text{ch}}=c^{\text{eq}},\ C^ux_{\text{ch}}\le c^u,\ [I_{c^*}\ \cdots\ I_{c^*}]\,x_{\text{ch}}=\hat x_\gamma.\tag{7.2}$$
+$$
+\tilde x_{\text{children}(\gamma)}\leftarrow\arg\min(Qx_{\text{ch}}-\tilde M_{\text{ch}})^\top W(Qx_{\text{ch}}-\tilde M_{\text{ch}})\ \text{s.t. }x_{\text{ch}}\ge0,\ C^{\text{eq}}x_{\text{ch}}=c^{\text{eq}},\ C^ux_{\text{ch}}\le c^u,\ [I_{c^*}\ \cdots\ I_{c^*}]\,x_{\text{ch}}=\hat x_\gamma.\tag{7.2}
+$$
 Weights other than inverse variance (constant, square-root of variance) were explored; inverse variance performed best overall, as weighted least squares theory predicts. The constraint matrices differ by node.
 
 ### Basic rounder (7.1.2)
 
 With $\lfloor\cdot\rfloor$ the element-wise floor:
-$$\hat x_\gamma\leftarrow\lfloor\tilde x_\gamma\rfloor+\hat y,\quad\hat y=\arg\min_y\mathbf 1^\top|\tilde x_\gamma-(\lfloor\tilde x_\gamma\rfloor+y)|\ \text{s.t. }y_i\in\{0,1\},\ C^{\text{eq}}(\lfloor\tilde x_\gamma\rfloor+y)=c^{\text{eq}},\ C^u(\lfloor\tilde x_\gamma\rfloor+y)\le c^u.\tag{7.3}$$
+$$
+\hat x_\gamma\leftarrow\lfloor\tilde x_\gamma\rfloor+\hat y,\quad\hat y=\arg\min_y\mathbf 1^\top|\tilde x_\gamma-(\lfloor\tilde x_\gamma\rfloor+y)|\ \text{s.t. }y_i\in\{0,1\},\ C^{\text{eq}}(\lfloor\tilde x_\gamma\rfloor+y)=c^{\text{eq}},\ C^u(\lfloor\tilde x_\gamma\rfloor+y)\le c^u.\tag{7.3}
+$$
 and for the children jointly, with the additional aggregation constraint $[I\cdots I](\lfloor\tilde x_{\text{ch}}\rfloor+y)=\hat x_\gamma$ (7.4). The implementation subtracts the floor and minimizes distance over the fractional part. The problem is feasible and efficiently solvable if it has the **total unimodularity (TUM)** property.
 
 ### Problem found: bias on totals, and the multi-pass least squares (7.2)
@@ -52,7 +58,9 @@ Even when geographic totals are asked with very high precision, combining them i
 
 > [!definition] Multi-pass least squares (Eqs. 7.5-7.6)
 > Pass $k\in\{1,\dots,K\}$ uses stacked query groups $Q^{(k)}$ with measurements $\tilde M^{(k)}$; $B^{(k)}$ stacks the query groups used as constraints in later passes. Pass $k$ solves
-> $$\tilde x^{(k)}_{\text{ch}}\leftarrow\arg\min\big(Q^{(k)}x_{\text{ch}}-\tilde M^{(k)}_{\text{ch}}\big)^\top W\big(Q^{(k)}x_{\text{ch}}-\tilde M^{(k)}_{\text{ch}}\big)$$
+> $$
+> \tilde x^{(k)}_{\text{ch}}\leftarrow\arg\min\big(Q^{(k)}x_{\text{ch}}-\tilde M^{(k)}_{\text{ch}}\big)^\top W\big(Q^{(k)}x_{\text{ch}}-\tilde M^{(k)}_{\text{ch}}\big)
+> $$
 > s.t. $x_{\text{ch}}\ge0$, $C^{\text{eq}}x_{\text{ch}}=c^{\text{eq}}$, $C^ux_{\text{ch}}\le c^u$, $[I\cdots I]x_{\text{ch}}=\hat x_\gamma$, and for $k>1$: $\big|B^{(j)}x_{\text{ch}}-\tilde x^{(j)}_{\text{ch}}\big|\le\hat\tau^{(j)}\mathbf 1\ \ \forall j<k$ (7.5). The slack $\hat\tau^{(k)}$ (a small positive constant for feasibility) is estimated at the end of each pass by $\hat\tau^{(k)}\leftarrow\min_{\tau,x_{\text{ch}}}\tau$ s.t. $|B^{(j)}x_{\text{ch}}-\tilde x^{(j)}_{\text{ch}}|\le\tau\mathbf 1\ \forall j\le k$ plus the same constraints (7.6).
 ^def-multipass-ls
 
@@ -64,7 +72,9 @@ The basic rounder minimizes distance of individual cells while sums of many cell
 
 > [!definition] Multi-query multi-pass rounder (Eq. 7.7)
 > Pass $k\in\{1..K\}$ (the number of rounder passes may differ from the least-squares passes):
-> $$\hat x^{(k)}_{\text{ch}}\leftarrow\lfloor\tilde x_{\text{ch}}\rfloor+\hat y^{(k)},\quad\hat y^{(k)}=\arg\min_y\mathbf 1^\top\big|Q^{(k)}\tilde x_{\text{ch}}-Q^{(k)}(\lfloor\tilde x_{\text{ch}}\rfloor+y)\big|$$
+> $$
+> \hat x^{(k)}_{\text{ch}}\leftarrow\lfloor\tilde x_{\text{ch}}\rfloor+\hat y^{(k)},\quad\hat y^{(k)}=\arg\min_y\mathbf 1^\top\big|Q^{(k)}\tilde x_{\text{ch}}-Q^{(k)}(\lfloor\tilde x_{\text{ch}}\rfloor+y)\big|
+> $$
 > s.t. $y_i\in\{0,1\}$, $C^{\text{eq}}(\lfloor\tilde x_{\text{ch}}\rfloor+y)=c^{\text{eq}}$, $C^u(\lfloor\tilde x_{\text{ch}}\rfloor+y)\le c^u$, $[I\cdots I](\lfloor\tilde x_{\text{ch}}\rfloor+y)=\hat x_\gamma$, and for $k>1$: $Q^{(j)}(\lfloor\tilde x_{\text{ch}}\rfloor+y)=Q^{(j)}\hat x^{(j)}_{\text{ch}}$ for all $j<k$.
 ^def-multiquery-rounder
 

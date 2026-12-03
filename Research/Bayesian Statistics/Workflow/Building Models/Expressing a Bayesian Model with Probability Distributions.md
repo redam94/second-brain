@@ -38,19 +38,27 @@ aliases:
 
 The `~` shorthand:
 
-$$y \sim \text{normal}(a + bx, \sigma), \quad a \sim \text{normal}(0,1), \quad b \sim \text{normal}(0,1), \quad \sigma \sim \text{normal}_+(0,1)$$
+$$
+y \sim \text{normal}(a + bx, \sigma), \quad a \sim \text{normal}(0,1), \quad b \sim \text{normal}(0,1), \quad \sigma \sim \text{normal}_+(0,1)
+$$
 
 is read "is distributed as" and stands for the explicit probability statements:
 
-$$p(y \mid a,b,\sigma,x) = \text{normal}(y \mid a + bx, \sigma)$$
-$$p(a) = \text{normal}(a \mid 0,1), \quad p(b) = \text{normal}(b \mid 0,1), \quad p(\sigma) = \text{normal}_+(\sigma \mid 0,1)$$
+$$
+p(y \mid a,b,\sigma,x) = \text{normal}(y \mid a + bx, \sigma)
+$$
+$$
+p(a) = \text{normal}(a \mid 0,1), \quad p(b) = \text{normal}(b \mid 0,1), \quad p(\sigma) = \text{normal}_+(\sigma \mid 0,1)
+$$
 
 using $\text{normal}(z|\mu,\sigma) = \frac{1}{\sqrt{2\pi}\,\sigma}\exp\!\left(-\tfrac{1}{2}\left(\frac{z-\mu}{\sigma}\right)^2\right)$.
 (See Appendix A of BDA3 for the distribution catalogue.)
 
 The full model is the **joint density**, the product of the components:
 
-$$p(y, a, b, \sigma \mid x) = p(y \mid a,b,\sigma,x)\, p(a)\, p(b)\, p(\sigma)$$
+$$
+p(y, a, b, \sigma \mid x) = p(y \mid a,b,\sigma,x)\, p(a)\, p(b)\, p(\sigma)
+$$
 
 > [!important] What the joint model buys you
 > "Once we have a full generative model of this kind, we can use it for **different aspects of data
@@ -70,7 +78,9 @@ $$p(y, a, b, \sigma \mid x) = p(y \mid a,b,\sigma,x)\, p(a)\, p(b)\, p(\sigma)$$
 > will be positive but will not in general integrate to 1 — **but the proportionality is sufficient for
 > many posterior inference algorithms** including the algorithms implemented in Stan."
 >
-> $$p(\theta|y) \propto p(\theta)\,p(y|\theta) \qquad \Longleftrightarrow \qquad \log p(\theta|y) = \log p(\theta) + \log p(y|\theta) + \text{constant}$$
+> $$
+> p(\theta|y) \propto p(\theta)\,p(y|\theta) \qquad \Longleftrightarrow \qquad \log p(\theta|y) = \log p(\theta) + \log p(y|\theta) + \text{constant}
+> $$
 ^def-target
 
 **Stan's mechanism.** Stan "always constructs the target function — in Bayesian terms, the log
@@ -95,7 +105,9 @@ target += normal_lpdf(sigma | 0, 1);
 > theta ~ normal(0, 1);
 > ```
 > translates to
-> $$p(\theta) = \text{normal}(\theta \mid 0,1) \cdot \text{normal}(\theta \mid 0,1)$$
+> $$
+> p(\theta) = \text{normal}(\theta \mid 0,1) \cdot \text{normal}(\theta \mid 0,1)
+> $$
 > which is **mathematically equivalent to $\text{normal}(\theta \mid 0, 1/\sqrt{2})$.**
 >
 > "One might imagine that the above two lines of code would represent a **redundant** expression of a

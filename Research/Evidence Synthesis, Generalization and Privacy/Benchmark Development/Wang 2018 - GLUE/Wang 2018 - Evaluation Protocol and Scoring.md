@@ -35,14 +35,18 @@ Scoring is deliberately simple so that a single number can order submissions, bu
 
 > [!definition] GLUE score
 > Let the tasks be $t=1,\dots,9$. Task $t$ has $m_t$ reported metrics with values $s_{t,1},\dots,s_{t,m_t}$ (e.g. MRPC: accuracy and $F_1$; STS-B: Pearson and Spearman; MNLI: matched and mismatched accuracy; others $m_t=1$). The task score is the unweighted average of its metrics, and the leaderboard score is the unweighted macro-average over tasks:
-> $$\bar s_t=\frac1{m_t}\sum_{j=1}^{m_t}s_{t,j},\qquad \text{GLUE}=\frac19\sum_{t=1}^{9}\bar s_t.$$
+> $$
+> \bar s_t=\frac1{m_t}\sum_{j=1}^{m_t}s_{t,j},\qquad \text{GLUE}=\frac19\sum_{t=1}^{9}\bar s_t.
+> $$
 > ^def-glue-score
 
 **Per-task metrics** (Table 1): Matthews correlation (CoLA); accuracy (SST-2, QNLI, RTE, WNLI); accuracy and $F_1$ (MRPC, QQP); Pearson and Spearman (STS-B); matched and mismatched accuracy (MNLI).
 
 > [!definition] Matthews correlation coefficient
 > For a binary confusion matrix with counts $TP,TN,FP,FN$,
-> $$\mathrm{MCC}=\frac{TP\cdot TN-FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}\in[-1,1],$$
+> $$
+> \mathrm{MCC}=\frac{TP\cdot TN-FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}\in[-1,1],
+> $$
 > with $0$ equal to uninformed guessing; used because CoLA is unbalanced. The diagnostic set uses the three-class generalization $R_3$ (Gorodkin 2004). ^def-mcc
 
 **Platform mechanics.**

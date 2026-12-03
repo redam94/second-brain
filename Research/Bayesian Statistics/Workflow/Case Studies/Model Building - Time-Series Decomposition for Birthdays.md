@@ -93,7 +93,9 @@ aliases:
 >    seasonal pattern.**"
 >
 > The target model (Eq. 27.1), sketched in spline form before being rebuilt with GPs:
-> $$y_t = g(t|\phi_1) + (1+\alpha t)\,g(\text{day\_of\_year}[t], \phi_2) + (1+\beta t)\,\zeta_{\text{day\_of\_week}[t]} + (1+\gamma t)\,\xi_{\text{day\_of\_year}[t]} + \text{error}_t$$
+> $$
+> y_t = g(t|\phi_1) + (1+\alpha t)\,g(\text{day\_of\_year}[t], \phi_2) + (1+\beta t)\,\zeta_{\text{day\_of\_week}[t]} + (1+\gamma t)\,\xi_{\text{day\_of\_year}[t]} + \text{error}_t
+> $$
 
 ### Hilbert space Gaussian processes
 
@@ -107,7 +109,9 @@ aliases:
 > basis functions that approximates the GP by a linear model. Here we use Hilbert space basis functions. With
 > increasing number of basis functions, the approximation error can be made arbitrarily small.**"
 >
-> $$f(x) \approx \sum_{j=1}^m \phi_j(x)\, w_j(l_f, \sigma_f)\, \beta_j, \qquad \beta_j \sim \text{normal}(0,1)$$
+> $$
+> f(x) \approx \sum_{j=1}^m \phi_j(x)\, w_j(l_f, \sigma_f)\, \beta_j, \qquad \beta_j \sim \text{normal}(0,1)
+> $$
 >
 > where $\phi_j$ are "**sine and cosine functions with different frequencies and truncated to a predefined
 > box**" and $w_j$ are square roots of spectral densities acting as **prior weights**.

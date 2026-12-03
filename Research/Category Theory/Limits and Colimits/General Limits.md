@@ -69,7 +69,9 @@ Limits are unique up to isomorphism when they exist (by terminality).
 
 > [!example] Example 5.1.22: Limit Formula in Set (BCT, Ch. 5.1)
 > For a diagram $D: \mathcal{I} \to \mathbf{Set}$, the limit is:
-> $$\lim D = \left\{ (x_I)_{I \in \mathcal{I}} \in \prod_{I \in \mathcal{I}} DI \;\Big|\; \forall u: I \to J \text{ in } \mathcal{I},\; (Du)(x_I) = x_J \right\}$$
+> $$
+> \lim D = \left\{ (x_I)_{I \in \mathcal{I}} \in \prod_{I \in \mathcal{I}} DI \;\Big|\; \forall u: I \to J \text{ in } \mathcal{I},\; (Du)(x_I) = x_J \right\}
+> $$
 > with projections $\lambda_I: \lim D \to DI$, $(x_I)_I \mapsto x_I$.
 >
 > I.e., the limit is the set of **compatible families of elements**.

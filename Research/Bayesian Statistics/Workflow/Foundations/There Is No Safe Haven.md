@@ -74,7 +74,9 @@ unbiasedness does not exempt you from the trade.
 > years later their children's sexes were recorded. Attractiveness is treated as a numerical predictor
 > $x \in \{-2,\dots,2\}$ and the percentage of girl births $y$ is regressed on it with only
 > **five data points** (one per category):
-> $$y_i = a + b x_i + \text{error}_i, \quad i = 1,\dots,5$$
+> $$
+> y_i = a + b x_i + \text{error}_i, \quad i = 1,\dots,5
+> $$
 >
 > **Flat-prior fit.** Least squares gives $y = 49.4 + 1.5x$, with the slope's standard error
 > $\text{se}(b) = 1.4$ — highly uncertain.

@@ -40,7 +40,9 @@ Every overfitting-based sample size depends on how much signal the model is expe
 
 > [!definition] Definition: Cox-Snell $R^2$ (p. 3; Cox & Snell 1989)
 > $R^2_{cs}$ is a generalised coefficient of determination. Standard form (not printed in the PDF):
-> $$R^2_{cs} = 1 - \exp\!\left(-\frac{\text{LR}}{n}\right) = 1 - \left(\frac{L_0}{L_{\text{model}}}\right)^{2/n},$$
+> $$
+> R^2_{cs} = 1 - \exp\!\left(-\frac{\text{LR}}{n}\right) = 1 - \left(\frac{L_0}{L_{\text{model}}}\right)^{2/n},
+> $$
 > with $L_0$ the null-model likelihood and LR the likelihood-ratio $\chi^2$. For linear regression with normal errors it equals the usual $R^2$, the proportion of outcome variance explained. It reflects the **signal:noise ratio**: near 1 means patterns are easy to detect and more parameters can be estimated; near 0 means overfitting is likely and fewer parameters can be estimated reliably.
 ^def-r2cs
 
@@ -56,7 +58,9 @@ Every overfitting-based sample size depends on how much signal the model is expe
 > | max($R^2_{cs}$) | 0.75 | 0.74 | 0.71 | 0.63 | 0.48 | 0.33 | 0.11 |
 >
 > **Reconstruction (S5 not in the PDF).** For a binary outcome, $\ln L_0 = n[\phi\ln\phi + (1-\phi)\ln(1-\phi)]$, so
-> $$\max(R^2_{cs}) = 1 - \left[\phi^{\phi}(1-\phi)^{1-\phi}\right]^2.$$
+> $$
+> \max(R^2_{cs}) = 1 - \left[\phi^{\phi}(1-\phi)^{1-\phi}\right]^2.
+> $$
 > This reproduces the table: 0.750, 0.740, 0.705, 0.632, 0.478, 0.328, 0.106.
 >
 > **Consequence:** "the anticipated R2cs might be small, even for a model with potentially good performance" (p. 3). At a prevalence of 0.05, an excellent model still has $R^2_{cs} \le 0.33$.

@@ -48,7 +48,9 @@ The motivation is to exploit the tree-like geographic hierarchy to get estimates
 Convert noise variances to $\rho$: let $q_{ijkl}$ be the univariate query for geographic level $i$, node $j$ within the level, marginal query set $k$ within the node, and cell $l$ of that marginal. The query strategy has two parts: which queries are asked and which budget each gets. Early versions were symmetric over levels and nodes; the current strategy lets the set of queries differ by level, but requires that the same queries are asked for every node within a level.
 
 Relative precision of a query is $c_{ij}\times d_{ijk}$ with $c_{ij}\in(0,1]$ the $\rho$ proportion for node $j$ in level $i$ and $d_{ijk}\in(0,1]$ the proportion for the $k$-th query at that node. The goal is a **global scale** $\psi$ such that discrete Gaussian noise with variance
-$$\sigma_{ijkl}^2=\frac{\psi^2}{c_{ij}\,d_{ijk}}$$
+$$
+\sigma_{ijkl}^2=\frac{\psi^2}{c_{ij}\,d_{ijk}}
+$$
 gives $\rho$-zCDP. Structure requirements: (R1) for all $i,j$: $\sum_{k=1}^{K_{ij}}d_{ijk}=1$ (relative split of precision across queries sums to 1); (R2) for every block $j$, summing $c_{ij}$ over the directed path $P(1,Ij)$ from the root (US) down to block $j$ gives 1.
 
 > [!theorem] Theorem 2 (TDA satisfies zCDP)

@@ -53,7 +53,9 @@ A BNN's predictions are the Bayesian model average (BMA) $p(y\mid x,\mathcal D)=
 ### Hyperparameters
 
 > [!definition] Trajectory length rule (eq. 2)
-> $$\hat\tau=\frac{\pi\,\alpha_{\text{prior}}}{2},$$
+> $$
+> \hat\tau=\frac{\pi\,\alpha_{\text{prior}}}{2},
+> $$
 > where $\alpha_{\text{prior}}$ is the prior standard deviation of the weights. For a spherical Gaussian target $N(0,\alpha^2I)$ the Hamiltonian is a set of independent harmonic oscillators with period $2\pi\alpha$, so $\tau=\pi\alpha/2$ is a quarter-turn that swaps position and momentum; HMC with small step size then yields exact samples. The authors argue the prior sets the posterior scale in large BNNs (checked empirically in Appendix C).
 ^def-hmc-trajectory-length
 

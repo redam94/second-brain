@@ -42,7 +42,9 @@ This folder ingests the linear-Gaussian core of Särkkä (2013), *Bayesian Filte
 
 > [!abstract] The recursive pipeline
 > The general probabilistic state-space model (Särkkä Def. 4.1) is
-> $$\mathbf{x}_k \sim p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad \mathbf{y}_k \sim p(\mathbf{y}_k \mid \mathbf{x}_k).$$
+> $$
+> \mathbf{x}_k \sim p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad \mathbf{y}_k \sim p(\mathbf{y}_k \mid \mathbf{x}_k).
+> $$
 > The **Bayesian filtering equations** (Särkkä Thm. 4.1) compute the filtering distribution recursively:
 > - **Predict** (Chapman–Kolmogorov): $p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}) = \int p(\mathbf{x}_k \mid \mathbf{x}_{k-1})\, p(\mathbf{x}_{k-1} \mid \mathbf{y}_{1:k-1})\, \mathrm{d}\mathbf{x}_{k-1}$
 > - **Update** (Bayes): $p(\mathbf{x}_k \mid \mathbf{y}_{1:k}) = \tfrac{1}{Z_k}\, p(\mathbf{y}_k \mid \mathbf{x}_k)\, p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1})$
@@ -59,7 +61,9 @@ This folder ingests the linear-Gaussian core of Särkkä (2013), *Bayesian Filte
 ## Examples
 
 The running example across these notes is the **Gaussian random walk plus noise** (local level model), Särkkä Examples 4.1, 4.2, 8.1, 12.1:
-$$x_k = x_{k-1} + q_{k-1}, \quad q_{k-1}\sim\mathcal{N}(0,Q); \qquad y_k = x_k + r_k, \quad r_k\sim\mathcal{N}(0,R).$$
+$$
+x_k = x_{k-1} + q_{k-1}, \quad q_{k-1}\sim\mathcal{N}(0,Q); \qquad y_k = x_k + r_k, \quad r_k\sim\mathcal{N}(0,R).
+$$
 It is filtered in [[The Kalman Filter]], smoothed in [[The RTS Smoother]], and has its noise variance $R$ inferred in [[Marginal Likelihood via the Kalman Filter]]. This is the simplest BSTS state component.
 
 ## Connections

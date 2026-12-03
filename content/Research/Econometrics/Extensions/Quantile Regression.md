@@ -13,7 +13,7 @@ tags:
 source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 folder: "Econometrics/Extensions"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 7, pp. 203-219"
 depends_on:
   - "[[Regression and the CEF]]"

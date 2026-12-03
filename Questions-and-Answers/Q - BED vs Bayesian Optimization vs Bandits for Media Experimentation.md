@@ -108,7 +108,7 @@ They are layers, not rivals: run **BED/BO periodically** to (re)learn the respon
 
 ## Gaps
 
-- ~~No dedicated note on multi-armed bandits, Thompson sampling, UCB1, or contextual bandits.~~ **Resolved (2026-07-03):** Russo et al. (2018), *A Tutorial on Thompson Sampling*, ingested as [[Multi-Armed Bandits and Thompson Sampling/_Index|Multi-Armed Bandits and Thompson Sampling]] (6 notes: overview, algorithm, UCB/greedy alternatives, regret bounds, contextual/linear bandits, approximate sampling & practical extensions).
+- ~~No dedicated note on multi-armed bandits, Thompson sampling, UCB1, or contextual bandits.~~ **Resolved (2026-07-03):** Russo et al. (2018), *A Tutorial on Thompson Sampling*, ingested as [[Research/Bayesian Experimental Design/Multi-Armed Bandits and Thompson Sampling/_Index|Multi-Armed Bandits and Thompson Sampling]] (6 notes: overview, algorithm, UCB/greedy alternatives, regret bounds, contextual/linear bandits, approximate sampling & practical extensions).
 - ~~No note on regret bounds~~ (cumulative vs. Bayesian regret). **Resolved:** see [[Regret Bounds for Thompson Sampling]] (Lai-Robbins asymptotic bound, instance-independent and eluder-dimension bounds, information-ratio analysis).
 - **BO↔RL relationship** is only mentioned in passing in [[Further Topics in Global Optimisation]]; the bandit-side analog, **PSRL/deep exploration**, is now covered in [[Approximate Thompson Sampling and Practical Extensions]], but a note bridging BO and RL directly is still missing.
 - **Still open**: no note formalizes **information-directed sampling** (Russo & Van Roy 2014a/2018a) as a standalone method beyond its mention in [[Regret Bounds for Thompson Sampling]] — worth a dedicated note if the vault ingests that line of work further.

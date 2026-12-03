@@ -38,7 +38,9 @@ In QED the gauge group is U(1) — an abelian group where transformations commut
 For a gauge field with Lie group generators $T^a$ satisfying $[T^a, T^b] = if^{abc}T^c$, the **field strength tensor** is:
 
 > [!definition] Non-Abelian Field Strength Tensor
-> $$F_{\mu\nu}^a = \partial_\mu A_\nu^a - \partial_\nu A_\mu^a + g\sum_{b,c}f^{abc}A_\mu^b A_\nu^c$$
+> $$
+> F_{\mu\nu}^a = \partial_\mu A_\nu^a - \partial_\nu A_\mu^a + g\sum_{b,c}f^{abc}A_\mu^b A_\nu^c
+> $$
 > where $f^{abc}$ are the **structure constants** of the Lie algebra. The extra non-linear term $gf^{abc}A_\mu^b A_\nu^c$ (absent in QED) leads to gauge boson self-interactions.
 ^def-field-strength-tensor
 
@@ -48,9 +50,13 @@ In differential geometry notation: $\mathbf{F} = d\mathbf{A} + \mathbf{A}\wedge\
 
 > [!theorem] Yang–Mills Action
 > The Lagrangian for the gauge field alone (the kinetic term for gauge bosons) is:
-> $$\mathcal{L}_\text{gf} = -\frac{1}{2}\text{tr}(F^{\mu\nu}F_{\mu\nu}) = -\frac{1}{4}F^{a\mu\nu}F_{\mu\nu}^a$$
+> $$
+> \mathcal{L}_\text{gf} = -\frac{1}{2}\text{tr}(F^{\mu\nu}F_{\mu\nu}) = -\frac{1}{4}F^{a\mu\nu}F_{\mu\nu}^a
+> $$
 > The full gauge-invariant Lagrangian is:
-> $$\mathcal{L} = \mathcal{L}_\text{loc} + \mathcal{L}_\text{gf} = \mathcal{L}_\text{global} + \mathcal{L}_\text{int} + \mathcal{L}_\text{gf}$$
+> $$
+> \mathcal{L} = \mathcal{L}_\text{loc} + \mathcal{L}_\text{gf} = \mathcal{L}_\text{global} + \mathcal{L}_\text{int} + \mathcal{L}_\text{gf}
+> $$
 ^thm-yang-mills-action
 
 In differential geometry: $\frac{1}{4g^2}\int\text{tr}[\star F\wedge F]$ where $\star$ is the Hodge star operator.
@@ -63,7 +69,9 @@ In non-abelian gauge theories, the $f^{abc}A_\mu^bA_\nu^c$ term in $F_{\mu\nu}^a
 
 > [!definition] Standard Model Gauge Group
 > The Standard Model is a non-abelian gauge theory with gauge group:
-> $$\text{SU}(3) \times \text{SU}(2) \times \text{U}(1)$$
+> $$
+> \text{SU}(3) \times \text{SU}(2) \times \text{U}(1)
+> $$
 > **Gauge bosons (12 total)**:
 > - **U(1)**: 1 gauge boson → photon $\gamma$ (after symmetry breaking)
 > - **SU(2)**: 3 gauge bosons → $W^+$, $W^-$, $Z^0$ (after symmetry breaking)
@@ -100,7 +108,9 @@ A classical gauge symmetry can be **broken by quantum corrections** — this is 
 
 > [!definition] Wilson Loop
 > A gauge-invariant observable along a closed path $\gamma$:
-> $$W(\gamma) = \chi^{(\rho)}\left(\mathcal{P}\left\{e^{\oint_\gamma A}\right\}\right)$$
+> $$
+> W(\gamma) = \chi^{(\rho)}\left(\mathcal{P}\left\{e^{\oint_\gamma A}\right\}\right)
+> $$
 > where $\chi^{(\rho)}$ is the character of representation $\rho$ and $\mathcal{P}$ is path ordering. Wilson loops are the basic gauge-invariant observables in lattice gauge theory.
 ^def-wilson-loop
 

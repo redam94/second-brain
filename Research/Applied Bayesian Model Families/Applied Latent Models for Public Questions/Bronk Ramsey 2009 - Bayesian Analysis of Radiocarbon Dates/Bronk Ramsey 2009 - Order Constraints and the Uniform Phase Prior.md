@@ -45,7 +45,9 @@ A chronological model needs priors for sets of events. The paper builds these in
 
 > [!definition] Uniform phase model (Eqs. 14-16)
 > Let $t_a$ (start) and $t_b$ (end) be boundary events with $p(t_a,t_b)\propto p_H(t_a,t_b)$; the span $t_b-t_a$ then has a uniform prior on $(0,\infty)$. Each of the $n$ events lies uniformly between them: $p(t_i\mid t_a,t_b)=p_H(t_a,t_i,t_b)/(t_b-t_a)$ (Eq. 15). The joint prior is
-> $$p(\mathbf t)\propto\prod_i\frac{p_H(t_a,t_i,t_b)}{(t_b-t_a)}=\frac{\prod_i p_H(t_a,t_i,t_b)}{(t_b-t_a)^n}\quad\text{(Eq. 16)}.$$
+> $$
+> p(\mathbf t)\propto\prod_i\frac{p_H(t_a,t_i,t_b)}{(t_b-t_a)}=\frac{\prod_i p_H(t_a,t_i,t_b)}{(t_b-t_a)^n}\quad\text{(Eq. 16)}.
+> $$
 > The *effective prior for the span of all the events is constant*: the model does not favour short or long phases. The assumption is that events are equally likely anywhere between start and end.
 ^def-uniform-phase
 

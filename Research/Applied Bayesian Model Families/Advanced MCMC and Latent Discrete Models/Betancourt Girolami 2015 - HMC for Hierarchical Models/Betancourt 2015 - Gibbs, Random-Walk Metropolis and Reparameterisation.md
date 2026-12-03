@@ -46,7 +46,9 @@ Deterministic methods (nested Laplace and related work, refs [3]-[5]) can be pow
 
 > [!definition] Non-centred parameterisation (ref [10]; Figure 4)
 > Factor the dependence into a deterministic transformation: for the one-way normal apply location and scale reparameterisations
-> $$y_i\sim\mathcal N(\vartheta_i\tau+\mu,\sigma_i^2),\qquad\vartheta_i\sim\mathcal N(0,1).$$
+> $$
+> y_i\sim\mathcal N(\vartheta_i\tau+\mu,\sigma_i^2),\qquad\vartheta_i\sim\mathcal N(0,1).
+> $$
 > This exchanges a direct $\phi$-$\theta$ dependence for a $\phi$-$y$ dependence: conditioned on the data, $\vartheta$ and $\phi$ are independent. When the data are not very constraining ($\sigma_i^2$ large) the joint is nearly isotropic and both Metropolis and Gibbs improve.
 ^def-non-centered
 

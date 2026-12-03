@@ -85,7 +85,9 @@ Every node in the interior of a path (not treatment or outcome endpoints) partic
 
 ### Fork
 
-$$A \leftarrow B \rightarrow C$$
+$$
+A \leftarrow B \rightarrow C
+$$
 
 $B$ is a **common cause** of $A$ and $C$ — a confounder. Conditioning on $B$ **blocks** the path; leaving $B$ unconditioned leaves the path **open**.
 
@@ -100,7 +102,9 @@ $B$ is a **common cause** of $A$ and $C$ — a confounder. Conditioning on $B$ *
 
 ### Chain
 
-$$A \rightarrow B \rightarrow C$$
+$$
+A \rightarrow B \rightarrow C
+$$
 
 $B$ is a **mediator** — it transmits the causal effect of $A$ on $C$. Conditioning on $B$ **blocks** the path (kills the causal transmission); leaving $B$ unconditioned leaves the path **open**.
 
@@ -116,7 +120,9 @@ $B$ is a **mediator** — it transmits the causal effect of $A$ on $C$. Conditio
 
 ### Collider
 
-$$A \rightarrow B \leftarrow C$$
+$$
+A \rightarrow B \leftarrow C
+$$
 
 $B$ is a **collider** — two causal arrows collide at $B$. This is the critical pattern where intuition fails:
 - **Unconditioned**: path is **blocked** (no spurious association between $A$ and $C$).
@@ -147,7 +153,9 @@ $B$ is a **collider** — two causal arrows collide at $B$. This is the critical
 
 > [!definition] Backdoor Adjustment Formula
 > To estimate the causal effect of $X$ on $Y$ with confounder $Z$:
-> $$P(Y \mid do(X)) = \sum_z P(Y \mid X, Z = z) \cdot P(Z = z)$$
+> $$
+> P(Y \mid do(X)) = \sum_z P(Y \mid X, Z = z) \cdot P(Z = z)
+> $$
 > The $do(\cdot)$ operator represents an *intervention* (setting $X$ to a value), not mere observation. The right-hand side is expressed entirely in observable quantities.
 ^def-backdoor-formula
 

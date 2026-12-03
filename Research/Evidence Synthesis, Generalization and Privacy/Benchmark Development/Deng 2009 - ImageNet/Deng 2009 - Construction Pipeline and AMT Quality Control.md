@@ -58,7 +58,9 @@ Search-engine image results are only about 10% accurate (Torralba et al., TinyIm
 
 > [!definition] Confidence score table
 > For a synset $s$, let an image receive $a$ "Yes" and $b$ "No" votes. The confidence score is the empirical estimate
-> $$\hat c_s(a,b)\;=\;\widehat{\Pr}\big(\text{image is good}\mid \#Y=a,\ \#N=b\big),$$
+> $$
+> \hat c_s(a,b)\;=\;\widehat{\Pr}\big(\text{image is good}\mid \#Y=a,\ \#N=b\big),
+> $$
 > estimated from the initial heavily-voted sample. An unlabeled candidate is accepted once $\hat c_s(a,b)\ge \tau$ for a predetermined threshold $\tau$, and rejected once the posterior of being good is low enough; otherwise another vote is solicited. ^def-confidence-table
 
 The paper's Figure 7 (right) tabulates these scores for two categories ("Cat" vs "Burmese cat"; the "BCat" column) for different vote splits $(\#Y,\#N)$:
@@ -84,7 +86,9 @@ Reading the table: two "Yes" votes with no "No" already give 0.97 confidence for
 
 > [!example] A Beta-binomial reading of the confidence table
 > A natural model (not in the paper; offered here as an interpretation) treats each worker as an independent noisy judge with sensitivity $p_1$ (says Yes when image is good) and false-positive rate $p_0$ (says Yes when image is bad), with prior probability $\pi$ that a random candidate is good. Then for $a$ Yes and $b$ No votes
-> $$\Pr(\text{good}\mid a,b)=\frac{\pi\,p_1^{a}(1-p_1)^{b}}{\pi\,p_1^{a}(1-p_1)^{b}+(1-\pi)\,p_0^{a}(1-p_0)^{b}}.$$
+> $$
+> \Pr(\text{good}\mid a,b)=\frac{\pi\,p_1^{a}(1-p_1)^{b}}{\pi\,p_1^{a}(1-p_1)^{b}+(1-\pi)\,p_0^{a}(1-p_0)^{b}}.
+> $$
 > Harder synsets correspond to $p_1$ closer to $p_0$, so more votes are needed to reach any fixed confidence. With $\pi=0.1$ (search-engine precision), $p_1=0.9$, $p_0=0.2$: one Yes gives $0.09/(0.09+0.18)=0.33$; two Yes give $0.081/(0.081+0.036)=0.69$; three Yes give $0.0729/(0.0729+0.0072)=0.91$ (numbers illustrative, not from the paper). For a hard synset with $p_1=0.6,\ p_0=0.4$ three Yes votes reach only about 0.27, which is why harder synsets need many more votes. ^ex-vote-posterior
 
 ```python

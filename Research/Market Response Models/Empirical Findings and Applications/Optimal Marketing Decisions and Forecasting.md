@@ -9,12 +9,13 @@ tags:
   - topic/optimization
   - topic/forecasting
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 source: "Hanssens, Parsons & Schultz (2001) Chs. 9-10"
 chapter: "9-10"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 9, pp. 357-403"
 depends_on:
   - "[[Advertising and Promotion Effects]]"
@@ -40,14 +41,18 @@ used_by:
 > [!theorem] Dorfman-Steiner Optimality Condition
 > For a profit-maximizing firm with margin $m$ and sales response $Q(A)$:
 >
-> $$\max_A \Pi = (P - c) Q(A) - A$$
+> $$
+> \max_A \Pi = (P - c) Q(A) - A
+> $$
 >
 > First-order condition: $(P-c) \frac{\partial Q}{\partial A} = 1$
 >
 > Rearranging with the advertising elasticity $\eta_{QA} = \frac{\partial Q}{\partial A}\frac{A}{Q}$: $(P-c)\,\eta_{QA}\,\frac{Q}{A} = 1$, so $\frac{A}{(P-c)Q} = \eta_{QA}$ — advertising as a share of *gross margin* equals the advertising elasticity.
 >
 > Dividing by revenue $S = PQ$ instead, with $m = P - c$ the unit margin, gives the **optimal advertising-to-sales ratio**:
-> $$\frac{A^*}{S^*} = \eta_{QA} \cdot \frac{m}{P} = \frac{\eta_{QA}}{\eta_{QP}}$$
+> $$
+> \frac{A^*}{S^*} = \eta_{QA} \cdot \frac{m}{P} = \frac{\eta_{QA}}{\eta_{QP}}
+> $$
 >
 > where $\eta_{QP}$ is the absolute price elasticity and the last step uses the optimal-pricing (Lerner) condition $\frac{P-c}{P} = \frac{1}{\eta_{QP}}$. The optimal advertising-to-sales ratio equals the ratio of advertising elasticity to price elasticity. With $\eta_{QA} = 0.10$ and $\eta_{QP} = 2.5$: optimal A/S = 4%.
 > ^thm-dorfman-steiner
@@ -58,9 +63,13 @@ For the ADBUDG response function $Q = \beta_0 + (\beta_1 - \beta_0) A^{\beta_2}/
 
 Set marginal profit = marginal cost of advertising:
 
-$$m \cdot \frac{\partial Q}{\partial A} = 1$$
+$$
+m \cdot \frac{\partial Q}{\partial A} = 1
+$$
 
-$$m(\beta_1 - \beta_0) \frac{\beta_2 \beta_3^{\beta_2} A^{\beta_2-1}}{(\beta_3^{\beta_2} + A^{\beta_2})^2} = 1$$
+$$
+m(\beta_1 - \beta_0) \frac{\beta_2 \beta_3^{\beta_2} A^{\beta_2-1}}{(\beta_3^{\beta_2} + A^{\beta_2})^2} = 1
+$$
 
 Solved numerically. The ADBUDG parameters are calibrated from managerial judgments (current sales, saturation, zero-advertising baseline, midpoint advertising) making the optimization directly actionable.
 
@@ -68,11 +77,15 @@ Solved numerically. The ADBUDG parameters are calibrated from managerial judgmen
 
 For dynamic systems, optimal advertising over time solves:
 
-$$\max_{A_t} \sum_{t=0}^T \rho^t [(P-c)Q_t - A_t]$$
+$$
+\max_{A_t} \sum_{t=0}^T \rho^t [(P-c)Q_t - A_t]
+$$
 
 subject to the state equation (goodwill dynamics):
 
-$$G_t = A_t + \lambda G_{t-1}$$
+$$
+G_t = A_t + \lambda G_{t-1}
+$$
 
 and $Q_t = f(G_t)$.
 
@@ -82,7 +95,9 @@ and $Q_t = f(G_t)$.
 
 For Nash equilibrium in price competition (Bertrand-Nash):
 
-$$P^*_i = \frac{c_i \eta_{ii}}{\eta_{ii} + 1} + \frac{\text{competitive adjustments}}{\eta_{ii} + 1}$$
+$$
+P^*_i = \frac{c_i \eta_{ii}}{\eta_{ii} + 1} + \frac{\text{competitive adjustments}}{\eta_{ii} + 1}
+$$
 
 Cross-price effects shift the Nash equilibrium prices. Markets with higher cross-price elasticities equilibrate at lower prices (more competitive).
 
@@ -90,7 +105,9 @@ Cross-price effects shift the Nash equilibrium prices. Markets with higher cross
 
 With multiplicative response $Q = K \cdot A^{\alpha} P^{-\beta} D^{\gamma}$, optimal conditions yield:
 
-$$\frac{A^*}{S^*} = \alpha m = \frac{\alpha}{\beta}, \quad \frac{d^*}{S^*} = \gamma m = \frac{\gamma}{\beta}, \quad P^* = \frac{c\beta}{\beta - 1}$$
+$$
+\frac{A^*}{S^*} = \alpha m = \frac{\alpha}{\beta}, \quad \frac{d^*}{S^*} = \gamma m = \frac{\gamma}{\beta}, \quad P^* = \frac{c\beta}{\beta - 1}
+$$
 
 where $d$ is distribution spending and $m = (P-c)/P$ is the margin ratio, which equals $1/\beta$ at the optimal price. (The first-order condition $(P-c)\,\alpha\,Q/A = 1$ gives $A = \alpha (P-c) Q$, hence $A/S = \alpha m$ — the multi-instrument form of the Dorfman–Steiner result above. Corrected 2026-09-18; an earlier version of this note had $\alpha/m$.)
 

@@ -39,25 +39,35 @@ Appendix 1 gives the entire formal basis. Notation follows the paper (not metafo
 
 > [!definition] DerSimonian-Laird estimate
 > Fixed-effects weights $w_i=1/\hat\epsilon_i^2$, fixed-effects estimate $\hat y_F=\sum w_iy_i/\sum w_i$, heterogeneity statistic $Q=\sum w_i(y_i-\hat y_F)^2$ and
-> $$\hat\tau^2=\max\!\left(0,\ \frac{Q-(k-1)}{\sum w_i-\sum w_i^2/\sum w_i}\right).$$
+> $$
+> \hat\tau^2=\max\!\left(0,\ \frac{Q-(k-1)}{\sum w_i-\sum w_i^2/\sum w_i}\right).
+> $$
 > Random-effects weights $w_i^\tau=1/(\hat\epsilon_i^2+\hat\tau^2)$, estimate $\hat y_R=\sum w_i^\tau y_i/\sum w_i^\tau$. DL variance and test:
-> $$\text{var}_{DL}=\frac{1}{\sum w_i^\tau},\qquad z=\hat y_R/\sqrt{\text{var}_{DL}}\ \sim N(0,1),\quad CI=\hat y_R\pm1.96\sqrt{\text{var}_{DL}}.$$
+> $$
+> \text{var}_{DL}=\frac{1}{\sum w_i^\tau},\qquad z=\hat y_R/\sqrt{\text{var}_{DL}}\ \sim N(0,1),\quad CI=\hat y_R\pm1.96\sqrt{\text{var}_{DL}}.
+> $$
 > (The formula for $\hat\tau^2$ is the DerSimonian-Laird (1986) moment estimator, see [[Viechtbauer 2010 - tau2 Estimators, Q-Test and Heterogeneity Statistics]].)
 ^def-dl-intHout
 
 > [!definition] HKSJ estimate (Hartung 1999; Hartung and Knapp 2001a,b; Sidik and Jonkman 2002)
 > Same $\hat y_R$ and $w_i^\tau$, but
-> $$\text{var}_{HKSJ}=\frac{\sum_{i=1}^kw_i^\tau\,(y_i-\hat y_R)^2}{(k-1)\sum_{i=1}^kw_i^\tau},\qquad t=\hat y_R/\sqrt{\text{var}_{HKSJ}}\sim t_{k-1},\quad CI=\hat y_R\pm t_{k-1,\,0.975}\sqrt{\text{var}_{HKSJ}}.$$
+> $$
+> \text{var}_{HKSJ}=\frac{\sum_{i=1}^kw_i^\tau\,(y_i-\hat y_R)^2}{(k-1)\sum_{i=1}^kw_i^\tau},\qquad t=\hat y_R/\sqrt{\text{var}_{HKSJ}}\sim t_{k-1},\quad CI=\hat y_R\pm t_{k-1,\,0.975}\sqrt{\text{var}_{HKSJ}}.
+> $$
 ^def-hksj
 
 > [!theorem] HKSJ as a rescaled DL variance
-> $$\text{var}_{HKSJ}=q\cdot\text{var}_{DL},\qquad q=\frac{1}{k-1}\sum_{i=1}^kw_i^\tau(y_i-\hat y_R)^2 .$$
+> $$
+> \text{var}_{HKSJ}=q\cdot\text{var}_{DL},\qquad q=\frac{1}{k-1}\sum_{i=1}^kw_i^\tau(y_i-\hat y_R)^2 .
+> $$
 > *Proof.* Divide $\text{var}_{HKSJ}$ by $1/\sum w_i^\tau$. $\square$
 > Consequences (interpretation added in this vault, not stated in the paper): (i) $q$ is the random-effects heterogeneity statistic per degree of freedom; if the model fits ($\tau$ estimated well) its expectation is about 1 and HKSJ is close to DL apart from the $t$-quantile; (ii) when $\tau^2$ is underestimated (typical with small $k$) $q>1$ and HKSJ widens the interval; (iii) the weights enter only as ratios, so HKSJ can be computed from DL weights reported as percentages ("Sum = 100"), which is what enables the conversion in [[IntHout 2014 - Converting DL Results to HKSJ Worked Examples]]; (iv) the paper does not truncate $q$ at 1, so $\text{var}_{HKSJ}<\text{var}_{DL}$ is possible (observed in Example 2 where HKSJ's CI is slightly narrower).
 ^thm-hksj-scaling
 
 > [!definition] Heterogeneity measure $I^2$ (Higgins and Thompson 2002)
-> $$I^2=\frac{Q-(k-1)}{Q},\qquad\text{population form}\quad I^2=\frac{\tau^2}{\tau^2+\epsilon^2},$$
+> $$
+> I^2=\frac{Q-(k-1)}{Q},\qquad\text{population form}\quad I^2=\frac{\tau^2}{\tau^2+\epsilon^2},
+> $$
 > where $\epsilon^2$ is the within-study variance of a "typical" study (Borenstein et al. 2009). Used in the simulations to set $\tau^2=\epsilon^2I^2/(1-I^2)$ ([[IntHout 2014 - Simulation Design]]).
 ^def-i2-intHout
 

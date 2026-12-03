@@ -41,20 +41,30 @@ aliases:
 
 > [!definition] Wiener-process prior for quadrature
 > Take zero prior mean $m(x)=0$ and the covariance
-> $$ k(x,x')=\theta^2\big(\min(x,x')-\chi\big),\qquad \theta\in\mathbb R_+,\ \chi\in\mathbb R,\ \chi<a, $$
+> $$
+> k(x,x')=\theta^2\big(\min(x,x')-\chi\big),\qquad \theta\in\mathbb R_+,\ \chi\in\mathbb R,\ \chi<a,
+> $$
 > giving $p(f)=\mathcal{GP}\big(f;\,0,\ \theta^2(\min(x,x')-\chi)\big)$. This is the **Wiener process** with starting time $\chi$ and intensity $\theta$ — a very broad prior whose samples are (almost surely) continuous but nowhere differentiable.
 > ^def-wiener-prior
 
 For ordered nodes $X=[x_1,\dots,x_N]$ with $a\le x_i\le b$, and writing step sizes $\delta_i=x_{i+1}-x_i$, the BQ ingredients (see [[Bayesian Quadrature]] ^def-three-integrals) evaluate to $\mathfrak m_0=0$ and
-$$ \mathfrak K=\iint_a^b k(x,x')\,\mathrm dx\,\mathrm dx' = \theta^2\Big(\tfrac13 b^3 - a^2 b + \tfrac23 a^3 - \chi(b-a)^2\Big), $$
-$$ \ell(x_i)=\int_a^b k(x,x_i)\,\mathrm dx = \theta^2\Big(x_i b - \tfrac12(a^2+x_i^2) - \chi(b-a)\Big)\quad\text{(using }a\le x_i\le b). $$
+$$
+\mathfrak K=\iint_a^b k(x,x')\,\mathrm dx\,\mathrm dx' = \theta^2\Big(\tfrac13 b^3 - a^2 b + \tfrac23 a^3 - \chi(b-a)^2\Big),
+$$
+$$
+\ell(x_i)=\int_a^b k(x,x_i)\,\mathrm dx = \theta^2\Big(x_i b - \tfrac12(a^2+x_i^2) - \chi(b-a)\Big)\quad\text{(using }a\le x_i\le b).
+$$
 
 ### Derivation: the trapezoidal rule as posterior mean
 
 The cleanest route is to note that the GP posterior mean over $f$ is a weighted sum of kernel functions at the nodes:
-$$ \mathbb E_{p(f\mid Y)}\big(f(x)\big)=k_{xX}\underbrace{k_{XX}^{-1}Y}_{=:\alpha}=\sum_i k(x,x_i)\,\alpha_i. \tag{11.3} $$
+$$
+\mathbb E_{p(f\mid Y)}\big(f(x)\big)=k_{xX}\underbrace{k_{XX}^{-1}Y}_{=:\alpha}=\sum_i k(x,x_i)\,\alpha_i. \tag{11.3}
+$$
 Each $k(x,x_i)=\theta^2(\min(x,x_i)-\chi)$ is **piecewise linear** in $x$ with a single kink (non-differentiable point) at $x=x_i$. A sum of such functions is piecewise linear with kinks only at the nodes $X$. Since this posterior mean must interpolate the data (pass through the $N$ points $(x_i,y_i)$, as observations are noise-free), and there is a unique piecewise-linear interpolant through $N$ points, the posterior mean is exactly the **linear spline** connecting the evaluations. For $a\le x_i<x<x_{i+1}\le b$ (assuming $x_1=a$, $x_N=b$):
-$$ \mathbb E_{p(f\mid Y)}\big(f(x)\big)=f(x_i)+\frac{x-x_i}{\delta_i}\big(f(x_{i+1})-f(x_i)\big). $$
+$$
+\mathbb E_{p(f\mid Y)}\big(f(x)\big)=f(x_i)+\frac{x-x_i}{\delta_i}\big(f(x_{i+1})-f(x_i)\big).
+$$
 The expected value of the integral is the integral of the expected value (Fubini):
 $$
 \mathbb E_{p(f\mid Y)}\Big(\int_a^b f(x)\,\mathrm dx\Big)=\int_a^b \mathbb E\big(f(x)\big)\,\mathrm dx = \sum_{i=1}^{N-1}\frac{\delta_i}{2}\big(f(x_{i+1})+f(x_i)\big). \tag{11.4}
@@ -70,23 +80,35 @@ The trapezoidal rule is therefore *literally* Bayesian quadrature: a foundationa
 ### The trapezoidal error estimate
 
 The novelty over the classical rule is a computable error bar. The posterior variance (from [[Bayesian Quadrature]] ^thm-bq-posterior), which as always **does not depend on the collected values $y_i$**, evaluates for the Wiener prior to
-$$ \mathfrak v=\operatorname{var}_{p(f\mid Y,X)}(F)=\iint_a^b \mathbb V(x,x')\,\mathrm dx\,\mathrm dx' = \frac{\theta^2}{12}\sum_{i=1}^{N-1}\delta_i^3. \tag{11.8} $$
+$$
+\mathfrak v=\operatorname{var}_{p(f\mid Y,X)}(F)=\iint_a^b \mathbb V(x,x')\,\mathrm dx\,\mathrm dx' = \frac{\theta^2}{12}\sum_{i=1}^{N-1}\delta_i^3. \tag{11.8}
+$$
 Minimising this over step sizes (subject to endpoints on the boundary) is achieved by the **equidistant grid** — so the regular grid is the *maximally informative* (variance-minimising) design, motivated probabilistically without any appeal to classical analysis. On an equidistant grid $\delta_i=(b-a)/(N-1)$,
-$$ \operatorname{var}(F)=\frac{\theta^2(b-a)^3}{12(N-1)^2}, \qquad \operatorname{std}(F)=\sqrt{\operatorname{var}(F)}\in\mathcal O(N^{-1}), $$
+$$
+\operatorname{var}(F)=\frac{\theta^2(b-a)^3}{12(N-1)^2}, \qquad \operatorname{std}(F)=\sqrt{\operatorname{var}(F)}\in\mathcal O(N^{-1}),
+$$
 contracting faster than the Monte Carlo $\mathcal O(N^{-1/2})$ (see [[Convergence and Priors in Bayesian Quadrature]]).
 
 ### Equivalent derivation as a Kalman filter (O(N) cost)
 
 The joint inference on $(f,F)$ under the Wiener model can equivalently be phrased as a **Kalman filter** (see [[Bayesian Filtering and Smoothing]] and [[Gauss-Markov Processes and SDEs]]), which (a) gives an alternative proof of Theorem 11.1, (b) yields the posterior variance on $F$, and (c) proves the probabilistic method costs the *same* as the classical one. Define the antiderivative $F_x=\int_a^x f(\tilde x)\,\mathrm d\tilde x$ and the state $z(x)=[F_x,\ f_x]^\top$. The Wiener prior is the linear SDE
-$$ \mathrm dz(x)=Fz(x)\,\mathrm dx + L\,\mathrm d\omega_t,\qquad F=\begin{bmatrix}0&1\\0&0\end{bmatrix},\ L=\begin{bmatrix}0\\\theta\end{bmatrix},\ z(\chi)=\begin{bmatrix}0\\0\end{bmatrix}, $$
+$$
+\mathrm dz(x)=Fz(x)\,\mathrm dx + L\,\mathrm d\omega_t,\qquad F=\begin{bmatrix}0&1\\0&0\end{bmatrix},\ L=\begin{bmatrix}0\\\theta\end{bmatrix},\ z(\chi)=\begin{bmatrix}0\\0\end{bmatrix},
+$$
 whose discrete-time transition (step $\delta_i$) has
-$$ A_i=\begin{bmatrix}1&\delta_i\\0&1\end{bmatrix},\qquad Q_i=\theta^2\begin{bmatrix}\delta_i^3/3&\delta_i^2/2\\\delta_i^2/2&\delta_i\end{bmatrix}. $$
+$$
+A_i=\begin{bmatrix}1&\delta_i\\0&1\end{bmatrix},\qquad Q_i=\theta^2\begin{bmatrix}\delta_i^3/3&\delta_i^2/2\\\delta_i^2/2&\delta_i\end{bmatrix}.
+$$
 With $H=[0\ 1]$ and $R=0$ (exact observations $y_i=f(x_i)$), the Kalman mean/covariance updates simplify to
-$$ m_i=\begin{bmatrix}[m_{i-1}]_1+\tfrac{\delta_i}{2}\big(y_i+[m_{i-1}]_2\big)\\ y_i\end{bmatrix},\qquad P_i=\begin{bmatrix}[P_{i-1}]_{11}+\delta_i^3/12&0\\0&0\end{bmatrix}. \tag{11.6, 11.7}$$
+$$
+m_i=\begin{bmatrix}[m_{i-1}]_1+\tfrac{\delta_i}{2}\big(y_i+[m_{i-1}]_2\big)\\ y_i\end{bmatrix},\qquad P_i=\begin{bmatrix}[P_{i-1}]_{11}+\delta_i^3/12&0\\0&0\end{bmatrix}. \tag{11.6, 11.7}
+$$
 Reading off the first component recovers, by a telescoping sum, exactly the trapezoidal estimate and the variance $\theta^2/12\sum\delta_i^3$:
 
 > [!theorem] Filtering form (Algorithm 11.1 / Exercise 11.2)
-> $$ \mathbb E(F)=\sum_{i=1}^{N-1}\frac{\delta_i}{2}(f_{i+1}+f_i),\qquad \operatorname{var}(F)=\frac{\theta^2}{12}\sum_{i=1}^{N-1}\delta_i^3. $$
+> $$
+> \mathbb E(F)=\sum_{i=1}^{N-1}\frac{\delta_i}{2}(f_{i+1}+f_i),\qquad \operatorname{var}(F)=\frac{\theta^2}{12}\sum_{i=1}^{N-1}\delta_i^3.
+> $$
 > The filter runs in $\mathcal O(N)$ operations — *identical* cost to the classical trapezoidal rule. Adding uncertainty to this computation incurs *no* overhead if one counts evaluations of $f$, and only a small percentage if one counts all arithmetic.
 > ^thm-trapezoid-filter
 
@@ -106,7 +128,9 @@ The most efficient classical family is **Gaussian quadrature**. A quadrature rul
 
 > [!definition] Degenerate polynomial kernel
 > Let $\{\bar\psi_i\}_{i\ge0}$ be $\nu$-orthonormal polynomials, $\nu(\bar\psi_i\bar\psi_j)=\int\bar\psi_i\bar\psi_j\,\mathrm d\nu=\delta_{ij}$. For positive scales $c_0,\dots,c_{q-1}$, set
-> $$ k^q(x,x')=\sum_{i=0}^{q-1}c_i\,\bar\psi_i(x)\,\bar\psi_i(x'). $$
+> $$
+> k^q(x,x')=\sum_{i=0}^{q-1}c_i\,\bar\psi_i(x)\,\bar\psi_i(x').
+> $$
 > The GP $p(f)=\mathcal{GP}(f;0,k^q)$ assumes $f(x)=\sum_i\bar\psi_i(x)v_i$ with weights $v_i\sim\mathcal N(0,c_i)$ i.i.d. — i.e. $f$ is a degree-$(q-1)$ random polynomial.
 > ^def-degenerate-kernel
 

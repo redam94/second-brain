@@ -34,7 +34,9 @@ A discrete flow $z_1=f(z_0)$ has $\log p(z_1)=\log p(z_0)-\log\left|\det\partial
 
 > [!theorem] Theorem 1 (Instantaneous change of variables)
 > Let $z(t)$ be a continuous random variable with density $p(z(t))$ and $dz/dt=f(z(t),t)$, with $f$ uniformly Lipschitz in $z$ and continuous in $t$. Then
-> $$\frac{\partial\log p(z(t))}{\partial t}=-\operatorname{tr}\!\Big(\frac{\partial f}{\partial z(t)}\Big).\tag{8}$$
+> $$
+> \frac{\partial\log p(z(t))}{\partial t}=-\operatorname{tr}\!\Big(\frac{\partial f}{\partial z(t)}\Big).\tag{8}
+> $$
 ^thm-instantaneous-change-of-variables
 
 *Proof sketch (Appendix A).* Write $z(t+\varepsilon)=T_\varepsilon(z(t))$. Assumptions imply unique solutions (Picard) and bounded $f,T_\varepsilon,\partial T_\varepsilon/\partial z$ (z bounded), allowing exchange of limits. Then

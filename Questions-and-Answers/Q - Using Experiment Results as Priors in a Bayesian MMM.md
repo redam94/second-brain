@@ -110,7 +110,9 @@ $\tau_m$ is **transport variance** — how far a true effect in one window sits 
 
 > [!example] What the update does (normal-normal arithmetic as in [[Constructing Priors for Effect Sizes]])
 > MMM-only posterior for the go-dark ROAS of paid social: $3.0\pm1.0$. Geo test: $1.2\pm0.5$. Precision weighting gives
-> $$\frac{3.0/1.0^2+1.2/0.5^2}{1/1.0^2+1/0.5^2}=1.56,\qquad \text{sd}=\sqrt{1/5}=0.45$$
+> $$
+> \frac{3.0/1.0^2+1.2/0.5^2}{1/1.0^2+1/0.5^2}=1.56,\qquad \text{sd}=\sqrt{1/5}=0.45
+> $$
 > Add transport sd $\tau=0.5$ to the experiment ($s^2=0.5$): the mean moves to $1.8$, sd $0.58$. Both answers lie in a region neither source favoured — which is why §5 exists.
 
 ### 4. How wide should $s_e$ be?

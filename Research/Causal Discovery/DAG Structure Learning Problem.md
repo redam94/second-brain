@@ -57,7 +57,9 @@ Any $W \in \mathbb{R}^{d\times d}$ defines a graph as follows.
 
 > [!definition] Definition: Induced graph $\mathsf{G}(W)$ (NOTEARS §2.1)
 > Let $\mathcal{A}(W) \in \{0,1\}^{d\times d}$ be the binary matrix with
-> $$[\mathcal{A}(W)]_{ij} = 1 \iff w_{ij} \neq 0,$$
+> $$
+> [\mathcal{A}(W)]_{ij} = 1 \iff w_{ij} \neq 0,
+> $$
 > and $0$ otherwise. Then $\mathcal{A}(W)$ is the adjacency matrix of a directed graph
 > $\mathsf{G}(W)$. By a slight abuse of notation, $W$ itself is treated as a (weighted) graph.
 ^def-induced-graph
@@ -67,7 +69,9 @@ Any $W \in \mathbb{R}^{d\times d}$ defines a graph as follows.
 Writing $W = [\,w_1 \mid \cdots \mid w_d\,]$ in columns, $W$ defines a linear SEM:
 
 > [!definition] Definition: Linear SEM (NOTEARS §2.1)
-> $$X_j = w_j^T X + z_j, \qquad j = 1,\dots,d,$$
+> $$
+> X_j = w_j^T X + z_j, \qquad j = 1,\dots,d,
+> $$
 > where $X=(X_1,\dots,X_d)$ is the random vector and $z = (z_1,\dots,z_d)$ is a random **noise
 > vector**. Crucially, $z$ is **not** assumed Gaussian. More generally one can use a GLM
 > $\mathbb{E}(X_j \mid X_{\mathrm{pa}(X_j)}) = f(w_j^T X)$ — e.g. logistic regression for binary $X_j$.
@@ -80,7 +84,9 @@ NOTEARS focuses on the **least-squares (LS) loss**, though everything applies to
 > [!definition] Definition: Regularized LS score $F(W)$ (NOTEARS §2.1, Eq. 2)
 > With LS loss $\ell(W;\mathbf{X}) = \frac{1}{2n}\lVert \mathbf{X} - \mathbf{X}W \rVert_F^2$ and
 > $\ell_1$-regularization $\lVert W \rVert_1 = \lVert \mathrm{vec}(W) \rVert_1$ to encourage sparsity:
-> $$F(W) = \ell(W;\mathbf{X}) + \lambda\lVert W \rVert_1 = \frac{1}{2n}\lVert \mathbf{X} - \mathbf{X}W \rVert_F^2 + \lambda\lVert W \rVert_1.$$
+> $$
+> F(W) = \ell(W;\mathbf{X}) + \lambda\lVert W \rVert_1 = \frac{1}{2n}\lVert \mathbf{X} - \mathbf{X}W \rVert_F^2 + \lambda\lVert W \rVert_1.
+> $$
 ^def-score
 
 > [!note] Statistical justification
@@ -94,7 +100,9 @@ NOTEARS focuses on the **least-squares (LS) loss**, though everything applies to
 ### The continuous program (NOTEARS's target)
 
 > [!theorem] Program (3): Continuous score-based DAG learning (NOTEARS §2.1)
-> $$\min_{W\in\mathbb{R}^{d\times d}} F(W) \quad \text{subject to} \quad \mathsf{G}(W) \in \mathbb{D}.$$
+> $$
+> \min_{W\in\mathbb{R}^{d\times d}} F(W) \quad \text{subject to} \quad \mathsf{G}(W) \in \mathbb{D}.
+> $$
 > $F(W)$ is continuous, but the DAG constraint $\mathsf{G}(W)\in\mathbb{D}$ remains combinatorial
 > and is the central obstacle — resolved in [[Smooth Characterization of Acyclicity]].
 ^thm-program3
@@ -102,7 +110,9 @@ NOTEARS focuses on the **least-squares (LS) loss**, though everything applies to
 ### Contrast: the traditional combinatorial program
 
 > [!theorem] Program (4): Traditional combinatorial score-based learning (NOTEARS §2.2)
-> $$\min_{\mathsf{G}} Q(\mathsf{G}) \quad \text{subject to} \quad \mathsf{G} \in \mathbb{D},$$
+> $$
+> \min_{\mathsf{G}} Q(\mathsf{G}) \quad \text{subject to} \quad \mathsf{G} \in \mathbb{D},
+> $$
 > where $Q : \mathbb{D} \to \mathbb{R}$ is a **discrete score** (BDe(u), BGe, BIC, MDL). Program (4)
 > is NP-hard ([Chickering, 1996; Chickering et al., 2004]) owing to the nonconvex, combinatorial
 > acyclicity constraint, whose number of acyclic structures grows superexponentially in $d$

@@ -13,7 +13,7 @@ date_updated: 2026-10-13
 folder: "Research Methodology"
 aliases:
   - "Bayesian approach to multiple comparisons"
-doc_type: concept
+doc_type: paper
 source_location: "p_hacking.pdf pp. 1-14"
 depends_on:
   - "[[Garden of Forking Paths]]"

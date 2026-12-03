@@ -73,4 +73,4 @@ The price of flexibility is that the **number of parameters grows quadratically*
 
 - [[Copula Estimation]] — bivariate / Gaussian-copula estimation; the building-block estimation problem.
 - [[Dependence Measures for Copulas]] — rank correlation / quantile dependence used as edge weights in structure selection.
-- [[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]
+- [[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]

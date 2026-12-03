@@ -37,7 +37,9 @@ The paper draws the distinction sharply: **global** methods "explain the overall
 
 > [!definition] Local (one-at-a-time, OAT) sensitivity
 > Fix all factors at a baseline $x^0$; perturb a single $x_i$ and measure the local response, e.g. the partial derivative
-> $$ S_i^{\text{local}} = \left.\frac{\partial f}{\partial x_i}\right|_{x = x^{0}} \approx \frac{f(x^0 + e_i\,\delta) - f(x^0)}{\delta}. $$
+> $$
+> S_i^{\text{local}} = \left.\frac{\partial f}{\partial x_i}\right|_{x = x^{0}} \approx \frac{f(x^0 + e_i\,\delta) - f(x^0)}{\delta}.
+> $$
 > Cost is just $O(p)$ runs, but the estimate is valid **only in the neighborhood of $x^0$** and **only one direction at a time**.
 
 ^oat-definition

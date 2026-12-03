@@ -42,7 +42,9 @@ Edge effects: simulate on a larger window and cut. Moller & Rasmussen (2005) giv
 ### Inference (Sec. 3.4)
 > [!theorem] Asymptotic normality
 > Ogata (1978): temporal MLEs are asymptotically normal with covariance the inverse expected Fisher information. Rathbun (1996): for spatio-temporal processes, MLEs are consistent and asymptotically normal as $T\to\infty$ under regularity conditions, with covariance estimator
-> $$\hat\Sigma=\Big[\sum_{i=1}^n\frac{\Delta(s_i,t_i)}{\lambda(s_i,t_i)}\Big]^{-1},\qquad \Delta_{kl}=\frac{\dot\lambda_k\dot\lambda_l}{\lambda},\ \dot\lambda_k=\partial\lambda/\partial\theta_k$$
+> $$
+> \hat\Sigma=\Big[\sum_{i=1}^n\frac{\Delta(s_i,t_i)}{\lambda(s_i,t_i)}\Big]^{-1},\qquad \Delta_{kl}=\frac{\dot\lambda_k\dot\lambda_l}{\lambda},\ \dot\lambda_k=\partial\lambda/\partial\theta_k
+> $$
 > (eq. 14 as printed in the review; consult Rathbun 1996 for the exact regularity conditions and estimator before use).
 
 ^thm-asymptotic-normality

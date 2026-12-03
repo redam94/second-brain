@@ -93,7 +93,9 @@ Why it matters: picking the best of $M$ configurations by their holdout score ma
 
 > [!definition] Selection-on-holdout optimism
 > Let $\hat S_m$ be the holdout score (e.g. RMSE) of configuration $m=1,\dots,M$ and $S_m$ its true expected error on future data. The reported winner is $\hat m=\arg\min_m\hat S_m$. Its **optimism** is
-> $$\mathrm{Opt}_M=E\bigl[S_{\hat m}-\hat S_{\hat m}\bigr]\ \ge 0 ,$$
+> $$
+> \mathrm{Opt}_M=E\bigl[S_{\hat m}-\hat S_{\hat m}\bigr]\ \ge 0 ,
+> $$
 > which is zero for $M=1$ (a pre-specified model) and grows with $M$. If all $M$ configurations are equally good ($S_m\equiv S$) and $\hat S_m=S+\sigma_s Z_m$ with independent standard normal $Z_m$, then $\mathrm{Opt}_M=\sigma_s\,E[-\min_m Z_m]$, the expected maximum of $M$ standard normals: $1.54\sigma_s$ at $M=10$ and $2.25\sigma_s$ at $M=50$, growing like $\sqrt{2\ln M}$ as $M\to\infty$ (extreme-value asymptotics, which overstate it at small $M$). Overlapping configurations have correlated scores, which makes the growth slower. The nested protocol removes $\mathrm{Opt}_M$ from the *reported* score because the outer test window is never seen by the selection step.
 ^def-selection-optimism
 
@@ -228,7 +230,9 @@ Many time-series models are judged by a *ranking* rather than a point forecast: 
 - **Report per-origin scores, not just the mean.** With few origins the uncertainty is large. Show the spread or a paired comparison against the baseline at each origin.
 - **Use scale-free metrics across series** (MASE, relative scores aggregated by geometric mean), and proper scores for probabilistic forecasts ([[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]], [[Probabilistic Forecasting - Overview]]).
 - **Score a probabilistic backtest per origin and horizon.** For origins $T\in\mathcal O$ and horizons $h=1,\dots,H$, with predictive CDF $F_{T,h}$ issued at $T$ for $y_{T+h}$:
-$$\overline{S}_h=\frac{1}{|\mathcal O|}\sum_{T\in\mathcal O}S\bigl(F_{T,h},y_{T+h}\bigr),\qquad \text{skill}=1-\frac{\sum_{T,h}S(F^{\text{model}}_{T,h},y_{T+h})}{\sum_{T,h}S(F^{\text{base}}_{T,h},y_{T+h})},$$
+$$
+\overline{S}_h=\frac{1}{|\mathcal O|}\sum_{T\in\mathcal O}S\bigl(F_{T,h},y_{T+h}\bigr),\qquad \text{skill}=1-\frac{\sum_{T,h}S(F^{\text{model}}_{T,h},y_{T+h})}{\sum_{T,h}S(F^{\text{base}}_{T,h},y_{T+h})},
+$$
   where $S$ is CRPS (Gaussian closed form in [[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]]) or the quantile-grid approximation $\operatorname{WQL}=\tfrac{2}{|\mathcal A|}\sum_{\alpha\in\mathcal A}\rho_\alpha\bigl(y-F^{-1}(\alpha)\bigr)$ with pinball loss $\rho_\alpha(u)=\max(\alpha u,(\alpha-1)u)$. Skill $>0$ means the model beats the baseline (seasonal naive). See the [[#^ex-rolling-probabilistic|worked rolling-origin probabilistic backtest]] below.
 - **Report coverage** of predictive intervals over the rolling origins: $\widehat{\text{cov}}_{80}=\frac{1}{|\mathcal O|H}\sum_{T,h}\mathbf 1\{F^{-1}_{T,h}(0.1)\le y_{T+h}\le F^{-1}_{T,h}(0.9)\}$, compared with the nominal 0.80. Scores and coverage are complementary: a sharp but overconfident model can win on CRPS and still undercover. For distribution-free intervals see [[Conformal Prediction - Overview]]; standard conformal guarantees assume exchangeability, which time series violate.
 - When comparing validation schemes by simulation, report Monte Carlo SEs ([[Morris White Crowther 2019 - Simulation Studies (ADEMP) - Overview]]).

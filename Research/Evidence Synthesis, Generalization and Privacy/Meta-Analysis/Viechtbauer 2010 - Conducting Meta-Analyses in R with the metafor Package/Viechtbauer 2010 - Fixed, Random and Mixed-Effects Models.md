@@ -38,21 +38,27 @@ Section 2 of the paper states the models underlying the entire package. It is de
 
 > [!definition] Observed effect model (Eq. 1)
 > For $i=1,\dots,k$ independent studies,
-> $$y_i=\theta_i+e_i,\qquad e_i\sim N(0,v_i),$$
+> $$
+> y_i=\theta_i+e_i,\qquad e_i\sim N(0,v_i),
+> $$
 > where $y_i$ is the observed effect, $\theta_i$ the unknown true effect of study $i$, $e_i$ the sampling error and $v_i$ the sampling variance, **assumed known**. The $y_i$ are assumed unbiased, normally distributed estimates of $\theta_i$. A bias-correcting, normalizing or variance-stabilising transformation may be needed (log for odds ratios, Fisher's $r$-to-$z$ for correlations; see [[Viechtbauer 2010 - Effect Size Measures and escalc]]).
 ^def-sampling-model
 
 ### Random-effects model
 
 > [!definition] Random-effects model (Eq. 2)
-> $$\theta_i=\mu+u_i,\qquad u_i\sim N(0,\tau^2),$$
+> $$
+> \theta_i=\mu+u_i,\qquad u_i\sim N(0,\tau^2),
+> $$
 > so marginally $y_i\sim N(\mu,\,v_i+\tau^2)$. $\mu$ is the average true effect and $\tau^2$ the total amount of heterogeneity among true effects. If $\tau^2=0$ then $\theta_1=\dots=\theta_k\equiv\theta$ and $\mu=\theta$.
 ^def-random-effects-model
 
 ### Mixed-effects model
 
 > [!definition] Mixed-effects model / meta-regression (Eq. 3)
-> $$\theta_i=\beta_0+\beta_1x_{i1}+\dots+\beta_{p'}x_{ip'}+u_i,\qquad u_i\sim N(0,\tau^2),$$
+> $$
+> \theta_i=\beta_0+\beta_1x_{i1}+\dots+\beta_{p'}x_{ip'}+u_i,\qquad u_i\sim N(0,\tau^2),
+> $$
 > with $x_{ij}$ the value of moderator $j$ for study $i$ ($p'$ moderators, $p=p'+1$ coefficients with intercept). Now $\tau^2$ is the **residual** heterogeneity, the variability of true effects not accounted for by the moderators. Categorical moderators enter by dummy coding.
 ^def-mixed-effects-model
 
@@ -60,7 +66,9 @@ Section 2 of the paper states the models underlying the entire package. It is de
 
 > [!definition] Fixed-effects targets (Eq. 4-5)
 > With weighted least squares and typical weights $w_i=1/v_i$, the fixed-effects model estimates the weighted average of the true effects,
-> $$\bar\theta_w=\frac{\sum_i w_i\theta_i}{\sum_i w_i}.$$
+> $$
+> \bar\theta_w=\frac{\sum_i w_i\theta_i}{\sum_i w_i}.
+> $$
 > With unweighted least squares it estimates the simple average $\bar\theta_u=\sum_i\theta_i/k$ (Laird and Mosteller 1990).
 ^def-fixed-effects-targets
 

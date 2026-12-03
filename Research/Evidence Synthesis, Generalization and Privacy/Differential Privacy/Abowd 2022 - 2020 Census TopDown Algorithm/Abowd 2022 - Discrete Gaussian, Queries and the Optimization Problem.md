@@ -39,7 +39,9 @@ Section 6.1-6.4 sets up the formalism: the mechanism and its privacy theorem, co
 
 > [!definition] Definition 4: discrete Gaussian distribution
 > For $\mu,\sigma\in\mathbb R$, $\sigma>0$, the discrete Gaussian $\mathcal N_{\mathbb Z}(\mu,\sigma^2)$ has
-> $$P(X=x)=\frac{\exp(-(x-\mu)^2/2\sigma^2)}{\sum_{y\in\mathbb Z}\exp(-(y-\mu)^2/2\sigma^2)},\quad x\in\mathbb Z.$$
+> $$
+> P(X=x)=\frac{\exp(-(x-\mu)^2/2\sigma^2)}{\sum_{y\in\mathbb Z}\exp(-(y-\mu)^2/2\sigma^2)},\quad x\in\mathbb Z.
+> $$
 ^def-discrete-gaussian
 
 > [!theorem] Theorem 1 (multivariate discrete Gaussian mechanism; Canonne-Kamath-Steinke 2021, Thm. 14)

@@ -39,17 +39,23 @@ Two prior families dominate sparse Bayesian estimation: discrete two-component *
 
 > [!definition] Global-local scale mixture
 > A global-local shrinkage prior on coefficients $\boldsymbol\beta=(\beta_1,\dots,\beta_D)$ of the regression $y_i = \boldsymbol\beta^\mathsf{T}\mathbf{x}_i + \varepsilon_i$, $\varepsilon_i\sim\mathrm{N}(0,\sigma^2)$, is a scale mixture of Gaussians
-> $$\beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \pi(\lambda_j), \quad j = 1,\dots,D,$$
+> $$
+> \beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \pi(\lambda_j), \quad j = 1,\dots,D,
+> $$
 > where $\tau$ is the **global** scale common to all coefficients and $\lambda_j$ is the **local** scale specific to $\beta_j$. The choice of the local mixing density $\pi(\lambda_j)$ defines the family member. ^gl-def
 
 > [!theorem] The shrinkage factor $\kappa_j$
 > With uncorrelated predictors ($\mathbf{X}^\mathsf{T}\mathbf{X}\approx n\,\mathrm{diag}(s_1^2,\dots,s_D^2)$, $s_j^2=\mathrm{Var}(x_j)$), the conditional posterior mean is $\bar\beta_j = (1-\kappa_j)\hat\beta_j$ relative to the MLE $\hat{\boldsymbol\beta}=(\mathbf{X}^\mathsf{T}\mathbf{X})^{-1}\mathbf{X}^\mathsf{T}\mathbf{y}$, where
-> $$\kappa_j = \frac{1}{1 + n\sigma^{-2}\tau^2 s_j^2 \lambda_j^2} \in [0,1].$$
+> $$
+> \kappa_j = \frac{1}{1 + n\sigma^{-2}\tau^2 s_j^2 \lambda_j^2} \in [0,1].
+> $$
 > $\kappa_j=1$ means complete shrinkage to zero, $\kappa_j=0$ means the coefficient is left at its MLE. **This expression holds for any scale-mixture-of-Gaussians prior**, regardless of $\pi(\lambda_j)$ — only the implied prior on $\kappa_j$ differs across priors. ^kappa
 
 > [!definition] Implied prior on $\kappa_j$ (horseshoe)
 > For the half-Cauchy choice $\lambda_j\sim\mathrm{C}^{+}(0,1)$, at fixed $\tau,\sigma$ the shrinkage factor follows
-> $$p(\kappa_j \mid \tau,\sigma) = \frac{1}{\pi}\,\frac{a_j}{(a_j^2-1)\kappa_j + 1}\,\frac{1}{\sqrt{\kappa_j}\sqrt{1-\kappa_j}}, \qquad a_j = \tau\sigma^{-1}\sqrt{n}\,s_j.$$
+> $$
+> p(\kappa_j \mid \tau,\sigma) = \frac{1}{\pi}\,\frac{a_j}{(a_j^2-1)\kappa_j + 1}\,\frac{1}{\sqrt{\kappa_j}\sqrt{1-\kappa_j}}, \qquad a_j = \tau\sigma^{-1}\sqrt{n}\,s_j.
+> $$
 > When $a_j=1$ this reduces to $\text{Beta}(\tfrac12,\tfrac12)$ — the U-shaped "horseshoe" density with spikes at $\kappa=0$ and $\kappa=1$. ^kappa-density
 
 **Where the classics sit in $\kappa$-space.** The shape of $p(\kappa_j)$ is the cleanest way to compare priors:

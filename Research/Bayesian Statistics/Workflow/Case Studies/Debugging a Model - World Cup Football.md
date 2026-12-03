@@ -42,7 +42,9 @@ aliases:
 
 > [!definition] The model (Ch. 23.1, p. 353)
 > For game $i$ between teams $j_1$ and $j_2$ scoring $s_1$ and $s_2$:
-> $$y_i = \text{sign}(s_1 - s_2)\sqrt{|s_1 - s_2|}, \qquad y_i \sim t_\nu\!\left(a_{j_1[i]} - a_{j_2[i]},\ \sigma_y\right)$$
+> $$
+> y_i = \text{sign}(s_1 - s_2)\sqrt{|s_1 - s_2|}, \qquad y_i \sim t_\nu\!\left(a_{j_1[i]} - a_{j_2[i]},\ \sigma_y\right)
+> $$
 > with $\nu = 7$, "**which has been recommended as a robust alternative to the normal**" (Liu 2004).
 >
 > **Why the square root:** "**we have a feeling that, when the game is not close, the extra goals don't provide
@@ -53,7 +55,9 @@ aliases:
 > are partially pooled toward the **Soccer Power Index** available a month before the tournament (Silver
 > 2014): rankings from Brazil (32) to Australia (1), "**rescaled to have mean 0 and standard deviation 1/2, to
 > get 'prior scores' that ranged from $-0.83$ to $+0.83$.**"
-> $$a_j = b \cdot \text{prior\_score}_j + \sigma_a \alpha_j, \qquad \alpha_j \sim \text{normal}(0,1)$$
+> $$
+> a_j = b \cdot \text{prior\_score}_j + \sigma_a \alpha_j, \qquad \alpha_j \sim \text{normal}(0,1)
+> $$
 > "**all we care about are the relative, not the absolute, team abilities, so we can just set $\mu = 0$.**"
 >
 > **The candid framing:** "**It turned out, when the continuous model was all fit and we started tinkering with
@@ -165,9 +169,13 @@ aliases:
 > [!definition] Formulation 1 — an explicit latent continuous variable (Ch. 23.5, p. 361)
 > "**As a more general strategy, we can set up a model for a latent continuous outcome and define the observed
 > score differential as this continuous variable, rounded to the nearest integer.**"
-> $$z_i \sim \text{normal}(a_{j_1[i]} - a_{j_2[i]},\ \sigma_z), \qquad y_i = \text{round}(z_i)$$
+> $$
+> z_i \sim \text{normal}(a_{j_1[i]} - a_{j_2[i]},\ \sigma_z), \qquad y_i = \text{round}(z_i)
+> $$
 > The likelihood is a **box function**:
-> $$p(y_i \mid z_i) = \begin{cases} 1 & z_i \in (y_i - 0.5,\ y_i + 0.5) \\ 0 & \text{otherwise}\end{cases}$$
+> $$
+> p(y_i \mid z_i) = \begin{cases} 1 & z_i \in (y_i - 0.5,\ y_i + 0.5) \\ 0 & \text{otherwise}\end{cases}
+> $$
 >
 > **How to code a discontinuous posterior in Stan — as a constraint, not a statement:**
 > ```stan
@@ -188,7 +196,9 @@ aliases:
 ^def-latent-rounded-model
 
 > [!definition] Formulation 2 — marginalize the latent variable analytically
-> $$p(\alpha,b,\sigma_a,\sigma_z \mid y) \propto p(\alpha,b,\sigma_a,\sigma_z) \prod_{i=1}^{64} \int_{y_i - 0.5}^{y_i+0.5} p(z_i \mid \alpha,b,\sigma_z)\, dz_i$$
+> $$
+> p(\alpha,b,\sigma_a,\sigma_z \mid y) \propto p(\alpha,b,\sigma_a,\sigma_z) \prod_{i=1}^{64} \int_{y_i - 0.5}^{y_i+0.5} p(z_i \mid \alpha,b,\sigma_z)\, dz_i
+> $$
 > computed as a difference of CDFs:
 > ```stan
 > target += log_diff_exp(normal_lcdf(dif[n]+.5 | a[team_1[n]]-a[team_2[n]], sigma_z),
@@ -200,7 +210,9 @@ aliases:
 > "**Running this model, there is no difference in the posterior up to usual Monte Carlo variation.**"
 
 > [!important] Formulation 3 — the continuous model *is* the midpoint approximation
-> $$\int_{y_i-0.5}^{y_i+0.5} p(z_i \mid \cdot)\, dz_i \approx \big((y_i+0.5)-(y_i-0.5)\big)\, p(y_i \mid \cdot) = p(y_i \mid \cdot)$$
+> $$
+> \int_{y_i-0.5}^{y_i+0.5} p(z_i \mid \cdot)\, dz_i \approx \big((y_i+0.5)-(y_i-0.5)\big)\, p(y_i \mid \cdot) = p(y_i \mid \cdot)
+> $$
 > "**exactly the term in the continuous model after replacing $\sigma_z$ with $\sigma_y$.**"
 >
 > **When it is safe:** "**If $\sigma_y$ is relatively big compared to the integration interval (which in this
@@ -270,7 +282,9 @@ aliases:
 > length is not 1, and the Jacobian can affect the curvature.**"
 >
 > So the integral must be done properly:
-> $$\int_{y_i - 0.5}^{y_i + 0.5} \frac{1}{2\sqrt{|\tilde{y}|}}\, \text{normal}\!\left(\text{sign}(\tilde{y})\sqrt{|\tilde{y}|}\ \Big|\ a_{j_1[i]} - a_{j_2[i]},\ \sigma_y\right) d\tilde{y}$$
+> $$
+> \int_{y_i - 0.5}^{y_i + 0.5} \frac{1}{2\sqrt{|\tilde{y}|}}\, \text{normal}\!\left(\text{sign}(\tilde{y})\sqrt{|\tilde{y}|}\ \Big|\ a_{j_1[i]} - a_{j_2[i]},\ \sigma_y\right) d\tilde{y}
+> $$
 > "**This integral is also well defined for $y_i = 0$, but we just need to compute the integral in parts
 > avoiding the problematic singularity at 0. Stan provides the `integrate_1d` function using the double
 > exponential quadrature algorithm.**"

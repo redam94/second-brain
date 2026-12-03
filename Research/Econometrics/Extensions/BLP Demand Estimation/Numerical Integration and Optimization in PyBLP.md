@@ -33,7 +33,9 @@ aliases:
 ## Overview
 
 The share integral $s_{jt}(\boldsymbol{\delta}_t,\widetilde{\theta}_2) = \int \frac{\exp(\delta_{jt}+\mu_{ijt})}{\sum_k \exp(\delta_{kt}+\mu_{ikt})} f(\boldsymbol{\mu}_{it}\mid\widetilde{\theta}_2)\,\mathrm{d}\boldsymbol{\mu}_{it}$ has no closed form and is approximated at a finite set of $I_t$ **nodes** $\nu_{it}$ with **weights** $w_{it}$ (an "integration rule"):
-$$s_{jt}(\boldsymbol{\delta}_t,\widetilde{\theta}_2) \approx \sum_{i\in I_t} w_{it}\cdot s_{ijt}(\boldsymbol{\delta}_t, \boldsymbol{\mu}_{it}(\nu_{it},\widetilde{\theta}_2)).$$
+$$
+s_{jt}(\boldsymbol{\delta}_t,\widetilde{\theta}_2) \approx \sum_{i\in I_t} w_{it}\cdot s_{ijt}(\boldsymbol{\delta}_t, \boldsymbol{\mu}_{it}(\nu_{it},\widetilde{\theta}_2)).
+$$
 The logit kernel is bounded on $(0,1)$ and infinitely differentiable, so it is well-behaved for quadrature.
 
 ## Main Content

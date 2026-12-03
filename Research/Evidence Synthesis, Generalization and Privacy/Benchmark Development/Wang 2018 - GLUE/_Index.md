@@ -56,6 +56,6 @@ concept_count: 14
 
 ## See Also
 
-- [[Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
-- [[Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
 - [[Experimental Benchmarks for Observational Ad Measurement]]

@@ -46,7 +46,9 @@ The paper's framework: **events** are points on a continuous (floating-point) ti
 
 > [!theorem] Standard calibration equation (Eqs. 5-11)
 > Let $\rho_i$ be the true 14C ratio. Measurement model (Eq. 5): $p(y_i\mid\rho_i)=\dfrac{1}{s_i\sqrt{2\pi}}\exp\{-(r_i-\rho_i)^2/2s_i^2\}$. Curve prior (Eq. 6): $p(\rho_i,t_i)\propto\dfrac{1}{s(t_i)}\exp\{-(\rho_i-r(t_i))^2/2s(t_i)^2\}$, neutral with respect to date because it integrates to a constant over $\rho_i$. Integrating out $\rho_i$ (Eqs. 7-8):
-> $$p(y_i\mid t_i)\propto\frac{\exp\!\big\{-\dfrac{(r_i-r(t_i))^2}{2\,(s_i^2+s(t_i)^2)}\big\}}{\sqrt{s_i^2+s(t_i)^2}}\quad\text{(Eq. 9)}.$$
+> $$
+> p(y_i\mid t_i)\propto\frac{\exp\!\big\{-\dfrac{(r_i-r(t_i))^2}{2\,(s_i^2+s(t_i)^2)}\big\}}{\sqrt{s_i^2+s(t_i)^2}}\quad\text{(Eq. 9)}.
+> $$
 > With a single event and a flat prior (Eq. 10), the posterior equals this likelihood: $p(t_i\mid y_i)\propto p(y_i\mid t_i)$ (Eq. 11).
 >
 > *Proof sketch.* The product of two Gaussians in $\rho_i$ integrates to a Gaussian in $r_i-r(t_i)$ with summed variance.

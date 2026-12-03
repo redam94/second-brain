@@ -8,12 +8,13 @@ tags:
   - topic/market-response
   - topic/empirical-findings
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-04-11
 source: "Hanssens, Parsons & Schultz (2001) Ch. 8"
 chapter: "8"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 8, pp. 319-327"
 depends_on:
   - "[[Parameter Estimation in Market Response]]"

@@ -77,7 +77,9 @@ aliases:
 
 > [!theorem] Eq. (1): $n_{\text{sim}}$ for a target Monte Carlo SE of coverage (§5.3, p.18)
 > Plug the expected coverage into the coverage MCSE $\sqrt{\text{Cov}(1-\text{Cov})/n_{\text{sim}}}$ and rearrange:
-> $$n_{\text{sim}}=\frac{E(\text{Coverage})\times(1-E(\text{Coverage}))}{(\text{Monte Carlo SE}_{\text{req}})^2}\tag{1}$$
+> $$
+> n_{\text{sim}}=\frac{E(\text{Coverage})\times(1-E(\text{Coverage}))}{(\text{Monte Carlo SE}_{\text{req}})^2}\tag{1}
+> $$
 > "with a similar expression if $n_{\text{sim}}$ is to be determined based on power."
 >
 > - Expected coverage 95%, required MCSE 0.5%: $n_{\text{sim}}=\dfrac{95\times5}{0.5^2}=1{,}900$ repetitions.
@@ -85,7 +87,9 @@ aliases:
 ^thm-nsim-coverage
 
 > [!theorem] $n_{\text{sim}}$ for a target Monte Carlo SE of bias (§7.1, p.21)
-> $$\text{Monte Carlo SE(Bias)}=\sqrt{\text{Var}(\hat\theta)/n_{\text{sim}}}\quad\Longrightarrow\quad n_{\text{sim}}=\frac{\text{Var}(\hat\theta)}{\text{MCSE}_{\text{req}}^2}.$$
+> $$
+> \text{Monte Carlo SE(Bias)}=\sqrt{\text{Var}(\hat\theta)/n_{\text{sim}}}\quad\Longrightarrow\quad n_{\text{sim}}=\frac{\text{Var}(\hat\theta)}{\text{MCSE}_{\text{req}}^2}.
+> $$
 > Use a **conservative** $\text{Var}(\hat\theta)$ from a small pilot run. Worked example: $\text{SD}(\hat\theta)\le0.2\Rightarrow\text{Var}(\hat\theta)\le0.04$; required MCSE(Bias) $<0.005$; so $n_{\text{sim}}=0.04/0.005^2=1{,}600$. Then check the implied MCSE for other measures: at 95% coverage $\sqrt{95\times5/1600}=0.54$ pp, and 1.25 pp at the worst case of 50% coverage. The plan is revised "if, for example, $\text{SD}(\hat\theta)>0.2$."
 ^thm-nsim-bias
 

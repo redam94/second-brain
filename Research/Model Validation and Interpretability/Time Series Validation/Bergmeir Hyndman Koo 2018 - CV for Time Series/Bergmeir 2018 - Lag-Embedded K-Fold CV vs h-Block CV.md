@@ -74,7 +74,9 @@ The literature offers two fixes (p. 2):
 ### The purely autoregressive model and the embedding
 
 > [!definition] Purely autoregressive model of order $p$ (§2, eq. (1), p. 3)
-> $$y_t = g(\mathbf x_t,\theta)+\varepsilon_t,$$
+> $$
+> y_t = g(\mathbf x_t,\theta)+\varepsilon_t,
+> $$
 > where
 > - $\varepsilon_t$ is a shock or disturbance term;
 > - $\theta$ is a parameter vector;

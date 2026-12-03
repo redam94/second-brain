@@ -35,7 +35,9 @@ aliases:
 
 1. **Gold standard:** accuracy/precision/recall/F, bootstrap shift test, 0.05 threshold with Bonferroni.
 2. **Predictive accuracy:** Bayesian $K$-fold ($K=5$) cross-validated log predictive density, with folds formed by splitting each annotator's annotations so even unpooled models are scored:
-$$\text{lpd}=\sum_{k=1}^K\log p(\tilde y_k\mid y^{(-k)})\approx\sum_k\log\frac1M\sum_{m}p(\tilde y_k\mid\theta^{(k,m)}).$$
+$$
+\text{lpd}=\sum_{k=1}^K\log p(\tilde y_k\mid y^{(-k)})\approx\sum_k\log\frac1M\sum_{m}p(\tilde y_k\mid\theta^{(k,m)}).
+$$
 3. **Annotator characterization:** annotator accuracy = share of an annotator's labels matching the inferred classes; correlation with gold accuracy.
 4. **Item difficulty:** posterior entropy of the true-class distribution; accuracy as lowest-confidence items are filtered.
 

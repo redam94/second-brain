@@ -37,13 +37,17 @@ Inference is in the large-$n$, fixed-$\mathcal{T}$ paradigm. Because researchers
 
 > [!theorem] Theorem 2 — Asymptotic linearity & joint normality of DR estimators
 > Under Assumptions 1–4, 6–8, for each $g\in\mathcal{G}_\delta$, $t\in\{2,\dots,\mathcal{T}-\delta\}$ with $t\ge g-\delta$, and provided the DR consistency claim (4.5) holds (either the propensity working model OR the never-treated outcome-regression working model is correctly specified):
-> $$ \sqrt{n}\big(\widehat{ATT}_{dr}^{nev}(g,t;\delta) - ATT(g,t)\big) = \frac{1}{\sqrt{n}}\sum_{i=1}^n \psi_{g,t,\delta}^{dr,nev}(W_i;\kappa_{g,t}^{*,nev}) + o_p(1). $$
+> $$
+> \sqrt{n}\big(\widehat{ATT}_{dr}^{nev}(g,t;\delta) - ATT(g,t)\big) = \frac{1}{\sqrt{n}}\sum_{i=1}^n \psi_{g,t,\delta}^{dr,nev}(W_i;\kappa_{g,t}^{*,nev}) + o_p(1).
+> $$
 > Stacking over $(g,t)$, $\sqrt{n}(\widehat{ATT}_{t\ge(g-\delta)}^{dr,nev} - ATT_{t\ge(g-\delta)}) \xrightarrow{d} N(0,\Sigma)$ with $\Sigma = \mathbb{E}[\Psi(W)\Psi(W)']$. The influence function $\psi^{dr,nev}$ has three pieces — a treated-weight term, a comparison-weight term, and an **estimation-effect** term $\psi^{est}$ correcting for first-step nuisance estimation — making the limiting variance account for estimating $\hat p_g$ and $\hat m_{g,t,\delta}$. **Assumptions 7–8** require the nuisances to be smooth parametric models with $\sqrt{n}$-asymptotically-linear estimators (logit/probit/(N)LS all qualify) plus weak integrability.
 > ^theorem-2
 
 > [!theorem] Theorem 3 — Validity of the multiplier bootstrap
 > Under the assumptions of Theorem 2, define a bootstrap draw by perturbing the empirical influence function with iid mean-zero, unit-variance, finite-third-moment weights $\{V_i\}$ (e.g. **Mammen (1993)** two-point: $P(V=1-\kappa)=\kappa/\sqrt5$, $P(V=\kappa)=1-\kappa/\sqrt5$, $\kappa=(\sqrt5+1)/2$):
-> $$ \widehat{ATT}_{t\ge(g-\delta)}^{*,dr,nev} = \widehat{ATT}_{t\ge(g-\delta)}^{dr,nev} + \mathbb{E}_n[V\cdot\widehat\Psi_{t\ge(g-\delta)}^{dr,nev}(W)]. \tag{4.6}$$
+> $$
+> \widehat{ATT}_{t\ge(g-\delta)}^{*,dr,nev} = \widehat{ATT}_{t\ge(g-\delta)}^{dr,nev} + \mathbb{E}_n[V\cdot\widehat\Psi_{t\ge(g-\delta)}^{dr,nev}(W)]. \tag{4.6}
+> $$
 > Then $\sqrt{n}(\widehat{ATT}^{*,dr,nev} - \widehat{ATT}^{dr,nev}) \xrightarrow{d}_{*} N(0,\Sigma)$ conditional on the sample, and for any continuous functional $\Gamma$, $\Gamma(\cdot)$ converges likewise. **Advantages:** (1) trivial/fast — just reweight, no per-draw propensity re-estimation; (2) every group always represented (the empirical bootstrap can drop a group); (3) simultaneous bands are easy; (4) extends to clustering by drawing cluster-level $V$'s (Remark 10).
 > ^theorem-3
 
@@ -53,7 +57,9 @@ Inference is in the large-$n$, fixed-$\mathcal{T}$ paradigm. Because researchers
 
 > [!theorem] Corollary 1 — Uniform coverage
 > Under the assumptions of Theorem 2, for any $0<\alpha<1$,
-> $$ P\big(ATT(g,t)\in\hat C(g,t)\ \forall t\in\{2,\dots,\mathcal{T}\}, g\in\mathcal{G}_\delta: t\ge g-\delta\big) \to 1-\alpha. $$
+> $$
+> P\big(ATT(g,t)\in\hat C(g,t)\ \forall t\in\{2,\dots,\mathcal{T}\}, g\in\mathcal{G}_\delta: t\ge g-\delta\big) \to 1-\alpha.
+> $$
 > The band covers **all** $ATT(g,t)$ simultaneously — no multiple-testing inflation. (Remark 11: setting $\hat\Sigma\equiv 1$ gives a valid but wider constant-width band.)
 > ^corollary-1
 

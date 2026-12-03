@@ -35,7 +35,9 @@ Section VII argues for RDP against $(\varepsilon,\delta)$-DP on four counts: pro
 ### Probabilistic privacy guarantee
 
 Pure DP: probability of a bad outcome rises by at most $e^\varepsilon$. $(\varepsilon,\delta)$-DP: additionally allows a $\delta$ term, enabling a complete compromise with probability $\delta$. RDP with any $\alpha>1$: the Bayes-factor moment bound of [[Mironov 2017 - RDP Properties and Composition]] plus Markov's inequality gives, as printed in the paper,
-$$\Pr\big[R_{\text{post}}(D,D')>\beta R_{\text{prior}}(D,D')\big]<\frac{e^{\varepsilon}}{\beta^{1/(\alpha-1)}}.$$
+$$
+\Pr\big[R_{\text{post}}(D,D')>\beta R_{\text{prior}}(D,D')\big]<\frac{e^{\varepsilon}}{\beta^{1/(\alpha-1)}}.
+$$
 (The exponent bookkeeping in the printed Section VII display is terse; the statement is quoted as printed and only the $\alpha=2$ reading below was used.) For $\alpha=2$ the probability that the posterior ratio grows by more than a factor $\beta$ decays like $O(1/\beta)$.
 
 ### Baseline-dependent guarantees

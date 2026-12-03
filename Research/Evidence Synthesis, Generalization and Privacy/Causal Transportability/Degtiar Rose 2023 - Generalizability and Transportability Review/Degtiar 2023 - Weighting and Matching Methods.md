@@ -47,7 +47,9 @@ When to prefer: weighting/matching is "particularly effective when effect modifi
 
 > [!definition] Post-stratification (direct adjustment, subclassification)
 > For low-dimensional categorical/binary effect modifiers: estimate stratum-specific effects, then reweight to the target stratum distribution (Miettinen 1972; Prentice et al. 2005; with instrumental variables, Angrist and Fernandez-Val 2013):
-> $$\hat E(Y^a)=\frac1n\sum_{l=1}^L n_l\,\bar Y^a_l,\qquad n=\sum_{l=1}^L n_l,$$
+> $$
+> \hat E(Y^a)=\frac1n\sum_{l=1}^L n_l\,\bar Y^a_l,\qquad n=\sum_{l=1}^L n_l,
+> $$
 > $L$ strata, $n_l$ the target sample size in stratum $l$, $\bar Y_l^a$ the study-sample estimate (typically the stratum mean) of the potential outcome under $a$.
 ^def-post-stratification
 
@@ -57,14 +59,20 @@ Properties: needs only stratum-level summary data; closed-form variances often a
 
 > [!definition] Inverse probability of participation weighting (IPPW) for generalizability
 > A Horvitz-Thompson-like estimator (Horvitz and Thompson 1952), the most common weighting technique for generalizability (Flores and Mitnik 2013; Baker et al. 2013; Lesko et al. 2017; Westreich et al. 2017; Correa, Tian and Bareinboim 2018; Dahabreh et al. 2018, 2019a). Observed outcomes are reweighted to obtain potential outcomes for each treatment $a$:
-> $$E(Y^a)=\frac1n\sum_{i=1}^n w_iY_i,$$
-> $$w_i=\frac{\mathbb I(S_i=1)\,\mathbb I(A_i=a)}{\pi_{s,i}}\ \text{(random assignment; Lesko et al. 2017)},\qquad w_i=\frac{\mathbb I(S_i=1)\,\mathbb I(A_i=a)}{\pi_{s,i}\,\pi_{a,i}}\ \text{(general; Stuart et al. 2011; Dahabreh et al. 2019a)},$$
+> $$
+> E(Y^a)=\frac1n\sum_{i=1}^n w_iY_i,
+> $$
+> $$
+> w_i=\frac{\mathbb I(S_i=1)\,\mathbb I(A_i=a)}{\pi_{s,i}}\ \text{(random assignment; Lesko et al. 2017)},\qquad w_i=\frac{\mathbb I(S_i=1)\,\mathbb I(A_i=a)}{\pi_{s,i}\,\pi_{a,i}}\ \text{(general; Stuart et al. 2011; Dahabreh et al. 2019a)},
+> $$
 > where $\pi_{s,i}=P(S_i=1\mid X_i)$ is the selection propensity and $\pi_{a,i}=P(A_i=a\mid S_i=1,X_i)$ the treatment propensity within the study.
 ^def-ippw
 
 > [!definition] Odds of participation weights (transportability, target $S=0$)
 > For transport to the target $S=0$ (Westreich et al. 2017; Dahabreh et al. 2018), with $N=n+n_s$:
-> $$\hat E(Y^a\mid S=0)=\frac1n\sum_{i=1}^Nw_iY_i,\qquad w_i=\frac{1-\pi_{s,i}}{\pi_{s,i}\,\pi_{a,i}}\,\mathbb I(S_i=1)\,\mathbb I(A_i=a).$$
+> $$
+> \hat E(Y^a\mid S=0)=\frac1n\sum_{i=1}^Nw_iY_i,\qquad w_i=\frac{1-\pi_{s,i}}{\pi_{s,i}\,\pi_{a,i}}\,\mathbb I(S_i=1)\,\mathbb I(A_i=a).
+> $$
 > **Standardization**: replace $n$ by $\sum w_i$ (weights normalized to sum to 1) (Dahabreh et al. 2018, 2019a). The result is more stable, bounded by the observed outcome range, and better when the target sample is much larger than the study.
 ^def-odds-weights
 

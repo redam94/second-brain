@@ -11,7 +11,7 @@ source: "[[raw/multiple2f.pdf]]"
 source_location: "Sec. 3.1, pp. 7-8"
 date_ingested: 2026-04-09
 folder: "Research Methodology/Experimental Design"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Multiple Testing Corrections]]"
   - "[[Power Analysis and Sample Size]]"

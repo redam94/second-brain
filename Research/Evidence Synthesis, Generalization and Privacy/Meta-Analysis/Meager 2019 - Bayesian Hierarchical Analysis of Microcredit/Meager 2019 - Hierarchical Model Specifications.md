@@ -34,7 +34,9 @@ The statistical heart of the paper. This note defines each model with every symb
 
 > [!definition] Equation (1) - Rubin (1981) model
 > Studies $k=1,\dots,K$ report estimates $\hat\tau_k$ with standard errors $\widehat{se}_k$:
-> $$\hat\tau_k\sim N\big(\tau_k,\widehat{se}_k^{\,2}\big),\qquad\tau_k\sim N\big(\tau,\sigma_\tau^2\big)\qquad\forall k.$$
+> $$
+> \hat\tau_k\sim N\big(\tau_k,\widehat{se}_k^{\,2}\big),\qquad\tau_k\sim N\big(\tau,\sigma_\tau^2\big)\qquad\forall k.
+> $$
 > $\tau=E[\tau_k]$ is the general (average) effect; $\sigma_\tau^2=\text{var}(\tau_k)$ is genuine heterogeneity; and $\sigma_\tau^2$ also "captures a notion of external validity" as the extent to which any $\tau_k$ predicts any other $\tau_{k'}$. The first line models sampling variation, the second true heterogeneity.
 
 ^def-rubin-model
@@ -48,7 +50,9 @@ The statistical heart of the paper. This note defines each model with every symb
 
 > [!definition] Equation (2) - Full-data joint model (main specification)
 > Let $y_{ik}$ be the outcome (e.g. profit) of household $i$ in site $k$ and $T_{ik}\in\{0,1\}$ the treatment indicator:
-> $$y_{ik}\sim N\big(\mu_k+\tau_kT_{ik},\sigma_{y_k}^2\big)\;\forall i,k,\qquad\begin{pmatrix}\mu_k\\\tau_k\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu\\\tau\end{pmatrix},V\right),\;V=\begin{pmatrix}\sigma_\mu^2&\sigma_{\tau\mu}\\\sigma_{\tau\mu}&\sigma_\tau^2\end{pmatrix}\;\forall k.$$
+> $$
+> y_{ik}\sim N\big(\mu_k+\tau_kT_{ik},\sigma_{y_k}^2\big)\;\forall i,k,\qquad\begin{pmatrix}\mu_k\\\tau_k\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu\\\tau\end{pmatrix},V\right),\;V=\begin{pmatrix}\sigma_\mu^2&\sigma_{\tau\mu}\\\sigma_{\tau\mu}&\sigma_\tau^2\end{pmatrix}\;\forall k.
+> $$
 > Symbols: $\mu_k$ site control mean; $\sigma_{y_k}^2$ site-specific outcome variance; $\mu,\tau$ upper-level means; $V$ upper-level covariance including the covariance $\sigma_{\tau\mu}$ between control means and treatment effects. The Gaussian likelihood is the analogue of the OLS in the original RCTs (the Gaussian kernel is the least-squares objective; MLE point estimates equal OLS, while robust/clustered SEs have no simple likelihood counterpart). The assumption on the outcome data is acknowledged as unrealistic; alternatives are in Meager (2016).
 
 ^def-joint-model
@@ -57,14 +61,18 @@ Rationale: information in the control means $\{\mu_k\}$ may help if correlated w
 
 > [!definition] Equation (3) - Fully interacted subgroup model
 > With $L$ binary household-level covariates $X_{ik}$, the power set of subgroups creates $2^L$ intercepts and $2^L$ slopes. Index subgroups by $\pi(p)$: $\{1,\dots,2^L\}\to\{0,1\}^L$ and write $X_{ik}^{\pi(p)}=\prod_{l}[X_{lik}]^{\mathbf 1\{\pi(p)_l=1\}}$ (the subgroup indicator). Then
-> $$y_{ik}\sim N\Big(\sum_{p=1}^{2^L}\big[\mu_k^{p}+\tau_k^{p}T_{ik}\big]X_{ik}^{\pi(p)},\sigma_{y_k}^2\Big),\qquad\begin{pmatrix}\mu_k^p\\\tau_k^p\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu^p\\\tau^p\end{pmatrix},V_p\right),\;V_p=\begin{pmatrix}\sigma_{\mu^p}^2&\sigma_{\tau^p\mu^p}\\\sigma_{\tau^p\mu^p}&\sigma_{\tau^p}^2\end{pmatrix}\;\forall p,k.$$
+> $$
+> y_{ik}\sim N\Big(\sum_{p=1}^{2^L}\big[\mu_k^{p}+\tau_k^{p}T_{ik}\big]X_{ik}^{\pi(p)},\sigma_{y_k}^2\Big),\qquad\begin{pmatrix}\mu_k^p\\\tau_k^p\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu^p\\\tau^p\end{pmatrix},V_p\right),\;V_p=\begin{pmatrix}\sigma_{\mu^p}^2&\sigma_{\tau^p\mu^p}\\\sigma_{\tau^p\mu^p}&\sigma_{\tau^p}^2\end{pmatrix}\;\forall p,k.
+> $$
 > Tractability is maintained by enforcing independence across the $2^L$ subgroup blocks. It extends one study's subgroup analysis to all studies, testing how general a subgroup effect is, even for covariates the original authors did not report.
 
 ^def-interactions-model
 
 > [!definition] Equation (4) - Site-level covariates
 > With $M$ site-level covariates $W_k$ (loan size, interest rate, saturation, randomisation unit, ...):
-> $$y_{ik}\sim N(\mu_k+\tau_kT_{ik},\sigma_{y_k}^2),\qquad\begin{pmatrix}\mu_k\\\tau_k\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu+W_k\beta_\mu\\\tau+W_k\beta_\tau\end{pmatrix},V\right).$$
+> $$
+> y_{ik}\sim N(\mu_k+\tau_kT_{ik},\sigma_{y_k}^2),\qquad\begin{pmatrix}\mu_k\\\tau_k\end{pmatrix}\sim N\!\left(\begin{pmatrix}\mu+W_k\beta_\mu\\\tau+W_k\beta_\tau\end{pmatrix},V\right).
+> $$
 > $\beta_\tau$ ($M$-vector) captures how $W_k$ predicts $\tau_k$ and $\beta_\mu$ the analogue for $\mu_k$. With $M\ge K$ (as here: at least seven contextual variables for seven studies) the model overfits and may be analytically intractable; the paper uses a ridge approach instead ([[Meager 2019 - Covariates - Prior Business Experience and Site-Level Ridge]]). If the covariates correlated with effects are known, only *conditional* exchangeability is required.
 
 ^def-site-covariate-model

@@ -33,8 +33,10 @@ Because DP posteriors are DPs, the marginal predictive of a new draw is availabl
 ## Main Content
 
 > [!theorem] Blackwell-MacQueen predictive (Teh Eqs. 5-6)
-> $$\theta_{n+1}\mid\theta_{1:n}\sim\frac{1}{\alpha+n}\Big(\alpha H+\sum_{i=1}^n\delta_{\theta_i}\Big)
-> =\frac{1}{\alpha+n}\Big(\alpha H+\sum_{k=1}^m n_k\delta_{\theta_k^*}\Big)$$
+> $$
+> \theta_{n+1}\mid\theta_{1:n}\sim\frac{1}{\alpha+n}\Big(\alpha H+\sum_{i=1}^n\delta_{\theta_i}\Big)
+> =\frac{1}{\alpha+n}\Big(\alpha H+\sum_{k=1}^m n_k\delta_{\theta_k^*}\Big)
+> $$
 > where $\theta_1^*,\dots,\theta_m^*$ are the distinct values and $n_k$ their counts (Eq. 10).
 
 ^thm-bm-urn
@@ -50,8 +52,12 @@ Because DP posteriors are DPs, the marginal predictive of a new draw is availabl
 
 > [!theorem] Number of clusters (Teh Eqs. 11-12)
 > Let $m$ be the number of occupied tables among $n$ customers. New table at step $i$ occurs independently with probability $\alpha/(\alpha+i-1)$, so
-> $$\mathbb E[m\mid n]=\sum_{i=1}^n\frac{\alpha}{\alpha+i-1}=\alpha\{\psi(\alpha+n)-\psi(\alpha)\}\approx\alpha\log\!\Big(1+\frac n\alpha\Big),$$
-> $$\mathbb V[m\mid n]=\alpha\{\psi(\alpha+n)-\psi(\alpha)\}+\alpha^2\{\psi'(\alpha+n)-\psi'(\alpha)\}\approx\alpha\log\!\Big(1+\frac n\alpha\Big).$$
+> $$
+> \mathbb E[m\mid n]=\sum_{i=1}^n\frac{\alpha}{\alpha+i-1}=\alpha\{\psi(\alpha+n)-\psi(\alpha)\}\approx\alpha\log\!\Big(1+\frac n\alpha\Big),
+> $$
+> $$
+> \mathbb V[m\mid n]=\alpha\{\psi(\alpha+n)-\psi(\alpha)\}+\alpha^2\{\psi'(\alpha+n)-\psi'(\alpha)\}\approx\alpha\log\!\Big(1+\frac n\alpha\Big).
+> $$
 
 ^thm-crp-num-clusters
 

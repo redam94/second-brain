@@ -38,7 +38,9 @@ aliases:
 
 > [!definition] EPPF (Eq. 5) and addition rule (Eq. 6)
 > A sample of size $n$ with $K_n=k$ distinct values $X_1^*,\dots,X_k^*$ and frequencies $n_1,\dots,n_k$ has probability
-> $$p_k^{(n)}(n_1,\dots,n_k)=\int_{\mathbb X^k}E\big(\tilde p^{n_1}(dx_1)\cdots\tilde p^{n_k}(dx_k)\big).$$
+> $$
+> p_k^{(n)}(n_1,\dots,n_k)=\int_{\mathbb X^k}E\big(\tilde p^{n_1}(dx_1)\cdots\tilde p^{n_k}(dx_k)\big).
+> $$
 > It satisfies $p_k^{(n)}(n_1,\dots,n_k)=p_{k+1}^{(n+1)}(n_1,\dots,n_k,1)+\sum_{j=1}^kp_k^{(n+1)}(n_1,\dots,n_j+1,\dots,n_k)$.
 
 ^def-eppf
@@ -47,7 +49,9 @@ aliases:
 > Dirichlet process (parameters $\theta>0,P^*$): $p_k^{(n)}(n_1,\dots,n_k)=\dfrac{\theta^k}{(\theta)_n}\prod_{i=1}^k(n_i-1)!$, with $(\theta)_n=\theta(\theta+1)\cdots(\theta+n-1)$.
 > Pitman-Yor ($\sigma\in[0,1),\theta>-\sigma$, or $\sigma<0$ with $\theta=m|\sigma|$, $m\in\mathbb N$): $p_k^{(n)}=\dfrac{\prod_{i=1}^{k-1}(\theta+i\sigma)}{(\theta+1)_{n-1}}\prod_{i=1}^k(1-\sigma)_{n_i-1}$.
 > Generic: $P(X_{n+1}=\text{new}\mid X_{1:n})=\dfrac{p_{k+1}^{(n+1)}(n_1,\dots,n_k,1)}{p_k^{(n)}(n_1,\dots,n_k)}$ and
-> $$P(X_{n+1}\in\cdot\mid X_{1:n})=\frac{p_{k+1}^{(n+1)}(n_1,..,n_k,1)}{p_k^{(n)}(n_1,..,n_k)}P^*(\cdot)+\sum_{j=1}^k\frac{p_k^{(n+1)}(n_1,..,n_j+1,..,n_k)}{p_k^{(n)}(n_1,..,n_k)}\delta_{X_j^*}(\cdot).$$
+> $$
+> P(X_{n+1}\in\cdot\mid X_{1:n})=\frac{p_{k+1}^{(n+1)}(n_1,..,n_k,1)}{p_k^{(n)}(n_1,..,n_k)}P^*(\cdot)+\sum_{j=1}^k\frac{p_k^{(n+1)}(n_1,..,n_j+1,..,n_k)}{p_k^{(n)}(n_1,..,n_k)}\delta_{X_j^*}(\cdot).
+> $$
 > PY: $P(\text{new})=\frac{\theta+\sigma k}{\theta+n}$ and $P(X_{n+1}\in\cdot\mid X_{1:n})=\frac{\theta+\sigma k}{\theta+n}P^*+\frac1{\theta+n}\sum_{j=1}^k(n_j-\sigma)\delta_{X_j^*}$; $\sigma=0$ recovers the DP/CRP.
 
 ^thm-eppf-closed-forms

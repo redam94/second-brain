@@ -52,7 +52,9 @@ Poincaré (1896) already mused about assigning probabilities to not-yet-computed
 ^def-numerical-inference
 
 The mechanics are those of [[Gaussian Distributions and Algebra|Gaussian algebra]] and [[The Numerical Agent|probabilistic decision theory]]. Bayes' theorem (Ch. 2) reads:
-$$ \underbrace{p(x \mid y)}_{\text{posterior}} = \frac{\overbrace{p(y \mid x)}^{\text{likelihood}}\,\overbrace{p(x)}^{\text{prior}}}{\underbrace{\int p(y \mid x)\,p(x)\,\mathrm{d}x}_{\text{evidence}}}. $$
+$$
+\underbrace{p(x \mid y)}_{\text{posterior}} = \frac{\overbrace{p(y \mid x)}^{\text{likelihood}}\,\overbrace{p(x)}^{\text{prior}}}{\underbrace{\int p(y \mid x)\,p(x)\,\mathrm{d}x}_{\text{evidence}}}.
+$$
 Here $p(y\mid x)$, read as a function of $x$, is the **likelihood** (not a probability density in $x$); computing $p(x\mid y)$ is *inference on $x$ from $y$*. The two rules underlying this are the **sum rule** (marginalisation) $p(y)=\int p(x,y)\,\mathrm{d}x$ and the **product rule** $p(x\mid y)\,p(y)=p(x,y)$. See [[Gaussian Process Regression]] for the Gaussian instantiation.
 ^bayes-theorem
 

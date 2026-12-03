@@ -42,24 +42,34 @@ When constructing a synthetic control, there may be many candidate predictor ser
 > [!definition] Definition: Spike-and-Slab Prior
 > Let $\varrho = (\varrho_1, \ldots, \varrho_J)$ be binary inclusion indicators, where $\varrho_j = 1$ if $\beta_j \neq 0$ and $\varrho_j = 0$ otherwise. The full prior factorizes as:
 >
-> $$p(\varrho, \beta, 1/\sigma_\varepsilon^2) = p(\varrho) \cdot p(\sigma_\varepsilon^2 \mid \varrho) \cdot p(\beta_\varrho \mid \varrho, \sigma_\varepsilon^2) \tag{2.8}$$
+> $$
+> p(\varrho, \beta, 1/\sigma_\varepsilon^2) = p(\varrho) \cdot p(\sigma_\varepsilon^2 \mid \varrho) \cdot p(\beta_\varrho \mid \varrho, \sigma_\varepsilon^2) \tag{2.8}
+> $$
 >
 > **Spike (inclusion probability):**
-> $$p(\varrho) = \prod_{j=1}^J \pi_j^{\varrho_j} (1 - \pi_j)^{1-\varrho_j} \tag{2.9}$$
+> $$
+> p(\varrho) = \prod_{j=1}^J \pi_j^{\varrho_j} (1 - \pi_j)^{1-\varrho_j} \tag{2.9}
+> $$
 > where $\pi_j$ is the prior probability of including predictor $j$.
 >
 > **Slab (Gaussian prior for included coefficients):**
-> $$\beta_\varrho \mid \varrho, \sigma_\varepsilon^2 \sim \mathcal{N}(\mathbf{b}_\varrho, \sigma_\varepsilon^2 (\Sigma_\varrho^{-1})^{-1}) \tag{2.10}$$
+> $$
+> \beta_\varrho \mid \varrho, \sigma_\varepsilon^2 \sim \mathcal{N}(\mathbf{b}_\varrho, \sigma_\varepsilon^2 (\Sigma_\varrho^{-1})^{-1}) \tag{2.10}
+> $$
 >
 > **Inverse-Gamma prior on error variance:**
-> $$\frac{1}{\sigma_\varepsilon^2} \sim \mathcal{G}\left(\frac{\nu_\varepsilon}{2}, \frac{s_\varepsilon}{2}\right) \tag{2.11}$$
+> $$
+> \frac{1}{\sigma_\varepsilon^2} \sim \mathcal{G}\left(\frac{\nu_\varepsilon}{2}, \frac{s_\varepsilon}{2}\right) \tag{2.11}
+> $$
 ^def-spike-slab
 
 ## Setting the Inclusion Prior $\pi_j$
 
 Rather than setting $\pi_j$ individually, the recommended approach is to elicit an **expected model size** $M$ and set:
 
-$$\pi_j = \frac{M}{J}$$
+$$
+\pi_j = \frac{M}{J}
+$$
 
 This scales naturally with $J$ (total number of predictors) and avoids having to specify a hierarchical prior.
 
@@ -71,7 +81,9 @@ This scales naturally with $J$ (total number of predictors) and avoids having to
 
 The precision matrix $\Sigma^{-1}$ in equation (2.10) uses a **g-prior** (Zellner 1986):
 
-$$\Sigma^{-1} = \frac{g}{n} \left\{ w X^\top X + (1 - w) \text{diag}(X^\top X) \right\} \tag{2.12}$$
+$$
+\Sigma^{-1} = \frac{g}{n} \left\{ w X^\top X + (1 - w) \text{diag}(X^\top X) \right\} \tag{2.12}
+$$
 
 - $g$: number of observations worth of prior weight; default $g = 1$
 - $w$: mixing weight between $X^\top X$ (full correlation structure) and diagonal (independent); default $w = 0.5$
@@ -83,9 +95,13 @@ $$\Sigma^{-1} = \frac{g}{n} \left\{ w X^\top X + (1 - w) \text{diag}(X^\top X) \
 
 Given the spike-and-slab structure, the posterior sufficient statistics for $(\varrho, \beta, \sigma_\varepsilon^2)$ are:
 
-$$V_\varrho^{-1} = (X^\top X)_\varrho + \Sigma_\varrho^{-1}, \quad \tilde{\beta}_\varrho = (V_\varrho^{-1})^{-1}(X_\varrho^\top \dot{y}_{1:n} + \Sigma_\varrho^{-1} b_\varrho) \tag{2.13}$$
+$$
+V_\varrho^{-1} = (X^\top X)_\varrho + \Sigma_\varrho^{-1}, \quad \tilde{\beta}_\varrho = (V_\varrho^{-1})^{-1}(X_\varrho^\top \dot{y}_{1:n} + \Sigma_\varrho^{-1} b_\varrho) \tag{2.13}
+$$
 
-$$N = \nu_\varepsilon + n, \quad S_\varrho = s_\varepsilon + \dot{y}_{1:n}^\top \dot{y}_{1:n} + b_\varrho^\top \Sigma_\varrho^{-1} b_\varrho - \tilde{\beta}_\varrho^\top V_\varrho^{-1} \tilde{\beta}_\varrho$$
+$$
+N = \nu_\varepsilon + n, \quad S_\varrho = s_\varepsilon + \dot{y}_{1:n}^\top \dot{y}_{1:n} + b_\varrho^\top \Sigma_\varrho^{-1} b_\varrho - \tilde{\beta}_\varrho^\top V_\varrho^{-1} \tilde{\beta}_\varrho
+$$
 
 These are updated efficiently in the Gibbs sampler by drawing each $\varrho_j$ given $\varrho_{-j}$ (all others fixed).
 

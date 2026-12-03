@@ -57,11 +57,15 @@ Plausible when the $K$ strata are $K$ treatments in a multi-arm trial (Dimmery e
 ^def-loss
 
 ### Estimators and distributions (Sec. 3.3)
-$$\hat\tau_{ok}=\frac{\sum_{i\in O_k}W_iY_i}{\sum_{i\in O_k}W_i}-\frac{\sum_{i\in O_k}(1-W_i)Y_i}{\sum_{i\in O_k}(1-W_i)},\qquad\hat\tau_{rk}=\frac{\sum_{i\in R_k}W_iY_i}{n_{rkt}}-\frac{\sum_{i\in R_k}(1-W_i)Y_i}{n_{rkc}},$$
+$$
+\hat\tau_{ok}=\frac{\sum_{i\in O_k}W_iY_i}{\sum_{i\in O_k}W_i}-\frac{\sum_{i\in O_k}(1-W_i)Y_i}{\sum_{i\in O_k}(1-W_i)},\qquad\hat\tau_{rk}=\frac{\sum_{i\in R_k}W_iY_i}{n_{rkt}}-\frac{\sum_{i\in R_k}(1-W_i)Y_i}{n_{rkc}},
+$$
 $n_{rkc}=n_{rk}-n_{rkt}$. With sufficient sample sizes a finite-population CLT (Li & Ding 2017) gives $\hat\tau_r\approx N(\tau,\Sigma_r)$. No distributional assumption for $\hat\tau_o$ beyond its mean $\tau+\xi$ and covariance $\Sigma_o$. Both $\Sigma_r$ and $\Sigma_o$ are diagonal (entries $\sigma_{rk}^2,\sigma_{ok}^2$).
 
 > [!theorem] Bias of the observational estimator (delta method, from Rosenman et al. 2018)
-> $$\xi_k=\left(\frac{s_{tk}}{\bar p_k}+\frac{s_{ck}}{1-\bar p_k}\right)+O\!\left(\frac1{n_{ok}}\right),$$
+> $$
+> \xi_k=\left(\frac{s_{tk}}{\bar p_k}+\frac{s_{ck}}{1-\bar p_k}\right)+O\!\left(\frac1{n_{ok}}\right),
+> $$
 > where $s_{tk},s_{ck}$ are the within-stratum correlations of the propensity score $p_i$ with $Y_i(1)$ and $Y_i(0)$ respectively and $\bar p_k$ the average propensity in stratum $k$. The bias vanishes if propensity and potential outcomes are uncorrelated within stratum (unconfounded after stratification). Full derivation is in the 2018 paper (not in this PDF).
 ^thm-bias-xi
 

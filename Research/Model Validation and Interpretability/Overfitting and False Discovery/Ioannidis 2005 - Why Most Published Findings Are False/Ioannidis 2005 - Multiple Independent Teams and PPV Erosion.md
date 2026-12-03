@@ -29,7 +29,9 @@ aliases:
 
 > [!summary]
 > When $n$ independent teams of equal power test the same question and attention goes to the event that *at least one* claims significance, the relevant positive rates become $1-\beta^n$ (true) and $1-(1-\alpha)^n$ (null). Table 3 then gives
-> $$\text{PPV}_n=\frac{R(1-\beta^n)}{R+1-(1-\alpha)^n-R\beta^n}.$$
+> $$
+> \text{PPV}_n=\frac{R(1-\beta^n)}{R+1-(1-\alpha)^n-R\beta^n}.
+> $$
 > This falls with $n$ (for the usual case $1-\beta>\alpha$) and tends to the pre-study probability $R/(R+1)$ as $n\to\infty$. With unequal powers, replace $\beta^n$ by $\prod_i\beta_i$. Figure 2 plots PPV against $R$ for $n$ = 1, 5, 10, 50 at power 0.80, 0.50 and 0.20. This is the formal basis of Corollary 6 ("hot fields").
 
 ## Overview
@@ -53,7 +55,9 @@ aliases:
 | Total | $cR/(R+1)$ | $c/(R+1)$ | $c$ |
 
 > [!theorem] PPV with $n$ independent studies (p. 0697)
-> $$\text{PPV}_n=\frac{R(1-\beta^n)}{R+1-[1-\alpha]^n-R\beta^n}\quad\text{(not considering bias).}$$
+> $$
+> \text{PPV}_n=\frac{R(1-\beta^n)}{R+1-[1-\alpha]^n-R\beta^n}\quad\text{(not considering bias).}
+> $$
 > "With increasing number of independent studies, PPV tends to decrease, unless $1-\beta<\alpha$, i.e., typically $1-\beta<0.05$."
 > **Unequal powers:** for $n$ studies with Type II rates $\beta_1,\dots,\beta_n$, replace $\beta^n$ by $\prod_{i=1}^n\beta_i$; "inferences are similar".
 >
@@ -75,14 +79,20 @@ aliases:
 > **Step 1 (reduce to a likelihood ratio).** Dividing Table 3's numerator and denominator gives $\text{PPV}_n=\dfrac{R(1-b^n)}{R(1-b^n)+(1-a^n)}=\dfrac{O_n}{1+O_n}$ with post-study odds $O_n=R\,f(n)$, $f(n)=\dfrac{1-b^n}{1-a^n}$. Since $x\mapsto x/(1+x)$ is strictly increasing on $x>0$, PPV$_n$ moves in the same direction as $f(n)$.
 >
 > **Step 2 (geometric sums).** Write $S_n(x)=\sum_{k=0}^{n-1}x^k$, so $1-x^n=(1-x)S_n(x)$ and
-> $$f(n)=\frac{1-b}{1-a}\cdot\frac{S_n(b)}{S_n(a)}.$$
+> $$
+> f(n)=\frac{1-b}{1-a}\cdot\frac{S_n(b)}{S_n(a)}.
+> $$
 > The constant $(1-b)/(1-a)=(1-\beta)/\alpha$ is the single-study likelihood ratio, so $f(1)=(1-\beta)/\alpha$.
 >
 > **Step 3 (compare $n$ and $n+1$).** Using $S_{n+1}(x)=S_n(x)+x^n$ and the positivity of all the sums,
-> $$f(n+1)<f(n)\iff \big(S_n(b)+b^n\big)S_n(a)<S_n(b)\big(S_n(a)+a^n\big)\iff b^nS_n(a)<a^nS_n(b).$$
+> $$
+> f(n+1)<f(n)\iff \big(S_n(b)+b^n\big)S_n(a)<S_n(b)\big(S_n(a)+a^n\big)\iff b^nS_n(a)<a^nS_n(b).
+> $$
 >
 > **Step 4 (sign term by term).**
-> $$a^nS_n(b)-b^nS_n(a)=\sum_{k=0}^{n-1}\big(a^nb^k-b^na^k\big)=\sum_{k=0}^{n-1}a^kb^k\big(a^{n-k}-b^{n-k}\big).$$
+> $$
+> a^nS_n(b)-b^nS_n(a)=\sum_{k=0}^{n-1}\big(a^nb^k-b^na^k\big)=\sum_{k=0}^{n-1}a^kb^k\big(a^{n-k}-b^{n-k}\big).
+> $$
 > Each term has $n-k\ge1$ and $a^kb^k>0$, so it takes the sign of $a-b$. If $b<a$ (i.e. $\beta<1-\alpha$, i.e. $1-\beta>\alpha$), every term is strictly positive and $f(n+1)<f(n)$. If $b=a$, every term is zero and $f(n)\equiv1$, so $\text{PPV}_n\equiv R/(R+1)$. If $b>a$, every term is negative and $f$ increases. The three cases are exhaustive, which gives the "iff" statements.
 >
 > **Step 5 (limit).** $a,b\in(0,1)$ gives $a^n,b^n\to0$, so $f(n)\to1$ and $\text{PPV}_n\to R/(R+1)$. In the usual case, $f$ falls strictly from $(1-\beta)/\alpha$ toward 1. In the exceptional case, it rises from $(1-\beta)/\alpha<1$ toward 1, where a single significant result was *evidence against* the effect. $\blacksquare$

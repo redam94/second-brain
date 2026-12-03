@@ -56,15 +56,21 @@ aliases:
 
 > [!definition] Exponential mechanism (pp. 5-6)
 > Let $\xi:\mathcal{X}^n\times\mathcal{X}^k\to[0,\infty)$ be any function; each $\xi$ defines a different exponential mechanism. Let
-> $$\Delta\equiv\Delta_{n,k}=\sup_{x,y\in\mathcal{X}^n:\ \delta(x,y)=1}\ \sup_{z\in\mathcal{X}^k}|\xi(x,z)-\xi(y,z)|\tag{1}$$
+> $$
+> \Delta\equiv\Delta_{n,k}=\sup_{x,y\in\mathcal{X}^n:\ \delta(x,y)=1}\ \sup_{z\in\mathcal{X}^k}|\xi(x,z)-\xi(y,z)|\tag{1}
+> $$
 > be the maximum change in $\xi$ caused by altering one entry of $x$. Draw $(Z_1,\dots,Z_k)$ from the density
-> $$h(z\mid x)=\frac{\exp\!\big(-\frac{\alpha\,\xi(x,z)}{2\Delta_{n,k}}\big)}{\int_{\mathcal{X}^k}\exp\!\big(-\frac{\alpha\,\xi(x,s)}{2\Delta_{n,k}}\big)ds},\qquad\alpha\ge0.\tag{2}$$
+> $$
+> h(z\mid x)=\frac{\exp\!\big(-\frac{\alpha\,\xi(x,z)}{2\Delta_{n,k}}\big)}{\int_{\mathcal{X}^k}\exp\!\big(-\frac{\alpha\,\xi(x,s)}{2\Delta_{n,k}}\big)ds},\qquad\alpha\ge0.\tag{2}
+> $$
 > Then $Q_n$ has density $h(z\mid x)$. Here $\xi$ is a *loss* (small is likely), the negative of the utility in [[Dwork Roth 2014 - Report Noisy Max and the Exponential Mechanism]].
 ^def-wz-exponential-mechanism
 
 > [!definition] Definition 2.3 - $\alpha$-differential privacy (p. 6)
 > For $\alpha\ge0$, $Q_n$ satisfies **$\alpha$-differential privacy** if
-> $$\sup_{\substack{x,y\in\mathcal{X}^n\\ \delta(x,y)=1}}\ \sup_{B\in\mathcal{B}}\frac{Q_n(B\mid X=x)}{Q_n(B\mid X=y)}\le e^{\alpha},\tag{3}$$
+> $$
+> \sup_{\substack{x,y\in\mathcal{X}^n\\ \delta(x,y)=1}}\ \sup_{B\in\mathcal{B}}\frac{Q_n(B\mid X=x)}{Q_n(B\mid X=y)}\le e^{\alpha},\tag{3}
+> $$
 > with the ratio interpreted as $1$ when numerator and denominator are both $0$.
 ^def-wz-dp
 
@@ -88,7 +94,9 @@ A function $T(X,R)$ of $X$ and an auxiliary random variable $R$ independent of $
 
 > [!proof]- Proof of parts 1 and 2 (p. 20)
 > *Part 1.* $P(h(T)\in B\mid X=x)=P(T\in h^{-1}(B)\mid X=x)\le e^{\alpha}P(T\in h^{-1}(B)\mid X=x')=e^{\alpha}P(h(T)\in B\mid X=x')$. *Part 2.* $Z$ is independent of $X$ given $T=T(X,R)$ (it is drawn from $g$ built from $T$). With $H$ the law of $T$,
-> $$P(Z\in B\mid X=x)=\int P(Z\in B\mid T=t)\,dH(t\mid X=x)=\int P(Z\in B\mid T=t)\frac{dH(t\mid X=x)}{dH(t\mid X=x')}dH(t\mid X=x')\le e^{\alpha}P(Z\in B\mid X=x'),$$
+> $$
+> P(Z\in B\mid X=x)=\int P(Z\in B\mid T=t)\,dH(t\mid X=x)=\int P(Z\in B\mid T=t)\frac{dH(t\mid X=x)}{dH(t\mid X=x')}dH(t\mid X=x')\le e^{\alpha}P(Z\in B\mid X=x'),
+> $$
 > because the DP of $T$ bounds the Radon-Nikodym derivative by $e^{\alpha}$. *Part 3* is the Laplace mechanism ([[Dwork 2006 - Sensitivity and the Laplace Mechanism]]; the parametrisation here is $g(r)\propto e^{-\alpha|r|/S(f)}$, i.e. $\mathrm{Lap}(S(f)/\alpha)$ with Hamming neighbours).
 
 **Why Lemma 2.6(2) matters.** Once a *density* (histogram estimate, orthogonal-series estimate) is released privately, any number $k$ of synthetic points sampled from it is free. The accuracy-privacy trade-off in $k$ then arises only for mechanisms (like the smoothed histogram) that sample from a density which itself depends on the data without noise.

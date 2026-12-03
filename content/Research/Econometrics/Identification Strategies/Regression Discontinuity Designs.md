@@ -15,7 +15,7 @@ source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-10-13
 folder: "Econometrics/Identification Strategies"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 6, pp. 189-202"
 depends_on:
   - "[[Instrumental Variables]]"

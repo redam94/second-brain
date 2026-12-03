@@ -10,7 +10,6 @@ parent: "[[../_Index|Meta-Analysis]]"
 date_updated: 2026-11-08
 date_ingested: 2026-11-08
 folder: "Evidence Synthesis, Generalization and Privacy/Meta-Analysis/Andrews Kasy 2019 - Identification of and Correction for Publication Bias"
-doc_type: paper
 concept_count: 13
 aliases:
   - "Andrews Kasy 2019 - Identification of and Correction for Publication Bias index"

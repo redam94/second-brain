@@ -17,7 +17,7 @@ authors:
   - Jörn-Steffen Pischke
 year: 2008
 publisher: Princeton University Press
-doc_type: overview
+doc_type: textbook
 source_location: "MHE pp. 3-243 (full book)"
 depends_on:
   - "[[Regression and the CEF]]"

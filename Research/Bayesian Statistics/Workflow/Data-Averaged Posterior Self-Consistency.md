@@ -35,7 +35,9 @@ The most direct way to validate a computed posterior would be to compare compute
 
 > [!theorem] Self-consistency of the data-averaged posterior (Eq. 1)
 > Let the Bayesian joint distribution be $\pi(y,\theta) = \pi(y \mid \theta)\,\pi(\theta)$, where $\pi(\theta)$ is the prior and $\pi(y \mid \theta)$ the likelihood (data-generating process). Draw a ground truth from the prior, $\tilde\theta \sim \pi(\theta)$, and data from the corresponding process, $\tilde y \sim \pi(y \mid \tilde\theta)$. Then integrating the exact posterior $\pi(\theta \mid \tilde y)$ over the joint distribution returns the prior:
-> $$\pi(\theta) = \int \mathrm{d}\tilde y \, \mathrm{d}\tilde\theta \; \pi(\theta \mid \tilde y)\,\pi(\tilde y \mid \tilde\theta)\,\pi(\tilde\theta).$$
+> $$
+> \pi(\theta) = \int \mathrm{d}\tilde y \, \mathrm{d}\tilde\theta \; \pi(\theta \mid \tilde y)\,\pi(\tilde y \mid \tilde\theta)\,\pi(\tilde\theta).
+> $$
 > Equivalently, for *any* model the average of any exact posterior expectation, with respect to data generated from the Bayesian joint distribution, reduces to the corresponding prior expectation.
 > ^thm-self-consistency
 

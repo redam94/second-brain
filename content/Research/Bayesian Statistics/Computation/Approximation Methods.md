@@ -15,7 +15,7 @@ aliases:
   - "Variational inference"
   - "Laplace approximation"
   - "Expectation propagation"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.13, pp. 311-349"
 depends_on:
   - "[[Asymptotics and Frequentist Connections]]"

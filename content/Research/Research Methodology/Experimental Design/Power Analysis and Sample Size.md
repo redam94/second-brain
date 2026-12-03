@@ -14,7 +14,7 @@ aliases:
   - "Sample size calculation"
   - "Statistical power"
   - "Type II error"
-doc_type: concept
+doc_type: paper
 source_location: "PMC3409926 (review article)"
 depends_on:
   - "[[The Experimental Ideal]]"

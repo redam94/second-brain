@@ -64,4 +64,4 @@ Latent binary features are a natural model for *multi-membership*: a customer ca
 [[Nonparametric Models Overview]], [[Factor Analysis and PPCA]] (continuous-feature analogue), [[Social Network Models]] (latent feature link prediction), [[Teh 2010 - Blackwell-MacQueen Urn and Chinese Restaurant Process]] (the CRP analogue).
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/Griffiths 2011 - The Indian Buffet Process/_Index|Griffiths 2011 index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Griffiths 2011 - The Indian Buffet Process/_Index|Griffiths 2011 index]]

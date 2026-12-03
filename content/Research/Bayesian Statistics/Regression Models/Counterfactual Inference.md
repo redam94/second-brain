@@ -17,7 +17,7 @@ source_location: "PyMC example — Benjamin T. Vincent (2022)"
 date_ingested: 2026-04-09
 date_updated: 2026-04-13
 folder: "Bayesian Statistics/Regression Models"
-doc_type: concept
+doc_type: tutorial
 depends_on:
   - "[[Bayesian Linear Regression]]"
   - "[[Generalized Linear Models]]"

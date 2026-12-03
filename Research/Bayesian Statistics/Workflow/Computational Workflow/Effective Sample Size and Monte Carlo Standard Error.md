@@ -74,9 +74,13 @@ aliases:
 ### The formulas
 
 > [!definition] ESS from autocorrelations (Eq. 11.1-11.2, Ch. 11.5, p. 201)
-> $$S_{\text{eff}} = \frac{MN}{\sum_{t=-\infty}^{\infty} \rho_t} = \frac{MN}{1 + 2\sum_{t=1}^{\infty} \rho_t} \tag{11.1}$$
+> $$
+> S_{\text{eff}} = \frac{MN}{\sum_{t=-\infty}^{\infty} \rho_t} = \frac{MN}{1 + 2\sum_{t=1}^{\infty} \rho_t} \tag{11.1}
+> $$
 > with the autocorrelation at lag $t$ written in the variogram form
-> $$\rho_t = 1 - \frac{E\big((\theta^s - \theta^{s-t})^2\big)}{2\,\text{var}(\theta)} \tag{11.2}$$
+> $$
+> \rho_t = 1 - \frac{E\big((\theta^s - \theta^{s-t})^2\big)}{2\,\text{var}(\theta)} \tag{11.2}
+> $$
 ^def-ess-formula
 
 > [!important] The key trick: split numerator and denominator across chains
@@ -109,7 +113,9 @@ aliases:
 > [!definition] The rank-normal transformation (Ch. 11.5, p. 201)
 > "**We can make this procedure even more robust by rank-transforming the simulations before computing
 > variances and correlations.** For simulation draws $i$, we use
-> $$z_i = \Phi^{-1}\!\left(\frac{r_i - 3/8}{MN + 1/4}\right)$$
+> $$
+> z_i = \Phi^{-1}\!\left(\frac{r_i - 3/8}{MN + 1/4}\right)
+> $$
 > **where $\Phi^{-1}$ is the inverse of the normal cumulative distribution function and $r_i$ is the rank of
 > the draw (with all chains mixed together), and then we apply the calculations of $\hat{R}$ and
 > $S_{\text{eff}}$ to these transformed ranks $z$ rather than the raw values.**"

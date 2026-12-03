@@ -47,7 +47,9 @@ If neighbours are defined via Hamming distance instead, all results "can be easi
 
 > [!definition] Definition 3.2 - Laplace distribution, $d$-dimensional (p. 32)
 > $\mathrm{Lap}(\lambda)$ on $\mathbb{R}$ has density $p(y)=\frac{1}{2\lambda}e^{-|y|/\lambda}$, mean $0$, standard deviation $\lambda\sqrt2$. $\mathrm{Lap}(\lambda)^d$ is a product of $d$ i.i.d. $\mathrm{Lap}(\lambda)$. For $y,y'\in\mathbb{R}^d$ the densities satisfy
-> $$\frac{p(y)}{p(y')}\le\exp\left(\|y-y'\|_1/\lambda\right).\tag{4}$$
+> $$
+> \frac{p(y)}{p(y')}\le\exp\left(\|y-y'\|_1/\lambda\right).\tag{4}
+> $$
 > (The printed text writes $\lambda$ where it should write $1/\lambda$ in the exponent; the proofs below use the correct form.)
 ^def-laplace-d
 
@@ -57,7 +59,9 @@ If neighbours are defined via Hamming distance instead, all results "can be easi
 
 > [!proof]- Proof (p. 32)
 > Let $p[\mathcal{M}(x)=z]$ be the density at $z$. For neighbours $x,x'$, Eq. (4) with $\lambda=S(f)/\varepsilon$ gives
-> $$\frac{p[\mathcal{M}_f(x)=z]}{p[\mathcal{M}_f(x')=z]}\le\exp\left(\frac{\varepsilon\|f(x)-f(x')\|_1}{S_{L1}(f)}\right)\le\exp(\varepsilon).\tag{5}$$
+> $$
+> \frac{p[\mathcal{M}_f(x)=z]}{p[\mathcal{M}_f(x')=z]}\le\exp\left(\frac{\varepsilon\|f(x)-f(x')\|_1}{S_{L1}(f)}\right)\le\exp(\varepsilon).\tag{5}
+> $$
 > For measurable $Z\subseteq\mathbb{R}^d$, $\Pr[\mathcal{M}_f(x)\in Z]=\int_{z\in Z}p[\mathcal{M}_f(x)=z]\,dz\le e^{\varepsilon}\int_{z\in Z}p[\mathcal{M}_f(x')=z]\,dz=e^{\varepsilon}\Pr[\mathcal{M}_f(x')\in Z]$.
 
 ### Adaptivity
@@ -70,7 +74,9 @@ Proposition 3.3 is a special case of a more general, possibly adaptive process. 
 
 > [!proof]- Proof (p. 33)
 > For neighbours $x,x'$, the chain rule gives
-> $$\frac{p[(r,\mathcal{M}(x))=(r,a_1,\dots,a_k)]}{p[(r,\mathcal{M}(x'))=(r,a_1,\dots,a_k)]}=\prod_{i\le k}\frac{p[\mathcal{M}(x)_i=a_i\mid r,a_1,\dots,a_{i-1}]}{p[\mathcal{M}(x')_i=a_i\mid r,a_1,\dots,a_{i-1}]}.$$
+> $$
+> \frac{p[(r,\mathcal{M}(x))=(r,a_1,\dots,a_k)]}{p[(r,\mathcal{M}(x'))=(r,a_1,\dots,a_k)]}=\prod_{i\le k}\frac{p[\mathcal{M}(x)_i=a_i\mid r,a_1,\dots,a_{i-1}]}{p[\mathcal{M}(x')_i=a_i\mid r,a_1,\dots,a_{i-1}]}.
+> $$
 > Fixing $r$ and the first $i-1$ answers fixes the values $f_i^v(x),f_i^v(x')$, so each conditional is either $\mathrm{Lap}(\lambda)$ with $\lambda=T/\varepsilon$ centred at $f_i^v(\cdot)$, or the constant $\perp$. Hence the product is at most $\prod_i\exp(|f_i^v(x)-f_i^v(x')|/\lambda)=\exp(\|f^v(x)-f^v(x')\|_1/\lambda)\le\exp(S_{L1}(f^v)/\lambda)\le e^{\varepsilon}$.
 
 This is a "more nuanced version of composition" than Lemma 2.6: budgeting on the *joint sensitivity* rather than summing $\varepsilon_i$. For $k$ counting queries the joint sensitivity can be as large as $k$ (each person may affect every count), recovering the $\varepsilon/k$-per-query accounting; for disjoint (histogram) queries it stays $1$.

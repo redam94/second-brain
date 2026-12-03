@@ -31,7 +31,9 @@ Racing results, preference orderings from surveys, and ranked search results are
 ## Main Content
 
 > [!definition] Plackett-Luce likelihood
-> $$P(\rho_i\mid\lambda)=\prod_{j=1}^{p_i-1}\frac{\lambda_{\rho_{ij}}}{\sum_{k=j}^{p_i}\lambda_{\rho_{ik}}}.$$
+> $$
+> P(\rho_i\mid\lambda)=\prod_{j=1}^{p_i-1}\frac{\lambda_{\rho_{ij}}}{\sum_{k=j}^{p_i}\lambda_{\rho_{ik}}}.
+> $$
 > The last position contributes a factor 1, so only $p_i-1$ stages appear.
 > ^def-plackett-luce
 

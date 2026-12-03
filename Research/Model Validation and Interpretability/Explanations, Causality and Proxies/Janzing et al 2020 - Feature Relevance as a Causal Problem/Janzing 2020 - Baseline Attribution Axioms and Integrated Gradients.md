@@ -52,9 +52,13 @@ The formal problem (§1, p.1): the input/output behaviour is a function $f:\math
 
 > [!definition] Definition: Integrated gradients (§2.1, eq. 1, p.2; Sundararajan et al. 2017)
 > For a baseline $x^0$ and $f$ differentiable almost everywhere (footnote 1: Sundararajan et al. 2017, Prop. 1), the attribution of $x_i$ to the difference
-> $$f(x)-f(x^0)\tag{1}$$
+> $$
+> f(x)-f(x^0)\tag{1}
+> $$
 > is
-> $$\mathrm{IntegratedGrads}_i(x;f):=(x_i-x^0_i)\int_{\alpha=0}^{1}\frac{\partial f\big(x^0+\alpha(x-x^0)\big)}{\partial x_i}\,d\alpha .$$
+> $$
+> \mathrm{IntegratedGrads}_i(x;f):=(x_i-x^0_i)\int_{\alpha=0}^{1}\frac{\partial f\big(x^0+\alpha(x-x^0)\big)}{\partial x_i}\,d\alpha .
+> $$
 > Generalising the straight line from $x^0$ to $x$ to an arbitrary path $\gamma$ gives a **path method**.
 ^def-integrated-gradients
 
@@ -80,9 +84,13 @@ The paper cites Theorem 1 without proof. *Editorial gloss (not in the paper):* t
 
 > [!definition] Definition: Shapley value of a set function (§2.2, eq. 2, p.3)
 > Let $U:=\{1,\dots,n\}$ and $g:2^U\to\mathbb R$ with $g(U)\neq0$ and $g(\emptyset)=0$. The contribution of $j$ given $T\subseteq U$ is
-> $$C(j\mid T):=g(T\cup\{j\})-g(T),$$
+> $$
+> C(j\mid T):=g(T\cup\{j\})-g(T),
+> $$
 > which "can be negative and also exceed $g(U)$" (p.3). The Shapley value (Shapley 1953) of $i$ is
-> $$\phi_i:=\sum_{T\subseteq U\setminus\{i\}}\frac{1}{n\binom{n-1}{|T|}}\,C(i\mid T),\tag{2}$$
+> $$
+> \phi_i:=\sum_{T\subseteq U\setminus\{i\}}\frac{1}{n\binom{n-1}{|T|}}\,C(i\mid T),\tag{2}
+> $$
 > and it satisfies $g(U)=\sum_{i=1}^n\phi_i$. It is the average contribution of $i$ to $g(U)$ over orders of inclusion.
 ^def-shapley-set-function
 
@@ -90,7 +98,9 @@ For the general Shapley axioms and the SHAP value-function vocabulary, the vault
 
 > [!definition] Definition: Baseline set function and "simplified" function (§2.2, p.3)
 > Shapley values at first only attribute **binary** inputs, by identifying subsets $T$ with binary words in $\{0,1\}^n$. To attribute $f(x)-f(x^0)$, define
-> $$g(T):=f_T(x_T)-f(x^0),\qquad T\subseteq\{1,\dots,n\},$$
+> $$
+> g(T):=f_T(x_T)-f(x^0),\qquad T\subseteq\{1,\dots,n\},
+> $$
 > where $f_T$ is the **"simplified" function** with reduced input $x_T$, obtained from $f$ by taking all remaining features from the baseline $x^0$. In particular $f_\emptyset(x_\emptyset)=f(x^0)$.
 ^def-baseline-set-function
 

@@ -35,7 +35,9 @@ Equation (6) of the paper, $\ell_p=\ell-\tfrac12\sum\lambda_{jk}\boldsymbol\gamm
 
 > [!definition] Bayesian P-spline (RW2)
 > For parameter $k$, with B-spline basis $\mathbf B(x)\in\mathbb R^{n\times q}$ and difference matrix $\mathbf D_2$ ($(q-2)\times q$),
-> $$\eta_k(x)=\beta_{0k}+\mathbf B(x)\boldsymbol\gamma_k,\quad \mathbf D_2\boldsymbol\gamma_k\sim N(\mathbf 0,\tau_k^2\mathbf I),\quad \tau_k\sim \text{HalfNormal}.$$
+> $$
+> \eta_k(x)=\beta_{0k}+\mathbf B(x)\boldsymbol\gamma_k,\quad \mathbf D_2\boldsymbol\gamma_k\sim N(\mathbf 0,\tau_k^2\mathbf I),\quad \tau_k\sim \text{HalfNormal}.
+> $$
 > The smoothing parameter is $\lambda_k=\tau_k^{-2}$; the null space of $\mathbf D_2'\mathbf D_2$ (constant and linear) is handled by the intercept and a free linear slope ("centred RW2"). Equivalent GAMLSS `ps(x, order=2)`.
 ^def-bayes-pspline
 

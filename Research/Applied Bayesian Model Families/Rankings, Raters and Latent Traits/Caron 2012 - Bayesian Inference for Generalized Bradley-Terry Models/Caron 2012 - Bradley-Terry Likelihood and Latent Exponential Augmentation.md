@@ -30,7 +30,9 @@ aliases:
 Zermelo (1929) and Bradley & Terry (1952) model pairwise contests among $K$ elements with positive "skill" $\lambda_l$. With $w_{ij}$ = number of times $i$ beat $j$ and $n_{ij}=w_{ij}+w_{ji}$:
 
 > [!definition] Bradley-Terry log-likelihood
-> $$\ell(\lambda)=\sum_{i\ne j}w_{ij}\log\lambda_i-\sum_{i<j}n_{ij}\log(\lambda_i+\lambda_j).$$
+> $$
+> \ell(\lambda)=\sum_{i\ne j}w_{ij}\log\lambda_i-\sum_{i<j}n_{ij}\log(\lambda_i+\lambda_j).
+> $$
 > ^def-bt-loglik
 
 The classical **Thurstonian** augmentation draws $Y_{ki}\sim\text{Exp}(\lambda_i)$ for every match and lets the smaller arrival time win: $P(Y_{ki}<Y_{kj})=\lambda_i/(\lambda_i+\lambda_j)$. Caron & Doucet instead keep only the *aggregated* minima, which reduces the fraction of missing information and so speeds EM and the sampler (Liu 2001).
@@ -39,18 +41,24 @@ The classical **Thurstonian** augmentation draws $Y_{ki}\sim\text{Exp}(\lambda_i
 
 > [!definition] Latent variables
 > For each pair with $n_{ij}>0$, $Z_{ij}=\sum_{k=1}^{n_{ij}}\min(Y_{ki},Y_{kj})$, so
-> $$p(z\mid D,\lambda)=\prod_{i<j,\,n_{ij}>0}\mathcal G(z_{ij};\,n_{ij},\,\lambda_i+\lambda_j),$$
+> $$
+> p(z\mid D,\lambda)=\prod_{i<j,\,n_{ij}>0}\mathcal G(z_{ij};\,n_{ij},\,\lambda_i+\lambda_j),
+> $$
 > with $\mathcal G(\alpha,\beta)$ the Gamma law of shape $\alpha$ and inverse scale (rate) $\beta$.
 > ^def-bt-latent-z
 
 Complete-data log-likelihood (their Eq. 3):
-$$\ell(\lambda,z)=\sum_{i\ne j}w_{ij}\log\lambda_i-\sum_{i<j}\bigl[(\lambda_i+\lambda_j)z_{ij}-(n_{ij}-1)\log z_{ij}+\log\Gamma(n_{ij})\bigr].$$
+$$
+\ell(\lambda,z)=\sum_{i\ne j}w_{ij}\log\lambda_i-\sum_{i<j}\bigl[(\lambda_i+\lambda_j)z_{ij}-(n_{ij}-1)\log z_{ij}+\log\Gamma(n_{ij})\bigr].
+$$
 
 With the conjugate prior $p(\lambda)=\prod_i\mathcal G(\lambda_i;a,b)$ and $w_i=\sum_{j\ne i}w_{ij}$ (wins):
 
 > [!theorem] EM / MM update for MAP
 > At iteration $t$,
-> $$\lambda_i^{(t)}=\frac{a-1+w_i}{\,b+\sum_{j\ne i}\dfrac{n_{ij}}{\lambda_i^{(t-1)}+\lambda_j^{(t-1)}}\,}.$$
+> $$
+> \lambda_i^{(t)}=\frac{a-1+w_i}{\,b+\sum_{j\ne i}\dfrac{n_{ij}}{\lambda_i^{(t-1)}+\lambda_j^{(t-1)}}\,}.
+> $$
 > For $a=1,b=0$ (flat prior) the MAP equals the ML estimate and this is exactly Hunter's (2004, Eq. 10) minorizing-function update, i.e. the Zermelo iteration.
 > ^thm-bt-em-update
 

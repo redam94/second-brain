@@ -102,8 +102,12 @@ aliases:
 > | **4** | $y$ on $z$, $x$, $x^2$, and the interactions of $x$ and $x^2$ with $z$ |
 >
 > **Two quantities computed for every model:**
-> $$\text{SATE} = \frac{1}{N}\sum_{i=1}^N \left(E(y|X_i, z=1) - E(y|X_i, z=0)\right)$$
-> $$\text{PATE} = \frac{1}{N_{\text{new}}}\sum_{i=1}^{N_{\text{new}}} \left(E(y|X_i^{\text{new}}, z=1) - E(y|X_i^{\text{new}}, z=0)\right)$$
+> $$
+> \text{SATE} = \frac{1}{N}\sum_{i=1}^N \left(E(y|X_i, z=1) - E(y|X_i, z=0)\right)
+> $$
+> $$
+> \text{PATE} = \frac{1}{N_{\text{new}}}\sum_{i=1}^{N_{\text{new}}} \left(E(y|X_i^{\text{new}}, z=1) - E(y|X_i^{\text{new}}, z=0)\right)
+> $$
 >
 > **The display:** both quantities plotted against model index, with **uncertainty intervals at ±1 and ±2
 > posterior standard deviations.**

@@ -13,7 +13,7 @@ doc_type: concept-note
 depends_on:
   - "[[Value of Information Concept Note - EVPI, EVPPI and EVSI]]"
 used_by:
-  - "[[Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
+  - "[[Research/Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
 aliases:
   - Pricing a model before you buy it
   - Model price versus value of information

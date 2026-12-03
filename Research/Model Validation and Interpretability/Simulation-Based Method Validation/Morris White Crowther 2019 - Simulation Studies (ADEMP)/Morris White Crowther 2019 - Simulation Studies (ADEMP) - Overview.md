@@ -63,7 +63,9 @@ aliases:
 ^def-ademp
 
 > [!theorem] Repetitions needed for a target Monte Carlo SE (§5.3, Eq. 1, p.18; §7.1, p.21)
-> $$n_{\text{sim}}=\frac{E(\text{Coverage})\times(1-E(\text{Coverage}))}{(\text{Monte Carlo SE}_{\text{req}})^2}$$
+> $$
+> n_{\text{sim}}=\frac{E(\text{Coverage})\times(1-E(\text{Coverage}))}{(\text{Monte Carlo SE}_{\text{req}})^2}
+> $$
 > 95% coverage with required SE 0.5 pp gives $95\times5/0.5^2=1{,}900$; the worst case (50%) gives 10,000. For bias, $n_{\text{sim}}=\text{Var}(\hat\theta)/\text{MCSE}_{\text{req}}^2$ with a conservative pilot variance. Full treatment: [[Morris et al 2019 - Estimates Data Checks, n_sim Choice and Analysis Remarks#^thm-nsim-coverage|Eq. 1]] and [[Morris et al 2019 - Estimates Data Checks, n_sim Choice and Analysis Remarks#^thm-nsim-bias|the bias version]].
 ^thm-nsim
 

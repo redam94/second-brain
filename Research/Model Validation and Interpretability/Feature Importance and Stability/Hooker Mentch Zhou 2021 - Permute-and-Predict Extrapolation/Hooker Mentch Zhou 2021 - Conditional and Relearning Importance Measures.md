@@ -64,25 +64,33 @@ The two can be **combined**. Mentch & Hooker (2016) compare a forest trained on 
 
 > [!definition] Definition: Conditional variable importance $\mathrm{VI}^C_j$
 > Build $X^{c,j}$ by drawing $x^{c,j}_{ij}\sim x_{ij}\mid x_{i,-j}$, then
-> $$\mathrm{VI}^C_j=\sum_{i=1}^N L\big(y_i,f(x^{c,j}_i)\big)-L\big(y_i,f(x_i)\big).$$
+> $$
+> \mathrm{VI}^C_j=\sum_{i=1}^N L\big(y_i,f(x^{c,j}_i)\big)-L\big(y_i,f(x_i)\big).
+> $$
 > In the Gaussian-copula simulation the conditional law is known in closed form. Strobl et al. (2008) fit here: for each tree they permute $X_j$ **within cells of a partition** built from all cut points on $X_{-j}$ in that tree. Fisher et al.'s conditional model reliance also fits here.
 ^def-vi-c
 
 > [!definition] Definition: Dropped variable importance $\mathrm{VI}^D_j$ (LOCO)
 > Fit $f^{-j}$ on $(y, X_{-j})$, then
-> $$\mathrm{VI}^D_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{-j}(x_i)\big)\quad\text{(as printed).}$$
+> $$
+> \mathrm{VI}^D_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{-j}(x_i)\big)\quad\text{(as printed).}
+> $$
 > This uses **training** error and is equivalent to the LOCO methods of Lei et al. (2018).
 ^def-vi-d
 
 > [!definition] Definition: Permute-and-relearn importance $\mathrm{VI}^{\pi L}_j$
 > Fit $f^{\pi,j}$ on $(y,X^{\pi,j})$, then
-> $$\mathrm{VI}^{\pi L}_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{\pi,j}(x_i)\big)\quad\text{(as printed).}$$
+> $$
+> \mathrm{VI}^{\pi L}_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{\pi,j}(x_i)\big)\quad\text{(as printed).}
+> $$
 > Mentch & Hooker (2016) used this together with distributional results for random forests to test the significance of $f(x)-f^{\pi,j}(x)$.
 ^def-vi-pil
 
 > [!definition] Definition: Condition-and-relearn importance $\mathrm{VI}^{CL}_j$
 > Fit $f^{c,j}$ on $(y,X^{c,j})$, then
-> $$\mathrm{VI}^{CL}_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{c,j}(x_i)\big)\quad\text{(as printed).}$$
+> $$
+> \mathrm{VI}^{CL}_j=\sum_{i=1}^N L\big(y_i,f(x_i)\big)-L\big(y_i,f^{c,j}(x_i)\big)\quad\text{(as printed).}
+> $$
 ^def-vi-cl
 
 **Sign convention.** For $\mathrm{VI}^D,\mathrm{VI}^{\pi L},\mathrm{VI}^{CL}$ the source writes (loss of original) $-$ (loss of refit). The intended quantity, as for $\mathrm{VI}^\pi$, is the **increase** in loss when the feature is muted. Read these with the sign reversed, or as magnitudes.
@@ -102,14 +110,20 @@ The two can be **combined**. Mentch & Hooker (2016) compare a forest trained on 
 
 > [!theorem] Theorem 2: Common population target under squared error (§5, p. 13)
 > Let $x^*$ be $x$ with $x_j$ replaced by some $x^*_j$ satisfying $x^*_j\perp y\mid x_{-j}$, and let $f(x)=E(y\mid x)$. Then the minimum least-squares predictor of $y$ from $x^*$ is
-> $$f_{-j}(x^*)=\int f(x)\,p(x_j\mid x_{-j})\,dx_j,$$
+> $$
+> f_{-j}(x^*)=\int f(x)\,p(x_j\mid x_{-j})\,dx_j,
+> $$
 > and for this $f$
-> $$\mathrm{VI}^C_j=\mathrm{VI}^D_j=\mathrm{VI}^{\pi L}_j=\mathrm{VI}^{CL}_j=E_{y,x}\big(f(x)-f_{-j}(x_{-j})\big)^2.$$
+> $$
+> \mathrm{VI}^C_j=\mathrm{VI}^D_j=\mathrm{VI}^{\pi L}_j=\mathrm{VI}^{CL}_j=E_{y,x}\big(f(x)-f_{-j}(x_{-j})\big)^2.
+> $$
 > Outside squared-error loss, the loss-minimizing predictor from $x^*$ need not be $f_{-j}$, and the four definitions may differ.
 ^thm-2
 
 > [!theorem] Proof sketch (Appendix A, p. 21)
-> $$\arg\min_m E_{y\mid x^*}(y-m)^2=\arg\min_m E_{y\mid x_{-j}}(y-m)^2=E_{y\mid x_{-j}}y=E_{x_j\mid x_{-j}}E_{y\mid x}y=f_{-j}(x_{-j}).$$
+> $$
+> \arg\min_m E_{y\mid x^*}(y-m)^2=\arg\min_m E_{y\mid x_{-j}}(y-m)^2=E_{y\mid x_{-j}}y=E_{x_j\mid x_{-j}}E_{y\mid x}y=f_{-j}(x_{-j}).
+> $$
 > The first equality uses $x^*_j\perp y\mid x_{-j}$. $\mathrm{VI}^C_j$ estimates this directly. A permuted $x_j^{\pi,j}$, a conditional draw $x_j^{c,j}$, and, for $\mathrm{VI}^D$, any **constant** in place of $x_j$ all satisfy $x^*_j\perp y\mid x_{-j}$, which gives the result.
 ^proof-thm-2
 
@@ -186,8 +200,12 @@ This shows the compensation effect. Under the alternatives, the correlated pair 
 
 > [!theorem] Theorem 3: Alternative importances for least-squares linear models (§5, p. 13)
 > Let $f(x)=\hat\beta_0+\sum_{j=1}^p\hat\beta_jx_j$ be fit by least squares, with **linear dependence** between features, $E(x_{ij}\mid x_{-j})=\gamma_{0j}+x_{i,-j}\gamma_j$. Let $\delta_{ij}=x_{ij}-\hat\gamma_0-x_{-j}\gamma_j$ be the least-squares residuals from predicting $x_{ij}$. Then
-> $$2\,\mathrm{VI}^D_j=E_\pi\mathrm{VI}^{\pi L}_j=E_{x^{c,j}_{ij}}\mathrm{VI}^{CL}_j=2\beta_j^2\sum_{i=1}^N\delta_{ij}^2+o(1),$$
-> $$E_{x^{c,j}_{ij}}\mathrm{VI}^C_j=2\beta_j^2\sum_{i=1}^N\mathrm{var}(x_{ij}\mid x_{-j}).$$
+> $$
+> 2\,\mathrm{VI}^D_j=E_\pi\mathrm{VI}^{\pi L}_j=E_{x^{c,j}_{ij}}\mathrm{VI}^{CL}_j=2\beta_j^2\sum_{i=1}^N\delta_{ij}^2+o(1),
+> $$
+> $$
+> E_{x^{c,j}_{ij}}\mathrm{VI}^C_j=2\beta_j^2\sum_{i=1}^N\mathrm{var}(x_{ij}\mid x_{-j}).
+> $$
 > The $o(1)$ comes from estimating coefficients with a random covariate matrix after permuting a feature. Normalized by $N$ it is $o(1/N)$ and generally small. (Equation transcribed as printed. The proof shows $E_\pi f^{\pi,j}=f^{-j}+o_p(1/N)$, which suggests $\mathrm{VI}^{\pi L}$ and $\mathrm{VI}^D$ should have the same order. Treat the exact constants with care.)
 ^thm-3
 
@@ -202,7 +220,9 @@ This shows the compensation effect. Under the alternatives, the correlated pair 
 > [!theorem] Proof sketch (Appendix A, pp. 21-22)
 > - Regressing on $XA$ for invertible $A$ is the same as regressing on $X$. Include an intercept column in $X$.
 > - Write $X\hat\beta=X^{-j}(\hat\beta^{-j}+\hat\gamma^j\hat\beta_j)+\beta_j\delta_j$. Both the residuals $e=y-X\hat\beta$ and $\delta_j$ are orthogonal to $X^{-j}$. Hence
->   $$f^{-j}(x)=x(X^{-jT}X^{-j})^{-1}X^{-jT}\big(X^{-j}(\hat\beta^{-j}+\hat\gamma^j\hat\beta_j)+\beta_j\delta_j+e\big)=x_{-j}(\hat\beta^{-j}+\hat\gamma^j\hat\beta_j).$$
+>   $$
+>   f^{-j}(x)=x(X^{-jT}X^{-j})^{-1}X^{-jT}\big(X^{-j}(\hat\beta^{-j}+\hat\gamma^j\hat\beta_j)+\beta_j\delta_j+e\big)=x_{-j}(\hat\beta^{-j}+\hat\gamma^j\hat\beta_j).
+>   $$
 >   This is the omitted-variable formula: the dropped coefficient loads onto correlated features through $\hat\gamma^j$.
 > - $\mathrm{VI}^D_j=\sum_i(x_i(\hat\beta-\hat\beta^{-j}))^2+2(y_i-x_i\hat\beta)x_i(\hat\beta-\hat\beta^{-j})$. The cross term vanishes, and substitution gives the residual sum of squares $\hat\beta_j^2\sum_i\delta_{ij}^2$.
 > - $\mathrm{VI}^{\pi L}$: centre the $x_{ij}$. Then $E_\pi\sum_ix^{\pi,j}_{ij}y_i=E_\pi\sum_ix^{\pi,j}_{ij}x_{ik}=0$, so $E_\pi f^{\pi,j}(x)=f^{-j}(x)+o_p(1/N)$, and the $\mathrm{VI}^D$ result carries over.
@@ -215,7 +235,9 @@ This shows the compensation effect. Under the alternatives, the correlated pair 
 ^def-compensation
 
 **Joint importance** (p. 13). The most reliable diagnostic the authors know for correlated groups is to **remove or permute pairs jointly and refit**. Extending Theorem 1 gives a joint importance of
-$$\sum_{i=1}^N\big(\beta_1(x_{i1}-\bar x_1)+\beta_1(x_{i2}-\bar x_2)\big)^2$$
+$$
+\sum_{i=1}^N\big(\beta_1(x_{i1}-\bar x_1)+\beta_1(x_{i2}-\bar x_2)\big)^2
+$$
 (printed with $\beta_1$ twice; the second is presumably $\beta_2$). This cannot be recovered from any of the univariate measures in the paper.
 
 ### Local explanations are not a global substitute (p. 13)

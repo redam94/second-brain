@@ -44,7 +44,9 @@ Linzer (2013) deliberately omits house effects ("impractical") and treats states
 
 > [!theorem] Importance reweighting of a frozen forecast
 > Let posterior draws $\theta^{(m)}$, $m=1..M$, of race margins $x_r^{(m)}$ come from the pre-election model. A race call $c_r$ is data: the call "Democrat wins race $r$" is the event $\{x_r+\varepsilon_r>0\}$ where $\varepsilon_r\sim N(0,\sigma_r^2)$ is race-level noise between the frozen margin and the final tally. Integrating $\varepsilon_r$ out, the likelihood is the interval probability
-> $$L_r(x_r)=\Phi\!\Big(\tfrac{b_r-x_r}{\sigma_r}\Big)-\Phi\!\Big(\tfrac{a_r-x_r}{\sigma_r}\Big),$$
+> $$
+> L_r(x_r)=\Phi\!\Big(\tfrac{b_r-x_r}{\sigma_r}\Big)-\Phi\!\Big(\tfrac{a_r-x_r}{\sigma_r}\Big),
+> $$
 > with $(a_r,b_r)=(0,\infty)$ for a Democratic call, $(-\infty,0)$ for a Republican call, $(-c,c)$ for "too close to call", and a normal density $N(\text{margin}_r^{\text{final}};x_r,\sigma_r^2)$ once a final margin is known. Weights $w^{(m)}\propto\prod_{r\in\text{called}}L_r(x_r^{(m)})$, and any functional (seat count, control probability) is $\sum_m w^{(m)}g(\theta^{(m)})/\sum_m w^{(m)}$. Effective sample size $\text{ESS}=(\sum_mw^{(m)})^2/\sum_m (w^{(m)})^2$ signals degeneracy; when ESS gets small, refit. The identical posterior arises from refitting in PyMC with `pm.Potential(...)` adding $\sum_r\log L_r$. ^thm-importance
 
 ## Examples

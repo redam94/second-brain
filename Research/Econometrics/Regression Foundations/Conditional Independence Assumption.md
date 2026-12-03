@@ -13,7 +13,7 @@ tags:
 source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 folder: "Econometrics/Regression Foundations"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 3, pp. 21-82"
 depends_on:
   - "[[Regression and the CEF]]"
@@ -42,7 +42,9 @@ used_by:
 
 For multi-valued treatment $s_i$ with potential outcomes $Y_{si} \equiv f_i(s)$:
 
-$$Y_{si} \perp\!\!\!\perp S_i | X_i$$
+$$
+Y_{si} \perp\!\!\!\perp S_i | X_i
+$$
 
 This means that conditional on $X_i$, treatment is "as good as randomly assigned."
 

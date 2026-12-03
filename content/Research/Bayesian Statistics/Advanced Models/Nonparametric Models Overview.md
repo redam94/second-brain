@@ -19,7 +19,7 @@ aliases:
   - "Dirichlet process"
   - "Splines"
   - "Basis functions"
-doc_type: overview
+doc_type: textbook
 source_location: "BDA3 Ch.19:471-486, Ch.20:487-498, Ch.21:501-516, Ch.22:519-543, Ch.23:545-573"
 depends_on:
   - "[[Bayesian Linear Regression]]"

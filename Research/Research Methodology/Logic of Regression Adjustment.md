@@ -46,13 +46,17 @@ Following Rubin's potential outcomes framework, define:
 
 > [!definition] Potential Outcomes Causal Effect
 > The **unit-level causal effect** of treatment $X$ is the difference in potential outcomes:
-> $$Y_i(X_i = 1, Z_i) - Y_i(X_i = 0, Z_i)$$
+> $$
+> Y_i(X_i = 1, Z_i) - Y_i(X_i = 0, Z_i)
+> $$
 > Since we observe each unit under only one treatment status (the **fundamental problem of causal inference**), unit-level effects are unobservable. We target population-level summaries instead.
 ^def-potential-outcomes-effect
 
 > [!definition] Population Average Treatment Effect (PATE)
 > In a Bayesian framework, the posterior distribution of the **PATE** is:
-> $$\text{PATE} = \int E\left[Y_{ij}(X_{ij} = 1, Z_{ij})\right] - E\left[Y_{ij}(X_{ij} = 0, Z_{ij})\right] \, dZ_{ij}$$
+> $$
+> \text{PATE} = \int E\left[Y_{ij}(X_{ij} = 1, Z_{ij})\right] - E\left[Y_{ij}(X_{ij} = 0, Z_{ij})\right] \, dZ_{ij}
+> $$
 > This is the expected change in outcome if *all* units were treated versus if *no* units were treated, integrated over the distribution of confounders $Z$.
 ^def-pate
 
@@ -60,7 +64,9 @@ Following Rubin's potential outcomes framework, define:
 
 Given the simple confounded DAG $X \leftarrow Z \to Y$ with unobserved confounder $U$ creating $Z \leftarrow U \to Y$, the backdoor criterion requires conditioning on $Z$ to block the path $X \leftarrow Z \to Y$. After adjustment:
 
-$$E[Y \mid X, Z] = \alpha + \beta_X X + \beta_Z Z + \ldots$$
+$$
+E[Y \mid X, Z] = \alpha + \beta_X X + \beta_Z Z + \ldots
+$$
 
 The coefficient $\beta_X$ consistently estimates the causal effect of $X$ on $Y$ **if**:
 1. The conditional independence assumption (CIA) holds: $Y(x) \perp X \mid Z$

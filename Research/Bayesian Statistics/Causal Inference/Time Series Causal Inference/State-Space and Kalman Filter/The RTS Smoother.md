@@ -38,18 +38,32 @@ The [[The Kalman Filter|Kalman filter]] gives the *filtering* distribution $p(\m
 
 > [!theorem] Theorem: Bayesian (fixed-interval) smoothing equations (Särkkä Thm. 8.1)
 > The smoothed distributions $p(\mathbf{x}_k\mid\mathbf{y}_{1:T})$ for $k<T$ satisfy the backward recursion
-> $$p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:k}) = \int p(\mathbf{x}_{k+1}\mid\mathbf{x}_k)\, p(\mathbf{x}_k\mid\mathbf{y}_{1:k})\,\mathrm{d}\mathbf{x}_k,$$
-> $$p(\mathbf{x}_k\mid\mathbf{y}_{1:T}) = p(\mathbf{x}_k\mid\mathbf{y}_{1:k})\int \left[\frac{p(\mathbf{x}_{k+1}\mid\mathbf{x}_k)\,p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:T})}{p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:k})}\right]\mathrm{d}\mathbf{x}_{k+1}, \tag{8.2}$$
+> $$
+> p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:k}) = \int p(\mathbf{x}_{k+1}\mid\mathbf{x}_k)\, p(\mathbf{x}_k\mid\mathbf{y}_{1:k})\,\mathrm{d}\mathbf{x}_k,
+> $$
+> $$
+> p(\mathbf{x}_k\mid\mathbf{y}_{1:T}) = p(\mathbf{x}_k\mid\mathbf{y}_{1:k})\int \left[\frac{p(\mathbf{x}_{k+1}\mid\mathbf{x}_k)\,p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:T})}{p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:k})}\right]\mathrm{d}\mathbf{x}_{k+1}, \tag{8.2}
+> $$
 > where $p(\mathbf{x}_k\mid\mathbf{y}_{1:k})$ is the filtering distribution and $p(\mathbf{x}_{k+1}\mid\mathbf{y}_{1:k})$ is the one-step prediction. It is run **backwards**, initialized at the filtering distribution of the last step $p(\mathbf{x}_T\mid\mathbf{y}_{1:T})$.
 ^thm-bayes-smooth
 
 > [!theorem] Theorem: RTS smoother (Särkkä Thm. 8.2)
 > For the linear-Gaussian model, the smoothed distribution is Gaussian, $p(\mathbf{x}_k\mid\mathbf{y}_{1:T})=\mathcal{N}(\mathbf{x}_k\mid\mathbf{m}_k^s,\mathbf{P}_k^s)$, computed by the **backward recursion** for $k=T-1,\dots,0$:
-> $$\mathbf{m}_{k+1}^- = \mathbf{A}_k\,\mathbf{m}_k$$
-> $$\mathbf{P}_{k+1}^- = \mathbf{A}_k\,\mathbf{P}_k\,\mathbf{A}_k^{\mathsf T} + \mathbf{Q}_k$$
-> $$\mathbf{G}_k = \mathbf{P}_k\,\mathbf{A}_k^{\mathsf T}\,[\mathbf{P}_{k+1}^-]^{-1} \qquad \text{(smoother gain)}$$
-> $$\mathbf{m}_k^s = \mathbf{m}_k + \mathbf{G}_k\,[\,\mathbf{m}_{k+1}^s - \mathbf{m}_{k+1}^-\,]$$
-> $$\mathbf{P}_k^s = \mathbf{P}_k + \mathbf{G}_k\,[\,\mathbf{P}_{k+1}^s - \mathbf{P}_{k+1}^-\,]\,\mathbf{G}_k^{\mathsf T} \tag{8.6}$$
+> $$
+> \mathbf{m}_{k+1}^- = \mathbf{A}_k\,\mathbf{m}_k
+> $$
+> $$
+> \mathbf{P}_{k+1}^- = \mathbf{A}_k\,\mathbf{P}_k\,\mathbf{A}_k^{\mathsf T} + \mathbf{Q}_k
+> $$
+> $$
+> \mathbf{G}_k = \mathbf{P}_k\,\mathbf{A}_k^{\mathsf T}\,[\mathbf{P}_{k+1}^-]^{-1} \qquad \text{(smoother gain)}
+> $$
+> $$
+> \mathbf{m}_k^s = \mathbf{m}_k + \mathbf{G}_k\,[\,\mathbf{m}_{k+1}^s - \mathbf{m}_{k+1}^-\,]
+> $$
+> $$
+> \mathbf{P}_k^s = \mathbf{P}_k + \mathbf{G}_k\,[\,\mathbf{P}_{k+1}^s - \mathbf{P}_{k+1}^-\,]\,\mathbf{G}_k^{\mathsf T} \tag{8.6}
+> $$
 > where $\mathbf{m}_k,\mathbf{P}_k$ are the **filtered** mean/covariance from the [[The Kalman Filter|Kalman filter]]. The recursion is **initialized at the last time step** with $\mathbf{m}_T^s=\mathbf{m}_T$, $\mathbf{P}_T^s=\mathbf{P}_T$.
 ^thm-rts
 
@@ -76,8 +90,12 @@ The [[The Kalman Filter|Kalman filter]] gives the *filtering* distribution $p(\m
 
 > [!example] RTS smoother for the Gaussian random walk (Särkkä Ex. 8.1)
 > For the scalar local-level model the backward recursion is
-> $$m_{k+1}^- = m_k, \qquad P_{k+1}^- = P_k + Q,$$
-> $$m_k^s = m_k + \frac{P_k}{P_{k+1}^-}\,(m_{k+1}^s - m_{k+1}^-), \qquad P_k^s = P_k + \left(\frac{P_k}{P_{k+1}^-}\right)^2\,[\,P_{k+1}^s - P_{k+1}^-\,]. \tag{8.16}$$
+> $$
+> m_{k+1}^- = m_k, \qquad P_{k+1}^- = P_k + Q,
+> $$
+> $$
+> m_k^s = m_k + \frac{P_k}{P_{k+1}^-}\,(m_{k+1}^s - m_{k+1}^-), \qquad P_k^s = P_k + \left(\frac{P_k}{P_{k+1}^-}\right)^2\,[\,P_{k+1}^s - P_{k+1}^-\,]. \tag{8.16}
+> $$
 > where $m_k,P_k$ are the filtered values from Kalman Ex. 4.2. Särkkä's Fig. 8.2 shows the **smoother variance is uniformly below the filter variance**, except at the final step where they coincide.
 
 > [!example] RTS smoother for car tracking (Särkkä Ex. 8.2)

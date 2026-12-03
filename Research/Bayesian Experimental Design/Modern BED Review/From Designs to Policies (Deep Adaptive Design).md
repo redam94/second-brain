@@ -41,7 +41,9 @@ Even with a fast EIG estimator and optimizer, traditional [[Sequential and Adapt
 
 > [!definition] Definition: Design policy and total EIG (Rainforth 2023 §4, Eqs. 16–17)
 > A **design policy** is a network $\pi_\phi$ with $\xi_t=\pi_\phi(h_{t-1})$ mapping history $h_{t-1}=\{(\xi_k,y_k)\}_{k<t}$ to the next design via a single forward pass. It is trained to maximize the **total expected information gain** over all $T$ steps:
-> $$\mathrm{TEIG}_\theta(\pi_\phi) := \mathbb{E}_{p(\theta)p(y_{1:T}\mid\theta,\pi_\phi)}\!\left[\log\frac{p(y_{1:T}\mid\theta,\pi_\phi)}{p(y_{1:T}\mid\pi_\phi)}\right],$$
+> $$
+> \mathrm{TEIG}_\theta(\pi_\phi) := \mathbb{E}_{p(\theta)p(y_{1:T}\mid\theta,\pi_\phi)}\!\left[\log\frac{p(y_{1:T}\mid\theta,\pi_\phi)}{p(y_{1:T}\mid\pi_\phi)}\right],
+> $$
 > where $y_{1:T}\mid\theta,\pi_\phi$ is generated autoregressively ($\xi_t=\pi_\phi(h_{t-1})$, $y_t\sim p(y_t\mid\theta,\xi_t,h_{t-1})$). Because incremental EIGs are additive, $\mathrm{TEIG}=\sum_t$ incremental EIGs (Eq. 17), so optimizing the *total* EIG is exactly the non-myopic objective.
 ^def-dad-policy
 

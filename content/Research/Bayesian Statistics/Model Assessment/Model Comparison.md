@@ -13,7 +13,7 @@ date_ingested: 2026-04-08
 folder: "Bayesian Statistics/Model Assessment"
 aliases:
   - "Bayes factors"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.7:165-196"
 depends_on:
   - "[[Model Checking]]"

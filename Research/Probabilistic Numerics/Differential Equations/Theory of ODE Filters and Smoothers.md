@@ -43,21 +43,27 @@ Classical numerics has two analytical desiderata: **convergence rates** ($\|\hat
 
 > [!theorem] Local convergence of the EKF0 (Theorem 39.2)
 > Let the prior be a $q$-times IWP or IOUP, $R>0$, and $m(h)$ the filtering mean from **one step** of the EKF0. Under Assumption 39.1 there is $C>0$ such that for all sufficiently small $h>0$,
-> $$ \|m_0(h) - x(h)\| \le C\, h^{q+1}. $$
+> $$
+> \|m_0(h) - x(h)\| \le C\, h^{q+1}.
+> $$
 > I.e. the local (per-step) rate is $\mathcal{O}(h^{q+1})$, the optimal Taylor rate. ^thm-local
 >
 > *Proof sketch.* Bound all relevant quantities and apply Taylor's theorem; full argument in Kersting, Sullivan & Hennig (2020, Thm. 8). $\square$
 
 > [!theorem] Global convergence of the EKF0/EKS0 (Theorem 39.3)
 > Under the assumptions of Thm. 39.2, additionally restrict $q=1$, the prior to a $q$-times IWP, and $R \in \mathcal{O}(h^q)$ constant across time. Then there is $C(T)>0$, depending on final time $T$, such that for all sufficiently small $h>0$
-> $$ \|m(T) - x(T)\| \le C(T)\, h^{q}, $$
+> $$
+> \|m(T) - x(T)\| \le C(T)\, h^{q},
+> $$
 > where $m(T) = H_0 m_N$ is the EKF0 posterior-mean estimate of $x(T)$. The same bound holds for the EKS0. ^thm-global
 >
 > *Proof sketch.* Combine fixed-point arguments with a discrete Grönwall inequality (Kersting, Sullivan & Hennig 2020, Thm. 14). For the EKS0 the bound follows because filtering and smoothing distributions coincide at the final time $T$. $\square$
 
 > [!theorem] Global calibration (Theorem 39.4)
 > Under the assumptions/restrictions of Thm. 39.3, there is $C(T)>0$ such that the final posterior standard deviation $\sqrt{P(T)} := \sqrt{H_0 P_N H_0^\top}$ obeys
-> $$ \sqrt{P(T)} \le C(T)\, h^{q}, $$
+> $$
+> \sqrt{P(T)} \le C(T)\, h^{q},
+> $$
 > for both EKF0 and EKS0. Thus the **error bars contract at the same rate $h^q$ as the true error** — the posterior is asymptotically well-calibrated. ^thm-calib
 
 The main limitation of Thms. 39.3–39.4 is the restriction $q=1$. Experiments (Kersting et al. 2020; Krämer & Hennig 2020) validate the $h^q$ rates for $q$ up to $11$, so extension to general $q\in\mathbb{N}$ is widely believed.
@@ -65,12 +71,16 @@ The main limitation of Thms. 39.3–39.4 is the restriction $q=1$. Experiments (
 ### Convergence rates — scattered-data interpolation (§39.1.2)
 
 An alternative analysis (Tronarp, Särkkä & Hennig 2021) works from the SSM directly. The global MAP estimate $\vec{x}^*$ maximises the posterior under the restriction that the **information operator**
-$$ \mathcal{Z}[\bullet] := \tfrac{d}{dt}[\bullet] - f[\bullet] \tag{39.1}$$
+$$
+\mathcal{Z}[\bullet] := \tfrac{d}{dt}[\bullet] - f[\bullet] \tag{39.1}
+$$
 vanishes at grid points, $\mathcal{Z}[X](t_i) = 0$. The MAP is then a scattered-data interpolant in a Sobolev space; only **one extra derivative** is needed (no Lipschitz/boundedness).
 
 > [!theorem] Convergence of the MAP estimate (Theorem 39.6)
 > Under Assumption 39.5 ($f \in C^{q+1}(\mathbb{R}^d,\mathbb{R}^d)$) and for any prior $X(t)$ of smoothness $q$ (a.s. $q$-times differentiable sample paths — includes the Matérn/IWP/IOUP family), there is $C(T)>0$ with
-> $$ \sup_{t\in[0,T]} \Big\| \int_0^t \mathcal{Z}[x^*(s)]\,ds \Big\| \le C(T)\, h^q, $$
+> $$
+> \sup_{t\in[0,T]} \Big\| \int_0^t \mathcal{Z}[x^*(s)]\,ds \Big\| \le C(T)\, h^q,
+> $$
 > where $x^*(t) = H_0\vec{x}^*(t)$ is the MAP estimate for a discretisation $0=t_0<\dots<t_N=T$. ^thm-map
 >
 > *Proof sketch.* Analyse the regularity $\mathcal{Z}$ inherits from $f$ under Assumption 39.5, then apply scattered-data interpolation bounds in the RKHS/Sobolev space of the prior (Tronarp, Särkkä & Hennig 2021, Thm. 3). $\square$
@@ -82,7 +92,9 @@ vanishes at grid points, $\mathcal{Z}[X](t_i) = 0$. The MAP is then a scattered-
 > $$
 >
 > *Proof sketch.* By the fundamental theorem of calculus (with $x^*(0)=x(0)=x_0$), the triangle inequality, and Eq. (39.1):
-> $$\|x^*(t)-x(t)\| = \Big\|\int_0^t \tfrac{d}{ds}x^*(s) - f(x(s))\,ds\Big\| \le \underbrace{\Big\|\int_0^t\mathcal{Z}[x^*(s)]ds\Big\|}_{\le C(T)h^q \text{ (Thm. 39.6)}} + \underbrace{\Big\|\int_0^t f(x^*)-f(x)\,ds\Big\|}_{\le \int_0^t L\|x^*-x\|ds}.$$
+> $$
+> \|x^*(t)-x(t)\| = \Big\|\int_0^t \tfrac{d}{ds}x^*(s) - f(x(s))\,ds\Big\| \le \underbrace{\Big\|\int_0^t\mathcal{Z}[x^*(s)]ds\Big\|}_{\le C(T)h^q \text{ (Thm. 39.6)}} + \underbrace{\Big\|\int_0^t f(x^*)-f(x)\,ds\Big\|}_{\le \int_0^t L\|x^*-x\|ds}.
+> $$
 > Grönwall's inequality (integral form) then closes the bound. $\square$
 
 ^cor-map-uniform
@@ -93,7 +105,9 @@ vanishes at grid points, $\mathcal{Z}[X](t_i) = 0$. The MAP is then a scattered-
 
 > [!definition] A-stability (§39.2.1)
 > On the Dahlquist test equation $x'(t) = \Lambda x(t)$, $x_0\ne 0$, with $\Lambda$ having eigenvalues in the unit circle around zero (so $\lim_{t\to\infty}x(t)=0$), a solver is **A-stable** iff its estimate also $\to 0$ as $t\to\infty$ for fixed $h>0$. For the EKF0/EKF1 the predictive mean obeys
-> $$ m_{n+1}^- = [A(h) - A(h)K_n B]\, m_n^-, \qquad B = H - H_0\Lambda, \tag{39.4}$$
+> $$
+> m_{n+1}^- = [A(h) - A(h)K_n B]\, m_n^-, \qquad B = H - H_0\Lambda, \tag{39.4}
+> $$
 > and A-stability holds iff $[A(h)-A(h)K_\infty B]$ has eigenvalues in the unit circle (with steady-state gain $K_\infty = \lim_n K_n$).
 
 > [!theorem] A-stability of EKF1/EKS1 (Theorem 39.8, Tronarp et al. 2019)
@@ -106,12 +120,16 @@ By contrast the **EKF0 is not A-stable** (Exercise 39.9): on $\Lambda = -\alpha<
 ### Stability of the linear algebra (§39.2.2)
 
 Gaussian inference reduces to matrix operations, exact up to rounding — except **matrix inversions** (of covariances). For the $q$-times IWP prior,
-$$ [Q(h)]_{ij} = \sigma^2\,\frac{h^{2q+3-i-j}}{(2q+3-i-j)(q+1-i)!(q+1-j)!}, $$
+$$
+[Q(h)]_{ij} = \sigma^2\,\frac{h^{2q+3-i-j}}{(2q+3-i-j)(q+1-i)!(q+1-j)!},
+$$
 whose entries span $2q$ orders of magnitude ($\mathcal{O}(h^{2q+1})$ to $\mathcal{O}(h)$), causing **ill-conditioning** for large $q$. Two fixes (Krämer & Hennig 2020):
 
 > [!definition] Re-scaled (Nordsieck-type) coordinates (Eq. 39.5)
 > Use $T^{-1}x$ with $T := \sqrt{h}\,\text{diag}\big(\tfrac{h^q}{q!},\tfrac{h^{q-1}}{(q-1)!},\dots,h,1\big)$. The transformed matrices become **scale-invariant**:
-> $$ [\tilde A]_{ij} = \mathbb{1}(j\ge i)\binom{q+1-i}{q+1-j}, \qquad [\tilde Q]_{ij} = \frac{\sigma^2}{2q+3-i-j}, $$
+> $$
+> [\tilde A]_{ij} = \mathbb{1}(j\ge i)\binom{q+1-i}{q+1-j}, \qquad [\tilde Q]_{ij} = \frac{\sigma^2}{2q+3-i-j},
+> $$
 > so the condition number is independent of $h$ and $(\tilde A,\tilde Q)$ can be precomputed across step sizes. ^def-rescale
 
 **Square-root filtering:** track the Cholesky factors of covariances rather than the covariances themselves. E.g. $P_{n+1}^- = R^\top R$ where $R$ is the upper-triangular QR factor of $[A_n L_P, L_Q]^\top$ (with $L_P, L_Q$ Cholesky factors of $P_n, Q(h_{n+1})$) — obtained without ever assembling $P_{n+1}^-$. Same $\mathcal{O}(N)$ complexity, better stability. Both tricks are in ProbNum.

@@ -15,7 +15,7 @@ aliases:
   - "HPDI"
   - "Posterior predictive distribution"
   - "Loss functions"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.3, pp. 49-69"
 depends_on:
   - "[[Garden of Forking Data]]"

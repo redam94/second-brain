@@ -33,13 +33,17 @@ Teh gives three applications: (1) Bayesian model validation, (2) density estimat
 ## Main Content
 
 > [!definition] Finite model whose limit is the DP mixture (Teh Eq. 1)
-> $$\pi\mid\alpha\sim\text{Dir}(\tfrac\alpha K,\dots,\tfrac\alpha K),\ \theta_k^*\mid H\sim H,\ z_i\mid\pi\sim\text{Mult}(\pi),\ x_i\mid z_i\sim F(\theta^*_{z_i}).$$
+> $$
+> \pi\mid\alpha\sim\text{Dir}(\tfrac\alpha K,\dots,\tfrac\alpha K),\ \theta_k^*\mid H\sim H,\ z_i\mid\pi\sim\text{Mult}(\pi),\ x_i\mid z_i\sim F(\theta^*_{z_i}).
+> $$
 > For large $K$ the number of components used by $n$ items is approximately $O(\alpha\log n)$ independent of $K$, so the model is well defined as $K\to\infty$ (an "infinite mixture").
 
 ^def-finite-dirichlet-mixture
 
 > [!definition] DP mixture model (Teh Eqs. 15-16)
-> $$x_i\mid\theta_i\sim F(\theta_i),\ \theta_i\mid G\sim G,\ G\mid\alpha,H\sim\text{DP}(\alpha,H);$$
+> $$
+> x_i\mid\theta_i\sim F(\theta_i),\ \theta_i\mid G\sim G,\ G\mid\alpha,H\sim\text{DP}(\alpha,H);
+> $$
 > equivalently $\pi\sim\text{GEM}(\alpha)$, $\theta_k^*\sim H$, $z_i\mid\pi\sim\text{Mult}(\pi)$, $x_i\mid z_i,\theta^*\sim F(\theta^*_{z_i})$, with $G=\sum_k\pi_k\delta_{\theta_k^*}$ and $\theta_i=\theta^*_{z_i}$.
 
 ^def-dp-mixture

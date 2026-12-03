@@ -40,9 +40,13 @@ Sites play the role of individuals, except that the number of "never captured" s
 
 > [!definition] Site-level likelihood
 > For a site with at least one detection (e.g. history 01010):
-> $$L_i = \psi_i\,(1-p_{i1})\,p_{i2}\,(1-p_{i3})\,p_{i4}\,(1-p_{i5}).$$
+> $$
+> L_i = \psi_i\,(1-p_{i1})\,p_{i2}\,(1-p_{i3})\,p_{i4}\,(1-p_{i5}).
+> $$
 > For a never-detected site (00000):
-> $$L_k = \psi_k \prod_{t=1}^{5}(1-p_{kt}) + (1-\psi_k).$$
+> $$
+> L_k = \psi_k \prod_{t=1}^{5}(1-p_{kt}) + (1-\psi_k).
+> $$
 > The model likelihood is the product over independent sites.
 ^def-occupancy-site-likelihood
 
@@ -50,7 +54,9 @@ With fully site-specific $\psi_i,p_{it}$ the likelihood is over-parameterised; t
 
 > [!theorem] Constant-parameter likelihood (Eq. 1)
 > With $\psi$ and $p_t$ constant across sites,
-> $$L(\psi,\mathbf p)=\psi^{n_\cdot}\left[\prod_{t=1}^{T}p_t^{\,n_t}(1-p_t)^{\,n_\cdot-n_t}\right]\left[\psi\prod_{t=1}^{T}(1-p_t)+(1-\psi)\right]^{N-n_\cdot}.$$
+> $$
+> L(\psi,\mathbf p)=\psi^{n_\cdot}\left[\prod_{t=1}^{T}p_t^{\,n_t}(1-p_t)^{\,n_\cdot-n_t}\right]\left[\psi\prod_{t=1}^{T}(1-p_t)+(1-\psi)\right]^{N-n_\cdot}.
+> $$
 > Only $(n_1,\dots,n_T,n_\cdot)$ and $N$ are needed, so it can be maximised in a spreadsheet.
 ^thm-occupancy-eq1
 
@@ -62,7 +68,9 @@ The authors recommend the **nonparametric bootstrap** (resample $N$ sites with r
 ### Covariates (Eq. 2-3)
 > [!definition] Logistic covariate models
 > For a parameter $\theta\in\{\psi,p\}$ with covariate matrix $X$ and coefficient vector $B$:
-> $$\theta=\frac{\exp(XB)}{1+\exp(XB)}.$$
+> $$
+> \theta=\frac{\exp(XB)}{1+\exp(XB)}.
+> $$
 > With covariates on $\psi$, the average presence probability is $\hat\psi=\sum_{i=1}^{N}\hat\psi_i/N$ (Eq. 3). Covariates for $\psi$ must be site-specific and time-constant (closure); covariates for $p$ may be time-varying and site-specific (e.g. temperature).
 ^def-occupancy-covariates
 

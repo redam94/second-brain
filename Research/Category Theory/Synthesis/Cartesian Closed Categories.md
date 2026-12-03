@@ -51,7 +51,9 @@ The natural isomorphism $\mathcal{A}(A \times B, C) \cong \mathcal{A}(A, C^B)$ i
 
 > [!definition] Definition: Evaluation Map
 > The **evaluation map** is the counit of the adjunction $- \times B \dashv (-)^B$:
-> $$\mathrm{ev}_{B,C}: C^B \times B \to C$$
+> $$
+> \mathrm{ev}_{B,C}: C^B \times B \to C
+> $$
 > It corresponds to the identity $1_{C^B}$ under the currying bijection.
 ^eval-def
 
@@ -65,7 +67,9 @@ The natural isomorphism $\mathcal{A}(A \times B, C) \cong \mathcal{A}(A, C^B)$ i
 
 > [!example] Example: Presheaf Categories are CCC (BCT, Ch. 6.3)
 > For any small $\mathcal{A}$, the presheaf category $[\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$ is cartesian closed. The exponential $Z^Y$ for presheaves $Y, Z$ is:
-> $$Z^Y(A) = [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A \times Y, Z) = \hat{\mathcal{A}}(H_A \times Y, Z)$$
+> $$
+> Z^Y(A) = [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A \times Y, Z) = \hat{\mathcal{A}}(H_A \times Y, Z)
+> $$
 > i.e., the set of natural transformations from $H_A \times Y$ to $Z$.
 >
 > **Proof**: Pointwise limits ensure the product $H_A \times Y$ exists; the definition above makes $Z^Y$ a presheaf, and one verifies the adjunction.

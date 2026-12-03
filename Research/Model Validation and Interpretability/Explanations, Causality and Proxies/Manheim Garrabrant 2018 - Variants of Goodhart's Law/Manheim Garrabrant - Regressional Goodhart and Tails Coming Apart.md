@@ -42,7 +42,9 @@ This is the first of the four categories (p.2). It needs only selection, with no
 ^def-regressional
 
 > [!definition] Simple model, eq. (1) (p.2)
-> $$M = G + \text{normal}(\mu,\sigma^2) \tag{1}$$
+> $$
+> M = G + \text{normal}(\mu,\sigma^2) \tag{1}
+> $$
 > Here $G$ is the goal, $M$ the proxy, and the additive noise $\varepsilon=M-G\sim N(\mu,\sigma^2)$ is independent of $G$.
 >
 > The paper's reasoning: "Due to the noise, a point with a large M value will likely have a large G value, but also a large noise value. Thus, when M is large, you can expect G to be predictably smaller than M. Despite the lack of bias, for large values of c the values of G when M > c is expected to be higher than otherwise."
@@ -56,11 +58,15 @@ The paper states this informally and gives no proof. The Gaussian derivation bel
 
 > [!theorem] Gaussian regressional shrinkage (vault derivation of eq. (1))
 > Let $G\sim N(\mu_G,\tau^2)$ and $\varepsilon\sim N(\mu,\sigma^2)$ be independent, with $M=G+\varepsilon$. Then
-> $$E[G\mid M=m]=\mu_G+\underbrace{\frac{\tau^2}{\tau^2+\sigma^2}}_{\lambda\in(0,1)}\,(m-\mu-\mu_G),$$
+> $$
+> E[G\mid M=m]=\mu_G+\underbrace{\frac{\tau^2}{\tau^2+\sigma^2}}_{\lambda\in(0,1)}\,(m-\mu-\mu_G),
+> $$
 > so the expected shortfall $m-E[G\mid M=m]=(1-\lambda)(m-\mu_G)+\lambda\mu$ grows linearly in $m$.
 >
 > For threshold selection,
-> $$E[G\mid M\ge c]=\mu_G+\lambda\,\big(E[M\mid M\ge c]-\mu-\mu_G\big),\qquad E[M\mid M\ge c]=\mu_M+s_M\frac{\phi(z_c)}{1-\Phi(z_c)},$$
+> $$
+> E[G\mid M\ge c]=\mu_G+\lambda\,\big(E[M\mid M\ge c]-\mu-\mu_G\big),\qquad E[M\mid M\ge c]=\mu_M+s_M\frac{\phi(z_c)}{1-\Phi(z_c)},
+> $$
 > where $\mu_M=\mu_G+\mu$, $s_M^2=\tau^2+\sigma^2$ and $z_c=(c-\mu_M)/s_M$. Two consequences follow:
 > 1. **Selection still pays.** $E[G\mid M\ge c]$ increases in $c$, which is the paper's "the values of G when M > c is expected to be higher than otherwise".
 > 2. **The proxy over-promises by a growing amount.** The gap $E[M-G\mid M\ge c]$ grows without bound as $c\to\infty$.

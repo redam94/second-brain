@@ -49,7 +49,9 @@ $\mathcal L_\lambda f(D)=f(D)+\Lambda(0,\lambda)$ with $\Lambda(\mu,\lambda)$ ha
 
 > [!theorem] Proposition 6 and Corollary 2
 > For $\alpha\ge1$ and $\lambda>0$:
-> $$D_\alpha\big(\Lambda(0,\lambda)\Vert\Lambda(1,\lambda)\big)=\frac1{\alpha-1}\log\Big\{\frac{\alpha}{2\alpha-1}\exp\Big(\frac{\alpha-1}{\lambda}\Big)+\frac{\alpha-1}{2\alpha-1}\exp\Big(\frac{-\alpha}{\lambda}\Big)\Big\}.$$
+> $$
+> D_\alpha\big(\Lambda(0,\lambda)\Vert\Lambda(1,\lambda)\big)=\frac1{\alpha-1}\log\Big\{\frac{\alpha}{2\alpha-1}\exp\Big(\frac{\alpha-1}{\lambda}\Big)+\frac{\alpha-1}{2\alpha-1}\exp\Big(\frac{-\alpha}{\lambda}\Big)\Big\}.
+> $$
 > Hence the Laplace mechanism $\mathcal L_\lambda f$ is $(\alpha,\cdot)$-RDP with that value. As $\alpha\to\infty$ it tends to $1/\lambda$ (consistent with $1/\lambda$-DP); at $\alpha\to1$ it is $1/\lambda+\exp(-1/\lambda)-1\approx0.5/\lambda^2$ for large $\lambda$.
 ^thm-laplace-rdp
 

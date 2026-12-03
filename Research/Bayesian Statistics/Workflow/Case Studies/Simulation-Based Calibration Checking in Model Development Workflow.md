@@ -45,10 +45,18 @@ The process here takes **a relatively precise description of a model as input** 
 ### The target model
 
 > [!definition] Two-component Poisson mixture with covariate-dependent mixing ratio
-> $$y_i \sim \text{Poisson}(\mu_{z_i})$$
-> $$z_i \sim \text{Bernoulli}\!\left(\text{logit}^{-1}(\theta_i)\right)$$
-> $$\theta_i = \alpha + \sum_k \beta_k X_{i,k} = \alpha + X\beta$$
-> $$\log \mu_{\{1,2\}} \sim \text{normal}(3,1), \quad \alpha \sim \text{normal}(0,2), \quad \beta_k \sim \text{normal}(0,1)$$
+> $$
+> y_i \sim \text{Poisson}(\mu_{z_i})
+> $$
+> $$
+> z_i \sim \text{Bernoulli}\!\left(\text{logit}^{-1}(\theta_i)\right)
+> $$
+> $$
+> \theta_i = \alpha + \sum_k \beta_k X_{i,k} = \alpha + X\beta
+> $$
+> $$
+> \log \mu_{\{1,2\}} \sim \text{normal}(3,1), \quad \alpha \sim \text{normal}(0,2), \quad \beta_k \sim \text{normal}(0,1)
+> $$
 > **The mixing ratio varies with predictors; the component means are the same for all observations.**
 ^def-poisson-mixture
 

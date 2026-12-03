@@ -45,7 +45,9 @@ Presheaf categories inherit excellent limit/colimit properties from **Set**. The
 ^pointwise-limits
 
 **Consequence for presheaf categories**: Since **Set** is complete and cocomplete, $[\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$ is complete and cocomplete, with all limits and colimits computed pointwise:
-$$(\lim X_j)(A) = \lim_j X_j(A), \quad (\mathrm{colim}\, X_j)(A) = \mathrm{colim}_j X_j(A)$$
+$$
+(\lim X_j)(A) = \lim_j X_j(A), \quad (\mathrm{colim}\, X_j)(A) = \mathrm{colim}_j X_j(A)
+$$
 
 > [!example] Example: Product of Presheaves (BCT, Ch. 6.2)
 > For presheaves $X, Y: \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$, their product is $(X \times Y)(A) = X(A) \times Y(A)$.
@@ -54,7 +56,9 @@ $$(\lim X_j)(A) = \lim_j X_j(A), \quad (\mathrm{colim}\, X_j)(A) = \mathrm{colim
 
 > [!theorem] Proposition 6.2.8: Limits Commute (BCT, Ch. 6.2)
 > For a diagram $D: \mathcal{I} \times \mathcal{J} \to \mathcal{A}$ (when all relevant limits exist):
-> $$\lim_{\mathcal{I} \times \mathcal{J}} D \cong \lim_I \lim_J D(I,J) \cong \lim_J \lim_I D(I,J)$$
+> $$
+> \lim_{\mathcal{I} \times \mathcal{J}} D \cong \lim_I \lim_J D(I,J) \cong \lim_J \lim_I D(I,J)
+> $$
 ^limits-commute
 
 This generalises the commutativity of products and intersections in set theory.
@@ -81,7 +85,9 @@ This generalises the commutativity of products and intersections in set theory.
 
 > [!theorem] Theorem 6.2.17: Density Theorem (BCT, Ch. 6.2)
 > For any small $\mathcal{A}$ and any presheaf $X \in [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$:
-> $$X \cong \mathrm{colim}_{(A,x) \in \mathcal{E}(X)} H_A$$
+> $$
+> X \cong \mathrm{colim}_{(A,x) \in \mathcal{E}(X)} H_A
+> $$
 > i.e., $X$ is the colimit of the diagram $\mathcal{E}(X) \xrightarrow{P} \mathcal{A} \xrightarrow{H^\bullet} [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$.
 ^density-theorem
 

@@ -60,7 +60,9 @@ Probit models by simulated moments (FORTRAN mainframe program). Latent class: 50
 ### Predictive validity (Eqs. 9-13)
 
 For a household with purchase probabilities $p_i$, the multinomial likelihood of holdout frequencies $y^\#_i=(y^\#_{i1..iJ})$ with $T^\#_i=\sum_jy^\#_{ij}$ is
-$$\Pr(y_i^\#\mid p_i)=\frac{T_i^{\#}!}{\prod_jy^{\#}_{ij}!}\prod_jp_{ij}^{y^{\#}_{ij}},\qquad\exp[L^\#(\hat\theta)]=\prod_{i=1}^N\int\Pr(y_i^\#\mid p)f(p;\hat\theta)\,dp.$$
+$$
+\Pr(y_i^\#\mid p_i)=\frac{T_i^{\#}!}{\prod_jy^{\#}_{ij}!}\prod_jp_{ij}^{y^{\#}_{ij}},\qquad\exp[L^\#(\hat\theta)]=\prod_{i=1}^N\int\Pr(y_i^\#\mid p)f(p;\hat\theta)\,dp.
+$$
 All models differ only in the heterogeneity distribution $f(\cdot)$. Models were estimated on period 1 and scored on period 2. Also a weighted squared error $\text{MSE}_d=\sum_i\sum_jT_i^\#(p^\#_{ij}-\hat p_{ij})^2$ with $\hat p_{ij}=E[p_j\mid y_i,\hat\theta]$ (Eqs. 11-12), preferred over the unweighted frequency version (Eq. 13, used in Ramaswamy & DeSarbo's 1988 working paper) which gives too much weight to households that purchase many units - explaining why SCULPTRE appeared to beat DM there.
 
 ### Goodness of fit and penalised criteria (Eqs. 14-17)

@@ -52,7 +52,9 @@ Independent perturbation of $m$ queries makes privacy degrade proportionally to 
 
 > [!proof]- Proof (pp. 57-58)
 > Fix neighbours $D,D'$. Let $A,A'$ be the outputs on $D,D'$; an output has the form $a\in\{\top,\bot\}^k$ with $a_i=\bot$ for $i<k$ and $a_k=\top$. Internal randomness: the noisy threshold $\hat T$ and perturbations $\{\nu_i\}$. Fix $\nu_1,\dots,\nu_{k-1}$ and take probabilities over $\nu_k$ and $\hat T$. Let $g(D)=\max_{i<k}(f_i(D)+\nu_i)$, now deterministic. Then
-> $$\Pr[A=a]=\Pr_{\hat T,\nu_k}[\hat T>g(D)\ \text{and}\ f_k(D)+\nu_k\ge\hat T]=\Pr[\hat T\in(g(D),f_k(D)+\nu_k]]=\iint\Pr[\nu_k=v]\Pr[\hat T=t]\mathbf{1}[t\in(g(D),f_k(D)+v]]\,dv\,dt.$$
+> $$
+> \Pr[A=a]=\Pr_{\hat T,\nu_k}[\hat T>g(D)\ \text{and}\ f_k(D)+\nu_k\ge\hat T]=\Pr[\hat T\in(g(D),f_k(D)+\nu_k]]=\iint\Pr[\nu_k=v]\Pr[\hat T=t]\mathbf{1}[t\in(g(D),f_k(D)+v]]\,dv\,dt.
+> $$
 > Change variables $\hat v=v+g(D)-g(D')+f_k(D')-f_k(D)$ and $\hat t=t+g(D)-g(D')$. Since each $f_i$ is 1-sensitive, so is $g$, hence $|\hat v-v|\le2$ and $|\hat t-t|\le1$. Under this shift the indicator maps to the same event on $D'$: $t\in(g(D'),f_k(D')+v]$. Because the Laplace densities have scales $4/\varepsilon$ and $2/\varepsilon$, shifting $\nu_k$ by at most $2$ costs a factor $\exp(\varepsilon/2)$ and shifting $\hat T$ by at most $1$ costs $\exp(\varepsilon/2)$. Therefore $\Pr[A=a]\le\exp(\varepsilon/2)\exp(\varepsilon/2)\Pr[A'=a]=e^{\varepsilon}\Pr[A'=a]$. (Proof due to Salil Vadhan.)
 
 > [!definition] Definition 3.9 - $(\alpha,\beta)$-accuracy (pp. 58-59)
@@ -63,7 +65,9 @@ Independent perturbation of $m$ queries makes privacy degrade proportionally to 
 
 > [!theorem] Theorem 3.24 (p. 59)
 > For any sequence of $k$ queries $f_1,\dots,f_k$ with $|\{i<k:f_i(D)\ge T-\alpha\}|=0$ (the only query near or above the threshold is possibly the last), AboveThreshold$(D,\{f_i\},T,\varepsilon)$ is $(\alpha,\beta)$-accurate for
-> $$\alpha=\frac{8(\ln k+\ln(2/\beta))}{\varepsilon}.$$
+> $$
+> \alpha=\frac{8(\ln k+\ln(2/\beta))}{\varepsilon}.
+> $$
 ^thm-above-threshold-accuracy
 
 > [!proof]- Proof (pp. 59-60)
@@ -94,7 +98,9 @@ Independent perturbation of $m$ queries makes privacy degrade proportionally to 
 
 > [!theorem] Theorem 3.26 (p. 62)
 > For any $k$ queries with $L(T)\equiv|\{i:f_i(D)\ge T-\alpha\}|\le c$, Sparse is $(\alpha,\beta)$-accurate for
-> $$\alpha=\frac{(\ln k+\ln\frac{2c}{\beta})\sqrt{512\,c\ln\frac1\delta}}{\varepsilon}\ \ (\delta>0),\qquad\alpha=\frac{8c(\ln k+\ln\frac{2c}{\beta})}{\varepsilon}\ \ (\delta=0).$$
+> $$
+> \alpha=\frac{(\ln k+\ln\frac{2c}{\beta})\sqrt{512\,c\ln\frac1\delta}}{\varepsilon}\ \ (\delta>0),\qquad\alpha=\frac{8c(\ln k+\ln\frac{2c}{\beta})}{\varepsilon}\ \ (\delta=0).
+> $$
 ^thm-sparse-accuracy
 
 *Proof (p. 62).* Sparse consists of $c$ calls of AboveThreshold; if each call is $(\alpha,\beta/c)$-accurate then Sparse is $(\alpha,\beta)$-accurate. Apply Thm. 3.24 with $\beta/c$ and $\varepsilon'$ equal to $\varepsilon/\sqrt{8c\ln(1/\delta)}$ or $\varepsilon/c$.
@@ -117,7 +123,9 @@ Independent perturbation of $m$ queries makes privacy degrade proportionally to 
 
 > [!theorem] Theorem 3.28 (pp. 63-64)
 > For any $k$ queries with $L(T)\equiv|\{i:f_i(D)\ge T-\alpha\}|\le c$, NumericSparse is $(\alpha,\beta)$-accurate for
-> $$\alpha=\frac{(\ln k+\ln\frac{4c}{\beta})\sqrt{c\ln\frac2\delta}\,(\sqrt{512}+1)}{\varepsilon}\ \ (\delta>0),\qquad\alpha=\frac{9c(\ln k+\ln\frac{4c}{\beta})}{\varepsilon}\ \ (\delta=0).$$
+> $$
+> \alpha=\frac{(\ln k+\ln\frac{4c}{\beta})\sqrt{c\ln\frac2\delta}\,(\sqrt{512}+1)}{\varepsilon}\ \ (\delta>0),\qquad\alpha=\frac{9c(\ln k+\ln\frac{4c}{\beta})}{\varepsilon}\ \ (\delta=0).
+> $$
 ^thm-numeric-sparse-accuracy
 
 *Proof (p. 64).* Two conditions: (i) for $a_i=\bot$, $f_i(D)\le T+\alpha$, holding with probability $1-\beta/2$ by the accuracy of Sparse; (ii) for $a_i\in\mathbb{R}$, $|f_i(D)-a_i|\le\alpha$, holding with probability $1-\beta/2$ by the accuracy of the Laplace mechanism.

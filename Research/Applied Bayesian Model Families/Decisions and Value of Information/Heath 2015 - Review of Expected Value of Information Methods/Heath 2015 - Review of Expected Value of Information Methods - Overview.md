@@ -81,6 +81,6 @@ Toy end-to-end check (this vault, not in the paper): [[Heath 2015 - Regression-B
 
 ## See Also
 
-- [[Heath 2015 - Review of Expected Value of Information Methods/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Heath 2015 - Review of Expected Value of Information Methods/_Index|Index for this source]]
 - [[Value of Information Concept Note - EVPI, EVPPI and EVSI]]
 - [[Gaussian Process Regression]], [[Hilbert Space Gaussian Processes]] (the GP regression step is a standard GP fit)

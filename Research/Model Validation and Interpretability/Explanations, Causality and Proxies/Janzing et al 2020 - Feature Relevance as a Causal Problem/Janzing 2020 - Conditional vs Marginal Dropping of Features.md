@@ -46,8 +46,12 @@ aliases:
 - $\mathbb E[f(x_T,X_{\bar T})]$ is the expectation over the distribution of $X_{\bar T}$ *without conditioning* on $X_T=x_T$. The paper calls this the **"marginal expectation"**.
 
 > [!definition] Definition: The two candidate simplified functions (§3, eq. 3-4, p.4)
-> $$f_T(x):=\mathbb E\big[f(x_T,X_{\bar T})\mid X_T=x_T\big]\tag{3}$$
-> $$f_T(x):=\mathbb E\big[f(x_T,X_{\bar T})\big]\tag{4}$$
+> $$
+> f_T(x):=\mathbb E\big[f(x_T,X_{\bar T})\mid X_T=x_T\big]\tag{3}
+> $$
+> $$
+> f_T(x):=\mathbb E\big[f(x_T,X_{\bar T})\big]\tag{4}
+> $$
 > In either case the set function is $g(T):=f_T(x)-f_\emptyset(x)$ (so $f_\emptyset(x)=\mathbb E f(X)$ and $g(U)=f(x)-\mathbb E f(X)$), and $\phi_i$ is computed from eq. (2) of [[Janzing 2020 - Baseline Attribution Axioms and Integrated Gradients#^def-shapley-set-function|the Shapley set-function definition]].
 ^def-eq3-eq4
 
@@ -69,7 +73,9 @@ The authors say the ideas of this paragraph are already in Datta et al. (2016) i
 
 > [!theorem] Proposition: Back-door adjustment for Fig. 1 (§3, eq. 5, p.4)
 > Using Pearl's (2000) do-operator,
-> $$\mathbb E\big[Y\mid do(X_1=x_1)\big]=\int\mathbb E[Y\mid x_1,x_2,x_3]\;p(x_2,x_3)\,dx_2\,dx_3 .\tag{5}$$
+> $$
+> \mathbb E\big[Y\mid do(X_1=x_1)\big]=\int\mathbb E[Y\mid x_1,x_2,x_3]\;p(x_2,x_3)\,dx_2\,dx_3 .\tag{5}
+> $$
 > **Proof sketch.** $\{X_2,X_3\}$ blocks the only back-door path $X_1\leftarrow Z\to Y$ (through $Z\to X_{2,3}\to Y$), and neither variable descends from $X_1$. The back-door criterion therefore applies, giving $p(y\mid do(x_1))=\int p(y\mid x_1,x_2,x_3)p(x_2,x_3)\,dx_2dx_3$. Since $Z$ is never needed, it may be latent.
 ^thm-eq5-backdoor
 

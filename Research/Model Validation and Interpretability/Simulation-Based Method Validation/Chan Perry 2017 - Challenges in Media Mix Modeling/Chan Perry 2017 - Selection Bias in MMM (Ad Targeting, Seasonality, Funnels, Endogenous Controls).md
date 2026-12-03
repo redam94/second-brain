@@ -58,7 +58,9 @@ regression setting of Eq. (3). Each mechanism violates trustworthiness condition
 
 **Formal reading (vault sketch, standard omitted-variable algebra).** Suppose the truth is
 $y_t=\beta x_t+\delta d_t+\epsilon_t$ and the fitted model omits $d_t$. Then
-$$\operatorname{plim}\hat\beta=\beta+\delta\,\frac{\operatorname{Cov}(x_t,d_t)}{\operatorname{Var}(x_t)}.$$
+$$
+\operatorname{plim}\hat\beta=\beta+\delta\,\frac{\operatorname{Cov}(x_t,d_t)}{\operatorname{Var}(x_t)}.
+$$
 Targeting toward demand makes $\operatorname{Cov}(x_t,d_t)>0$ and $\delta>0$, so ROAS is overstated. Including an
 imperfect proxy $\tilde d_t=d_t+u_t$ only removes part of the bias (attenuation of the proxy's coefficient leaves the
 remainder on $x_t$). See [[Omitted Variables Bias]].

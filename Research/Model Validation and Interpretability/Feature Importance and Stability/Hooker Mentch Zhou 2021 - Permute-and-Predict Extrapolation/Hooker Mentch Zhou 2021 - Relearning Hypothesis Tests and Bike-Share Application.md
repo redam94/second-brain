@@ -42,7 +42,9 @@ Formal importance tests for random forests began with Mentch & Hooker (2016). Co
 
 > [!definition] Definition: Generic importance null hypothesis (§5.1, p. 14)
 > Partition the features into $(x_1,x_2)$. Test
-> $$H_0:\ \mathrm{Error}[RF(x_1,x_2)]=\mathrm{Error}[RF(x_1,x_2^*)]$$
+> $$
+> H_0:\ \mathrm{Error}[RF(x_1,x_2)]=\mathrm{Error}[RF(x_1,x_2^*)]
+> $$
 > on an **external test set**. $RF(x_1,x_2)$ is a forest fit on the original features. $RF(x_1,x_2^*)$ is a forest fit with $x_2$ **dropped or replaced** by a non-important randomized substitute: a permutation, or a draw conditional on $x_1$. These correspond to the importance measures $\mathrm{VI}^D,\mathrm{VI}^{\pi L},\mathrm{VI}^{CL}$.
 > If $x_2$ matters, $\mathrm{Error}[RF(x_1,x_2^*)]>\mathrm{Error}[RF(x_1,x_2)]$ and $H_0$ is rejected.
 ^def-importance-null

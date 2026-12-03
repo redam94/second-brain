@@ -36,8 +36,12 @@ Motivating example **E75** ("Image segmentation with an unknown number of region
 **Superpixels.** SLIC (Achanta et al., TPAMI 2012) runs a localised $k$-means in a joint colour (CIELAB) and position space, producing compact, boundary-adherent superpixels. This reduces $\sim10^5$ pixels to a few hundred nodes $s=1..S$, each with features $y_s$ (mean colour, optionally texture) and a spatial neighbour graph.
 
 > [!definition] Truncated DP mixture for superpixels
-> $$\alpha\sim\text{Gamma}(a,b),\ \beta_k\sim\text{Beta}(1,\alpha),\ \pi_k=\beta_k\prod_{l<k}(1-\beta_l)\ (k\le K,\ \beta_K=1),\ \mu_k\sim\text{N}(m_0,S_0),\ \Sigma_k\sim\text{LKJ/InvWishart},$$
-> $$z_s\mid\pi\sim\text{Categorical}(\pi),\qquad y_s\mid z_s=k\sim\text{N}(\mu_k,\Sigma_k).$$
+> $$
+> \alpha\sim\text{Gamma}(a,b),\ \beta_k\sim\text{Beta}(1,\alpha),\ \pi_k=\beta_k\prod_{l<k}(1-\beta_l)\ (k\le K,\ \beta_K=1),\ \mu_k\sim\text{N}(m_0,S_0),\ \Sigma_k\sim\text{LKJ/InvWishart},
+> $$
+> $$
+> z_s\mid\pi\sim\text{Categorical}(\pi),\qquad y_s\mid z_s=k\sim\text{N}(\mu_k,\Sigma_k).
+> $$
 > Regions are the occupied components; spatial contiguity is not built in (add position features, a Potts/MRF prior on $z$, or dependent PY priors as in Sudderth and Jordan 2008, NIPS).
 
 ^def-dpm-superpixel
@@ -98,4 +102,4 @@ The same pipeline (over-segment, then DP mixture, then label-free summaries) app
 [[Teh 2010 - DP Mixture Models and Applications]], [[Teh 2010 - Stick-Breaking Construction]], [[De Blasi 2015 - Mixture Models and the Prior on the Number of Clusters]] (flatter prior on $K$), [[Monsters and Mixtures]].
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models/_Index|Concept notes index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models/_Index|Concept notes index]]

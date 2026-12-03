@@ -36,7 +36,9 @@ aliases:
 
 > [!theorem] Original provable recovery (Thm 2.2; Arora et al. 2012b)
 > Suppose documents have length $D\ge2$, $R=E_\tau[WW^T]$ is the $K\times K$ topic covariance with condition number $\gamma$, $\alpha_k$ is the expected proportion of topic $k$ and $a=\max_{k,k'}\alpha_k/\alpha_{k'}$. A polynomial-time algorithm learns $A$ and $R$ up to additive error $\epsilon$ if
-> $$M\ge\max\Big\{O\Big(\frac{\log V\,a^4K^6}{\epsilon^2p^6\gamma^2D}\Big),\ O\Big(\frac{\log K\,a^2K^4}{\gamma^2}\Big)\Big\}.$$
+> $$
+> M\ge\max\Big\{O\Big(\frac{\log V\,a^4K^6}{\epsilon^2p^6\gamma^2D}\Big),\ O\Big(\frac{\log K\,a^2K^4}{\gamma^2}\Big)\Big\}.
+> $$
 
 ^thm-original-recovery
 

@@ -48,7 +48,9 @@ Rename $(Y,X_1,X_2)$ as $(Y,T,C)$: binary treatment $T$, baseline covariates $C$
 
 > [!theorem] Proposition 19: Causal interpretation of MR (p. 31, Eq 8.1)
 > Let $e_{\text{orig}}$ and $e_{\text{switch}}$ use squared-error loss $L(f,(y,t,c))=(y-f(t,c))^2$. If **conditional ignorability** $(Y_1,Y_0)\perp T\mid C$ and **positivity** $0<P(T=1\mid C=c)<1$ for all $c$ hold, then
-> $$MR(f_0)=1+\frac{\mathrm{Var}(T)}{\mathbb E_{T,C}\mathrm{Var}(Y\mid T,C)}\sum_{t\in\{0,1\}}\Big\{\mathbb E(Y_1-Y_0\mid T=t)^2+\mathrm{Var}\big(\mathrm{CATE}(C)\mid T=t\big)\Big\},\qquad(8.1)$$
+> $$
+> MR(f_0)=1+\frac{\mathrm{Var}(T)}{\mathbb E_{T,C}\mathrm{Var}(Y\mid T,C)}\sum_{t\in\{0,1\}}\Big\{\mathbb E(Y_1-Y_0\mid T=t)^2+\mathrm{Var}\big(\mathrm{CATE}(C)\mid T=t\big)\Big\},\qquad(8.1)
+> $$
 > where $\mathrm{Var}(T)$ is the marginal variance of treatment assignment.
 >
 > **Reading.**
@@ -74,9 +76,13 @@ Rename $(Y,X_1,X_2)$ as $(Y,T,C)$: binary treatment $T$, baseline covariates $C$
 
 > [!definition] Definition: Conditional switched loss, CMR and CMCR (Eq 8.2, p. 32)
 > With $Z^{(a)},Z^{(b)}$ independent copies of $Z$:
-> $$e_{\text{cond}}(f):=\mathbb E_{X_2}\Big[\mathbb E_{(Y^{(b)},X_1^{(a)},X_2^{(b)})}\big[L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\}\,\big|\,X_2^{(a)}=X_2^{(b)}=X_2\big]\Big],\qquad(8.2)$$
+> $$
+> e_{\text{cond}}(f):=\mathbb E_{X_2}\Big[\mathbb E_{(Y^{(b)},X_1^{(a)},X_2^{(b)})}\big[L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\}\,\big|\,X_2^{(a)}=X_2^{(b)}=X_2\big]\Big],\qquad(8.2)
+> $$
 > the expected loss over pairs whose $X_1$ values are switched *given that the pair matches on $X_2$*. Equivalently, noise is added to $X_1$ so that it carries no information about $Y$ given $X_2$, while the joint distribution of $(X_1,X_2)$ is preserved.
-> $$CMR(f):=\frac{e_{\text{cond}}(f)}{e_{\text{orig}}(f)}.$$
+> $$
+> CMR(f):=\frac{e_{\text{cond}}(f)}{e_{\text{orig}}(f)}.
+> $$
 > **Conditional MCR (CMCR)** is defined like Eq 2.2 with CMR in place of MR.
 > - If $X_1\perp X_2$, then CMR = MR.
 > - Otherwise CMR falls as $X_2$ becomes more predictive of $X_1$, and CMCR is generally closer to 1 than MCR.
@@ -88,23 +94,33 @@ Rename $(Y,X_1,X_2)$ as $(Y,T,C)$: binary treatment $T$, baseline covariates $C$
 
 > [!definition] Estimators of $e_{\text{cond}}$ (§8.2.1, pp. 32-33; Eq 8.3)
 > **Weighting** (discrete, low-dimensional covariates). Use the importance weight $w(x_1,x_2):=P(X_1=x_1\mid X_2=x_2)/P(X_1=x_1)$ (see also Hooker 2007):
-> $$\hat e_{\text{weight}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}w(\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\,L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}.$$
+> $$
+> \hat e_{\text{weight}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}w(\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\,L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}.
+> $$
 > Unlikely combinations are down-weighted and impossible ones are discarded. It is unbiased if the probabilities are known.
 >
 > **Matching** (discrete, low-dimensional $X_2$). This needs no model of $X_1\mid X_2$:
-> $$\hat e_{\text{match}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}\frac{\mathbb 1(\mathbf X_{2[j,\cdot]}=\mathbf X_{2[i,\cdot]})}{P(X_2=\mathbf X_{2[i,\cdot]})}L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}.\qquad(8.3)$$
+> $$
+> \hat e_{\text{match}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}\frac{\mathbb 1(\mathbf X_{2[j,\cdot]}=\mathbf X_{2[i,\cdot]})}{P(X_2=\mathbf X_{2[i,\cdot]})}L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}.\qquad(8.3)
+> $$
 > It is unbiased if $P(X_2=x_2)^{-1}$ is known. The inverse-probability weight is needed because the share of *matched pairs* at a value $x_2$ differs from the share of observations there; summing matched pairs naively is biased. In practice use $P(X_2=\mathbf X_{2[i,\cdot]})\approx\frac1{n-1}\sum_{j'\ne i}\mathbb 1(\mathbf X_{2[i,\cdot]}=\mathbf X_{2[j',\cdot]})$, with minor adjustments to avoid dividing by zero. This is analogous to exact matching in causal inference (Stuart 2010), which works best when exact matches are common.
 >
 > **Imputation under homogeneous residuals** (continuous or high-dimensional covariates). Let $\mu_1(x_2)=E(X_1\mid X_2=x_2)$ and assume the residual $X_1-\mu_1(X_2)$ is **independent of $X_2$**. Then
-> $$e_{\text{cond}}(f)=\mathbb E\,L\{f,(Y^{(b)},\ X_1^{(a)}-\mu_1(X_2^{(a)})+\mu_1(X_2^{(b)}),\ X_2^{(b)})\},$$
+> $$
+> e_{\text{cond}}(f)=\mathbb E\,L\{f,(Y^{(b)},\ X_1^{(a)}-\mu_1(X_2^{(a)})+\mu_1(X_2^{(b)}),\ X_2^{(b)})\},
+> $$
 > i.e. swap the *residuals* between random pairs. With $\mu_1$ known, the U-statistic is
-> $$\hat e_{\text{impute}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}L\{f,(\mathbf y_{[j]},\ \mathbf X_{1[i,\cdot]}-\mu_1(\mathbf X_{2[i,\cdot]})+\mu_1(\mathbf X_{2[j,\cdot]}),\ \mathbf X_{2[j,\cdot]})\}.$$
+> $$
+> \hat e_{\text{impute}}(f):=\frac1{n(n-1)}\sum_i\sum_{j\ne i}L\{f,(\mathbf y_{[j]},\ \mathbf X_{1[i,\cdot]}-\mu_1(\mathbf X_{2[i,\cdot]})+\mu_1(\mathbf X_{2[j,\cdot]}),\ \mathbf X_{2[j,\cdot]})\}.
+> $$
 > In practice, plug in a regression or ML estimate of $\mu_1$. No explicit model of the joint distribution of $(X_1,X_2)$ is needed.
 ^def-cmr-estimators
 
 > [!theorem] Unbiasedness of $\hat e_{\text{match}}$ and $\hat e_{\text{weight}}$ (App A.7, pp. 47-48)
 > **Matching.** Each summand has the same expectation. Write $p_{x_2}(x)=P(X_2=x)$ and condition on $X_2^{(a)}$:
-> $$\mathbb E\Big[\tfrac{\mathbb 1(X_2^{(a)}=X_2^{(b)})}{p_{x_2}(X_2^{(a)})}L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\}\Big]=\mathbb E_{X_2^{(a)}}\Big\{p_{x_2}(X_2^{(a)})\,\tfrac1{p_{x_2}(X_2^{(a)})}\,\mathbb E[L\mid X_2^{(b)}=X_2^{(a)},X_2^{(a)}]+0\Big\}=e_{\text{cond}}(f).$$
+> $$
+> \mathbb E\Big[\tfrac{\mathbb 1(X_2^{(a)}=X_2^{(b)})}{p_{x_2}(X_2^{(a)})}L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\}\Big]=\mathbb E_{X_2^{(a)}}\Big\{p_{x_2}(X_2^{(a)})\,\tfrac1{p_{x_2}(X_2^{(a)})}\,\mathbb E[L\mid X_2^{(b)}=X_2^{(a)},X_2^{(a)}]+0\Big\}=e_{\text{cond}}(f).
+> $$
 > **Weighting** (shown for discrete variables). Summing over $x_1^{(a)},x_2^{(b)},y^{(b)}$, the weight converts $P(X_1=x_1^{(a)})$ into $P(X_1=x_1^{(a)}\mid X_2=x_2^{(b)})$. The expectation then becomes $\mathbb E_{X_2^{(b)}}\mathbb E[L\mid X_2^{(a)}=X_2^{(b)},X_2^{(b)}]=e_{\text{cond}}(f)$.
 ^thm-cmr-unbiased
 

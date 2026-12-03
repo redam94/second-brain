@@ -36,7 +36,9 @@ Once the propensity score $\hat{e}(X)$ is estimated (see [[Propensity Score Matc
 
 The **distance metric** is typically the absolute difference in logit propensity scores:
 
-$$d(i, j) = |\text{logit}\,\hat{e}(X_i) - \text{logit}\,\hat{e}(X_j)|$$
+$$
+d(i, j) = |\text{logit}\,\hat{e}(X_i) - \text{logit}\,\hat{e}(X_j)|
+$$
 
 Working on the logit scale rather than the probability scale spreads out units near 0 and 1, improving numerical stability and match quality.
 
@@ -59,7 +61,9 @@ Working on the logit scale rather than the probability scale spreads out units n
 
 > [!definition] Definition: Caliper Matching (Rosenbaum & Rubin 1985)
 > Nearest-neighbour matching with the additional constraint that a match is only accepted if the distance is within caliper $\delta$:
-> $$d(i, j) \leq \delta$$
+> $$
+> d(i, j) \leq \delta
+> $$
 > Treated units for which no control falls within $\delta$ are **excluded** from the matched sample.
 ^def-caliper-matching
 
@@ -67,7 +71,9 @@ A caliper prevents the worst-quality matches at the cost of potentially dropping
 
 > [!definition] Definition: Caliper Width Rule (Rosenbaum & Rubin 1985; Austin 2011)
 > Set the caliper in logit-PS units to:
-> $$\delta = c \cdot \sigma_{\text{logit}}$$
+> $$
+> \delta = c \cdot \sigma_{\text{logit}}
+> $$
 > where $\sigma_{\text{logit}}$ is the **standard deviation of the logit propensity score in the full pre-matched sample** and $c$ is a constant.
 >
 > - Rosenbaum & Rubin (1985): $c = 0.25$
@@ -80,7 +86,9 @@ A caliper prevents the worst-quality matches at the cost of potentially dropping
 
 > [!definition] Definition: Optimal Matching (Rosenbaum 1989)
 > Form matched pairs to minimise the **total** matched distance across all pairs simultaneously:
-> $$\min_{\text{matching}} \sum_{\text{pairs }(i,j)} d(i,j)$$
+> $$
+> \min_{\text{matching}} \sum_{\text{pairs }(i,j)} d(i,j)
+> $$
 > This is a minimum-weight bipartite matching problem, solved in polynomial time by the Hungarian algorithm or network flow methods.
 ^def-optimal-matching
 
@@ -114,7 +122,9 @@ Subclassification reduces bias from the continuous PS to bias from discrete stra
 
 When $X$ is low-dimensional (2–5 variables), matching directly on the covariate space using **Mahalanobis distance** can outperform PS matching:
 
-$$d_M(i,j) = \sqrt{(X_i - X_j)^\top \hat{\Sigma}^{-1} (X_i - X_j)}$$
+$$
+d_M(i,j) = \sqrt{(X_i - X_j)^\top \hat{\Sigma}^{-1} (X_i - X_j)}
+$$
 
 where $\hat{\Sigma}$ is the pooled sample covariance. As $\dim(X)$ grows, Mahalanobis distance becomes unreliable (Abadie & Imbens 2006, §3.3). A hybrid approach — Mahalanobis matching within a PS caliper — can combine advantages.
 

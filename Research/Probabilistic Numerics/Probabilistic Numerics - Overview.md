@@ -47,18 +47,18 @@ Key framing commitments (Introduction, pp. 9–16):
 
 > [!abstract] Where to go
 > - The Gaussian inference toolbox everything is built on → [[Foundations/_Index|Foundations]]
-> - Integration / Bayesian quadrature → [[Integration/_Index|Integration]]
-> - Solving linear systems as inference → [[Linear Algebra/_Index|Linear Algebra]]
-> - Local & global optimisation, Bayesian optimisation → [[Optimisation/_Index|Optimisation]]
-> - Solving ODEs with filters/smoothers → [[Differential Equations/_Index|Differential Equations]]
+> - Integration / Bayesian quadrature → [[Research/Probabilistic Numerics/Integration/_Index|Integration]]
+> - Solving linear systems as inference → [[Research/Probabilistic Numerics/Linear Algebra/_Index|Linear Algebra]]
+> - Local & global optimisation, Bayesian optimisation → [[Research/Probabilistic Numerics/Optimisation/_Index|Optimisation]]
+> - Solving ODEs with filters/smoothers → [[Research/Probabilistic Numerics/Differential Equations/_Index|Differential Equations]]
 
 | Part | Vault sub-topic | Numerical task | Classical method revealed as inference |
 |------|-----------------|----------------|----------------------------------------|
 | I. Mathematical Background | [[Foundations/_Index\|Foundations]] | — (the Gaussian toolbox) | — |
-| II. Integration | [[Integration/_Index\|Integration]] | $\int f\,\mathrm{d}\nu$ | Trapezoid, Gauss & Clenshaw–Curtis quadrature → [[Classical Quadrature as Inference]] |
-| III. Linear Algebra | [[Linear Algebra/_Index\|Linear Algebra]] | solve $Ax=b$ | Conjugate Gradients, Cholesky → [[Conjugate Gradients as Probabilistic Inference]] |
-| IV–V. Optimisation | [[Optimisation/_Index\|Optimisation]] | $\min_x f(x)$ | Line search, BFGS, Bayesian optimisation → [[First- and Second-Order Optimisation Methods]], [[Bayesian Optimisation]] |
-| VI. Differential Equations | [[Differential Equations/_Index\|Differential Equations]] | solve $\dot y = f(y,t)$ | Runge–Kutta, multistep → [[Classical ODE Solvers as Regression]], [[ODE Filters and Smoothers]] |
+| II. Integration | [[Research/Probabilistic Numerics/Integration/_Index\|Integration]] | $\int f\,\mathrm{d}\nu$ | Trapezoid, Gauss & Clenshaw–Curtis quadrature → [[Classical Quadrature as Inference]] |
+| III. Linear Algebra | [[Research/Probabilistic Numerics/Linear Algebra/_Index\|Linear Algebra]] | solve $Ax=b$ | Conjugate Gradients, Cholesky → [[Conjugate Gradients as Probabilistic Inference]] |
+| IV–V. Optimisation | [[Research/Probabilistic Numerics/Optimisation/_Index\|Optimisation]] | $\min_x f(x)$ | Line search, BFGS, Bayesian optimisation → [[First- and Second-Order Optimisation Methods]], [[Bayesian Optimisation]] |
+| VI. Differential Equations | [[Research/Probabilistic Numerics/Differential Equations/_Index\|Differential Equations]] | solve $\dot y = f(y,t)$ | Runge–Kutta, multistep → [[Classical ODE Solvers as Regression]], [[ODE Filters and Smoothers]] |
 | VII. The Frontier | (in [[Further Topics in ODE Solvers]]) | open problems | — |
 
 ## The Unifying Machinery
@@ -82,6 +82,6 @@ Because step 3 returns a *distribution*, the same object supports (a) a point es
 
 ## See Also
 - [[Foundations/_Index|Foundations]] — start here for the Gaussian toolbox
-- [[Bayesian Statistics/_Index|Bayesian Statistics]] — the inferential foundations PN borrows
-- [[Bayesian Experimental Design/_Index|Bayesian Experimental Design]] — the same expected-information-gain logic that drives active evaluation and acquisition functions
+- [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — the inferential foundations PN borrows
+- [[Research/Bayesian Experimental Design/_Index|Bayesian Experimental Design]] — the same expected-information-gain logic that drives active evaluation and acquisition functions
 - [[Bayesian Quadrature]] — the canonical worked example of computation-as-inference

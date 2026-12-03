@@ -10,7 +10,6 @@ parent: "[[../_Index|Meta-Analysis]]"
 date_updated: 2026-11-08
 date_ingested: 2026-11-08
 folder: "Evidence Synthesis, Generalization and Privacy/Meta-Analysis/Meager 2019 - Bayesian Hierarchical Analysis of Microcredit"
-doc_type: paper
 concept_count: 10
 aliases:
   - "Meager 2019 - Bayesian Hierarchical Analysis of Microcredit index"

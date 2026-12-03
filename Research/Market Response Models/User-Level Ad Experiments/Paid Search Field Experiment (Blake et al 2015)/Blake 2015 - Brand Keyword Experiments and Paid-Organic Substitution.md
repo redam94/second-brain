@@ -49,13 +49,17 @@ Brand queries are navigational: the user wants to get to ebay.com. If the paid l
 **Estimators.**
 
 > [!definition] Pre-post estimator (Table 1 col 1)
-> $$\ln(\text{Clicks}_t^{MSN})=\mu+\tau\,\text{Period}_t+u_t$$
+> $$
+> \ln(\text{Clicks}_t^{MSN})=\mu+\tau\,\text{Period}_t+u_t
+> $$
 > where $\text{Clicks}^{MSN}_t$ is total (paid + organic) daily clicks from MSN to eBay and $\text{Period}_t=1$ on days with ads off.
 ^def-prepost
 
 > [!definition] Cross-platform DiD (Table 1 col 2)
 > Stack daily traffic from MSN, Google and Yahoo! ($p$ = platform):
-> $$\ln(\text{Clicks}_{pt})=\tau\,(\text{MSN}_p\times\text{Period}_t)+\lambda_p+\delta_t+\kappa_p t+u_{pt}$$
+> $$
+> \ln(\text{Clicks}_{pt})=\tau\,(\text{MSN}_p\times\text{Period}_t)+\lambda_p+\delta_t+\kappa_p t+u_{pt}
+> $$
 > with platform dummies $\lambda_p$, date fixed effects $\delta_t$ and platform-specific linear trends $\kappa_p t$. Google, where brand ads stayed on, controls for seasonality. Results are "very similar" without the date FE and trends (fn. 17).
 ^def-xplatform-did
 

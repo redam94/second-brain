@@ -4,12 +4,12 @@ tags:
   - source/ingested
   - topic/advanced-mcmc
   - type/concept
-  - doc/concept
+  - doc/concept-note
 source: "concept note, no raw source"
 source_location: "Concept note, no raw source (Rabiner 1989 is the vault source for the algorithms; extensions from Hughes and Guttorp 1994; Stephens 2000; Jasra et al. 2005; Langrock and Zucchini 2011; Zucchini, MacDonald and Langrock 2016; Morales et al. 2004)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Advanced MCMC and Latent Discrete Models/Concept Notes - Discrete Latents and Inference Frontier"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Rabiner 1989 - Problem 1 - Forward and Backward Algorithms]]"
   - "[[Rabiner 1989 - Problem 2 - State Posteriors and the Viterbi Algorithm]]"

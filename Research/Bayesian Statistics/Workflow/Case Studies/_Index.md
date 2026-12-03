@@ -3,7 +3,7 @@ title: "Index: Case Studies"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 16
 ---
@@ -70,6 +70,6 @@ concept_count: 16
 
 ## See Also
 - [[Bayesian Workflow Book - Overview]] — the book's routing index
-- [[Computational Workflow/_Index|Computational Workflow]] — the theory the computational case studies exercise
-- [[Evaluating and Comparing/_Index|Evaluating and Comparing]] — the theory the checking case studies exercise
-- [[Building Models/_Index|Building Models]] — the theory the prior-specification case studies exercise
+- [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]] — the theory the computational case studies exercise
+- [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]] — the theory the checking case studies exercise
+- [[Research/Bayesian Statistics/Workflow/Building Models/_Index|Building Models]] — the theory the prior-specification case studies exercise

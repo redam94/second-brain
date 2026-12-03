@@ -82,7 +82,9 @@ Reading the panels edge by edge:
 > "The regulator assumes the relationship between the Goal and Metric is a causal chain, or is direct, but there is instead a shared cause. When ignoring X, the metric is valid as a proxy for the goal."
 >
 > **Simple model, eq. (4):**
-> $$\text{Metric}\sim \text{normal}(X,\sigma_m^2),\qquad \text{Goal}\sim\text{normal}(X,\sigma_g^2) \tag{4}$$
+> $$
+> \text{Metric}\sim \text{normal}(X,\sigma_m^2),\qquad \text{Goal}\sim\text{normal}(X,\sigma_g^2) \tag{4}
+> $$
 >
 > "However, because of the conditional independence of Goal and Metric, for any fixed value of X they are uncorrelated. This means that our metric is less valid if there is selection. With selection of a fixed X, the case resembles extremal Goodhart, since the regime changed."
 ^def-ignored-shared-cause
@@ -99,8 +101,12 @@ Reading the panels edge by edge:
 > "The metric is caused by multiple factors, of which the goal relates to only some. Alternatively, the goal is caused by multiple factors, of which the metric relates to only some."
 >
 > **Simple models, eq. (5) or (6):**
-> $$\text{Metric}\sim\text{normal}(X+\text{Goal},\sigma_m^2)\tag{5}$$
-> $$\text{Goal}\sim\text{normal}(X+\text{Metric},\sigma_g^2)\tag{6}$$
+> $$
+> \text{Metric}\sim\text{normal}(X+\text{Goal},\sigma_m^2)\tag{5}
+> $$
+> $$
+> \text{Goal}\sim\text{normal}(X+\text{Metric},\sigma_g^2)\tag{6}
+> $$
 ^def-ignored-additional-cause
 
 > [!theorem] Classification of the ignored additional cause (§3, p.7)

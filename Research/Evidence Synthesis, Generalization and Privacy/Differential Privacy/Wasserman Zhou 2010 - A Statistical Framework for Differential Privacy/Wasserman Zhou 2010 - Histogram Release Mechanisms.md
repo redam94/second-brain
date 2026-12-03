@@ -36,9 +36,13 @@ The histogram is used "for its familiarity and simplicity and because it is used
 ### Histogram set-up (pp. 9-10)
 
 Let $L>0$ and suppose $p=dP/d\mu\in\mathcal{P}$ where
-$$\mathcal{P}=\Big\{p:\ |p(x)-p(y)|\le L\|x-y\|\Big\}\tag{4}$$
+$$
+\mathcal{P}=\Big\{p:\ |p(x)-p(y)|\le L\|x-y\|\Big\}\tag{4}
+$$
 is the class of Lipschitz functions. Minimax rate for density estimators in squared $L_2$ over $\mathcal{P}$: $n^{-2/(2+r)}$ (Scott 1992). Take a bin width $h=h_n\in(0,1)$ with $m=1/h^r$ an integer and partition $\mathcal{X}=[0,1]^r$ into $m$ cubes $B_1,\dots,B_m$ of side $h$. Let $C_j=\sum_{i=1}^nI(X_i\in B_j)$, $\hat p_j=C_j/n$ and
-$$\hat f_m(x)=\sum_{j=1}^m\frac{\hat p_j}{h^r}I(x\in B_j).$$
+$$
+\hat f_m(x)=\sum_{j=1}^m\frac{\hat p_j}{h^r}I(x\in B_j).
+$$
 $\hat f_m$ is consistent if $h_n\to0$ and $nh_n^r\to\infty$; the optimal $m_n\asymp n^{r/(2+r)}$ gives $\int(p-\hat f_m)^2=O_P(n^{-2/(2+r)})$.
 
 ### Mechanism 1: sampling from a smoothed histogram (Sec. 4.1)
@@ -49,12 +53,16 @@ $\hat f_m$ is consistent if $h_n\to0$ and $nh_n^r\to\infty$; the optimal $m_n\as
 
 > [!theorem] Theorem 4.1 (p. 10)
 > If
-> $$k\log\!\Big(\frac{(1-\delta)m}{n\delta}+1\Big)\le\alpha\tag{6}$$
+> $$
+> k\log\!\Big(\frac{(1-\delta)m}{n\delta}+1\Big)\le\alpha\tag{6}
+> $$
 > then $\alpha$-differential privacy holds.
 ^thm-wz-smoothed-dp
 
 For $\delta\to0$ and $\frac{m}{n\delta}\to0$, $\log(\cdot)\approx\frac{m}{n\delta}$, so (6) is approximately
-$$\frac{mk}{\delta}\le n\alpha.\tag{7}$$
+$$
+\frac{mk}{\delta}\le n\alpha.\tag{7}
+$$
 This shows the trade-off among $m$, $k$ and $\delta$. "We note that sampling from the usual histogram corresponding to $\delta=0$ does not preserve differential privacy."
 
 > [!proof]- Proof (Sec. 9.4, pp. 21-22)
@@ -62,12 +70,16 @@ This shows the trade-off among $m$, $k$ and $\delta$. "We note that sampling fro
 
 > [!theorem] Theorem 4.2 - KS accuracy of the smoothed histogram (p. 11)
 > Suppose (4) holds and $\rho$ is the KS distance. Choose $m\asymp n^{r/(6+r)}$, $k\asymp m^{4/r}=n^{4/(6+r)}$ and $\delta=mk/(n\alpha)\asymp n^{-2/(6+r)}$. These minimise $\mathbb{E}\rho(F,\hat F_Z)$ subject to (6), giving
-> $$\mathbb{E}\rho(F,\hat F_Z)=O\!\left(\frac{\sqrt{\log n}}{n^{2/(6+r)}}\right).$$
+> $$
+> \mathbb{E}\rho(F,\hat F_Z)=O\!\left(\frac{\sqrt{\log n}}{n^{2/(6+r)}}\right).
+> $$
 ^thm-wz-smoothed-ks
 
 > [!theorem] Theorem 4.3 - $L_2$ accuracy of the smoothed histogram (p. 11)
 > Assume the same setup with $\rho$ the squared $L_2$ distance (8), $\hat f_Z(x)=h^{-r}\sum_{j=1}^m\hat q_jI(x\in B_j)$ with $\hat q_j=\#\{Z_i\in B_j\}/k$ and $\rho(F,\hat F_Z)=\int(p-\hat f_Z)^2$. Choosing
-> $$m\asymp n^{r/(2r+3)},\qquad k\asymp n^{(r+2)/(2r+3)},\qquad\delta\asymp n^{-1/(2r+3)},$$
+> $$
+> m\asymp n^{r/(2r+3)},\qquad k\asymp n^{(r+2)/(2r+3)},\qquad\delta\asymp n^{-1/(2r+3)},
+> $$
 > minimises $\mathbb{E}\rho(F,\hat F_Z)$ subject to (6), and $\mathbb{E}\rho(F,\hat F_Z)=O\big(n^{-2/(2r+3)}\big)$.
 ^thm-wz-smoothed-l2
 

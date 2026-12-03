@@ -37,9 +37,13 @@ The key numerical challenge separating machine learning from classical numerics 
 ### Problem setting
 > [!definition] Unconstrained local minimisation
 > Given $f:\mathbb{R}^N\to\mathbb{R}$, at least twice continuously differentiable, with gradient and Hessian
-> $$\nabla f:\mathbb{R}^N\to\mathbb{R}^N,\quad [\nabla f(x)]_i=\frac{\partial f(x)}{\partial x_i},\qquad B:\mathbb{R}^N\to\mathbb{R}^{N\times N},\quad [B(x)]_{ij}=\frac{\partial^2 f(x)}{\partial x_i\partial x_j},$$
+> $$
+> \nabla f:\mathbb{R}^N\to\mathbb{R}^N,\quad [\nabla f(x)]_i=\frac{\partial f(x)}{\partial x_i},\qquad B:\mathbb{R}^N\to\mathbb{R}^{N\times N},\quad [B(x)]_{ij}=\frac{\partial^2 f(x)}{\partial x_i\partial x_j},
+> $$
 > a **local minimiser** is
-> $$x_*=\arg\min_x f(x):\quad\Leftrightarrow\quad \big(\nabla f(x_*)=0\big)\wedge\big(B(x_*)\ \text{is spd}\big).$$
+> $$
+> x_*=\arg\min_x f(x):\quad\Leftrightarrow\quad \big(\nabla f(x_*)=0\big)\wedge\big(B(x_*)\ \text{is spd}\big).
+> $$
 > $f$ is **strongly convex** if $B(x)$ is (strictly) positive definite everywhere; this is **not** generally assumed. $N$ ranges from a handful (control) to billions (deep learning). The setting is *unconstrained* and seeks a *local* (not global — cf. [[The Global Optimisation Problem]]) minimum.
 ^def-local-min
 
@@ -56,7 +60,9 @@ Both $f(\alpha)$ and $f'(\alpha)$ are scalars; a line search lives in an "inner 
 
 > [!theorem] Convergence of exact-line-search steepest descent (quadratic case)
 > For the strongly convex quadratic $f(x)=\tfrac12 x^\top Bx-b^\top x$ ($B$ spd, global min $x_*=B^{-1}b$) with eigenvalues $0<\lambda_1\le\cdots\le\lambda_N$, steepest descent with exact line searches, $x_{i+1}=x_i-\big(\tfrac{\nabla f_i^\top\nabla f_i}{\nabla f_i^\top B\nabla f_i}\big)\nabla f_i$, satisfies
-> $$\|x_{i+1}-x_*\|_B^2\le\Big(\frac{\lambda_N-\lambda_1}{\lambda_N+\lambda_1}\Big)^2\|x_i-x_*\|_B^2.$$
+> $$
+> \|x_{i+1}-x_*\|_B^2\le\Big(\frac{\lambda_N-\lambda_1}{\lambda_N+\lambda_1}\Big)^2\|x_i-x_*\|_B^2.
+> $$
 > **Interpretation.** With condition number $\kappa(B)=\lambda_N/\lambda_1$: an isometric problem ($\kappa=1$) converges in one step; large $\kappa$ makes the bound essentially vacuous (constant near 1), matching the known slowness of gradient descent. A general-function version (Thm. 25.3) shows $f(x_{i+1})-f(x_*)\le c^2\big(f(x_i)-f(x_*)\big)$ near a spd minimum, with $c\in\big(\tfrac{\lambda_N-\lambda_1}{\lambda_N+\lambda_1},1\big)$ — i.e. a **linear** convergence rate.
 ^thm-sd-convergence
 
@@ -67,11 +73,17 @@ Classical numerics recovers methods as MAP/mean estimates under a **Dirac likeli
 
 > [!definition] Empirical risk minimisation and batch noise
 > Fitting parameters $x$ to data $\Xi=[\xi_1,\dots,\xi_K]$ minimises a (regularised) **empirical risk**
-> $$\mathcal{L}(\Xi,x)=r(x)+\frac1K\sum_{k=1}^K\ell(\xi_k,x),$$
+> $$
+> \mathcal{L}(\Xi,x)=r(x)+\frac1K\sum_{k=1}^K\ell(\xi_k,x),
+> $$
 > with regulariser $r$ (data-independent) and per-datum loss $\ell$. For big data, one uses a random **batch** $\tilde\Xi=[\xi_{J_1},\dots,\xi_{J_M}]$ of size $M\ll K$:
-> $$\tilde{\mathcal{L}}(x)=r(x)+\frac1M\sum_{m=1}^M\ell(\xi_{J_m},x)\approx\mathcal{L}(\Xi,x).$$
+> $$
+> \tilde{\mathcal{L}}(x)=r(x)+\frac1M\sum_{m=1}^M\ell(\xi_{J_m},x)\approx\mathcal{L}(\Xi,x).
+> $$
 > Re-drawing $J$ i.i.d. each call makes $\tilde{\mathcal{L}}$ an unbiased estimator; by the CLT it is approximately Gaussian:
-> $$p\big(\tilde{\mathcal{L}}(x)\mid\mathcal{L}(\Xi,x)\big)\approx\mathcal{N}\big(\tilde{\mathcal{L}}(x);\mathcal{L}(\Xi,x),\sigma^2\big),\qquad \sigma^2\propto 1/M.$$
+> $$
+> p\big(\tilde{\mathcal{L}}(x)\mid\mathcal{L}(\Xi,x)\big)\approx\mathcal{N}\big(\tilde{\mathcal{L}}(x);\mathcal{L}(\Xi,x),\sigma^2\big),\qquad \sigma^2\propto 1/M.
+> $$
 > Batching thus provides a **knob** ($M$) trading computational *precision* against *cost*, and evaluations at different $x$ are disturbed by *independent* Gaussian noise (batches re-drawn each request). Signal-to-noise ratios below one are common in deep learning.
 ^def-erm
 

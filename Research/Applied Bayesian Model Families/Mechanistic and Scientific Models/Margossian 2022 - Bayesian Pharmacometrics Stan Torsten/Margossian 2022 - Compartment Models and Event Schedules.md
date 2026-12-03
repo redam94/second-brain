@@ -35,7 +35,9 @@ The running example is a simulated patient receiving 1200 mg boluses every 12 ho
 
 > [!definition] Two-compartment model with first-order absorption
 > State $u(t)=(u_{\text{gut}},u_{\text{cent}},u_{\text{peri}})$ in mg. With $k_{10}=CL/V_{cent}$, $k_{12}=Q/V_{cent}$, $k_{21}=Q/V_{peri}$:
-> $$\dot u_{\text{gut}}=-k_au_{\text{gut}},\quad \dot u_{\text{cent}}=k_au_{\text{gut}}-(k_{10}+k_{12})u_{\text{cent}}+k_{21}u_{\text{peri}},\quad \dot u_{\text{peri}}=k_{12}u_{\text{cent}}-k_{21}u_{\text{peri}}.$$
+> $$
+> \dot u_{\text{gut}}=-k_au_{\text{gut}},\quad \dot u_{\text{cent}}=k_au_{\text{gut}}-(k_{10}+k_{12})u_{\text{cent}}+k_{21}u_{\text{peri}},\quad \dot u_{\text{peri}}=k_{12}u_{\text{cent}}-k_{21}u_{\text{peri}}.
+> $$
 > Parameters: $k_a$ absorption rate constant (1/h); $CL$ elimination clearance from the central compartment (L/h); $Q$ intercompartmental clearance (L/h); $V_{cent},V_{peri}$ volumes (L). Predicted concentration $\hat c=u_{\text{cent}}/V_{cent}$. (The ODE right-hand side is read off the paper's own Stan function in Sec. 4.)
 ^def-two-compartment-model
 
@@ -44,7 +46,9 @@ The running example is a simulated patient receiving 1200 mg boluses every 12 ho
 ^def-event-schedule
 
 > [!definition] Likelihood and priors for the single patient
-> $$y\mid\hat c,\sigma\sim\text{logNormal}(\log\hat c,\sigma),\qquad \theta=\{k_a,CL,Q,V_{cent},V_{peri},\sigma\}.$$
+> $$
+> y\mid\hat c,\sigma\sim\text{logNormal}(\log\hat c,\sigma),\qquad \theta=\{k_a,CL,Q,V_{cent},V_{peri},\sigma\}.
+> $$
 > Priors (from hypothetical earlier studies): $CL\sim\text{logN}(\log10,0.25)$, $Q\sim\text{logN}(\log15,0.5)$, $V_{cent}\sim\text{logN}(\log35,0.25)$, $V_{peri}\sim\text{logN}(\log105,0.5)$, $k_a\sim\text{logN}(\log2.5,1)$, $\sigma\sim\text{Half-Normal}(0,1)$. Principle: allocate mass to every plausible value and exclude absurd ones (a central volume of ten litres, not the size of the Sun).
 ^def-pk-likelihood-priors
 

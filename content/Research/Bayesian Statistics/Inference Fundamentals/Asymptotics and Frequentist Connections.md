@@ -14,7 +14,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Bayesian central limit theorem"
   - "Bernstein-von Mises"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.4, pp. 83-100"
 depends_on:
   - "[[Multiparameter Models]]"

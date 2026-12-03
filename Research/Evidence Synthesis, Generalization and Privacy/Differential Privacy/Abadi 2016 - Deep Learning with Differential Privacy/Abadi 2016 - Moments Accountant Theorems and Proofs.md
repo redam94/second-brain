@@ -36,9 +36,13 @@ Strong composition is loose and ignores the noise distribution. The moments acco
 
 > [!definition] Privacy loss and its log moments
 > For neighboring $d,d'\in\mathcal D^n$, mechanism $\mathcal M$, auxiliary input $\text{aux}$ and outcome $o\in\mathcal R$, the **privacy loss at $o$** is
-> $$c(o;\mathcal M,\text{aux},d,d')\triangleq\log\frac{\Pr[\mathcal M(\text{aux},d)=o]}{\Pr[\mathcal M(\text{aux},d')=o]}.\tag{1}$$
+> $$
+> c(o;\mathcal M,\text{aux},d,d')\triangleq\log\frac{\Pr[\mathcal M(\text{aux},d)=o]}{\Pr[\mathcal M(\text{aux},d')=o]}.\tag{1}
+> $$
 > Adaptive composition is modeled by letting $\text{aux}$ for the $k$-th mechanism be the outputs of the previous ones. The $\lambda$-th **log moment** is
-> $$\alpha_{\mathcal M}(\lambda;\text{aux},d,d')\triangleq\log\mathbb E_{o\sim\mathcal M(\text{aux},d)}\big[\exp(\lambda\,c(o;\mathcal M,\text{aux},d,d'))\big],\tag{2}$$
+> $$
+> \alpha_{\mathcal M}(\lambda;\text{aux},d,d')\triangleq\log\mathbb E_{o\sim\mathcal M(\text{aux},d)}\big[\exp(\lambda\,c(o;\mathcal M,\text{aux},d,d'))\big],\tag{2}
+> $$
 > and $\alpha_{\mathcal M}(\lambda)\triangleq\max_{\text{aux},d,d'}\alpha_{\mathcal M}(\lambda;\text{aux},d,d')$.
 ^def-moments-accountant
 
@@ -54,20 +58,26 @@ That $\mathcal M$ is $(\varepsilon,\delta)$-DP is equivalent to a tail bound on 
 
 > [!definition] Moments of the sampled Gaussian (Eqs. 3-4)
 > Let $\mu_0$ be the pdf of $\mathcal N(0,\sigma^2)$, $\mu_1$ the pdf of $\mathcal N(1,\sigma^2)$, and $\mu=(1-q)\mu_0+q\mu_1$. For one step of Algorithm 1 (a Gaussian mechanism applied to a lot sampled with probability $q$),
-> $$\alpha(\lambda)=\log\max(E_1,E_2),\quad E_1=\mathbb E_{z\sim\mu_0}\Big[\big(\mu_0(z)/\mu(z)\big)^{\lambda}\Big],\quad E_2=\mathbb E_{z\sim\mu}\Big[\big(\mu(z)/\mu_0(z)\big)^{\lambda}\Big].$$
+> $$
+> \alpha(\lambda)=\log\max(E_1,E_2),\quad E_1=\mathbb E_{z\sim\mu_0}\Big[\big(\mu_0(z)/\mu(z)\big)^{\lambda}\Big],\quad E_2=\mathbb E_{z\sim\mu}\Big[\big(\mu(z)/\mu_0(z)\big)^{\lambda}\Big].
+> $$
 > The implementation integrates numerically. An asymptotic bound is $\alpha(\lambda)\le q^2\lambda(\lambda+1)/\big((1-q)\sigma^2\big)+O(q^3/\sigma^3)$.
 ^def-sampled-gaussian-moments
 
 > [!theorem] Lemma 3 (moments bound for the sampled Gaussian)
 > Suppose $f:\mathcal D\to\mathbb R^p$ with $\|f(\cdot)\|_2\le1$. Let $\sigma\ge1$ and $J$ a sample from $[n]$ where each $i$ is chosen independently with probability $q<\frac1{16\sigma}$. Then for any positive integer $\lambda\le\sigma^2\ln\frac1{q\sigma}$, the mechanism $\mathcal M(d)=\sum_{i\in J}f(d_i)+\mathcal N(0,\sigma^2I)$ satisfies
-> $$\alpha_{\mathcal M}(\lambda)\le\frac{q^2\lambda(\lambda+1)}{(1-q)\sigma^2}+O(q^3\lambda^3/\sigma^3).$$
+> $$
+> \alpha_{\mathcal M}(\lambda)\le\frac{q^2\lambda(\lambda+1)}{(1-q)\sigma^2}+O(q^3\lambda^3/\sigma^3).
+> $$
 ^thm-lemma3
 
 *Proof sketch (Appendix B).* Fix $d'$ and $d=d'\cup\{d_n\}$; WLOG $f(d_n)=e_1$ and the other included terms sum to 0, so only the first coordinate differs: a one-dimensional problem with $\mathcal M(d')\sim\mu_0$ and $\mathcal M(d)\sim\mu$. One must show $\mathbb E_{z\sim\mu}[(\mu(z)/\mu_0(z))^\lambda]\le\alpha$ and $\mathbb E_{z\sim\mu_0}[(\mu_0(z)/\mu(z))^\lambda]\le\alpha$. Expand binomially in $(\mu-\mu_0)/\mu$, using $\mu_0-\mu=q(\mu_0-\mu_1)$, $\mu\ge(1-q)\mu_0$, and $\mathbb E_{\mu_0}[|z|^t]\le\sigma^t(t-1)!!$. The $t=0,1$ terms contribute 1 and 0, the $t=2$ term gives $q^2\lambda(\lambda+1)/((1-q)\sigma^2)$ (using $\mathbb E[(\mu_0-\mu_1)^2/\mu_0^2]=e^{1/\sigma^2}-1$), and terms with $t>3$ decay geometrically so the expansion is dominated by $t=3$, which is $O(q^3\lambda^3/\sigma^3)$.
 
 > [!theorem] Theorem 1 (main result)
 > There exist constants $c_1,c_2$ such that, given sampling probability $q=L/N$ and number of steps $T$, for any $\varepsilon<c_1q^2T$ Algorithm 1 is $(\varepsilon,\delta)$-differentially private for any $\delta>0$ if
-> $$\sigma\ge c_2\,\frac{q\sqrt{T\log(1/\delta)}}{\varepsilon}.$$
+> $$
+> \sigma\ge c_2\,\frac{q\sqrt{T\log(1/\delta)}}{\varepsilon}.
+> $$
 ^thm-abadi-1
 
 *Proof sketch.* By Theorem 2.1 and Lemma 3 the log moment of the algorithm is $\alpha(\lambda)\le Tq^2\lambda^2/\sigma^2$. By Theorem 2.2 it suffices that $Tq^2\lambda^2/\sigma^2\le\lambda\varepsilon/2$ and $\exp(-\lambda\varepsilon/2)\le\delta$, plus the Lemma 3 requirement $\lambda\le\sigma^2\log(1/(q\sigma))$. Taking $\lambda=2\log(1/\delta)/\varepsilon$ makes the second condition hold with equality; the first then needs $\sigma^2\ge4Tq^2\log(1/\delta)/\varepsilon^2$. (This explicit $c_2=2$ is this note's reconstruction of the proof; the paper states only that suitable constants exist.) The requirement on $\lambda$ yields the range $\varepsilon<c_1q^2T$.

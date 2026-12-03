@@ -46,7 +46,9 @@ Setup: many parallel cultures grow from a few cells; mutants resistant to a sele
 
 > [!theorem] Ma-Sandri-Sarkar recursion for the LD distribution
 > With $p_r=P(R=r)$:
-> $$p_0=e^{-m},\qquad p_r=\frac{m}{r}\sum_{i=0}^{r-1}\frac{p_i}{r-i+1}\quad(r\ge1).$$
+> $$
+> p_0=e^{-m},\qquad p_r=\frac{m}{r}\sum_{i=0}^{r-1}\frac{p_i}{r-i+1}\quad(r\ge1).
+> $$
 > *Reason:* the generating function of a compound Poisson is $\exp\{m(G_K(s)-1)\}$ and the clone-size law $1/(k(k+1))$ gives a convolution recursion for the coefficients. Verified numerically against simulation below.
 ^thm-ld-recursion
 
@@ -57,7 +59,9 @@ Setup: many parallel cultures grow from a few cells; mutants resistant to a sele
 > [!definition] Telegraph model of transcription
 > A gene switches on at rate $k_{on}$ and off at rate $k_{off}$; while on it makes mRNA at rate $\rho$; mRNA degrades at rate $\delta$ per molecule.
 > **Stationary mRNA count** (Peccoud & Ycart 1995): a Poisson-Beta mixture
-> $$X\mid p\sim\text{Poisson}\Big(\tfrac{\rho}{\delta}p\Big),\quad p\sim\text{Beta}\Big(\tfrac{k_{on}}{\delta},\tfrac{k_{off}}{\delta}\Big).$$
+> $$
+> X\mid p\sim\text{Poisson}\Big(\tfrac{\rho}{\delta}p\Big),\quad p\sim\text{Beta}\Big(\tfrac{k_{on}}{\delta},\tfrac{k_{off}}{\delta}\Big).
+> $$
 > Mean $=\frac{\rho}{\delta}\frac{k_{on}}{k_{on}+k_{off}}$; variance $=\text{mean}+\big(\tfrac{\rho}{\delta}\big)^2\text{Var}(p)$, so Fano factor $>1$ ("bursty").
 ^def-telegraph-poisson-beta
 

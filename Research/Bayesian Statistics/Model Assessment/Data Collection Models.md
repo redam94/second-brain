@@ -14,7 +14,7 @@ folder: "Bayesian Statistics/Model Assessment"
 aliases:
   - "Ignorability"
   - "Missing data mechanism"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.8:197-232"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

@@ -33,7 +33,9 @@ After a large earthquake aftershocks cluster near the epicentre in the following
 ## Main Content
 
 > [!definition] Temporal ETAS (Sec. 4.1)
-> $$\lambda(t)=\mu+\sum_{i:t_i<t}\frac{K_i}{(t-t_i+c)^p},\qquad K_i=K_0\,e^{\alpha(M_i-M_0)},$$
+> $$
+> \lambda(t)=\mu+\sum_{i:t_i<t}\frac{K_i}{(t-t_i+c)^p},\qquad K_i=K_0\,e^{\alpha(M_i-M_0)},
+> $$
 > $\mu$ background rate; $M_0$ catalogue completeness magnitude; $K_0,\alpha,c,p$ constants. The kernel in $t$ is the **modified Omori formula** (empirical); magnitudes $M_i$ are unpredictable marks.
 
 ^def-etas-temporal
@@ -42,7 +44,9 @@ The spatio-temporal extension has the form of eq. 2 with kernels ranging from bi
 
 > [!theorem] Branching ratio of ETAS (derived from the definition of $m$; not stated in the paper)
 > For $p>1$, an event of magnitude $M$ has expected direct offspring $m(M)=K_0e^{\alpha(M-M_0)}\,c^{1-p}/(p-1)$. If magnitudes follow Gutenberg-Richter, $M-M_0\sim\text{Exp}(\beta)$ with $\beta=b\ln10$, then $\mathbb E[e^{\alpha(M-M_0)}]=\beta/(\beta-\alpha)$ (needs $\alpha<\beta$), so
-> $$m=\frac{K_0\,c^{1-p}}{p-1}\cdot\frac{\beta}{\beta-\alpha}.$$
+> $$
+> m=\frac{K_0\,c^{1-p}}{p-1}\cdot\frac{\beta}{\beta-\alpha}.
+> $$
 > Subcritical iff $m<1$; $p\le1$ gives infinite integral (non-integrable Omori tail).
 
 ^thm-etas-branching-ratio

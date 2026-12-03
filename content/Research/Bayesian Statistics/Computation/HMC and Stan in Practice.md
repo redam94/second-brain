@@ -7,7 +7,7 @@ tags:
   - topic/hmc
   - method/stan
   - type/tutorial
-  - doc/textbook
+  - doc/tutorial
 source: "[[raw/StatRethink-Bayes.pdf]]"
 date_ingested: 2026-04-08
 folder: "Bayesian Statistics/Computation"

@@ -3,7 +3,7 @@ title: "Index: Inference Fundamentals"
 tags:
   - type/index
   - source/ingested
-parent: "[[Bayesian Statistics/_Index|Bayesian Statistics]]"
+parent: "[[Research/Bayesian Statistics/_Index|Bayesian Statistics]]"
 date_updated: 2026-06-28
 concept_count: 9
 ---
@@ -16,7 +16,7 @@ concept_count: 9
 > - Need conjugate priors (beta-binomial, normal)? -> [[Single-Parameter Models]]
 > - Need hierarchical/partial pooling? -> [[Hierarchical Models]]
 > - Need how partial pooling replaces multiple comparisons corrections? -> [[Partial Pooling as Multiple Comparisons Correction]]
-> - Need empirical Bayes, the James-Stein estimator, or shrinkage/risk-dominance theory? -> [[Empirical Bayes/_Index|Empirical Bayes]]
+> - Need empirical Bayes, the James-Stein estimator, or shrinkage/risk-dominance theory? -> [[Research/Bayesian Statistics/Inference Fundamentals/Empirical Bayes/_Index|Empirical Bayes]]
 > - Need posterior samples, HPDI, loss functions? -> [[Posterior Sampling and Summarization]]
 > - Need Bayesian updating intuition? -> [[Garden of Forking Data]]
 
@@ -24,7 +24,7 @@ concept_count: 9
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[Empirical Bayes/_Index\|Empirical Bayes]] | 5 | Robbins' formula, the James-Stein estimator, Stein's paradox / risk dominance, parametric EB and the empirical-Bayes view of shrinkage — Efron, *Large-Scale Inference* Ch. 1 |
+| [[Research/Bayesian Statistics/Inference Fundamentals/Empirical Bayes/_Index\|Empirical Bayes]] | 5 | Robbins' formula, the James-Stein estimator, Stein's paradox / risk dominance, parametric EB and the empirical-Bayes view of shrinkage — Efron, *Large-Scale Inference* Ch. 1 |
 
 ## Concept Map
 

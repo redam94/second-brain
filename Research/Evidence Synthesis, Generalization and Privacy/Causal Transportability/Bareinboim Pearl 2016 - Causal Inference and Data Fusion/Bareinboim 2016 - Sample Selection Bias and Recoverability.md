@@ -37,14 +37,18 @@ Confounding bias concerns treatment assignment; selection bias concerns *data ga
 ### Canonical models (Fig. 4A, 4B)
 
 - **Fig. 4B**: selection is treatment dependent ($X\to S$), and $S$ is d-separated from $Y$ by $X$, so $P(y\mid x)=P(y\mid x,S=1)$. If $X$ and $Y$ are unconfounded, $P(y\mid x)=P(y\mid do(x))$, hence
-$$P(y\mid do(x))=P(y\mid x,S=1)\quad\text{(recoverable; refs 37, 38).}$$
+$$
+P(y\mid do(x))=P(y\mid x,S=1)\quad\text{(recoverable; refs 37, 38).}
+$$
 - **Fig. 4A**: selection is *also outcome dependent* ($Y\to S$); $S$ is not separable from $Y$ by $X$ and $Q$ is **not recoverable** by any method without stronger assumptions (ref 39).
 - The odds ratio can be recovered from selection bias even in settings where the risk difference cannot (refs 37, 38, 41).
 
 ### Confounding and selection together (Fig. 4C-F)
 
 In realistic models, covariates (age, sex, socioeconomic status) affect sampling probabilities. In Fig. 4C, $W_1$ (sex) drives treatment and sampling, so *both* biases must be controlled. By the backdoor criterion, $\{W_1,W_2\}$, $\{W_1,W_2,Z\}$, $\{W_1,Z\}$, $\{W_2,Z\}$ and $\{Z\}$ are all backdoor admissible, but **only $\{Z\}$ is appropriate for selection bias**: in the adjustment formula (Eq. 8) with set $T$, the prior $P(t)$ must also be estimable, which is feasible only for the set independent of $S$. The proper adjustment is
-$$P(y\mid do(x))=\sum_z P(y\mid x,z,S=1)\,P(z\mid S=1).$$
+$$
+P(y\mid do(x))=\sum_z P(y\mid x,z,S=1)\,P(z\mid S=1).
+$$
 
 In Fig. 4D no set is both admissible and available from the biased dataset. In a big-data setting, however, additional datasets measuring population-level quantities over subsets of variables may exist (e.g. $P(\text{age},\text{sex},\text{race})$ from census data, free of selection bias).
 
@@ -60,12 +64,16 @@ In Fig. 4D no set is both admissible and available from the biased dataset. In a
 
 > [!theorem] Theorem 1 (recovery under S-backdoor)
 > If $Z$ is S-backdoor admissible, causal effects are identified by
-> $$P(y\mid do(x))=\sum_z P(y\mid x,z,S=1)\,P(z)\qquad[13]$$
+> $$
+> P(y\mid do(x))=\sum_z P(y\mid x,z,S=1)\,P(z)\qquad[13]
+> $$
 > where $P(z)$ comes from the unbiased (population-level) data and $P(y\mid x,z,S=1)$ from the biased data.
 ^thm-s-backdoor
 
 **Worked check on Fig. 4D.** Any of $\{T_1,Z_3\}$, $\{Z_1,Z_3\}$, $\{Z_2,Z_3\}$, $\{W_2,Z_3\}$ satisfies conditions 1 and 2. The first three fail condition 3, but $\{W_2,Z_3\}$ satisfies it because $Y\perp S\mid\{W_2,Z_3\}$ in $G$. If census data measure $\{W_2,Z_3\}$ and the biased data measure $\{X,Y,W_2,Z_3\}$, condition 4 holds and
-$$P(y\mid do(x))=\sum_{w_2,z_3}P(y\mid x,w_2,z_3,S=1)\,P(w_2,z_3).$$
+$$
+P(y\mid do(x))=\sum_{w_2,z_3}P(y\mid x,w_2,z_3,S=1)\,P(w_2,z_3).
+$$
 
 **Sufficient, not necessary.** In Fig. 4E, condition 1 is never satisfied, yet a do-calculus derivation recovers the experimental distribution *even without an unbiased dataset* (ref 40), via a ratio of selection-conditioned probabilities normalized by $P(w_2\mid w_1,S=1)$ (the exact expression is printed on p. 7350 of the paper). Fig. 4E and 4F show structures with no S-admissible set requiring more involved recoverability strategies involving post-treatment variables.
 
@@ -73,10 +81,12 @@ $$P(y\mid do(x))=\sum_{w_2,z_3}P(y\mid x,w_2,z_3,S=1)\,P(w_2,z_3).$$
 
 In trials, confounding need not be controlled (randomization), and the main task is to generalize from a nonrepresentative sample ($S=1$) to the population at large. Participation cannot be mandated, so volunteers who respond to financial and medical incentives may differ from the policy population. Assume (big-data context) that both the $S$-biased experimental distribution $P(y,z\mid do(x),S=1)$ and an unbiased observational distribution $P(x,z,y)$ are available. The derivation transforms the target into those two datasets:
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 P(y\mid do(x))&=\sum_z P(y\mid do(x),z)\,P(z\mid do(x))\\
 &=\sum_z P(y\mid do(x),z)\,P(z\mid x)\\
-&=\sum_z P(y\mid do(x),z,S=1)\,P(z\mid x)\end{aligned}\qquad[14]$$
+&=\sum_z P(y\mid do(x),z,S=1)\,P(z\mid x)\end{aligned}\qquad[14]
+$$
 
 The first factor is estimable from the trial's biased data; the second from the population-level dataset. (Reading of the derivation: the second line uses $P(z\mid do(x))=P(z\mid x)$, i.e. $X$ and $Z$ unconfounded in the Fig. 4F population; the third uses S-admissibility, $S\perp Y\mid Z,X$, which lets the trial's $S=1$ stratum-specific effect stand in for the population one. The paper prints the three lines without annotations.)
 

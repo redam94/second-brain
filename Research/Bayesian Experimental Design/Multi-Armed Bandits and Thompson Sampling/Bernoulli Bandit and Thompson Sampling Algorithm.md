@@ -44,13 +44,17 @@ Every algorithm in the tutorial follows the same generic "online decision algori
 
 > [!definition] Beta-Bernoulli Bandit
 > There are $K$ actions. Action $k$ produces reward $1$ with probability $\theta_k$ and reward $0$ with probability $1-\theta_k$; $\theta=(\theta_1,\dots,\theta_K)$ is fixed but unknown. Each $\theta_k$ has an independent $\mathrm{Beta}(\alpha_k,\beta_k)$ prior,
-> $$p(\theta_k) = \frac{\Gamma(\alpha_k+\beta_k)}{\Gamma(\alpha_k)\Gamma(\beta_k)}\,\theta_k^{\alpha_k-1}(1-\theta_k)^{\beta_k-1}.$$
+> $$
+> p(\theta_k) = \frac{\Gamma(\alpha_k+\beta_k)}{\Gamma(\alpha_k)\Gamma(\beta_k)}\,\theta_k^{\alpha_k-1}(1-\theta_k)^{\beta_k-1}.
+> $$
 > $(\alpha_k=\beta_k=1)$ gives the uniform prior on $[0,1]$.
 ^def-beta-bernoulli
 
 > [!theorem] Beta-Bernoulli conjugate update
 > Beta priors are conjugate to Bernoulli likelihoods: after playing action $x_t$ and observing reward $r_t\in\{0,1\}$,
-> $$(\alpha_k,\beta_k) \leftarrow \begin{cases} (\alpha_k,\beta_k) & x_t\neq k \\ (\alpha_k,\beta_k) + (r_t,\, 1-r_t) & x_t = k. \end{cases}$$
+> $$
+> (\alpha_k,\beta_k) \leftarrow \begin{cases} (\alpha_k,\beta_k) & x_t\neq k \\ (\alpha_k,\beta_k) + (r_t,\, 1-r_t) & x_t = k. \end{cases}
+> $$
 > $(\alpha_k,\beta_k)$ are **pseudo-counts**: $\alpha_k$ (resp. $\beta_k$) increments by one with each observed success (resp. failure) of arm $k$. The mean is $\alpha_k/(\alpha_k+\beta_k)$; concentration grows with $\alpha_k+\beta_k$.
 ^thm-beta-update
 

@@ -51,7 +51,9 @@ Uniform on $\mathbb R$ (non-informative location prior), or normal $N(\mu_p,\sig
 - **Empirical priors** from the Cochrane Database: Rhodes et al. (2015, mean-difference endpoints) and Turner et al. (2015, log-OR endpoints; log-normal/log-Student-$t$), available as `RhodesEtAlPrior()` and `TurnerEtAlPrior()`.
 
 **Proper "non-informative".** Scale-invariant but dependent on the $\sigma_i$ (logically awkward: Senn 2007). With the harmonic-mean squared standard error
-$$s_0^2=\frac{k}{\sum_{i=1}^k\sigma_i^{-2}}\qquad\text{(Eq. 4)}$$
+$$
+s_0^2=\frac{k}{\sum_{i=1}^k\sigma_i^{-2}}\qquad\text{(Eq. 4)}
+$$
 > [!definition] Uniform shrinkage, DuMouchel and Berger-Deely conventional priors
 > - **Uniform shrinkage** (Daniels 1999): uniform on the average shrinkage $S(\tau)=s_0^2/(s_0^2+\tau^2)$, equivalently uniform in $1-S=\tau^2/(s_0^2+\tau^2)$, a quantity much like $I^2$ of Higgins-Thompson ([[Viechtbauer 2010 - tau2 Estimators, Q-Test and Heterogeneity Statistics]]). Density (Eq. 5): $p(\tau)=\dfrac{2\tau s_0^2}{(s_0^2+\tau^2)^2}$, median $s_0$.
 > - **DuMouchel** (DuMouchel and Normand 2000), Eq. 6: $p(\tau)=\dfrac{s_0}{(s_0+\tau)^2}$, log-logistic, mode 0, median $s_0$.
@@ -61,7 +63,9 @@ $$s_0^2=\frac{k}{\sum_{i=1}^k\sigma_i^{-2}}\qquad\text{(Eq. 4)}$$
 **Improper priors.**
 - *Scale-invariance family* (Eq. 8-9): requiring $\frac1sp(\tau/s)=f(s)p(\tau)$ gives $p(\tau)\propto\tau^a$, $a\in\mathbb R$. $a=-1$: log-uniform (improper posterior in this problem, Gelman 2006). $a=0$: uniform on $[0,\infty)$ (Gelman's default for large $k$; needs $k\ge3$ with an improper uniform $\mu$ prior, and no proper posterior when $k\le2$). $a=-1/2$ (Eq. 10): $p(\tau)\propto1/\sqrt\tau$, uniform in $\sqrt\tau$, a pole at the origin. $a=1$: uniform in $\tau^2$, needs $k\ge4$, not recommended.
 - **Jeffreys/Tibshirani** (Eq. 11): treating the orthogonal location parameter $\mu$ as fixed (the general Jeffreys $\sqrt{\det J}$ is not recommended with a location parameter),
-$$p(\tau)\propto\sqrt{\sum_{i=1}^k\left(\frac{\tau}{\sigma_i^2+\tau^2}\right)^2}.$$
+$$
+p(\tau)\propto\sqrt{\sum_{i=1}^k\left(\frac{\tau}{\sigma_i^2+\tau^2}\right)^2}.
+$$
 Also the Berger-Bernardo reference prior (Bodnar et al. 2016, 2017). Improper (tail $\sim1/\tau$), locally integrable with $p(0)=0$; posterior proper for $k\ge2$. With equal $\sigma_i=\sigma$ its mode is at $\tau=\sigma$; otherwise near the smallest $\sigma_i$, possibly multimodal. Scales with the $\sigma_i$.
 - **Berger-Deely** (Eq. 12): $p(\tau)\propto\left(\prod_{i}\dfrac{\tau}{\sigma_i^2+\tau^2}\right)^{1/k}$, equals Jeffreys when all $\sigma_i$ are equal.
 
@@ -83,7 +87,9 @@ Proper prior wanted when marginal likelihoods or Bayes factors are needed or $k$
 
 > [!theorem] Uniform prior is the stochastically largest posterior
 > Let the parameter domain be $[a,\infty)$, the likelihood $f(x)\ge0$ with $\int_a^\infty f<\infty$, and the prior density $p$ monotonically decreasing with $0<p(a)<\infty$. Let $F_1$ and $F_p$ be the posterior CDFs under the improper uniform prior and under $p$. Then for all $y>a$,
-> $$F_p(y)=\frac{\int_a^yf(x)p(x)\,dx}{\int_a^\infty f(x)p(x)\,dx}\ \ge\ \frac{\int_a^yf(x)\,dx}{\int_a^\infty f(x)\,dx}=F_1(y)\qquad(\text{paper Eq. 30-31}),$$
+> $$
+> F_p(y)=\frac{\int_a^yf(x)p(x)\,dx}{\int_a^\infty f(x)p(x)\,dx}\ \ge\ \frac{\int_a^yf(x)\,dx}{\int_a^\infty f(x)\,dx}=F_1(y)\qquad(\text{paper Eq. 30-31}),
+> $$
 > so the uniform-prior posterior is stochastically larger than the posterior under any prior in this class (provided the uniform one is proper); quantiles and expectations are larger. The class includes exponential, half-normal, half-$t$, half-Cauchy, Lomax and bounded uniform priors.
 > *Proof sketch (restated).* Write $F_p(y)=A/(A+B)$ with $A=\int_a^yfp$ and $B=\int_y^\infty fp$. Since $p$ is decreasing, $A\ge p(y)\int_a^yf$ and $B\le p(y)\int_y^\infty f$. Because $A/(A+B)$ increases in $A/B$, $F_p(y)\ge\int_a^yf\big/\int_a^\infty f$. (The paper's printed chain bounds numerator and denominator separately via $p(a)$; the ratio argument here is the form that makes the final inequality hold.) $\square$
 ^thm-uniform-prior-conservative

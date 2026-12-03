@@ -75,16 +75,22 @@ The first term of (A.2) is $(n-p)^{-1}\sum_{j=p+1}^{n}\varepsilon_j^2(\hat\theta
 ### Step 4: the Burman-Nolan condition (eq. (A.4)-(A.5), p. 16)
 
 The argument is "compatible with the condition Burman and Nolan (1992) provide under their setup", namely, for any $t<j$,
-$$E\bigl(\varepsilon_t\varepsilon_j\mid\mathbf x_1,\dots,\mathbf x_j\bigr)=0.\tag{A.4}$$
+$$
+E\bigl(\varepsilon_t\varepsilon_j\mid\mathbf x_1,\dots,\mathbf x_j\bigr)=0.\tag{A.4}
+$$
 Standard CV is therefore valid as long as
-$$E\sum_{t=p+1}^{n}\sum_{j=p+1}^{n}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)\approx E\sum_{j=p+1}^{n}\varepsilon_j^2(\hat\theta_{-t}),\tag{A.5}$$
+$$
+E\sum_{t=p+1}^{n}\sum_{j=p+1}^{n}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)\approx E\sum_{j=p+1}^{n}\varepsilon_j^2(\hat\theta_{-t}),\tag{A.5}
+$$
 "which follows from Lemma 1".
 
 ### Lemma 1 (pp. 17-18)
 
 > [!theorem] Lemma 1 (Appendix A, p. 17)
 > Suppose that A1-A3 hold. Then there exists an arbitrarily small constant $c>0$ such that
-> $$E\Bigl[\sum_{t=p+1}^{n}\sum_{j=p+1}^{n}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)-\sum_{j=p+1}^{n}\varepsilon_j^2(\hat\theta_{-t})\Bigr]^4\le c\,n^4 .$$
+> $$
+> E\Bigl[\sum_{t=p+1}^{n}\sum_{j=p+1}^{n}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)-\sum_{j=p+1}^{n}\varepsilon_j^2(\hat\theta_{-t})\Bigr]^4\le c\,n^4 .
+> $$
 > Dividing the bracket by $n$ makes its fourth moment at most $c$, and $c$ can be taken arbitrarily small. By Markov's inequality, the normalised difference then converges to zero in probability, which gives (A.5) and Theorem 1. (How this "arbitrarily small $c$" phrasing relates to the actual rates is discussed in [[#^warn-n4]].)
 ^lemma-1
 
@@ -102,14 +108,20 @@ $$
 $$
 - **A.6.1.3** is of smaller order. $\tilde\varepsilon_j(\hat\theta)$ and $\varepsilon_j(\hat\theta_{-t})$ have the same distribution as long as both $\hat\theta$ and $\hat\theta_{-t}$ are consistent (A1, A2).
 - **A.6.1.1** has martingale-difference summands. Burkholder's inequality gives (cleaned-up notation; see the warning below for the source's exact form)
-$$E\Bigl(\sum_{j=p+1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)\Bigr)^4\le c\,E\Bigl(\sum_{j=p+1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)^2\Bigr)^2\le c\,n^2 .$$
+$$
+E\Bigl(\sum_{j=p+1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)\Bigr)^4\le c\,E\Bigl(\sum_{j=p+1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)^2\Bigr)^2\le c\,n^2 .
+$$
   The $4+\delta$ moment in A3(ii) keeps the squared summands' second moments bounded.
 - **A.6.1.2** is analogous.
 
 *Off-diagonal piece A.6.2.* By symmetry of the covariance matrix,
-$$\sum_{j}\sum_{t\neq j}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)=2\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{j-1}\tilde\varepsilon_t(\hat\theta).$$
+$$
+\sum_{j}\sum_{t\neq j}\tilde\varepsilon_j(\hat\theta)\tilde\varepsilon_t(\hat\theta)=2\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{j-1}\tilde\varepsilon_t(\hat\theta).
+$$
 The proof "boils down to showing that the impact of the covariance terms, that is, sum of the off-diagonal elements of the variance-covariance matrix becomes negligible" (p. 17):
-$$E\Bigl(\sum_j\sum_{t\neq j}\varepsilon_j(\hat\theta)\varepsilon_t(\hat\theta)\Bigr)^2=2E\Bigl[\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{j-1}\tilde\varepsilon_t(\hat\theta)\Bigr]^2\le c\,n^4 .\tag{A.7}$$
+$$
+E\Bigl(\sum_j\sum_{t\neq j}\varepsilon_j(\hat\theta)\varepsilon_t(\hat\theta)\Bigr)^2=2E\Bigl[\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{j-1}\tilde\varepsilon_t(\hat\theta)\Bigr]^2\le c\,n^4 .\tag{A.7}
+$$
 - $\{\tilde\varepsilon_t\}$ and $\{\varepsilon_t\}$ are stationary martingale difference sequences.
 - A linear combination of martingales on the same filtration is again a martingale.
 - "The proposed CV method exactly works towards ensuring the uncorrelatedness between residuals" (p. 18).
@@ -122,7 +134,9 @@ The printed appendix has several slips. The cleaned-up equations above silently 
 
 > [!warning] Slips in the A.6.1.1 Burkholder chain (p. 17)
 > As printed, the chain reads
-> $$E\Bigl(\sum_{j=p+1}^{n}\tilde\varepsilon_j^2(\hat\theta)-E\varepsilon_j^2(\hat\theta)\Bigr)^4\le cE\Bigl(\sum_{t=1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)^2\Bigr)^2\le cn^2 .$$
+> $$
+> E\Bigl(\sum_{j=p+1}^{n}\tilde\varepsilon_j^2(\hat\theta)-E\varepsilon_j^2(\hat\theta)\Bigr)^4\le cE\Bigl(\sum_{t=1}^{n}\bigl(\tilde\varepsilon_j^2(\hat\theta)-E\tilde\varepsilon_j^2(\hat\theta)\bigr)^2\Bigr)^2\le cn^2 .
+> $$
 > - The **centring term switches** from $E\varepsilon_j^2(\hat\theta)$ (no tilde, left side) to $E\tilde\varepsilon_j^2(\hat\theta)$ (tilde, middle). A.6.1.1 was defined with $E\tilde\varepsilon_j^2(\hat\theta)$, so the tilde is intended throughout.
 > - The **summation index switches** from $j=p+1,\dots,n$ to $t=1,\dots,n$ while the summand is still indexed by $j$. The intended sum is over $j=p+1,\dots,n$ (the rows of the embedded matrix).
 > - The bound $cn^2$ is internally consistent: Burkholder gives $E|S_n|^4\le c\,E(\sum X_j^2)^2$, and with bounded second moments of $X_j^2$ (from the $4+\delta$ moment in A3(ii)) the right side is $O(n^2)$.
@@ -130,7 +144,9 @@ The printed appendix has several slips. The cleaned-up equations above silently 
 
 > [!warning] Slips in (A.7) (p. 17)
 > As printed, (A.7) reads
-> $$E\Bigl|\sum_{j=p+1}^{n}\sum_{\substack{t=1\\ j\neq t}}^{n}\varepsilon_j(\hat\theta)\varepsilon_t(\hat\theta)\Bigr|^2=2E\Bigl[\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{t<j}\tilde\varepsilon_t(\hat\theta)\Bigr]^2\le cn^4 .$$
+> $$
+> E\Bigl|\sum_{j=p+1}^{n}\sum_{\substack{t=1\\ j\neq t}}^{n}\varepsilon_j(\hat\theta)\varepsilon_t(\hat\theta)\Bigr|^2=2E\Bigl[\sum_{j=p+2}^{n}\tilde\varepsilon_j(\hat\theta)\sum_{t=p+1}^{t<j}\tilde\varepsilon_t(\hat\theta)\Bigr]^2\le cn^4 .
+> $$
 > - The **left side uses $\varepsilon$**, not $\tilde\varepsilon$, while the right side and A.6.2 use $\tilde\varepsilon$.
 > - The **inner sum on the left starts at $t=1$**; A.6.2 and the right side start at $t=p+1$.
 > - The **factor 2 is misplaced**: $\bigl(\sum_{j\neq t}\bigr)^2=\bigl(2\sum_j\sum_{t<j}\bigr)^2=4\bigl(\sum_j\sum_{t<j}\bigr)^2$, so the constant should be 4 (harmless, as it is absorbed into $c$).

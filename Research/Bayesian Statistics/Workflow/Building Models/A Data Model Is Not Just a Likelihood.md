@@ -72,9 +72,15 @@ latent data that are not observed but are still given a generative model."
 > [!example] Partial censoring (Ch. 5.4, pp. 70-71)
 > Observations $y_{\text{obs}}$ plus censored observations $y_{\text{cens}}$ known only to exceed a
 > threshold $U$:
-> $$y_{\text{obs},n} \sim \text{normal}(\mu,\sigma), \quad n = 1,\dots,N$$
-> $$y_{\text{cens},m} \sim \text{normal}(\mu,\sigma),\ y_{\text{cens}} > U, \quad m = 1,\dots,M$$
-> $$\mu \sim \text{normal}(0,10), \qquad \sigma \sim \text{normal}_+(0,10)$$
+> $$
+> y_{\text{obs},n} \sim \text{normal}(\mu,\sigma), \quad n = 1,\dots,N
+> $$
+> $$
+> y_{\text{cens},m} \sim \text{normal}(\mu,\sigma),\ y_{\text{cens}} > U, \quad m = 1,\dots,M
+> $$
+> $$
+> \mu \sim \text{normal}(0,10), \qquad \sigma \sim \text{normal}_+(0,10)
+> $$
 >
 > Here $y_{\text{cens}}$ gets **the same generative data model** as $y_{\text{obs}}$, and $U$ has no
 > model at all.
@@ -88,9 +94,13 @@ latent data that are not observed but are still given a generative model."
 > [!warning] How a computational shortcut destroys the data model
 > One *could* sample $y_{\text{cens}}$ with MCMC alongside the parameters. But it is common to
 > analytically integrate it out:
-> $$\int_U^\infty \text{normal}(y_{\text{cens},m}\mid\mu,\sigma)\, dy_{\text{cens},m} = \Pr(y_{\text{cens},m} > U \mid \mu,\sigma)$$
+> $$
+> \int_U^\infty \text{normal}(y_{\text{cens},m}\mid\mu,\sigma)\, dy_{\text{cens},m} = \Pr(y_{\text{cens},m} > U \mid \mu,\sigma)
+> $$
 > giving the posterior
-> $$\propto \left(\prod_{n=1}^N \text{normal}(y_{\text{obs},n}\mid\mu,\sigma)\right)\!\left(\prod_{m=1}^M \Pr(y_{\text{cens},m}>U\mid\mu,\sigma)\right)\text{normal}(\mu\mid 0,10)\,\text{normal}(\sigma\mid 0,10)$$
+> $$
+> \propto \left(\prod_{n=1}^N \text{normal}(y_{\text{obs},n}\mid\mu,\sigma)\right)\!\left(\prod_{m=1}^M \Pr(y_{\text{cens},m}>U\mid\mu,\sigma)\right)\text{normal}(\mu\mid 0,10)\,\text{normal}(\sigma\mid 0,10)
+> $$
 > under $\sigma > 0$.
 >
 > > **"Knowing the likelihood component $\Pr(y_{\text{cens},m}>U|\mu,\sigma)$ does not tell us what was
@@ -105,12 +115,18 @@ latent data that are not observed but are still given a generative model."
 > [!example] Zero-inflated Poisson (Ch. 5.4, p. 71)
 > **The data model** — each $y_i$ has probability $\lambda$ of being zero, and probability $1-\lambda$
 > of coming from a Poisson:
-> $$y_i = 0 \quad\text{with probability } \lambda$$
-> $$y_i \sim \text{Poisson}(a + bx_i) \quad\text{with probability } 1-\lambda$$
+> $$
+> y_i = 0 \quad\text{with probability } \lambda
+> $$
+> $$
+> y_i \sim \text{Poisson}(a + bx_i) \quad\text{with probability } 1-\lambda
+> $$
 >
 > **Stan does not (yet) support mixture modeling using `~`**, so the corresponding likelihood must be
 > written directly — **and it looks different from the data model**:
-> $$p(y_i \mid a,b,\lambda) = \begin{cases} \lambda + (1-\lambda)\,\text{Poisson}(y_i \mid a+bx_i) & \text{if } y_i = 0 \\ (1-\lambda)\,\text{Poisson}(y_i \mid a+bx_i) & \text{if } y_i > 0 \end{cases}$$
+> $$
+> p(y_i \mid a,b,\lambda) = \begin{cases} \lambda + (1-\lambda)\,\text{Poisson}(y_i \mid a+bx_i) & \text{if } y_i = 0 \\ (1-\lambda)\,\text{Poisson}(y_i \mid a+bx_i) & \text{if } y_i > 0 \end{cases}
+> $$
 >
 > Note the $\lambda + (1-\lambda)\cdot$ structure at $y_i = 0$: the zero could have come from *either*
 > component, so both paths contribute.

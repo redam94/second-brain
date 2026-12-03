@@ -16,7 +16,7 @@ tags:
 source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 folder: "Econometrics/Identification Strategies"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 5, pp. 165-186"
 depends_on:
   - "[[The Selection Problem]]"

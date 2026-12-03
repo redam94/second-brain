@@ -3,7 +3,7 @@ title: "Index: Evaluating and Comparing"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 16
 ---
@@ -68,8 +68,8 @@ concept_count: 16
 - [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf]] — Chapters 8–10, pp. 137–190
 
 ## See Also
-- [[Building Models/_Index|Building Models]] — what is being evaluated
-- [[Computational Workflow/_Index|Computational Workflow]] — checking the computation rather than the model
+- [[Research/Bayesian Statistics/Workflow/Building Models/_Index|Building Models]] — what is being evaluated
+- [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]] — checking the computation rather than the model
 - [[LOO Model Checking and Comparison - Roaches]] — the case study for Chapter 8–9's CV material
 - [[Predictive Model Checking and Comparison - Clinical Trial]] — predictive comparison in practice
 - [[Posterior Predictive Checking - Stochastic Learning in Dogs]] — graphical checks in practice

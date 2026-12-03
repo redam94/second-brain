@@ -61,12 +61,12 @@ The single most important routing artifact is the master workflow diagram, **Fig
 | Part | Chapters | Folder | Notes |
 |---|---|---|---|
 | **Part 1 — Foundations** | 1–4 | [[Foundations/_Index\|Foundations]] | 8 |
-| **Part 2 — Building models** | 5–7 | [[Building Models/_Index\|Building Models]] | 19 |
-| **Part 3a — Evaluating and comparing** | 8–10 | [[Evaluating and Comparing/_Index\|Evaluating and Comparing]] | 16 |
-| **Part 3b — Computation** | 11–13, 15 | [[Computational Workflow/_Index\|Computational Workflow]] | 16 |
-| **Part 3c — SBC** | 14 | [[Simulation-Based Calibration/_Index\|Simulation-Based Calibration]] | 1 |
-| **Part 4 — Case studies** | 16–31 | [[Case Studies/_Index\|Case Studies]] | 16 |
-| **Appendices** | A–B | [[Appendices/_Index\|Appendices]] | 2 |
+| **Part 2 — Building models** | 5–7 | [[Research/Bayesian Statistics/Workflow/Building Models/_Index\|Building Models]] | 19 |
+| **Part 3a — Evaluating and comparing** | 8–10 | [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index\|Evaluating and Comparing]] | 16 |
+| **Part 3b — Computation** | 11–13, 15 | [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index\|Computational Workflow]] | 16 |
+| **Part 3c — SBC** | 14 | [[Research/Bayesian Statistics/Workflow/Simulation-Based Calibration/_Index\|Simulation-Based Calibration]] | 1 |
+| **Part 4 — Case studies** | 16–31 | [[Research/Bayesian Statistics/Workflow/Case Studies/_Index\|Case Studies]] | 16 |
+| **Appendices** | A–B | [[Research/Bayesian Statistics/Workflow/Appendices/_Index\|Appendices]] | 2 |
 | *This overview* | — | (folder root) | 1 |
 | **Total** | | | **79** |
 
@@ -98,10 +98,10 @@ Each case study note records the model specification, what went wrong, and the t
 The seven notes derived from the 2020 arXiv paper remain in this folder, each carrying an `expanded_by` frontmatter field and a callout pointing to the book's expanded treatment:
 
 - [[Bayesian Workflow - Overview]] → [[From Inference to Data Analysis to Workflow]]
-- [[Choosing and Building Models]] → [[Building Models/_Index|Building Models]]
-- [[Evaluating Fitted Models]] → [[Evaluating and Comparing/_Index|Evaluating and Comparing]]
+- [[Choosing and Building Models]] → [[Research/Bayesian Statistics/Workflow/Building Models/_Index|Building Models]]
+- [[Evaluating Fitted Models]] → [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]]
 - [[Computational Troubleshooting]] → [[Failure Modes and Steps Forward]]
-- [[Fitting and Validating Computation]] → [[Computational Workflow/_Index|Computational Workflow]]
+- [[Fitting and Validating Computation]] → [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]]
 - [[Iterative Model Improvement]] → [[Model Expansion - Predictive Consistency and Coherence]]
 - [[Modeling as Software Development]] → [[Statistical Modeling as Software Development]]
 

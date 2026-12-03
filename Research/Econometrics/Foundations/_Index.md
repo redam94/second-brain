@@ -3,7 +3,7 @@ title: "Index: Foundations"
 tags:
   - type/index
   - source/ingested
-parent: "[[Econometrics/_Index|Econometrics]]"
+parent: "[[Research/Econometrics/_Index|Econometrics]]"
 date_updated: 2026-06-28
 concept_count: 4
 ---
@@ -16,13 +16,13 @@ concept_count: 4
 > - Need why randomization is the gold standard? -> [[The Experimental Ideal]]
 > - Need potential outcomes and selection bias? -> [[The Selection Problem]]
 > - Need DAGs, d-separation, backdoor adjustment, valid adjustment sets? -> [[Directed Acyclic Graphs]]
-> - Need Fisher randomization tests, sharp vs weak nulls, studentized/permutation inference? -> [[Randomization Inference/_Index|Randomization Inference]]
+> - Need Fisher randomization tests, sharp vs weak nulls, studentized/permutation inference? -> [[Research/Econometrics/Foundations/Randomization Inference/_Index|Randomization Inference]]
 
 ## Sub-topics
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[Randomization Inference/_Index\|Randomization Inference]] | 5 | Fisher randomization test & the sharp null, sharp vs weak (Neyman) nulls, studentized randomization tests with dual finite-sample/asymptotic validity, permutation tests & exact inference — Wu & Ding (2021) |
+| [[Research/Econometrics/Foundations/Randomization Inference/_Index\|Randomization Inference]] | 5 | Fisher randomization test & the sharp null, sharp vs weak (Neyman) nulls, studentized randomization tests with dual finite-sample/asymptotic validity, permutation tests & exact inference — Wu & Ding (2021) |
 
 ## Concept Map
 
@@ -46,5 +46,5 @@ concept_count: 4
 
 ## See Also
 
-- [[Regression Foundations/_Index|Regression Foundations]] — Regression as the next tool after understanding selection
+- [[Research/Econometrics/Regression Foundations/_Index|Regression Foundations]] — Regression as the next tool after understanding selection
 - [[Activity Bias in Advertising]] — Selection bias in action: observational ad measurement

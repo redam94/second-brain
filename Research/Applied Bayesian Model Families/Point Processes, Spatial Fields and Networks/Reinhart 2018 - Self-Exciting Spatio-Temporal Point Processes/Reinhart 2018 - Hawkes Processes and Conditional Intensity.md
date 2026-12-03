@@ -32,7 +32,9 @@ Regression on gridded counts suffers the Modifiable Areal Unit Problem; point-pr
 
 > [!definition] Conditional intensity
 > For a simple temporal point process with event times $t_i\in[0,T)$, history $\mathcal H_t$ and counting measure $N$,
-> $$\lambda(t\mid\mathcal H_t)=\lim_{\Delta t\to0}\frac{\mathbb E\,[N[t,t+\Delta t)\mid\mathcal H_t]}{\Delta t}.$$
+> $$
+> \lambda(t\mid\mathcal H_t)=\lim_{\Delta t\to0}\frac{\mathbb E\,[N[t,t+\Delta t)\mid\mathcal H_t]}{\Delta t}.
+> $$
 > Spatio-temporally (eq. 1): $\lambda(s,t\mid\mathcal H_t)=\lim \dfrac{\mathbb E[N(B(s,\Delta s)\times[t,t+\Delta t))\mid\mathcal H_t]}{|B(s,\Delta s)|\Delta t}$.
 
 ^def-conditional-intensity
@@ -45,7 +47,9 @@ Regression on gridded counts suffers the Modifiable Areal Unit Problem; point-pr
 
 > [!theorem] Poisson-cluster representation (Hawkes & Oakes 1974)
 > Any stationary self-exciting process with finite intensity is a Poisson cluster process: background events (cluster centres) form a Poisson process of rate $\nu$ (or $\mu(s)$); each event independently produces a Poisson number of direct offspring with mean
-> $$m=\int_0^\infty g(t)\,dt\quad\Big(\text{spatio-temporal: } m=\int_{\mathcal X}\!\int_0^T g(s,t)\,dt\,ds\Big)$$
+> $$
+> m=\int_0^\infty g(t)\,dt\quad\Big(\text{spatio-temporal: } m=\int_{\mathcal X}\!\int_0^T g(s,t)\,dt\,ds\Big)
+> $$
 > placed according to $g$ normalised to a density. If $m<1$ clusters are a.s. finite, generation sizes form a geometric progression, and expected total cluster size (including the immigrant) is $1/(1-m)$.
 
 ^thm-cluster-representation

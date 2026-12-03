@@ -30,11 +30,15 @@ aliases:
 ## Main Content
 
 > [!definition] Dynamic predictions (Sec. 5.1)
-> $$\pi_j(u\mid t)=\int P(T_j^*\ge u\mid T_j^*>t,Y_j(t),\theta)\,p(\theta\mid\mathcal D_n)\,d\theta,\quad \omega_j(u\mid t)=\int\mathbb E[y_j(u)\mid T_j^*>t,Y_j(t),\theta]\,p(\theta\mid\mathcal D_n)\,d\theta.$$
+> $$
+> \pi_j(u\mid t)=\int P(T_j^*\ge u\mid T_j^*>t,Y_j(t),\theta)\,p(\theta\mid\mathcal D_n)\,d\theta,\quad \omega_j(u\mid t)=\int\mathbb E[y_j(u)\mid T_j^*>t,Y_j(t),\theta]\,p(\theta\mid\mathcal D_n)\,d\theta.
+> $$
 ^def-dynamic
 
 > [!theorem] Conditional survival via random effects
-> $$P(T_j^*\ge u\mid T_j^*>t,Y_j(t),\theta)=\int\frac{S_j(u\mid H_j(u,\mathbf b_j),\theta)}{S_j(t\mid H_j(t,\mathbf b_j),\theta)}\,p(\mathbf b_j\mid T_j^*>t,Y_j(t),\theta)\,d\mathbf b_j,$$
+> $$
+> P(T_j^*\ge u\mid T_j^*>t,Y_j(t),\theta)=\int\frac{S_j(u\mid H_j(u,\mathbf b_j),\theta)}{S_j(t\mid H_j(t,\mathbf b_j),\theta)}\,p(\mathbf b_j\mid T_j^*>t,Y_j(t),\theta)\,d\mathbf b_j,
+> $$
 > and $\mathbb E[y_j(u)\mid\dots]=\mathbf x_j(u)^\top\boldsymbol\beta+\mathbf z_j(u)^\top\bar{\mathbf b}_j^{(t)}$ with $\bar{\mathbf b}_j^{(t)}=\int\mathbf b_jp(\mathbf b_j\mid T_j^*>t,Y_j(t),\theta)d\mathbf b_j$. Estimated by Monte Carlo over posterior draws of $\theta$ and $\mathbf b_j$ (200 samples by default; `survfitJM()`, `predict()`); a first-order version $\tilde\pi_j(u\mid t)=S_j(u\mid H_j(u,\hat{\mathbf b}_j),\hat\theta)/S_j(t\mid H_j(t,\hat{\mathbf b}_j),\hat\theta)$ is available with `simulate=FALSE`. Conditional independence (Eqs. 4-5) makes the first factor tractable.
 ^thm-dynamic-surv
 
@@ -42,7 +46,9 @@ aliases:
 
 > [!theorem] Bayesian model averaging (Eq. 10)
 > For models $M_1..M_K$ (different association structures):
-> $$P(T_j^*>u\mid \mathcal D_j(t),\mathcal D_n)=\sum_{k=1}^KP(T_j^*>u\mid M_k,\mathcal D_j(t),\mathcal D_n)\,p(M_k\mid\mathcal D_j(t),\mathcal D_n),$$
+> $$
+> P(T_j^*>u\mid \mathcal D_j(t),\mathcal D_n)=\sum_{k=1}^KP(T_j^*>u\mid M_k,\mathcal D_j(t),\mathcal D_n)\,p(M_k\mid\mathcal D_j(t),\mathcal D_n),
+> $$
 > with weights $p(M_k\mid\mathcal D_j(t),\mathcal D_n)=\dfrac{p(\mathcal D_j(t)\mid M_k)\,p(\mathcal D_n\mid M_k)\,p(M_k)}{\sum_\ell p(\mathcal D_j(t)\mid M_\ell)\,p(\mathcal D_n\mid M_\ell)\,p(M_\ell)}$, where $\mathcal D_j(t)=\{T_j^*>t,Y_j(t),\mathbf w_j\}$. Marginal densities use Laplace approximations (first integrate random effects, then parameters; Tierney and Kadane 1986). The new patient informs only the weights, not $\theta$; priors $p(M_k)=1/K$. Weights are subject- and time-specific (Rizopoulos et al. 2014). In `JMbayes`: `marglogLik()`, `logLik(marginal.thetas=TRUE)`, `bma.combine()`.
 ^thm-bma
 

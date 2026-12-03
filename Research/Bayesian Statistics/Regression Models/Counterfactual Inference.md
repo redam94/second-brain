@@ -17,7 +17,7 @@ source_location: "PyMC example — Benjamin T. Vincent (2022)"
 date_ingested: 2026-04-09
 date_updated: 2026-04-13
 folder: "Bayesian Statistics/Regression Models"
-doc_type: concept
+doc_type: tutorial
 depends_on:
   - "[[Bayesian Linear Regression]]"
   - "[[Generalized Linear Models]]"
@@ -37,7 +37,9 @@ used_by:
 
 ## The Core Formula
 
-$$\text{Excess deaths} = \underbrace{\text{Reported Deaths}}_{\text{observable}} - \underbrace{\text{Expected Deaths}}_{\text{counterfactual (unobservable)}}$$
+$$
+\text{Excess deaths} = \underbrace{\text{Reported Deaths}}_{\text{observable}} - \underbrace{\text{Expected Deaths}}_{\text{counterfactual (unobservable)}}
+$$
 
 Expected deaths is a **counterfactual**: deaths that would have occurred *if nothing had changed*. It can never be observed because we cannot simultaneously experience both the actual and counterfactual timeline.
 

@@ -40,19 +40,27 @@ aliases:
 
 > [!definition] Return on investment (eq. 9, Appendix p. 31-32)
 > For spend moving from $S_0$ to $S_1$ with revenue moving from $R_0$ to $R_1$:
-> $$\text{ROI}=\frac{R_1-R_0}{S_1-S_0}-1\equiv\frac{\Delta R}{\Delta S}-1 .$$
+> $$
+> \text{ROI}=\frac{R_1-R_0}{S_1-S_0}-1\equiv\frac{\Delta R}{\Delta S}-1 .
+> $$
 > ROI $=0$ is break-even in revenue terms: \$1 back per \$1 spent. The paper uses revenue, not margin, so a break-even channel in this sense can still lose money.
 ^def-roi
 
 > [!theorem] ROI from a log-sales experiment (eq. 6 / eq. 11)
 > Let $\beta_1=\Delta\ln R$ be the DiD coefficient on $\text{AdsOn}$ (eq. 1-2), and let the "off" condition have $S_0\approx0$. Then
-> $$\boxed{\ \text{ROI}\approx\frac{\beta_1}{1+\beta_1}\cdot\frac{R_1}{S_1}-1\ }$$
+> $$
+> \boxed{\ \text{ROI}\approx\frac{\beta_1}{1+\beta_1}\cdot\frac{R_1}{S_1}-1\ }
+> $$
 > **The regression the appendix starts from (p. 32).** The appendix does not restate eq. (1)-(2). It writes
-> $$\ln(R_{it})=\beta_1 D_i+\delta_t+\gamma_i+\epsilon_{it},\qquad D_i=\begin{cases}1&\text{DMA }i\text{ treated (paid search **off**)}\\0&\text{paid search on}\end{cases}$$
+> $$
+> \ln(R_{it})=\beta_1 D_i+\delta_t+\gamma_i+\epsilon_{it},\qquad D_i=\begin{cases}1&\text{DMA }i\text{ treated (paid search **off**)}\\0&\text{paid search on}\end{cases}
+> $$
 > with $\delta_t$ and $\gamma_i$ time and DMA fixed effects.
 >
 > **Derivation (Appendix eq. 10-11).** For small changes, $\beta_1\approx\frac{R_1-R_0}{R_0}$, so $R_0\approx\frac{R_1}{1+\beta_1}$ (eq. 10). Substituting into (9) with $S_0=0$:
-> $$\text{ROI}\approx\frac{R_1-\frac{R_1}{1+\beta_1}}{S_1}-1=\frac{\beta_1}{1+\beta_1}\frac{R_1}{S_1}-1 .$$
+> $$
+> \text{ROI}\approx\frac{R_1-\frac{R_1}{1+\beta_1}}{S_1}-1=\frac{\beta_1}{1+\beta_1}\frac{R_1}{S_1}-1 .
+> $$
 > The authors call this "a well defined and financially correct estimate of the ROI" when $S_0=0$ (p. 32).
 ^thm-roi
 
@@ -65,7 +73,9 @@ aliases:
 
 > [!theorem] Putting elasticities on the DiD scale (§5, Appendix p. 32-33)
 > OLS and IV estimate $\alpha_1=\frac{\Delta\ln\text{Sales}}{\Delta\ln\text{Spend}}$ (eq. 3). The first stage (eq. 4) estimates $\tilde\alpha_1=\Delta\ln\text{Spend}$ caused by the experiment. Because the change in spend is large, $\alpha_1$ is a poor approximation to a percentage change, so instead use
-> $$\alpha_1\cdot\tilde\alpha_1=\frac{\Delta\ln\text{Sales}}{\Delta\ln\text{Spend}}\cdot\Delta\ln\text{Spend}=\Delta\ln\text{Sales}=\beta_1 ,$$
+> $$
+> \alpha_1\cdot\tilde\alpha_1=\frac{\Delta\ln\text{Sales}}{\Delta\ln\text{Spend}}\cdot\Delta\ln\text{Spend}=\Delta\ln\text{Sales}=\beta_1 ,
+> $$
 > and substitute into the ROI formula. This makes the OLS, IV and DiD ROIs comparable and turns the IV into a reduced-form estimate.
 ^thm-elasticity-scale
 

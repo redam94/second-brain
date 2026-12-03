@@ -45,8 +45,12 @@ MR is the single-model building block of MCR. It follows Breiman's (2001) random
 
 > [!definition] Definition: Switched loss, original loss, model reliance (§3, pp. 7-8, Eq 3.1)
 > Let $Z^{(a)}=(Y^{(a)},X_1^{(a)},X_2^{(a)})$ and $Z^{(b)}=(Y^{(b)},X_1^{(b)},X_2^{(b)})$ be independent copies of $Z$. For a fixed, prespecified model $f$ (as in Hooker 2007):
-> $$e_{\text{switch}}(f):=\mathbb E\,L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\},\qquad e_{\text{orig}}(f):=\mathbb E\,L\{f,(Y,X_1,X_2)\},$$
-> $$MR(f):=\frac{e_{\text{switch}}(f)}{e_{\text{orig}}(f)}.\qquad(3.1)$$
+> $$
+> e_{\text{switch}}(f):=\mathbb E\,L\{f,(Y^{(b)},X_1^{(a)},X_2^{(b)})\},\qquad e_{\text{orig}}(f):=\mathbb E\,L\{f,(Y,X_1,X_2)\},
+> $$
+> $$
+> MR(f):=\frac{e_{\text{switch}}(f)}{e_{\text{orig}}(f)}.\qquad(3.1)
+> $$
 > $e_{\text{switch}}$ is the expected loss when $X_1$ is "switched" in from an independent observation. Equivalently, it is the loss when noise renders $X_1$ uninformative of $Y$ while preserving its marginal distribution.
 ^def-mr
 
@@ -61,18 +65,28 @@ MR is the single-model building block of MCR. It follows Breiman's (2001) random
 ### Estimators (§3.1)
 
 > [!definition] Definition: U-statistic estimators of MR (Eqs 3.2-3.6, pp. 8-9)
-> $$\hat e_{\text{orig}}(f):=\frac1n\sum_{i=1}^nL\{f,(\mathbf y_{[i]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[i,\cdot]})\}\qquad(3.2)$$
-> $$\hat e_{\text{switch}}(f):=\frac1{n(n-1)}\sum_{i=1}^n\sum_{j\ne i}L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}\qquad(3.3)$$
+> $$
+> \hat e_{\text{orig}}(f):=\frac1n\sum_{i=1}^nL\{f,(\mathbf y_{[i]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[i,\cdot]})\}\qquad(3.2)
+> $$
+> $$
+> \hat e_{\text{switch}}(f):=\frac1{n(n-1)}\sum_{i=1}^n\sum_{j\ne i}L\{f,(\mathbf y_{[j]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[j,\cdot]})\}\qquad(3.3)
+> $$
 > When $n^2$ pairs are too many, use the **divide** estimator, which swaps halves:
-> $$\hat e_{\text{divide}}(f):=\frac1{2\lfloor n/2\rfloor}\sum_{i=1}^{\lfloor n/2\rfloor}\Big[L\{f,(\mathbf y_{[i]},\mathbf X_{1[i+\lfloor n/2\rfloor,\cdot]},\mathbf X_{2[i,\cdot]})\}+L\{f,(\mathbf y_{[i+\lfloor n/2\rfloor]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[i+\lfloor n/2\rfloor,\cdot]})\}\Big]\qquad(3.4\text{-}3.5)$$
+> $$
+> \hat e_{\text{divide}}(f):=\frac1{2\lfloor n/2\rfloor}\sum_{i=1}^{\lfloor n/2\rfloor}\Big[L\{f,(\mathbf y_{[i]},\mathbf X_{1[i+\lfloor n/2\rfloor,\cdot]},\mathbf X_{2[i,\cdot]})\}+L\{f,(\mathbf y_{[i+\lfloor n/2\rfloor]},\mathbf X_{1[i,\cdot]},\mathbf X_{2[i+\lfloor n/2\rfloor,\cdot]})\}\Big]\qquad(3.4\text{-}3.5)
+> $$
 > **Empirical model reliance** is the plug-in ratio
-> $$\widehat{MR}(f):=\frac{\hat e_{\text{switch}}(f)}{\hat e_{\text{orig}}(f)}.\qquad(3.6)$$
+> $$
+> \widehat{MR}(f):=\frac{\hat e_{\text{switch}}(f)}{\hat e_{\text{orig}}(f)}.\qquad(3.6)
+> $$
 > Each of (3.2), (3.3) and (3.5) is unbiased for its estimand. The ratio (3.6) is not exactly unbiased; see the difference version below.
 ^def-mr-hat
 
 > [!theorem] Proposition (stated in text): permutation importance as U-statistic (§3.1 p. 9; App A.3 pp. 44-45)
 > Let $\{\pi_1,\dots,\pi_{n!}\}$ be all permutations of $\{1,\dots,n\}$. Breiman's (2001) approach computes $\sum_iL\{f,(\mathbf y_{[i]},\mathbf X_{1[\pi_l[i],\cdot]},\mathbf X_{2[i,\cdot]})\}$ for one random $\pi_l$. Then
-> $$\sum_{l=1}^{n!}\sum_{i=1}^nL\{f,(\mathbf y_{[i]},\mathbf X_{1[\pi_{l[i]},\cdot]},\mathbf X_{2[i,\cdot]})\}\,\mathbb 1(\pi_{l[i]}\ne i)=(n-1)!\sum_{i=1}^n\sum_{j\ne i}L\{f,(\mathbf y_{[i]},\mathbf X_{1[j,\cdot]},\mathbf X_{2[i,\cdot]})\},$$
+> $$
+> \sum_{l=1}^{n!}\sum_{i=1}^nL\{f,(\mathbf y_{[i]},\mathbf X_{1[\pi_{l[i]},\cdot]},\mathbf X_{2[i,\cdot]})\}\,\mathbb 1(\pi_{l[i]}\ne i)=(n-1)!\sum_{i=1}^n\sum_{j\ne i}L\{f,(\mathbf y_{[i]},\mathbf X_{1[j,\cdot]},\mathbf X_{2[i,\cdot]})\},
+> $$
 > which is proportional to $\hat e_{\text{switch}}(f)$, with a constant that depends only on $n$. Excluding the $n$ observed (fixed-point) pairings is necessary for finite-sample unbiasedness.
 >
 > **Proof (App A.3).** The double sum over all $n!$ permutations has $n\cdot n!$ terms, each of the form $L\{f,(y_i,X_{1j},X_{2i})\}$, and there are only $n^2$ distinct $(i,j)$ combinations. Exactly $(n-1)!$ permutations put $j$ in position $i$, so each combination appears at least $(n-1)!$ times. Since $n^2(n-1)!=n\cdot n!$ uses up every term, each appears *exactly* $(n-1)!$ times. Multiplying by $\mathbb 1(\pi_{l[i]}\ne i)$ removes the diagonal $j=i$.
@@ -85,7 +99,9 @@ MR is the single-model building block of MCR. It follows Breiman's (2001) random
 ### Ratio versus difference (App A.5)
 
 > [!definition] Definition: Difference-based model reliance (Eq A.4, p. 45)
-> $$MR_{\text{difference}}(f):=e_{\text{switch}}(f)-e_{\text{orig}}(f),\qquad \widehat{MR}_{\text{difference}}(f):=\hat e_{\text{switch}}(f)-\hat e_{\text{orig}}(f).$$
+> $$
+> MR_{\text{difference}}(f):=e_{\text{switch}}(f)-e_{\text{orig}}(f),\qquad \widehat{MR}_{\text{difference}}(f):=\hat e_{\text{switch}}(f)-\hat e_{\text{orig}}(f).
+> $$
 > The paper uses the ratio so that MR is comparable across problems regardless of the scale of $Y$. The difference, used by Strobl et al. (2008), Datta et al. (2016) and Gregorutti et al. (2017), has computational advantages:
 > - its mean, variance and asymptotic distribution follow from U-statistic theory without the delta method;
 > - it is more stable when $\min_f e_{\text{orig}}(f)$ is small;

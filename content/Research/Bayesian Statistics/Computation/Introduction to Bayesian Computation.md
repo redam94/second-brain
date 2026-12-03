@@ -13,7 +13,7 @@ folder: "Bayesian Statistics/Computation"
 aliases:
   - "Importance sampling"
   - "Rejection sampling"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.10, pp. 261-274"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

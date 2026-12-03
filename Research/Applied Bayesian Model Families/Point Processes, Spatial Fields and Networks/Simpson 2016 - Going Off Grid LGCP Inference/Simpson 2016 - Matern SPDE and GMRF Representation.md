@@ -33,7 +33,9 @@ The SPDE approach (Lindgren, Rue & Lindstrom 2011) provides the basis $\phi_i$ a
 
 > [!definition] Matern covariance (Sec. 5)
 > For $h\ge0$,
-> $$c(h)=\frac{1}{\Gamma(\nu+d/2)(4\pi)^{d/2}\,2^{\nu-1}\,\kappa^{2\nu}\tau^2}\,(\kappa h)^{\nu}K_\nu(\kappa h),$$
+> $$
+> c(h)=\frac{1}{\Gamma(\nu+d/2)(4\pi)^{d/2}\,2^{\nu-1}\,\kappa^{2\nu}\tau^2}\,(\kappa h)^{\nu}K_\nu(\kappa h),
+> $$
 > $K_\nu$ the modified Bessel function of the second kind, $\nu>0$ smoothness, $\kappa>0$ inverse range, $\tau$ scale; the normalisation is chosen to match the SPDE (5). Equivalently $c(h)=\sigma^2\frac{2^{1-\nu}}{\Gamma(\nu)}(\kappa h)^\nu K_\nu(\kappa h)$ with marginal variance $\sigma^2=\Gamma(\nu)/\{\Gamma(\nu+d/2)(4\pi)^{d/2}\kappa^{2\nu}\tau^2\}$.
 
 ^def-matern-covariance

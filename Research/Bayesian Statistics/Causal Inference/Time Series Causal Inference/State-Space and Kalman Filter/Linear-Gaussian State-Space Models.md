@@ -43,7 +43,9 @@ Särkkä builds filtering on the *general probabilistic state-space model* (a hi
 
 > [!definition] Definition: Probabilistic state-space model (Särkkä Def. 4.1)
 > A probabilistic state-space model (a.k.a. non-linear filtering model) is a sequence of conditional distributions
-> $$\mathbf{x}_k \sim p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad \mathbf{y}_k \sim p(\mathbf{y}_k \mid \mathbf{x}_k), \qquad k = 1,2,\dots \tag{4.1}$$
+> $$
+> \mathbf{x}_k \sim p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad \mathbf{y}_k \sim p(\mathbf{y}_k \mid \mathbf{x}_k), \qquad k = 1,2,\dots \tag{4.1}
+> $$
 > where
 > - $\mathbf{x}_k \in \mathbb{R}^n$ is the **state** at time step $k$ (hidden);
 > - $\mathbf{y}_k \in \mathbb{R}^m$ is the **measurement** at time step $k$ (observed);
@@ -54,19 +56,31 @@ Särkkä builds filtering on the *general probabilistic state-space model* (a hi
 > [!note] Markov and conditional-independence assumptions (Särkkä Props. 4.1–4.2)
 > The model is **Markovian** in two senses:
 > - The state is a Markov sequence — the future is independent of the past given the present:
->   $$p(\mathbf{x}_k \mid \mathbf{x}_{1:k-1}, \mathbf{y}_{1:k-1}) = p(\mathbf{x}_k \mid \mathbf{x}_{k-1}). \tag{4.2}$$
+>   $$
+>   p(\mathbf{x}_k \mid \mathbf{x}_{1:k-1}, \mathbf{y}_{1:k-1}) = p(\mathbf{x}_k \mid \mathbf{x}_{k-1}). \tag{4.2}
+>   $$
 > - Measurements are **conditionally independent** given the corresponding state:
->   $$p(\mathbf{y}_k \mid \mathbf{x}_{1:k}, \mathbf{y}_{1:k-1}) = p(\mathbf{y}_k \mid \mathbf{x}_k). \tag{4.4}$$
+>   $$
+>   p(\mathbf{y}_k \mid \mathbf{x}_{1:k}, \mathbf{y}_{1:k-1}) = p(\mathbf{y}_k \mid \mathbf{x}_k). \tag{4.4}
+>   $$
 > These two properties are exactly what makes the predict/update recursion of [[The Kalman Filter]] valid. They also factor the joint prior and likelihood:
-> $$p(\mathbf{x}_{0:T}) = p(\mathbf{x}_0)\prod_{k=1}^{T} p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad p(\mathbf{y}_{1:T} \mid \mathbf{x}_{0:T}) = \prod_{k=1}^{T} p(\mathbf{y}_k \mid \mathbf{x}_k). \tag{4.7–4.8}$$
+> $$
+> p(\mathbf{x}_{0:T}) = p(\mathbf{x}_0)\prod_{k=1}^{T} p(\mathbf{x}_k \mid \mathbf{x}_{k-1}), \qquad p(\mathbf{y}_{1:T} \mid \mathbf{x}_{0:T}) = \prod_{k=1}^{T} p(\mathbf{y}_k \mid \mathbf{x}_k). \tag{4.7–4.8}
+> $$
 ^markov
 
 > [!definition] Definition: Linear-Gaussian state-space model (Särkkä §4.3, Eq. 4.17–4.18)
 > The linear-Gaussian (linear filtering) model is
-> $$\mathbf{x}_k = \mathbf{A}_{k-1}\,\mathbf{x}_{k-1} + \mathbf{q}_{k-1}, \qquad \mathbf{q}_{k-1}\sim\mathcal{N}(\mathbf{0},\mathbf{Q}_{k-1}) \quad \text{(state / transition equation)}$$
-> $$\mathbf{y}_k = \mathbf{H}_k\,\mathbf{x}_k + \mathbf{r}_k, \qquad \mathbf{r}_k\sim\mathcal{N}(\mathbf{0},\mathbf{R}_k) \quad \text{(observation / measurement equation)} \tag{4.17}$$
+> $$
+> \mathbf{x}_k = \mathbf{A}_{k-1}\,\mathbf{x}_{k-1} + \mathbf{q}_{k-1}, \qquad \mathbf{q}_{k-1}\sim\mathcal{N}(\mathbf{0},\mathbf{Q}_{k-1}) \quad \text{(state / transition equation)}
+> $$
+> $$
+> \mathbf{y}_k = \mathbf{H}_k\,\mathbf{x}_k + \mathbf{r}_k, \qquad \mathbf{r}_k\sim\mathcal{N}(\mathbf{0},\mathbf{R}_k) \quad \text{(observation / measurement equation)} \tag{4.17}
+> $$
 > with prior $\mathbf{x}_0 \sim \mathcal{N}(\mathbf{m}_0,\mathbf{P}_0)$. Equivalently, in density form:
-> $$p(\mathbf{x}_k \mid \mathbf{x}_{k-1}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{A}_{k-1}\mathbf{x}_{k-1},\, \mathbf{Q}_{k-1}), \qquad p(\mathbf{y}_k \mid \mathbf{x}_k) = \mathcal{N}(\mathbf{y}_k \mid \mathbf{H}_k\mathbf{x}_k,\, \mathbf{R}_k). \tag{4.18}$$
+> $$
+> p(\mathbf{x}_k \mid \mathbf{x}_{k-1}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{A}_{k-1}\mathbf{x}_{k-1},\, \mathbf{Q}_{k-1}), \qquad p(\mathbf{y}_k \mid \mathbf{x}_k) = \mathcal{N}(\mathbf{y}_k \mid \mathbf{H}_k\mathbf{x}_k,\, \mathbf{R}_k). \tag{4.18}
+> $$
 >
 > **Symbol glossary** (used throughout this folder):
 > - $\mathbf{A}_{k-1}$ ($n\times n$): **transition matrix** of the dynamic model (step $k-1 \to k$).
@@ -83,13 +97,19 @@ Särkkä builds filtering on the *general probabilistic state-space model* (a hi
 
 > [!example] Gaussian random walk + noise (local level model; Särkkä Ex. 4.1)
 > Scalar state, the simplest non-trivial state-space model:
-> $$x_k = x_{k-1} + q_{k-1}, \quad q_{k-1}\sim\mathcal{N}(0,Q); \qquad y_k = x_k + r_k, \quad r_k\sim\mathcal{N}(0,R).$$
+> $$
+> x_k = x_{k-1} + q_{k-1}, \quad q_{k-1}\sim\mathcal{N}(0,Q); \qquad y_k = x_k + r_k, \quad r_k\sim\mathcal{N}(0,R).
+> $$
 > Here $A=1$, $H=1$. The hidden signal $x_k$ random-walks; we see it through additive noise. This is the **local level** component of a structural time series — see [[Local Linear Trend and Seasonality]]. Filtered in [[The Kalman Filter]].
 
 > [!example] Constant-velocity car tracking (Särkkä Ex. 3.6 / 4.3)
 > A continuous-time Wiener-velocity model discretized to a 4-D state $\mathbf{x}=(x_1,x_2,\dot x_1,\dot x_2)$ (position + velocity). With sampling interval $\Delta t$:
-> $$\mathbf{A} = \begin{pmatrix} 1&0&\Delta t&0\\ 0&1&0&\Delta t\\ 0&0&1&0\\ 0&0&0&1\end{pmatrix}, \qquad \mathbf{H} = \begin{pmatrix}1&0&0&0\\ 0&1&0&0\end{pmatrix},$$
-> $$\mathbf{Q} = \begin{pmatrix} \tfrac{q_1^c\Delta t^3}{3} & 0 & \tfrac{q_1^c\Delta t^2}{2} & 0\\ 0 & \tfrac{q_2^c\Delta t^3}{3} & 0 & \tfrac{q_2^c\Delta t^2}{2}\\ \tfrac{q_1^c\Delta t^2}{2} & 0 & q_1^c\Delta t & 0\\ 0 & \tfrac{q_2^c\Delta t^2}{2} & 0 & q_2^c\Delta t \end{pmatrix}, \qquad \mathbf{R}=\begin{pmatrix}\sigma_1^2&0\\0&\sigma_2^2\end{pmatrix}$$
+> $$
+> \mathbf{A} = \begin{pmatrix} 1&0&\Delta t&0\\ 0&1&0&\Delta t\\ 0&0&1&0\\ 0&0&0&1\end{pmatrix}, \qquad \mathbf{H} = \begin{pmatrix}1&0&0&0\\ 0&1&0&0\end{pmatrix},
+> $$
+> $$
+> \mathbf{Q} = \begin{pmatrix} \tfrac{q_1^c\Delta t^3}{3} & 0 & \tfrac{q_1^c\Delta t^2}{2} & 0\\ 0 & \tfrac{q_2^c\Delta t^3}{3} & 0 & \tfrac{q_2^c\Delta t^2}{2}\\ \tfrac{q_1^c\Delta t^2}{2} & 0 & q_1^c\Delta t & 0\\ 0 & \tfrac{q_2^c\Delta t^2}{2} & 0 & q_2^c\Delta t \end{pmatrix}, \qquad \mathbf{R}=\begin{pmatrix}\sigma_1^2&0\\0&\sigma_2^2\end{pmatrix}
+> $$
 > where $q_1^c,q_2^c$ are the continuous-time process-noise spectral densities. Only position is measured; velocity is inferred. Demonstrates the **modular block structure** that carries over to structural time-series models.
 
 ## Connections

@@ -45,7 +45,9 @@ Part 1 ("Foundational Information") opens by stating the purpose of AI risk mana
 > [!definition] Definition: Risk and Risk Management (AI RMF §1.1, p. 4)
 > - **Risk**: "the composite measure of an event's probability of occurring and the magnitude or degree of the consequences of the corresponding event." Impacts "can be positive, negative, or both and can result in opportunities or threats" (adapted from ISO 31000:2018).
 > - **Negative risk**: "When considering the negative impact of a potential event, risk is a function of 1) the negative impact, or magnitude of harm, that would arise if the circumstance or event occurs and 2) the likelihood of occurrence" (adapted from OMB Circular A-130:2016). Schematically,
-> $$\text{risk}(e) = f\big(\Pr[e],\ \text{magnitude of harm}(e)\big),$$
+> $$
+> \text{risk}(e) = f\big(\Pr[e],\ \text{magnitude of harm}(e)\big),
+> $$
 > where $e$ is an event and $f$ increases in both arguments. The framework does not specify $f$; the product $\Pr[e]\times\text{harm}(e)$ (expected loss) is the usual special case.
 > - **Who bears harm**: "individuals, groups, communities, organizations, society, the environment, and the planet."
 > - **Risk management**: "coordinated activities to direct and control an organization with regard to risk" (ISO 31000:2018, quoted in a box on p. 4).

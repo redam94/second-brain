@@ -40,12 +40,16 @@ Before defining limits in full generality, Leinster introduces the key special c
 
 > [!definition] Definition 5.1.1: Binary Product
 > A **binary product** of $A, B \in \mathcal{A}$ is an object $A \times B$ together with maps
-> $$A \xleftarrow{p_1} A \times B \xrightarrow{p_2} B$$
+> $$
+> A \xleftarrow{p_1} A \times B \xrightarrow{p_2} B
+> $$
 > (the **projections**) such that for any object $C$ and any maps $f: C \to A$, $g: C \to B$, there is a **unique** map $\langle f, g \rangle: C \to A \times B$ such that $p_1 \circ \langle f,g \rangle = f$ and $p_2 \circ \langle f,g \rangle = g$.
 ^product-def
 
 **Universal property diagram**:
-$$C \xrightarrow{\langle f,g \rangle} A \times B \xrightarrow{p_1} A, \quad A \times B \xrightarrow{p_2} B$$
+$$
+C \xrightarrow{\langle f,g \rangle} A \times B \xrightarrow{p_1} A, \quad A \times B \xrightarrow{p_2} B
+$$
 
 > [!definition] Definition 5.1.7: Arbitrary Products
 > A **product** of a family $(A_i)_{i \in I}$ is an object $\prod_{i \in I} A_i$ with projections $p_j: \prod_i A_i \to A_j$ (for each $j \in I$) such that for any $C$ and any $(f_i: C \to A_i)_{i \in I}$, there is a unique $\langle f_i \rangle: C \to \prod_i A_i$ with $p_j \circ \langle f_i \rangle = f_j$ for all $j$.
@@ -67,7 +71,9 @@ $$C \xrightarrow{\langle f,g \rangle} A \times B \xrightarrow{p_1} A, \quad A \t
 > An **equalizer** of a parallel pair $s, t: X \rightrightarrows Y$ is an object $E$ with a map $i: E \to X$ such that $s \circ i = t \circ i$, and which is universal with this property: for any $C$ with $h: C \to X$ satisfying $sh = th$, there is a unique $\bar{h}: C \to E$ with $i \circ \bar{h} = h$.
 ^equalizer-def
 
-$$E \xrightarrow{i} X \underset{t}{\overset{s}{\rightrightarrows}} Y$$
+$$
+E \xrightarrow{i} X \underset{t}{\overset{s}{\rightrightarrows}} Y
+$$
 
 **Examples**:
 - In **Set**: $E = \{x \in X : s(x) = t(x)\}$ with inclusion.
@@ -82,7 +88,9 @@ $$E \xrightarrow{i} X \underset{t}{\overset{s}{\rightrightarrows}} Y$$
 > A category $\mathcal{A}$ has all finite limits if and only if it has all finite products and all equalizers.
 >
 > Construction: Given a finite diagram $D: \mathcal{I} \to \mathcal{A}$, the limit can be built as:
-> $$\lim D = \mathrm{Eq}\left(\prod_{I \in \mathcal{I}} DI \underset{t}{\overset{s}{\rightrightarrows}} \prod_{u: I \to J \text{ in } \mathcal{I}} DJ\right)$$
+> $$
+> \lim D = \mathrm{Eq}\left(\prod_{I \in \mathcal{I}} DI \underset{t}{\overset{s}{\rightrightarrows}} \prod_{u: I \to J \text{ in } \mathcal{I}} DJ\right)
+> $$
 > where $s(x_I)_u = (Du)(x_I)$ and $t(x_I)_u = x_J$ for $u: I \to J$.
 ^products-equalizers-all-limits
 

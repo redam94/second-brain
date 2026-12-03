@@ -14,7 +14,7 @@ date_updated: 2026-04-08
 folder: "Research Methodology"
 aliases:
   - "Advertising causal inference"
-doc_type: concept
+doc_type: paper
 source_location: "ssrn-2080235.pdf pp. 1-30"
 depends_on:
   - "[[Activity Bias in Advertising]]"

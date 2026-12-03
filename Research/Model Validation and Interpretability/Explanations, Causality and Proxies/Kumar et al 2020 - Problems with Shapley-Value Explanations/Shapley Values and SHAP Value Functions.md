@@ -50,14 +50,20 @@ The basic move is old. Kruskal (1987) and Lipovetsky & Conklin (2001) used the S
 
 > [!definition] Definition: Coalitional game and marginal contribution (§2.1, eq. 1, p.2)
 > A **coalitional game** has a set of $N$ players and a characteristic function $v$ mapping subsets $S\subseteq\{1,2,\dots,N\}$ to real values $v(S)$, with $v(\emptyset)=0$. $v(S)$ is the collective payoff the players in $S$ can gain by "cooperating". The **marginal contribution** of player $i$ to coalition $S$ is
-> $$\Delta_v(i,S)=v(S\cup i)-v(S). \tag{1}$$
+> $$
+> \Delta_v(i,S)=v(S\cup i)-v(S). \tag{1}
+> $$
 ^def-game-marginal
 
 > [!definition] Definition: Shapley value — permutation and subset forms (§2.1, eq. 2-3, p.2)
 > Let $\Pi$ be the set of permutations of $\{1,\dots,N\}$ and, for $\pi\in\Pi$, let $S_{i,\pi}=\{j:\pi(j)<\pi(i)\}$ be the players preceding $i$ in $\pi$. The Shapley value of $i$ is
-> $$\phi_v(i)=\frac{1}{N!}\sum_{\pi\in\Pi}\Delta_v(i,S_{i,\pi}). \tag{2}$$
+> $$
+> \phi_v(i)=\frac{1}{N!}\sum_{\pi\in\Pi}\Delta_v(i,S_{i,\pi}). \tag{2}
+> $$
 > Grouping permutations by the set that precedes $i$ (each $S$ precedes $i$ in $|S|!\,(N-|S|-1)!$ orderings):
-> $$\phi_v(i)=\frac{1}{N!}\sum_{S\subseteq\{1,\dots,N\}\setminus\{i\}}|S|!\,(N-|S|-1)!\,\Delta_v(i,S). \tag{3}$$
+> $$
+> \phi_v(i)=\frac{1}{N!}\sum_{S\subseteq\{1,\dots,N\}\setminus\{i\}}|S|!\,(N-|S|-1)!\,\Delta_v(i,S). \tag{3}
+> $$
 > (The paper prints the sum over $S\subseteq\{1,\dots,N\}$; terms with $i\in S$ have $\Delta_v(i,S)=0$, so the two readings agree.)
 >
 > **Reading:** a weighted average of $i$'s marginal contributions to every possible subset — equivalently, the expected marginal contribution when players join in a uniformly random order.
@@ -96,12 +102,16 @@ For local explanation, the grand-coalition value is the prediction, $v_{f,x}(D)=
 
 > [!definition] Definition: Conditional (observational) value function (§2.2.1, eq. 4, p.2)
 > Shapley sampling values (Štrumbelj & Kononenko 2014) and SHAP values (Lundberg & Lee 2017) are *defined* through the conditional expected model output when only the features in $S$ are known:
-> $$v_{f,x}(S)=\mathbb E[f(X)\mid X_S=x_S]=\mathbb E_{X_{\bar S}\mid X_S}\big[f(x_S,X_{\bar S})\big]. \tag{4}$$
+> $$
+> v_{f,x}(S)=\mathbb E[f(X)\mid X_S=x_S]=\mathbb E_{X_{\bar S}\mid X_S}\big[f(x_S,X_{\bar S})\big]. \tag{4}
+> $$
 ^def-conditional-value
 
 > [!definition] Definition: Interventional value function (§2.2.1, eq. 5, p.2)
 > Quantitative Input Influence (QII; Datta et al. 2016) borrows from causal inference: simulate an *intervention* on the features not in $S$, breaking their correlation with the features in $S$:
-> $$v_{f,x}(S)=\mathbb E_{\mathcal D}\big[f(x_S,X_{\bar S})\big], \tag{5}$$
+> $$
+> v_{f,x}(S)=\mathbb E_{\mathcal D}\big[f(x_S,X_{\bar S})\big], \tag{5}
+> $$
 > where $\mathcal D$ is derived from the product of the marginal distributions of the features in $\bar S$. Merrick & Taly (2019) generalise the use of a distribution other than the data's and propose the **Formulate, Approximate, Explain (FAE)** framework that unifies several Shapley-explanation approaches.
 ^def-interventional-value
 

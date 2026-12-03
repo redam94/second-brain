@@ -86,7 +86,9 @@ aliases:
 > Partition the predictors $x = (u, v)$ where $u$ is the **input of interest** and $v$ all the others.
 > The quantity "casually called the *effect* of $u$" is more precisely its **average predictive
 > comparison**:
-> $$E(y \mid u^{\text{hi}}, v) - E(y \mid u^{\text{lo}}, v)$$
+> $$
+> E(y \mid u^{\text{hi}}, v) - E(y \mid u^{\text{lo}}, v)
+> $$
 > for contextually relevant values of $u^{\text{hi}}, u^{\text{lo}}, v$.
 >
 > "In post-processing a regression fit, one might go through the predictors **one at a time, taking
@@ -155,9 +157,13 @@ aliases:
 > The **weighting** frame gives each woman a weight of $0.52/0.60$ and each man $0.48/0.40$.
 >
 > The book prefers the **prediction** frame:
-> $$E(y) = 0.52\, E(y|\text{female}) + 0.48\, E(y|\text{male})$$
+> $$
+> E(y) = 0.52\, E(y|\text{female}) + 0.48\, E(y|\text{male})
+> $$
 > and in general
-> $$E(y \mid \theta) = \frac{\sum_{j=1}^J N_j\, E(y \mid \text{cell } j, \theta)}{\sum_{j=1}^J N_j}$$
+> $$
+> E(y \mid \theta) = \frac{\sum_{j=1}^J N_j\, E(y \mid \text{cell } j, \theta)}{\sum_{j=1}^J N_j}
+> $$
 > with the universe partitioned into $J$ poststratification cells of population size $N_j$.
 >
 > **Why the reframing earns its keep:** "when the number of poststratification cells is large and the
@@ -203,9 +209,13 @@ for each cell.
 
 > [!definition] The poststratification estimates (Eq. 7.1, 7.2, Ch. 7.1, pp. 124-125)
 > **Full population:**
-> $$\hat\theta = \frac{\sum_{j=1}^J N_j \hat\theta_j}{\sum_{j=1}^J N_j} \tag{7.1}$$
+> $$
+> \hat\theta = \frac{\sum_{j=1}^J N_j \hat\theta_j}{\sum_{j=1}^J N_j} \tag{7.1}
+> $$
 > **Subpopulation $A$** (e.g. the 18-25 age group) — apply the same formula to the relevant rows:
-> $$\hat\theta_A = \frac{\sum_{j \in A} N_j \hat\theta_j}{\sum_{j \in A} N_j} \tag{7.2}$$
+> $$
+> \hat\theta_A = \frac{\sum_{j \in A} N_j \hat\theta_j}{\sum_{j \in A} N_j} \tag{7.2}
+> $$
 >
 > **A note on granularity:** "If $N_j = 1$ for every cell $j$, then the poststratification table
 > represents an **individual-level list of members of the population.** This is occasionally done (for

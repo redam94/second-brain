@@ -8,7 +8,7 @@ tags:
   - topic/large-language-models
 date_ingested: 2026-09-18
 folder: "Machine Learning and AI/Transformers and LLM Foundations"
-parent: "[[Machine Learning and AI/_Index|Machine Learning and AI]]"
+parent: "[[Research/Machine Learning and AI/_Index|Machine Learning and AI]]"
 ---
 
 # Transformers and LLM Foundations - Index

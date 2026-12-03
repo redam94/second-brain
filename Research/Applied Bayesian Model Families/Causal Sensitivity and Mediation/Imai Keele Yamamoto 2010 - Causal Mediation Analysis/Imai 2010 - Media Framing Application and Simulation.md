@@ -64,7 +64,9 @@ Interpretation: ACME under the free-speech frame is larger in magnitude than und
 
 ### Table 2: Monte Carlo study (Sec. 4.3)
 Population model: $Y_i(t,m)=\exp(Y^*_i(t,m))$, $M_i(t)=1\{M^*_i(t)\ge0.5\}$, with $(Y^*,M^*)$ jointly normal: means $E Y^*(1,1)=2$, $E Y^*(1,0)=0$, $E Y^*(0,1)=1$, $E Y^*(0,0)=0.5$, $E M^*(1)=1$, $E M^*(0)=0$; unit variances; $\text{Corr}(Y^*(t,m),Y^*(t',m'))=0.5$; $\text{Corr}(Y^*,M^*)=0$; $\text{Corr}(M^*(1),M^*(0))=0.3$. Implies $\Pr(M=1|T)=\Phi(\alpha_2+\beta_2T)$ and $Y|T,M\sim\text{lognormal}(\alpha_3+\beta_3T+\gamma M+\kappa TM,\sigma_3^2)$ with $(\alpha_2,\beta_2,\alpha_3,\beta_3,\gamma,\kappa,\sigma_3^2)=(-0.5,1,0.5,-0.5,0.5,1.5,1)$ and
-$$\bar\delta(t)=\{e^{\alpha_3+\beta_3t+\gamma+\kappa t+\sigma_3^2/2}-e^{\alpha_3+\beta_3t+\sigma_3^2/2}\}\{\Phi(\alpha_2+\beta_2)-\Phi(\alpha_2)\}\quad(23).$$
+$$
+\bar\delta(t)=\{e^{\alpha_3+\beta_3t+\gamma+\kappa t+\sigma_3^2/2}-e^{\alpha_3+\beta_3t+\sigma_3^2/2}\}\{\Phi(\alpha_2+\beta_2)-\Phi(\alpha_2)\}\quad(23).
+$$
 True values $\bar\delta(0)=0.675$, $\bar\delta(1)=4.03$. 50,000 iterations, $n_1=n_0=n/2$.
 
 | Estimand | $n$ | NP bias | NP RMSE | NP coverage | Param. bias | Param. RMSE | Param. coverage |

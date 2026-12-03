@@ -37,7 +37,9 @@ The Bayesian literature on neural nets has worried that vague Gaussian priors $N
 ### Cold posteriors (Sec. 7)
 
 > [!definition] Tempered posterior
-> $$p_T(w\mid\mathcal D)\propto\big(p(\mathcal D\mid w)\,p(w)\big)^{1/T}$$
+> $$
+> p_T(w\mid\mathcal D)\propto\big(p(\mathcal D\mid w)\,p(w)\big)^{1/T}
+> $$
 > (the paper writes the temperature on the full posterior; at $T=1$ this is the Bayes posterior, $T<1$ is a *cold* posterior sharper than Bayes, $T>1$ is *warm*).
 ^def-tempered-posterior
 

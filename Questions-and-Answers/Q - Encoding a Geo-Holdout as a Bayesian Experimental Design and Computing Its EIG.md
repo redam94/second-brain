@@ -44,7 +44,9 @@ Bayesian experimental design ([[Bayesian Experimental Design - Overview]]) requi
 
 A geo-holdout partitions markets into treatment/control and imposes a spend change. Encode it as:
 
-$$\xi = \big(\underbrace{a_g\in\{0,1\}}_{\text{geo }g\text{ assignment}},\ \underbrace{m}_{\text{channel(s) perturbed}},\ \underbrace{\Delta_g}_{\text{spend multiplier}},\ \underbrace{[t_0,t_1]}_{\text{treatment window}}\big).$$
+$$
+\xi = \big(\underbrace{a_g\in\{0,1\}}_{\text{geo }g\text{ assignment}},\ \underbrace{m}_{\text{channel(s) perturbed}},\ \underbrace{\Delta_g}_{\text{spend multiplier}},\ \underbrace{[t_0,t_1]}_{\text{treatment window}}\big).
+$$
 
 - **Assignment $a_g$** — which of the $G$ geos are held out (or scaled up). This is the combinatorial core of the design.
 - **Channel(s) $m$** — a single channel isolates its main effect; perturbing *two channels jointly* is what identifies their **interaction** — the whole point when interactions are the target.
@@ -57,14 +59,18 @@ The **observation** $y$ is the vector of realized geo-week sales over the test a
 
 The EIG measures information about *all* of $\theta$, but you usually care about a decision-relevant subset. Restrict the target to the parameters of interest $\psi\subset\theta$ (e.g. the TV×search interaction and its implied [[ROAS, mROAS, and Optimal Media Mix|mROAS]]) and use the **marginal / targeted EIG**:
 
-$$\mathrm{EIG}_\psi(\xi)=\mathbb E_{p(\psi,y\mid\xi)}\!\left[\log\frac{p(\psi\mid y,\xi)}{p(\psi)}\right],$$
+$$
+\mathrm{EIG}_\psi(\xi)=\mathbb E_{p(\psi,y\mid\xi)}\!\left[\log\frac{p(\psi\mid y,\xi)}{p(\psi)}\right],
+$$
 
 nuisance parameters marginalized. This makes the design "spend" its information budget on the interaction terms the observational MMM cannot identify, rather than on already-known main effects — the resolution to the cell-explosion framing of [[Q - Continuous Learning in Media Measurement with Interaction Effects]].
 
 ### 4. Computing the EIG against the MMM posterior
 
 > [!definition] EIG as a nested expectation ([[Expected Information Gain]], [[Nested Estimation and Nested Monte Carlo]])
-> $$\mathrm{EIG}(\xi)=\mathbb E_{p(\theta)p(y\mid\theta,\xi)}\!\left[\log p(y\mid\theta,\xi)-\log p(y\mid\xi)\right],\qquad p(y\mid\xi)=\mathbb E_{p(\theta)}[p(y\mid\theta,\xi)].$$
+> $$
+> \mathrm{EIG}(\xi)=\mathbb E_{p(\theta)p(y\mid\theta,\xi)}\!\left[\log p(y\mid\theta,\xi)-\log p(y\mid\xi)\right],\qquad p(y\mid\xi)=\mathbb E_{p(\theta)}[p(y\mid\theta,\xi)].
+> $$
 > The inner marginal $p(y\mid\xi)$ is itself an intractable integral, so the EIG is **doubly intractable**.
 
 Concrete recipe:

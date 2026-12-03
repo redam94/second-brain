@@ -17,11 +17,11 @@ concept_count: 39
 > - Need how false positives, low power and analytic flexibility play out in *predictive models and model validation*? -> [[Model Validation and Interpretability - Overview]]
 > - Need sources of analytic flexibility? -> [[Researcher Degrees of Freedom]]
 > - Need Bayesian solutions to multiplicity? -> [[Forking Paths and Bayesian Approaches]]
-> - Need how to pre-register, registered reports, pre-analysis plans, or the OSF/AEA ecosystem? -> [[Research Methodology/Pre-registration and Open Science/_Index|Pre-registration and Open Science]]
+> - Need how to pre-register, registered reports, pre-analysis plans, or the OSF/AEA ecosystem? -> [[Research/Research Methodology/Pre-registration and Open Science/_Index|Pre-registration and Open Science]]
 > - Need the full case against classical multiple comparisons corrections? -> [[Multiple Comparisons - Bayesian Perspective]]
 > - Need why observational ad measurement fails? -> [[Activity Bias in Advertising]]
 > - Need power analysis, multiple testing, survival, or delayed/censored feedback? -> [[Experimental Design/_Index|Experimental Design]]
-> - Need **online experimentation** (CUPED, sequential / always-valid inference, SRM, interference, switchbacks)? -> [[Experimental Design/Online Experimentation/_Index|Online Experimentation]]
+> - Need **online experimentation** (CUPED, sequential / always-valid inference, SRM, interference, switchbacks)? -> [[Research/Research Methodology/Experimental Design/Online Experimentation/_Index|Online Experimentation]]
 > - Need overview of within- vs between-persons distinction and causal inference? -> [[Within-Between Persons Distinction - Overview]]
 > - Need when fixed-effects / within-persons designs help for causal claims? -> [[Within-Between Persons Causal Inference]]
 > - Need the fixed-effects model (assumptions, DAG, limitations)? -> [[Fixed-Effects Model]]
@@ -59,7 +59,7 @@ concept_count: 39
 ## Sub-topics
 
 - [[Experimental Design/_Index|Experimental Design]] — Power analysis, multiple testing corrections, survival analysis, plus a Delayed and Censored Feedback sub-subfolder on conversion-delay modeling and delayed/censored bandit rewards (4 notes + 4-note sub-subfolder)
-- [[Pre-registration and Open Science/_Index|Pre-registration and Open Science]] — Prediction vs postdiction, pre-registration vs registered reports, pre-analysis plans & the OSF/AsPredicted/AEA ecosystem, limits & objections (5 notes; Nosek et al. 2018)
+- [[Research/Research Methodology/Pre-registration and Open Science/_Index|Pre-registration and Open Science]] — Prediction vs postdiction, pre-registration vs registered reports, pre-analysis plans & the OSF/AsPredicted/AEA ecosystem, limits & objections (5 notes; Nosek et al. 2018)
 
 ## Notes
 - [[Garden of Forking Paths]] — CONTAINS: Multiple comparisons as implicit forking, data-contingent analysis, why p-values are invalid when analysis is flexible
@@ -95,8 +95,8 @@ concept_count: 39
 
 ## See Also
 
-- [[Bayesian Statistics/_Index|Bayesian Statistics]] — Bayesian alternatives to p-value-based inference
+- [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — Bayesian alternatives to p-value-based inference
 - [[The Experimental Ideal]] — Why randomized experiments are the benchmark
 - [[The Selection Problem]] — The fundamental challenge of causal inference
-- [[Econometrics/_Index|Econometrics]] — Panel data and identification strategies
-- [[Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — false discovery (Ioannidis, Simmons et al.), overfitting and model validation
+- [[Research/Econometrics/_Index|Econometrics]] — Panel data and identification strategies
+- [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — false discovery (Ioannidis, Simmons et al.), overfitting and model validation

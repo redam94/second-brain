@@ -59,4 +59,4 @@ Spectral/anchor methods give deterministic, fast, restart-free topics on basket 
 [[Blei 2003 - Latent Dirichlet Allocation - Overview]], [[Factor Analysis and PPCA]] (moment-based latent structure), [[Concept - Topic Model Evaluation and Stability]].
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/Arora 2012 - Practical Provable Topic Modeling/_Index|Arora 2012 index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Arora 2012 - Practical Provable Topic Modeling/_Index|Arora 2012 index]]

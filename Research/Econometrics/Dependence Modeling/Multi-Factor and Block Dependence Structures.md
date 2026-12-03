@@ -36,9 +36,15 @@ The simple model $X_i = Z + \varepsilon_i$ forces every pair to share one bivari
 
 > [!definition] $K$-factor copula model
 > Dependence arises from $K$ common factors, for $i=1,\dots,N$:
-> $$ X_i = \sum_{k=1}^K \beta_{ik} Z_k + \varepsilon_i $$
-> $$ \varepsilon_i \sim \text{iid } F_\varepsilon, \quad Z_k \perp\!\!\!\perp \varepsilon_i \;\forall i,k $$
-> $$ [Z_1,\dots,Z_K]' \equiv \mathbf{Z} \sim \mathbf{F}_z = \mathbf{C}_{indep}(F_{z_1},\dots,F_{z_K}) $$
+> $$
+> X_i = \sum_{k=1}^K \beta_{ik} Z_k + \varepsilon_i
+> $$
+> $$
+> \varepsilon_i \sim \text{iid } F_\varepsilon, \quad Z_k \perp\!\!\!\perp \varepsilon_i \;\forall i,k
+> $$
+> $$
+> [Z_1,\dots,Z_K]' \equiv \mathbf{Z} \sim \mathbf{F}_z = \mathbf{C}_{indep}(F_{z_1},\dots,F_{z_K})
+> $$
 > where $\beta_{ik}$ is the loading of variable $i$ on factor $k$. In full generality $\mathbf{Z}$ could have any copula $\mathbf{C}_Z$, but the empirically useful simplification imposes **independent common factors**, removing the need to specify/estimate $\mathbf{C}_Z$. A further simplification fixes each loading to one or zero, with weights specified in advance by grouping variables. This is a special case of the **conditional independence structure** of McNeil et al. (2005): variables are independent conditional on the smaller factor set $\mathbf{Z}$ (the factors are the "frailty" in credit/survival literature).
 ^def-kfactor
 
@@ -48,17 +54,29 @@ The simple model $X_i = Z + \varepsilon_i$ forces every pair to share one bivari
 
 > [!definition] Empirical block-equidependence model (S&P 100)
 > The model used in the application combines one market-wide factor with seven industry factors (groups formed by first-digit SIC), for $i=1,\dots,100$:
-> $$ X_i = \beta_i Z_0 + \gamma_i Z_{S(i)} + \varepsilon_i $$
-> $$ Z_0 \sim \text{Skew } t(\nu,\lambda) $$
-> $$ Z_S \sim \text{iid } t(\nu), \quad S=1,\dots,7, \quad Z_S \perp\!\!\!\perp Z_0 \;\forall S $$
-> $$ \varepsilon_i \sim \text{iid } t(\nu), \quad \varepsilon_i \perp\!\!\!\perp Z_j \;\forall i,j $$
+> $$
+> X_i = \beta_i Z_0 + \gamma_i Z_{S(i)} + \varepsilon_i
+> $$
+> $$
+> Z_0 \sim \text{Skew } t(\nu,\lambda)
+> $$
+> $$
+> Z_S \sim \text{iid } t(\nu), \quad S=1,\dots,7, \quad Z_S \perp\!\!\!\perp Z_0 \;\forall S
+> $$
+> $$
+> \varepsilon_i \sim \text{iid } t(\nu), \quad \varepsilon_i \perp\!\!\!\perp Z_j \;\forall i,j
+> $$
 > where $S(i)$ is the SIC group of stock $i$. There are **8 latent factors** total, but each variable is affected by only **two** (its market and its own industry factor), simplifying structure and reducing free parameters. Asymmetry is allowed **only in the market factor** $Z_0$; industry factors and idiosyncratic shocks are symmetric (parsimony). All stocks in a group share $(\beta_i, \gamma_i)$, but different groups may differ. **Total: 16 parameters** — more flexible than the 3-parameter equidependence model, far more parsimonious than a fully unstructured 100-dimensional copula.
 ^def-empirical-block
 
 > [!definition] Block structure of the dependence-measure matrix (App. B)
 > Estimation exploits the block structure. The $N\times N$ pairwise dependence matrix $D$ (entries $\delta_{ij}$ = rank correlation or quantile dependence) is partitioned into sub-matrices $D_{rs}$ by group. Because all pairs in groups $(r,s)$ share the same dependence, one averages within each block to form an $M\times M$ matrix $D^*$ of block-average measures:
-> $$ \delta^*_{ss} \equiv \frac{2}{k_s(k_s-1)}\sum\sum \hat\delta_{ij} \;\;(\text{avg of upper-triangle of diagonal block } D_{ss}) $$
-> $$ \delta^*_{rs} \equiv \frac{1}{k_r k_s}\sum\sum \hat\delta_{ij} \;\;(\text{avg of all of off-diagonal block } D_{rs},\; r\neq s) $$
+> $$
+> \delta^*_{ss} \equiv \frac{2}{k_s(k_s-1)}\sum\sum \hat\delta_{ij} \;\;(\text{avg of upper-triangle of diagonal block } D_{ss})
+> $$
+> $$
+> \delta^*_{rs} \equiv \frac{1}{k_r k_s}\sum\sum \hat\delta_{ij} \;\;(\text{avg of all of off-diagonal block } D_{rs},\; r\neq s)
+> $$
 > where $k_m$ is the number of variables in group $m$. Averaging the rows of $D^*$ gives an $M$-vector $\bar\delta^*$, yielding $M$ moments per dependence measure ($5M$ total for the five measures). This is what makes high-dimensional SMM feasible — see [[SMM Estimation of Factor Copulas]].
 ^def-block-moments
 

@@ -47,7 +47,9 @@ The glossary gives the paper's only formal definitions of the machine-learning o
 
 > [!definition] Infinite test set error / generalization error (Glossary, p. 214)
 > Let $L(y,\hat y)$ measure the error when $y$ is the true response and $\hat y$ the prediction. In classification the usual loss is $L(y,\hat y)=1$ if $y\neq\hat y$ and $0$ if $y=\hat y$; in regression $L(y,\hat y)=(y-\hat y)^2$. Given a training set $\{(y_n,\mathbf x_n),\ n=1,2,\dots,N\}$ drawn i.i.d. from the distribution of the random vector $(Y,\mathbf X)$, build a predictor $\phi(\mathbf x)$ of $y$. The **infinite test set error** is
-> $$E\,L\big(Y,\phi(\mathbf X)\big),$$
+> $$
+> E\,L\big(Y,\phi(\mathbf X)\big),
+> $$
 > called the **generalization error** in machine learning. It is estimated either by setting aside part of the data as a test set or by cross-validation.
 ^def-generalization-error
 

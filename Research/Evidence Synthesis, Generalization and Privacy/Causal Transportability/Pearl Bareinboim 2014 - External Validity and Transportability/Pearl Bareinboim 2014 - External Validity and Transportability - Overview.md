@@ -45,7 +45,9 @@ aliases:
 5. A pointer to completeness results and to **meta-transportability** (pooling many heterogeneous source studies).
 
 **Key result in one line.** If a set $Z$ of observed pre-treatment covariates is S-admissible, i.e. $(Y\perp S\mid Z,X)_{D_{\overline X}}$, then
-$$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z)$$
+$$
+P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z)
+$$
 and no further data from $\Pi$ are needed beyond the $z$-specific experimental effect.
 
 ## Main Content

@@ -34,7 +34,9 @@ The paper states the formula in its Introduction and then explains the *meaning*
 
 > [!definition] Net benefit
 > For a model giving predicted probability $\hat p$, call a patient positive when $\hat p\ge p_t$. Then
-> $$NB(p_t)=\text{sens}(p_t)\cdot\pi-\big(1-\text{spec}(p_t)\big)(1-\pi)\,w,\qquad w=\frac{p_t}{1-p_t},$$
+> $$
+> NB(p_t)=\text{sens}(p_t)\cdot\pi-\big(1-\text{spec}(p_t)\big)(1-\pi)\,w,\qquad w=\frac{p_t}{1-p_t},
+> $$
 > with prevalence $\pi$. Equivalently $NB=\frac{TP}{n}-\frac{FP}{n}\,w$.
 ^def-net-benefit-dca
 

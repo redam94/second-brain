@@ -4,12 +4,12 @@ tags:
   - source/ingested
   - topic/causal-sensitivity
   - type/concept
-  - doc/concept
+  - doc/concept-note
 source: "concept note, no raw source (literature cited: Kadane 1974; Poirier 1998; Manski 2003; Gustafson 2015; Franks et al. 2019 in the vault)"
 source_location: "Concept note synthesising the unidentified-parameter logic used in Franks 2019 Sec. 2.4, Imai 2010 Corollary 1 and Cinelli-Hazlett 2020 Sec. 6"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Causal Sensitivity and Mediation/Unidentified Parameters and Question Contracts (concept)"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Franks 2019 - Identified Sensitivity Parameters and Latent Confounder Pitfalls]]"
   - "[[Imai 2010 - Sensitivity Analysis with Error Correlation Rho]]"

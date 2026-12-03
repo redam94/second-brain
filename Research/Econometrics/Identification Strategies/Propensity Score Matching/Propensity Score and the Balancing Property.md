@@ -40,7 +40,9 @@ The fundamental problem of causal inference is that for each individual only one
 
 > [!definition] Propensity score
 > The propensity score for individual $i$ is the probability of receiving the treatment given the observed covariates:
-> $$ e_i(X_i) = P(T_i = 1 \mid X_i). $$
+> $$
+> e_i(X_i) = P(T_i = 1 \mid X_i).
+> $$
 > In practice the true score is unknown outside randomized experiments and must be **estimated**, most commonly by logistic regression, or by nonparametric methods such as boosted CART / generalized boosted models (gbm).
 
 ^def-propensity
@@ -56,7 +58,9 @@ The fundamental problem of causal inference is that for each individual only one
 
 > [!theorem] Balancing property of the propensity score (Rosenbaum-Rubin 1983)
 > The propensity score is a **balancing score**: at each value of the propensity score, the distribution of the covariates $X$ that define it is the same in the treated and control groups,
-> $$ X \perp T \mid e(X). $$
+> $$
+> X \perp T \mid e(X).
+> $$
 > Thus grouping individuals with similar propensity scores replicates a **mini-randomized experiment** with respect to the observed covariates.
 
 ^thm-balancing

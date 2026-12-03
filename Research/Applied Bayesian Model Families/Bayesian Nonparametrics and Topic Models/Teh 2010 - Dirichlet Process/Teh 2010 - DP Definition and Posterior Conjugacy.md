@@ -33,7 +33,9 @@ Parametric Bayesian modelling restricts the unknown $F$ to a family and invites 
 
 > [!definition] Dirichlet process
 > Let $H$ be a distribution on $\Theta$ and $\alpha>0$. A random distribution $G$ is **Dirichlet process distributed**, $G\sim\text{DP}(\alpha,H)$, if for every finite measurable partition $A_1,\dots,A_r$ of $\Theta$
-> $$(G(A_1),\dots,G(A_r))\sim\text{Dir}(\alpha H(A_1),\dots,\alpha H(A_r)).$$
+> $$
+> (G(A_1),\dots,G(A_r))\sim\text{Dir}(\alpha H(A_1),\dots,\alpha H(A_r)).
+> $$
 > $H$ is the **base distribution**, $\alpha$ the **concentration** (strength, mass) parameter.
 
 ^def-dirichlet-process
@@ -47,7 +49,9 @@ Proof sketch: the marginal of one component of $\text{Dir}(a_1,\dots,a_r)$ is $\
 
 > [!theorem] Posterior conjugacy
 > Let $G\sim\text{DP}(\alpha,H)$ and $\theta_1,\dots,\theta_n\mid G\overset{iid}{\sim}G$. Then
-> $$G\mid\theta_{1:n}\sim\text{DP}\Big(\alpha+n,\ \frac{\alpha}{\alpha+n}H+\frac{n}{\alpha+n}\frac{\sum_{i=1}^n\delta_{\theta_i}}{n}\Big).$$
+> $$
+> G\mid\theta_{1:n}\sim\text{DP}\Big(\alpha+n,\ \frac{\alpha}{\alpha+n}H+\frac{n}{\alpha+n}\frac{\sum_{i=1}^n\delta_{\theta_i}}{n}\Big).
+> $$
 
 ^thm-dp-posterior
 

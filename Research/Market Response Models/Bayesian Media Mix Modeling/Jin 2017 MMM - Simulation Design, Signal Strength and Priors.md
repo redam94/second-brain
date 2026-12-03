@@ -74,7 +74,9 @@ Every simulation-based claim in the paper depends on this data-generating proces
 
 > [!definition] Signal-strength metric (Eq. 17, p. 11)
 > For medium $m$, the share of sales variance it explains is
-> $$\frac{\operatorname{Var}\!\big(\beta_m\,\text{Hill}(x^*_{t,m};K_m,S_m)\big)}{\operatorname{Var}(y_t)},$$
+> $$
+> \frac{\operatorname{Var}\!\big(\beta_m\,\text{Hill}(x^*_{t,m};K_m,S_m)\big)}{\operatorname{Var}(y_t)},
+> $$
 > with the same ratio used for price ($\gamma z_t$) and noise ($\epsilon_t$).
 ^eq17
 

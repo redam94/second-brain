@@ -57,9 +57,15 @@ been lost** — only the summaries survive.
 | H | Private | 10 | 35 | 12.2 | 17.6 |
 
 > [!definition] Rubin's (1981) model
-> $$y_j \sim \text{normal}(\theta_j, \sigma_j), \quad j = 1,\dots,J$$
-> $$\theta_j \sim \text{normal}(\mu, \tau), \quad j = 1,\dots,J$$
-> $$p(\mu, \tau) \propto 1$$
+> $$
+> y_j \sim \text{normal}(\theta_j, \sigma_j), \quad j = 1,\dots,J
+> $$
+> $$
+> \theta_j \sim \text{normal}(\mu, \tau), \quad j = 1,\dots,J
+> $$
+> $$
+> p(\mu, \tau) \propto 1
+> $$
 > where $\theta_j$ is the coaching effect in school $j$, and $\mu, \tau$ are the mean and standard
 > deviation of a **hypothetical superpopulation of treatment effects**.
 ^def-8-schools
@@ -67,7 +73,9 @@ been lost** — only the summaries survive.
 > [!important] The partial-pooling result and why $\tau \approx 0$ here
 > The posterior for each $\theta_j$ is a partial-pooling compromise between the unpooled $y_j$ and the
 > completely-pooled average, with the proportion of pooling equal to
-> $$\frac{\sigma_j^2}{\sigma_j^2 + \tau^2}$$
+> $$
+> \frac{\sigma_j^2}{\sigma_j^2 + \tau^2}
+> $$
 >
 > **"The standard deviation of the eight raw estimates $y_j$ is approximately the same as the
 > individual estimates' standard errors $\sigma_j$, so there is no evidence of any variation in the
@@ -95,7 +103,9 @@ been lost** — only the summaries survive.
 > [!example] Assumption 2 — Known sampling variances
 > **The claim:** the standard error from each fitted regression is *the known sampling variance*.
 > **The honest version of the model:** label it $s_j$ and add a line
-> $$\frac{(n_j - 2)s_j^2}{\sigma_j^2} \sim \chi^2_{n_j - 3}$$
+> $$
+> \frac{(n_j - 2)s_j^2}{\sigma_j^2} \sim \chi^2_{n_j - 3}
+> $$
 > with three degrees of freedom subtracted to account for the regression fit. The now-unknown
 > $\sigma_j$ would need modeling too, e.g. $\sigma_j \sim \text{lognormal}(\mu_{\log\sigma}, \tau_{\log\sigma})$
 > with weak hyperpriors.

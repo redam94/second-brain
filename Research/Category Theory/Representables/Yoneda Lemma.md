@@ -36,26 +36,38 @@ The Yoneda lemma is arguably the single most important result in category theory
 
 > [!theorem] Theorem 4.2.1: Yoneda Lemma
 > Let $\mathcal{A}$ be a locally small category, $X: \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$ a functor, and $A \in \mathcal{A}$. There is a bijection
-> $$[\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, X) \xrightarrow{\sim} X(A)$$
-> $$\alpha \mapsto \alpha_A(1_A)$$
+> $$
+> [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, X) \xrightarrow{\sim} X(A)
+> $$
+> $$
+> \alpha \mapsto \alpha_A(1_A)
+> $$
 > that is **natural** in both $A$ and $X$.
 >
 > The inverse sends $x \in X(A)$ to the natural transformation $\tilde{x}: H_A \Rightarrow X$ with components
-> $$\tilde{x}_B(f) = (Xf)(x) \quad \text{for } f: B \to A \in \mathcal{A}(B,A)$$
+> $$
+> \tilde{x}_B(f) = (Xf)(x) \quad \text{for } f: B \to A \in \mathcal{A}(B,A)
+> $$
 ^yoneda-thm
 
 **How to read the bijection**: A natural transformation $\alpha: H_A \Rightarrow X$ is a coherent family of functions $\alpha_B: \mathcal{A}(B,A) \to X(B)$ for all $B$. The lemma says this entire infinite family is determined by just one piece of data: the single element $\alpha_A(1_A) \in X(A)$ obtained by evaluating the $A$-component on the identity $1_A$.
 
 **Proof sketch**: 
 Given $\alpha: H_A \Rightarrow X$ and $f: B \to A$, naturality forces:
-$$\alpha_B(f) = \alpha_B(f^*(1_A)) = (Xf)(\alpha_A(1_A))$$
+$$
+\alpha_B(f) = \alpha_B(f^*(1_A)) = (Xf)(\alpha_A(1_A))
+$$
 so $\alpha$ is completely determined by $\alpha_A(1_A)$. Conversely, given $x \in X(A)$, defining $\tilde{x}_B(f) = (Xf)(x)$ yields a natural transformation by functoriality of $X$.
 
 ### Covariant Yoneda Lemma
 
 The covariant version: for $X: \mathcal{A} \to \mathbf{Set}$ and $A \in \mathcal{A}$:
-$$[\mathcal{A}, \mathbf{Set}](H^A, X) \xrightarrow{\sim} X(A)$$
-$$\alpha \mapsto \alpha_A(1_A)$$
+$$
+[\mathcal{A}, \mathbf{Set}](H^A, X) \xrightarrow{\sim} X(A)
+$$
+$$
+\alpha \mapsto \alpha_A(1_A)
+$$
 where $H^A = \mathcal{A}(A,-)$.
 
 ### Yoneda Lemma and Representability
@@ -73,7 +85,9 @@ where $H^A = \mathcal{A}(A,-)$.
 
 > [!example] Example: Yoneda Applied to Hom-Sets (BCT, Ch. 4.2)
 > Taking $X = H_B = \mathcal{A}(-,B)$, the Yoneda lemma gives:
-> $$[\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, H_B) \cong H_B(A) = \mathcal{A}(A,B)$$
+> $$
+> [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, H_B) \cong H_B(A) = \mathcal{A}(A,B)
+> $$
 > Natural transformations $H_A \Rightarrow H_B$ are in bijection with maps $A \to B$. This is the key computation for full faithfulness of the Yoneda embedding.
 
 ### Naturality of the Yoneda Bijection

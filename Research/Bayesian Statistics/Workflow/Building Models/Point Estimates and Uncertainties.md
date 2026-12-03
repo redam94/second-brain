@@ -58,7 +58,9 @@ aliases:
 >
 > **The concrete illustration.** In least squares regression with $k$ predictors,
 > $y_i \sim \text{normal}(X_i\beta, \sigma)$:
-> $$\hat\sigma_{\text{MLE}} = \sqrt{\frac{\sum_{i=1}^n (y_i - X_i\hat\beta)^2}{n}} \qquad\text{but}\qquad \hat\sigma_{\text{adj}} = \sqrt{\frac{\sum_{i=1}^n (y_i - X_i\hat\beta)^2}{n-k}}$$
+> $$
+> \hat\sigma_{\text{MLE}} = \sqrt{\frac{\sum_{i=1}^n (y_i - X_i\hat\beta)^2}{n}} \qquad\text{but}\qquad \hat\sigma_{\text{adj}} = \sqrt{\frac{\sum_{i=1}^n (y_i - X_i\hat\beta)^2}{n-k}}
+> $$
 > **"has lower mean squared error."** The mode is not even optimal for the simplest possible case.
 >
 > **The one advantage of the mode:** "they are **easy to compute using optimization.**" But "in general
@@ -85,7 +87,9 @@ aliases:
 ^def-posterior-sd-vs-mcse
 
 > [!definition] The mad sd (Ch. 6.2, p. 107)
-> $$\text{mad sd}(z) = 1.483 \cdot \text{median}\left(|z - \text{median}(z)|\right)$$
+> $$
+> \text{mad sd}(z) = 1.483 \cdot \text{median}\left(|z - \text{median}(z)|\right)
+> $$
 > "where the factor of **1.483** is to place this on the scale of the normal distribution: **if
 > $z \sim \text{normal}(\mu,\sigma)$, then $\text{median}(z) = \mu$ and $\text{mad sd}(z) = \sigma$.**"
 >
@@ -138,7 +142,9 @@ aliases:
 > $E(y|x,a,b) = \text{logit}^{-1}(a+bx)$.
 >
 > **The quantity of interest**, averaging over the posterior:
-> $$E(y \mid x, \text{data}) = \int E(y \mid x,a,b)\; p(a,b \mid \text{data})\; da\, db$$
+> $$
+> E(y \mid x, \text{data}) = \int E(y \mid x,a,b)\; p(a,b \mid \text{data})\; da\, db
+> $$
 > "We don't have to evaluate any integrals to compute this; **we just average $E(y|x,a,b)$ over our
 > simulation draws of $a,b$, computing this at a grid of $x$ values** in the range being graphed."
 >

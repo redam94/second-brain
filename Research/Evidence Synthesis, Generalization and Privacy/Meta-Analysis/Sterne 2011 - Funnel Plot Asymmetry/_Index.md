@@ -10,7 +10,6 @@ parent: "[[../_Index|Meta-Analysis]]"
 date_updated: 2026-11-08
 date_ingested: 2026-11-08
 folder: "Evidence Synthesis, Generalization and Privacy/Meta-Analysis/Sterne 2011 - Funnel Plot Asymmetry"
-doc_type: paper
 concept_count: 7
 aliases:
   - "Sterne 2011 - Funnel Plot Asymmetry index"

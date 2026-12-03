@@ -33,7 +33,9 @@ aliases:
 
 > [!definition] Dirichlet multinomial mixture (DMM) and GSDMM
 > Each document $d$ has one topic $z_d\sim\text{Mult}(\pi)$, $\pi\sim\text{Dir}(\alpha)$; its words are iid from $\phi_{z_d}\sim\text{Dir}(\beta)$. This is the Bayesian version of the mixture of unigrams ([[Blei 2003 - Related Models and the Topic Simplex]]). Collapsed Gibbs sampling ("movie group process") draws
-> $$p(z_d=k\mid\mathbf z_{\neg d},\mathbf d)\propto\frac{m_{k,\neg d}+\alpha}{D-1+K\alpha}\cdot\frac{\prod_{w\in d}\prod_{j=1}^{N_d^w}(n_{k,\neg d}^w+\beta+j-1)}{\prod_{i=1}^{N_d}(n_{k,\neg d}+V\beta+i-1)},$$
+> $$
+> p(z_d=k\mid\mathbf z_{\neg d},\mathbf d)\propto\frac{m_{k,\neg d}+\alpha}{D-1+K\alpha}\cdot\frac{\prod_{w\in d}\prod_{j=1}^{N_d^w}(n_{k,\neg d}^w+\beta+j-1)}{\prod_{i=1}^{N_d}(n_{k,\neg d}+V\beta+i-1)},
+> $$
 > with $m_k$ the number of documents in cluster $k$, $n_k^w$ and $n_k$ the word and total token counts in $k$, $N_d^w$ the count of word $w$ in $d$, $N_d$ its length. Starting from a large $K$, clusters become empty, so the number of non-empty clusters adapts (Yin and Wang 2014, KDD).
 
 ^def-gsdmm

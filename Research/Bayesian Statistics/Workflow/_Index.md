@@ -3,7 +3,7 @@ title: "Index: Bayesian Workflow"
 tags:
   - type/index
   - source/ingested
-parent: "[[Bayesian Statistics/_Index|Bayesian Statistics]]"
+parent: "[[Research/Bayesian Statistics/_Index|Bayesian Statistics]]"
 date_updated: 2026-08-18
 concept_count: 92
 ---
@@ -16,11 +16,11 @@ concept_count: 92
 > **Start here for the textbook:** [[Bayesian Workflow Book - Overview]] — the routing index for all 79 book notes.
 >
 > - Need the **master workflow diagram (Figure 2.1)**? -> [[From Inference to Data Analysis to Workflow]]
-> - Need to **specify a model or a prior**? -> [[Building Models/_Index|Building Models]]
-> - Need to **check or compare fitted models**? -> [[Evaluating and Comparing/_Index|Evaluating and Comparing]]
-> - Need **diagnostics, failure modes, or approximate inference**? -> [[Computational Workflow/_Index|Computational Workflow]]
-> - Need a **worked analysis of a real problem**? -> [[Case Studies/_Index|Case Studies]] (16 of them, routed by symptom)
-> - Need the **non-Bayesian translation** or a **BDA3 reading guide**? -> [[Appendices/_Index|Appendices]]
+> - Need to **specify a model or a prior**? -> [[Research/Bayesian Statistics/Workflow/Building Models/_Index|Building Models]]
+> - Need to **check or compare fitted models**? -> [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]]
+> - Need **diagnostics, failure modes, or approximate inference**? -> [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]]
+> - Need a **worked analysis of a real problem**? -> [[Research/Bayesian Statistics/Workflow/Case Studies/_Index|Case Studies]] (16 of them, routed by symptom)
+> - Need the **non-Bayesian translation** or a **BDA3 reading guide**? -> [[Research/Bayesian Statistics/Workflow/Appendices/_Index|Appendices]]
 > - Need **foundations: why Bayes, the four scenarios, Stan setup**? -> [[Foundations/_Index|Foundations]]
 >
 > **From the 2020 paper (kept, each with an `expanded_by` pointer):**
@@ -43,12 +43,12 @@ concept_count: 92
 | Sub-folder | Notes | Covers |
 |---|---|---|
 | [[Foundations/_Index\|Foundations]] | 8 | Why Bayes, varieties of Bayesian theory, the master workflow diagram, four modeling scenarios, Stan setup, two introductory examples (Ch. 1–4) |
-| [[Building Models/_Index\|Building Models]] | 19 | Model specification, every prior-choice rule, prior predictive checking, simulation as a modeling tool, poststratification, causal inference, decision (Ch. 5–7) |
-| [[Evaluating and Comparing/_Index\|Evaluating and Comparing]] | 16 | Posterior predictive checking, PSIS-LOO and Pareto $\hat{k}$, influence and sensitivity, model selection, stacking, model expansion, the replication crisis (Ch. 8–10) |
-| [[Computational Workflow/_Index\|Computational Workflow]] | 16 | The typical set, $\hat{R}$/ESS/MCSE, fail-fast development, the catalogue of failure modes, approximate inference, Pathfinder, modeling as software development (Ch. 11–13, 15) |
-| [[Simulation-Based Calibration/_Index\|Simulation-Based Calibration]] | 1 | SBC as an integrated workflow step, the $\gamma$ metric (Ch. 14) |
-| [[Case Studies/_Index\|Case Studies]] | 16 | Sixteen complete analyses, each with model spec, what went wrong, and the lesson — routed by symptom (Ch. 16–31) |
-| [[Appendices/_Index\|Appendices]] | 2 | The non-Bayesian translation of the whole workflow; a chapter-by-chapter BDA3 reading guide (App. A–B) |
+| [[Research/Bayesian Statistics/Workflow/Building Models/_Index\|Building Models]] | 19 | Model specification, every prior-choice rule, prior predictive checking, simulation as a modeling tool, poststratification, causal inference, decision (Ch. 5–7) |
+| [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index\|Evaluating and Comparing]] | 16 | Posterior predictive checking, PSIS-LOO and Pareto $\hat{k}$, influence and sensitivity, model selection, stacking, model expansion, the replication crisis (Ch. 8–10) |
+| [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index\|Computational Workflow]] | 16 | The typical set, $\hat{R}$/ESS/MCSE, fail-fast development, the catalogue of failure modes, approximate inference, Pathfinder, modeling as software development (Ch. 11–13, 15) |
+| [[Research/Bayesian Statistics/Workflow/Simulation-Based Calibration/_Index\|Simulation-Based Calibration]] | 1 | SBC as an integrated workflow step, the $\gamma$ metric (Ch. 14) |
+| [[Research/Bayesian Statistics/Workflow/Case Studies/_Index\|Case Studies]] | 16 | Sixteen complete analyses, each with model spec, what went wrong, and the lesson — routed by symptom (Ch. 16–31) |
+| [[Research/Bayesian Statistics/Workflow/Appendices/_Index\|Appendices]] | 2 | The non-Bayesian translation of the whole workflow; a chapter-by-chapter BDA3 reading guide (App. A–B) |
 | [[Bayesian Workflow Book - Overview]] | 1 | The routing index for all 79 book notes (lives at this folder's root) |
 
 ## Concept Map

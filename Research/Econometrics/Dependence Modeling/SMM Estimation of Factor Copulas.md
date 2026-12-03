@@ -36,15 +36,23 @@ The "moments" are functions of **rank statistics** — strictly, this is not cla
 
 > [!definition] Data generating process (semiparametric)
 > The DGP (as in Chen & Fan 2006, Rémillard 2010, Oh & Patton 2011):
-> $$ \mathbf{Y}_t = \boldsymbol{\mu}_t(\boldsymbol{\phi}_0) + \boldsymbol{\sigma}_t(\boldsymbol{\phi}_0)\boldsymbol{\eta}_t $$
-> $$ \boldsymbol{\eta}_t = [\eta_{1t},\dots,\eta_{Nt}]' \sim \text{iid } \mathbf{F}_\eta = \mathbf{C}(F_1,\dots,F_N;\boldsymbol{\theta}_0) $$
+> $$
+> \mathbf{Y}_t = \boldsymbol{\mu}_t(\boldsymbol{\phi}_0) + \boldsymbol{\sigma}_t(\boldsymbol{\phi}_0)\boldsymbol{\eta}_t
+> $$
+> $$
+> \boldsymbol{\eta}_t = [\eta_{1t},\dots,\eta_{Nt}]' \sim \text{iid } \mathbf{F}_\eta = \mathbf{C}(F_1,\dots,F_N;\boldsymbol{\theta}_0)
+> $$
 > where $\boldsymbol{\mu}_t(\boldsymbol{\phi})$ and $\boldsymbol{\sigma}_t(\boldsymbol{\phi}) = \text{diag}\{\sigma_{1t}(\boldsymbol{\phi}),\dots,\sigma_{Nt}(\boldsymbol{\phi})\}$ are $\mathcal{F}_{t-1}$-measurable (functions of past data) and independent of $\boldsymbol{\eta}_t$. The $r\times 1$ dynamic parameter $\boldsymbol{\phi}_0$ is $\sqrt{T}$-consistently estimable. The copula is parameterized by the $p\times 1$ vector $\boldsymbol{\theta}_0 \in \boldsymbol{\Theta}$, estimated by SMM. Marginals are estimated nonparametrically via the empirical distribution function. The conditional copula is assumed **constant** (time-varying copulas need non-trivial asymptotic adjustments, not treated here).
 ^def-dgp
 
 > [!definition] SMM objective function
 > Estimate $\boldsymbol{\theta}_0$ from standardized residuals $\hat\eta_t \equiv \boldsymbol{\sigma}_t^{-1}(\hat{\boldsymbol{\phi}})[\mathbf{Y}_t - \boldsymbol{\mu}_t(\hat{\boldsymbol{\phi}})]$ and simulations from the copula. Let $\tilde{\mathbf{m}}_S(\boldsymbol{\theta})$ be the $m\times 1$ vector of dependence measures from $S$ simulations $\{\mathbf{X}_s\}_{s=1}^S$ of $\mathbf{F}_x(\boldsymbol{\theta})$, and $\hat{\mathbf{m}}_T$ the same measures from the residuals $\{\hat\eta_t\}_{t=1}^T$. The estimator:
-> $$ \hat{\boldsymbol{\theta}}_{T,S} \equiv \arg\min_{\boldsymbol{\theta}\in\boldsymbol{\Theta}} Q_{T,S}(\boldsymbol{\theta}) $$
-> $$ Q_{T,S}(\boldsymbol{\theta}) \equiv \mathbf{g}_{T,S}'(\boldsymbol{\theta})\,\hat{W}_T\,\mathbf{g}_{T,S}(\boldsymbol{\theta}), \qquad \mathbf{g}_{T,S}(\boldsymbol{\theta}) \equiv \hat{\mathbf{m}}_T - \tilde{\mathbf{m}}_S(\boldsymbol{\theta}) $$
+> $$
+> \hat{\boldsymbol{\theta}}_{T,S} \equiv \arg\min_{\boldsymbol{\theta}\in\boldsymbol{\Theta}} Q_{T,S}(\boldsymbol{\theta})
+> $$
+> $$
+> Q_{T,S}(\boldsymbol{\theta}) \equiv \mathbf{g}_{T,S}'(\boldsymbol{\theta})\,\hat{W}_T\,\mathbf{g}_{T,S}(\boldsymbol{\theta}), \qquad \mathbf{g}_{T,S}(\boldsymbol{\theta}) \equiv \hat{\mathbf{m}}_T - \tilde{\mathbf{m}}_S(\boldsymbol{\theta})
+> $$
 > where $\hat{W}_T$ is a positive-definite weight matrix (may depend on data). The application uses the **identity weight matrix** $W=I$ (coverage rates are better than with the efficient weight matrix).
 ^def-objective
 
@@ -57,8 +65,12 @@ The "moments" are functions of **rank statistics** — strictly, this is not cla
 
 > [!theorem] Consistency and asymptotic normality (Oh & Patton 2011)
 > Under regularity conditions, if $S/T\to\infty$ as $T\to\infty$, the SMM estimator is consistent and asymptotically normal:
-> $$ \sqrt{T}\left(\hat{\boldsymbol{\theta}}_{T,S} - \boldsymbol{\theta}_0\right) \xrightarrow{d} N(0,\Omega_0) \quad \text{as } T,S\to\infty $$
-> $$ \Omega_0 = (G_0' W_0 G_0)^{-1} G_0' W_0 \Sigma_0 W_0 G_0 (G_0' W_0 G_0)^{-1} $$
+> $$
+> \sqrt{T}\left(\hat{\boldsymbol{\theta}}_{T,S} - \boldsymbol{\theta}_0\right) \xrightarrow{d} N(0,\Omega_0) \quad \text{as } T,S\to\infty
+> $$
+> $$
+> \Omega_0 = (G_0' W_0 G_0)^{-1} G_0' W_0 \Sigma_0 W_0 G_0 (G_0' W_0 G_0)^{-1}
+> $$
 > where $\Sigma_0 \equiv \text{avar}[\hat{\mathbf{m}}_T]$ (asymptotic variance of the sample dependence measures), $G_0 \equiv \nabla_\theta \mathbf{g}_0(\boldsymbol{\theta}_0)$ (gradient of the limiting moment function), and $\mathbf{g}_0(\boldsymbol{\theta}) \equiv \text{p-lim}_{T,S\to\infty}\, \mathbf{g}_{T,S}(\boldsymbol{\theta})$. This is the standard **GMM sandwich form**, but $\Sigma_0$ and $G_0$ require non-standard estimation (the moments are rank statistics, and $\mathbf{g}_0$ is only available via simulation). (When $S/T\to 0$ instead, the rate becomes $\sqrt{S}$; here $S\gg T$ so the $\sqrt{T}$ case applies.)
 ^thm-asymptotics
 

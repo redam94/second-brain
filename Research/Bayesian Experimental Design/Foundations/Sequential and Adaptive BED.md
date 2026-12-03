@@ -39,19 +39,25 @@ Many real experiments are sequential: a psychology trial asks a participant a se
 
 > [!definition] Definition: Sequential model and Bayesian update (Foster 2019, Eq. 5)
 > For $T$ experiments with outcomes conditionally independent given $(\theta, \xi)$,
-> $$p(y_{1:T},\theta\mid \xi_{1:T}) = p(\theta)\prod_{t=1}^T p(y_t\mid\theta,\xi_t).$$
+> $$
+> p(y_{1:T},\theta\mid \xi_{1:T}) = p(\theta)\prod_{t=1}^T p(y_t\mid\theta,\xi_t).
+> $$
 > Having run experiments $1,\dots,t-1$, design $\xi_t$ by replacing the prior with the posterior $p(\theta\mid \xi_{1:t-1}, y_{1:t-1})$ conditional on the history.
 ^def-seq-model
 
 > [!definition] Definition: Incremental EIG (Rainforth 2023, Eq. 4)
 > With history $h_{t-1}=\{(\xi_k,y_k)\}_{k=1}^{t-1}$ (and $h_0=\varnothing$), the incremental EIG of the next step is
-> $$\mathrm{EIG}_\theta(\xi_t\mid h_{t-1}) := \mathbb{E}_{p(\theta\mid h_{t-1})\,p(y_t\mid\theta,\xi_t,h_{t-1})}\!\left[\log\frac{p(y_t\mid\theta,\xi_t,h_{t-1})}{p(y_t\mid\xi_t,h_{t-1})}\right].$$
+> $$
+> \mathrm{EIG}_\theta(\xi_t\mid h_{t-1}) := \mathbb{E}_{p(\theta\mid h_{t-1})\,p(y_t\mid\theta,\xi_t,h_{t-1})}\!\left[\log\frac{p(y_t\mid\theta,\xi_t,h_{t-1})}{p(y_t\mid\xi_t,h_{t-1})}\right].
+> $$
 > This is just an ordinary EIG with an *updated prior and likelihood*; traditional BAD greedily picks $\xi_t=\arg\max_{\xi_t}\mathrm{EIG}_\theta(\xi_t\mid h_{t-1})$ at each step.
 ^def-incremental-eig
 
 > [!theorem] Additivity of incremental EIGs
 > The incremental EIGs are additive in expectation, so the **total EIG** over all $T$ steps equals the sum of the per-step incremental EIGs (Rainforth 2023, Eq. 17):
-> $$\mathrm{TEIG}_\theta(\pi_\phi) = \mathrm{EIG}_\theta(\pi_\phi(\varnothing)) + \sum_{t=2}^T \mathbb{E}_{p(y_{1:t-1}\mid\pi_\phi)}\!\left[\mathrm{EIG}_\theta(\pi_\phi(h_{t-1})\mid h_{t-1})\right].$$
+> $$
+> \mathrm{TEIG}_\theta(\pi_\phi) = \mathrm{EIG}_\theta(\pi_\phi(\varnothing)) + \sum_{t=2}^T \mathbb{E}_{p(y_{1:t-1}\mid\pi_\phi)}\!\left[\mathrm{EIG}_\theta(\pi_\phi(h_{t-1})\mid h_{t-1})\right].
+> $$
 > This requires updating beliefs about **all** model parameters (including nuisance $\psi$) between steps, not just the target $\theta$ — otherwise previously gathered data is ignored and additivity breaks.
 ^thm-teig-additive
 

@@ -46,7 +46,9 @@ to 75 feet.
 
 ### Model 1 — logistic regression, the default
 
-$$y_j \sim \text{binomial}\!\left(n_j,\ \text{logit}^{-1}(a + bx_j)\right)$$
+$$
+y_j \sim \text{binomial}\!\left(n_j,\ \text{logit}^{-1}(a + bx_j)\right)
+$$
 
 Fit with a uniform prior on $(a,b)$, "**which causes no problems given the large sample size**." Estimates
 $a = 2.23$, $b = -0.26$.
@@ -55,13 +57,17 @@ $a = 2.23$, $b = -0.26$.
 
 > [!definition] One parameter, derived from a picture (Ch. 25.2, p. 390)
 > A ball of radius $r$ must be hit within a threshold angle to fall in a hole of radius $R$ at distance $x$:
-> $$\text{threshold angle} = \sin^{-1}\!\left(\frac{R-r}{x}\right)$$
+> $$
+> \text{threshold angle} = \sin^{-1}\!\left(\frac{R-r}{x}\right)
+> $$
 >
 > **The human-error model:** "**the golfer is attempting to hit the ball completely straight but … many small
 > factors interfere with this goal, so that the actual angle follows a normal distribution centered at 0 with
 > some standard deviation $\sigma$.**"
 >
-> $$\Pr(\text{success}) = \Pr\!\left(|\text{angle}| < \sin^{-1}((R-r)/x)\right) = 2\Phi\!\left(\frac{\sin^{-1}((R-r)/x)}{\sigma}\right) - 1$$
+> $$
+> \Pr(\text{success}) = \Pr\!\left(|\text{angle}| < \sin^{-1}((R-r)/x)\right) = 2\Phi\!\left(\frac{\sin^{-1}((R-r)/x)}{\sigma}\right) - 1
+> $$
 >
 > ```stan
 > transformed data {
@@ -112,8 +118,12 @@ $a = 2.23$, $b = -0.26$.
 > far.**"
 >
 > Assuming the golfer aims one foot past with multiplicative error, $u = (x+1)(1+\epsilon)$:
-> $$u \sim \text{normal}\big(x+1,\ (x+1)\sigma_{\text{distance}}\big)$$
-> $$\Pr(\text{success}) = \left[2\Phi\!\left(\frac{\sin^{-1}((R-r)/x)}{\sigma_{\text{angle}}}\right) - 1\right]\left[\Phi\!\left(\frac{2}{(x+1)\sigma_{\text{distance}}}\right) - \Phi\!\left(\frac{-1}{(x+1)\sigma_{\text{distance}}}\right)\right]$$
+> $$
+> u \sim \text{normal}\big(x+1,\ (x+1)\sigma_{\text{distance}}\big)
+> $$
+> $$
+> \Pr(\text{success}) = \left[2\Phi\!\left(\frac{\sin^{-1}((R-r)/x)}{\sigma_{\text{angle}}}\right) - 1\right]\left[\Phi\!\left(\frac{2}{(x+1)\sigma_{\text{distance}}}\right) - \Phi\!\left(\frac{-1}{(x+1)\sigma_{\text{distance}}}\right)\right]
+> $$
 >
 > `overshot` and `distance_tolerance` enter as **data** fixed at 1 and 3 feet: "**Later in this chapter we will
 > estimate these as parameters, but these parameters could be difficult to identify from the data, and so we
@@ -155,7 +165,9 @@ $a = 2.23$, $b = -0.26$.
 > [!example] Attempt 1 — an additive error term (Ch. 25.5, p. 394)
 > "**To allow for a model that can fit reasonably well to all the data without being required to have a
 > hyper-precise fit to the data at the shortest distances**":
-> $$\frac{y_j}{n_j} \sim \text{normal}\!\left(p_j,\ \sqrt{p_j(1-p_j)/n_j + \sigma_y^2}\right)$$
+> $$
+> \frac{y_j}{n_j} \sim \text{normal}\!\left(p_j,\ \sqrt{p_j(1-p_j)/n_j + \sigma_y^2}\right)
+> $$
 >
 > **Why not a beta-binomial**, the obvious overdispersed alternative: "**this would not be appropriate here
 > because the variance for each data point $j$ would still be roughly inversely proportional to the sample size

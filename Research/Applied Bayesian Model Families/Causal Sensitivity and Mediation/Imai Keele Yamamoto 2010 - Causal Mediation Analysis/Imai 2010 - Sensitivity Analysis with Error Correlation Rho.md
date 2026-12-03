@@ -31,7 +31,9 @@ aliases:
 
 The proof of Theorem 2 shows that under Eq. (4) alone, $\varepsilon_{i2}\perp T_i$ and $\varepsilon_{i3}\perp T_i$ but $\varepsilon_{i2}\not\perp\varepsilon_{i3}$ unless Eq. (5) also holds. The sensitivity parameter
 
-$$\rho\equiv\text{Corr}(\varepsilon_{i2},\varepsilon_{i3}),\qquad -1<\rho<1\qquad(24)$$
+$$
+\rho\equiv\text{Corr}(\varepsilon_{i2},\varepsilon_{i3}),\qquad -1<\rho<1\qquad(24)
+$$
 
 is nonzero when omitted variables related to both the observed mediator and the potential outcomes remain after conditioning on $T_i$ and $X_i$. These variables must **causally precede** $T_i$; post-treatment confounders are not covered. (Roy, Hogan & Marcus 2008 used the same strategy of evaluating a quantity over an unidentifiable sensitivity parameter.)
 
@@ -39,7 +41,9 @@ is nonzero when omitted variables related to both the observed mediator and the 
 
 > [!theorem] Theorem 4 (identification given $\rho$)
 > In the LSEM (11)-(13) with Eq. (4) holding and $\rho$ given, with $\sigma_j^2=\text{Var}(\varepsilon_{ij})$ for $j=1,2$ (reduced-form errors from (11) and (12)) and $\tilde\rho=\text{Corr}(\varepsilon_{i1},\varepsilon_{i2})$:
-> $$\bar\delta(0)=\bar\delta(1)=\frac{\beta_2\sigma_1}{\sigma_2}\left\{\tilde\rho-\rho\sqrt{\frac{1-\tilde\rho^2}{1-\rho^2}}\right\}.$$
+> $$
+> \bar\delta(0)=\bar\delta(1)=\frac{\beta_2\sigma_1}{\sigma_2}\left\{\tilde\rho-\rho\sqrt{\frac{1-\tilde\rho^2}{1-\rho^2}}\right\}.
+> $$
 ^thm-acme-given-rho
 
 *Proof (Appendix D).* Estimable: $(\alpha_1,\alpha_2,\beta_1,\beta_2)$ from equation-by-equation OLS of (11), (12), plus $\sigma_1^2,\sigma_2^2,\tilde\rho$ from the residuals. Write $\varepsilon_{i1}=\gamma\varepsilon_{i2}+\varepsilon_{i3}$ (from (14)). Then $\tilde\rho\sigma_1\sigma_2=\gamma\sigma_2^2+\rho\sigma_2\sigma_3$ and $\sigma_1^2=\gamma^2\sigma_2^2+\sigma_3^2+2\gamma\rho\sigma_2\sigma_3$. If $\rho=0$: $\gamma=\tilde\rho\sigma_1/\sigma_2$. Otherwise substitute $\sigma_3=(\tilde\rho\sigma_1-\gamma\sigma_2)/\rho$ to get the quadratic $\gamma^2-2\gamma\tilde\rho\sigma_1/\sigma_2+\sigma_1^2(\tilde\rho^2-\rho^2)/\{\sigma_2^2(1-\rho^2)\}=0$; the root with $\sigma_3\ge0$ is $\gamma=\frac{\sigma_1}{\sigma_2}\{\tilde\rho-\rho\sqrt{(1-\tilde\rho^2)/(1-\rho^2)}\}$. Multiply by $\beta_2$.
@@ -61,9 +65,13 @@ Remarks on Theorem 4:
 
 ### Interpretation through omitted-variable $R^2$ (Sec. 5.2)
 Decompose $\varepsilon_{ij}=\lambda_jU_i+\varepsilon'_{ij}$, $j=2,3$, with $U_i$ an unobserved **pre-treatment** confounder, sequential ignorability holding given $(U_i,T_i)$, and $\varepsilon'_{ij}\perp U_i$. Define the proportions of previously *unexplained* variance explained by $U$:
-$$R^{2*}_M=1-\frac{\text{Var}(\varepsilon'_{i2})}{\text{Var}(\varepsilon_{i2})},\qquad R^{2*}_Y=1-\frac{\text{Var}(\varepsilon'_{i3})}{\text{Var}(\varepsilon_{i3})},$$
+$$
+R^{2*}_M=1-\frac{\text{Var}(\varepsilon'_{i2})}{\text{Var}(\varepsilon_{i2})},\qquad R^{2*}_Y=1-\frac{\text{Var}(\varepsilon'_{i3})}{\text{Var}(\varepsilon_{i3})},
+$$
 and of the *original* variance: $\tilde R^2_M=(1-R^2_M)R^{2*}_M$, $\tilde R^2_Y=(1-R^2_Y)R^{2*}_Y$, where $R^2_M,R^2_Y$ are the $R^2$ of regressions (12), (13). (The tilde versions are bounded above by $\text{Var}(\varepsilon_{i2})/\text{Var}(M_i)$ and $\text{Var}(\varepsilon_{i3})/\text{Var}(Y_i)$.) Then
-$$\rho^2=R^{2*}_MR^{2*}_Y=\frac{\tilde R^2_M\tilde R^2_Y}{(1-R^2_M)(1-R^2_Y)},\qquad \rho=\text{sgn}(\lambda_2\lambda_3)R^*_MR^*_Y.$$
+$$
+\rho^2=R^{2*}_MR^{2*}_Y=\frac{\tilde R^2_M\tilde R^2_Y}{(1-R^2_M)(1-R^2_Y)},\qquad \rho=\text{sgn}(\lambda_2\lambda_3)R^*_MR^*_Y.
+$$
 So the analyst specifies the two $R^2$ values and the sign of $\lambda_2\lambda_3$. This is the mediation counterpart of the partial-$R^2$ parameterisation in [[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]] (cf. Imbens 2003).
 
 ### Extensions (Sec. 5.3, Appendix E)

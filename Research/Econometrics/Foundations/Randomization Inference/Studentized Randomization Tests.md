@@ -34,7 +34,9 @@ aliases:
 ## Overview
 
 Recall (from [[Sharp vs Weak Null Hypotheses]]) the weak null $H_{0\text N}(C,x): C\bar Y = x$. The estimator $\hat{\bar Y}=(\hat{\bar Y}(1),\dots,\hat{\bar Y}(J))^{\mathsf T}$ of arm means satisfies $N^{1/2}(\hat{\bar Y}-\bar Y)\xrightarrow{d}\mathcal N(0_J,V)$ with $V = D - S \preceq D$, where $D=\text{diag}\{S(1,1)/p_1,\dots,S(J,J)/p_J\}$. The true $V$ depends on the **unestimable** cross-arm covariances $S(j,k)$, $j\ne k$; but the diagonal "Neyman" estimator
-$$ \hat D = N\,\text{diag}\{\hat S(1,1)/N_1,\dots,\hat S(J,J)/N_J\}\xrightarrow{p} D \succeq V $$
+$$
+\hat D = N\,\text{diag}\{\hat S(1,1)/N_1,\dots,\hat S(J,J)/N_J\}\xrightarrow{p} D \succeq V
+$$
 is **conservative** (it over-estimates the true variance). Studentizing by $C\hat D C^{\mathsf T}$ is what makes the FRT robust to variance heterogeneity.
 
 **Proposition 4 (the criterion).** The FRT with statistic $T$ controls type I error at any level for $H_{0\text N}(C,x)$ if, under the null, the **sampling** distribution of $T$ is **stochastically dominated by** its **randomization** distribution $T_\pi\mid W$ (written $T \le_{\text{st}} T_\pi\mid W$). A statistic with this property is called **proper**. The whole game is to find a $T$ that is proper; $X^2$ is.
@@ -42,18 +44,26 @@ is **conservative** (it over-estimates the true variance). Studentizing by $C\ha
 ## Main Content
 
 > [!definition] The studentized statistic $X^2$
-> $$ X^2 \;=\; N\,(C\hat{\bar Y}-x)^{\mathsf T}\,(C\hat D C^{\mathsf T})^{-1}\,(C\hat{\bar Y}-x). $$
+> $$
+> X^2 \;=\; N\,(C\hat{\bar Y}-x)^{\mathsf T}\,(C\hat D C^{\mathsf T})^{-1}\,(C\hat{\bar Y}-x).
+> $$
 > A Wald-type quadratic form using the **conservative robust** covariance estimator $C\hat D C^{\mathsf T}$ for $N^{1/2}(C\hat{\bar Y}-x)$. In the treatment-control case ($C=(1,-1)$) it reduces to the squared studentized ATE,
-> $$ X^2 = \frac{\hat\tau^2}{\hat S(1,1)/N_1 + \hat S(2,2)/N_2} = t^2, $$
+> $$
+> X^2 = \frac{\hat\tau^2}{\hat S(1,1)/N_1 + \hat S(2,2)/N_2} = t^2,
+> $$
 > i.e. the square of Neyman's ATE estimate over its (heteroscedasticity-robust) standard error.
 
 ^def-x2
 
 > [!theorem] Theorem 1 — $X^2$ is proper (dual validity)
 > Under Assumption 1, the **sampling** distribution satisfies, under $H_{0\text N}(C,x)$,
-> $$ X^2 \xrightarrow{d} \sum_{j=1}^m a_j\,\xi_j^2,\qquad a_j\in[0,1], $$
+> $$
+> X^2 \xrightarrow{d} \sum_{j=1}^m a_j\,\xi_j^2,\qquad a_j\in[0,1],
+> $$
 > a weighted sum of independent $\chi_1^2$ variates with weights at most 1. Under the stronger Assumption 2, with $\pi\sim\text{Unif}(\Pi_N)$, the **randomization** distribution satisfies
-> $$ X^2_\pi\mid W \xrightarrow{d} \chi_m^2 \quad\text{almost surely}. $$
+> $$
+> X^2_\pi\mid W \xrightarrow{d} \chi_m^2 \quad\text{almost surely}.
+> $$
 > Because $\chi_m^2 = \sum_{j=1}^m \xi_j^2$ stochastically **dominates** $\sum_j a_j\xi_j^2$ (weights $a_j\le 1$), the FRT with $X^2$ **asymptotically conservatively controls type I error** under the weak null. Combined with [[Fisher Randomization Test and the Sharp Null|finite-sample exactness under the sharp null]], $X^2$ is robust on **two classes of nulls**.
 
 ^thm-x2-proper

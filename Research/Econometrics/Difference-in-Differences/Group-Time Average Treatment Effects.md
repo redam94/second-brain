@@ -44,13 +44,17 @@ In the canonical two-period setup the target is $ATT = \mathbb{E}[Y_2(2) - Y_2(0
 
 > [!definition] Potential outcomes (multi-stage adoption)
 > Combining Robins' dynamic potential outcomes with Heckman et al.'s multi-stage adoption: $Y_{i,t}(0)$ = untreated potential outcome (never participates through $\mathcal{T}$); $Y_{i,t}(g)$ = potential outcome if first treated in period $g$. Observed and potential outcomes link via
-> $$ Y_{i,t} = Y_{i,t}(0) + \sum_{g=2}^{\mathcal{T}} \big(Y_{i,t}(g) - Y_{i,t}(0)\big)\cdot G_{i,g}. \tag{2.1}$$
+> $$
+> Y_{i,t} = Y_{i,t}(0) + \sum_{g=2}^{\mathcal{T}} \big(Y_{i,t}(g) - Y_{i,t}(0)\big)\cdot G_{i,g}. \tag{2.1}
+> $$
 > We observe exactly one potential-outcome path per unit. **Assumption 1 (Irreversibility):** $D_1 = 0$ a.s., and $D_{t-1}=1 \Rightarrow D_t = 1$ a.s. (staggered adoption — units never "forget" treatment). **Assumption 2 (Random sampling):** the panel $\{Y_{i,1},\dots,Y_{i,\mathcal{T}}, X_i, D_{i,1},\dots,D_{i,\mathcal{T}}\}_{i=1}^n$ is iid (results extend to repeated cross-sections, Appendix B). The unit index $i$ is suppressed henceforth.
 > ^potential-outcomes
 
 > [!definition] The group-time average treatment effect
 > The main building block is
-> $$ ATT(g,t) = \mathbb{E}[Y_t(g) - Y_t(0) \mid G_g = 1], $$
+> $$
+> ATT(g,t) = \mathbb{E}[Y_t(g) - Y_t(0) \mid G_g = 1],
+> $$
 > the average treatment effect at period $t$ among units first treated in period $g$. It places **no restriction** on (a) heterogeneity across groups, (b) the timing $g$, or (c) how effects evolve over $t$. The family $\{ATT(g,t)\}$ can therefore be read directly for heterogeneity or aggregated to answer: *(a)* overall effect of participating by $\mathcal{T}$; *(b)* across-group heterogeneity; *(c)* effects by length of exposure $e = t-g$ (event study); *(d)* how effects evolve over calendar time. In the 2x2 case $ATT(g,t)$ collapses to the canonical ATT.
 > ^attgt-def
 

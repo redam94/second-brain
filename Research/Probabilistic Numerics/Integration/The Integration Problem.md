@@ -40,7 +40,9 @@ The key conceptual move is to notice that although a definite integral such as $
 
 > [!definition] The integration (quadrature) problem
 > Given an integrand $f:\mathcal X\to\mathbb R$ and a measure $\nu$ on the domain $\mathcal X$ (in the univariate case usually a bounded interval $[a,b]\subset\mathbb R$), compute
-> $$ F \;=\; \int_{\mathcal X} f(x)\,\nu(\mathrm dx) \;\in\;\mathbb R. $$
+> $$
+> F \;=\; \int_{\mathcal X} f(x)\,\nu(\mathrm dx) \;\in\;\mathbb R.
+> $$
 > Here $\nu$ may be the Lebesgue measure ($\nu(\mathrm dx)=\mathrm dx$, giving $\int_a^b f(x)\,\mathrm dx$) or a probability measure (e.g. a prior $p(x)$, in which case $F=\mathbb E_\nu[f]$). The algorithm may only access $f$ through a finite set of **evaluations** $Y:=[f(x_1),\dots,f(x_N)]$ at **nodes** $X:=[x_1,\dots,x_N]$.
 > ^def-integration-problem
 
@@ -51,18 +53,24 @@ The key conceptual move is to notice that although a definite integral such as $
 The integrand of the running example $f(x)=\exp(-(\sin 3x)^2-x^2)$ can be evaluated to machine precision in nanoseconds using only atomic operations (`exp`, `sin`, `+`, `\times`). Yet $F=\int_{-3}^{3}f(x)\,\mathrm dx$ has no elementary antiderivative and no atomic operation returns it. Despite the formal clarity of $f$, the number $F$ is only accessible through further computation — hence the epistemic uncertainty.
 
 Because $f>0$ here, $F>0$; and since $f(x)\le g(x):=\exp(-x^2)$ for all $x$, we have the a priori bounds
-$$ 0 < F < \int_{-\infty}^{\infty} g(x)\,\mathrm dx = \sqrt\pi. $$
+$$
+0 < F < \int_{-\infty}^{\infty} g(x)\,\mathrm dx = \sqrt\pi.
+$$
 Such analytic bounds already allow a *proper prior measure* over $F$ (e.g. $p(F)=\mathcal U_{(0,\sqrt\pi)}$), the first hint that inference is available. Collecting evaluations $Y$ related to $F$ through a likelihood yields a posterior $p(F\mid Y)$ that concentrates on the true value.
 
 ### Classical rules as weighted sums
 
 Almost all classical quadrature rules are **linear** in the evaluations:
-$$ \hat F \;=\; Q(f) \;=\; \sum_{i=1}^{N} w_i\, f(x_i), $$
+$$
+\hat F \;=\; Q(f) \;=\; \sum_{i=1}^{N} w_i\, f(x_i),
+$$
 differing only in their choice of nodes $X$ and weights $w$. The trapezoidal rule, Simpson's/Kepler's rule, Gauss and Clenshaw–Curtis rules all take this form. A central thesis of Part II is that each such rule is the **posterior mean of a Bayesian quadrature method under a specific Gaussian-process prior** — classical quadrature is *contained* in [[Bayesian Quadrature]] as a set of special cases (see [[Classical Quadrature as Inference]]).
 
 > [!definition] The two ingredients of a probabilistic quadrature method
 > **(1) A model** $\mathcal M := p(F,Y)$: a joint probability measure over the integral $F$ and the data $Y=[f(x_1),\dots,f(x_N)]$. Assuming sufficient regularity it factors as a prior and likelihood through the integrand $f$ as latent variable (using that $F$ and $Y$ are conditionally independent given $f$):
-> $$ p(F,Y) = \int p(F\mid f)\,p(Y\mid f)\,\mathrm dp(f), \qquad p(F\mid Y)=\int p(F\mid f)\,\mathrm dp(f\mid Y). $$
+> $$
+> p(F,Y) = \int p(F\mid f)\,p(Y\mid f)\,\mathrm dp(f), \qquad p(F\mid Y)=\int p(F\mid f)\,\mathrm dp(f\mid Y).
+> $$
 > **(2) A design rule** governing the choice of nodes $X$. In general a function of the model $\mathcal M$, previous choices $\{x_j\}_{j<i}$, and previously collected data $Y_{<i}$. If it uses $Y_{<i}$ it is **adaptive / closed-loop**; if it depends only on the model it is **non-adaptive / open-loop**.
 > ^def-two-ingredients
 
@@ -75,11 +83,15 @@ One might wish to encode maximal prior information. But an agent's model of the 
 ### Contrast: Monte Carlo
 
 Monte Carlo (MC) is a non-probabilistic (frequentist) but *stochastic* route. With a sampling measure $p(x)>0$ wherever $f(x)\neq0$ and i.i.d. draws $x_i\sim p$, the importance-sampling estimator is
-$$ \hat F := \frac1N\sum_{i=1}^N w(x_i),\qquad w(x):=f(x)/p(x). $$
+$$
+\hat F := \frac1N\sum_{i=1}^N w(x_i),\qquad w(x):=f(x)/p(x).
+$$
 
 > [!theorem] Lemma 9.2 (Monte Carlo is unbiased with $O(N^{-1/2})$ rate)
 > If $F$ is integrable, $\hat F$ is unbiased, $\mathbb E[\hat F]=F$, with variance
-> $$ \operatorname{var}(\hat F) = \tfrac1N\operatorname{var}_p(w), $$
+> $$
+> \operatorname{var}(\hat F) = \tfrac1N\operatorname{var}_p(w),
+> $$
 > assuming $\operatorname{var}_p(w)$ exists. Hence the standard deviation (root-mean-square error) drops as $\mathcal O(N^{-1/2})$.
 > ^thm-mc-rate
 
@@ -91,7 +103,9 @@ MC converts a deterministic-but-unknown number into a *random* one, introducing 
 
 > [!example] The running univariate integrand
 > The whole of Part II uses
-> $$ f(x)=\exp\!\big(-(\sin 3x)^2 - x^2\big),\qquad F=\int_{-3}^{3} f(x)\,\mathrm dx. $$
+> $$
+> f(x)=\exp\!\big(-(\sin 3x)^2 - x^2\big),\qquad F=\int_{-3}^{3} f(x)\,\mathrm dx.
+> $$
 > $f$ is smooth and strictly positive; it is bounded above by the Gaussian $g(x)=\exp(-x^2)$, giving $0<F<\sqrt\pi$ before any evaluation. This can be read either as integrating $f$ against Lebesgue measure on $[-3,3]$, or as integrating $\exp(-(\sin3x)^2)$ against the Gaussian measure $\nu(x)=\exp(-x^2)$. Both readings are used depending on which prior/measure pairing yields tractable Bayesian-quadrature integrals.
 
 > [!example] Adaptive vs non-adaptive design

@@ -50,15 +50,21 @@ Lindley works with an experiment $\mathcal{E}=\{\mathbf{X},\mathcal{B},\Theta,P\
 
 > [!definition] Definition 1 & 2: Information provided by an experiment (Lindley 1956, Eqs. 6–7)
 > The information provided by experiment $\mathcal{E}$ with prior $p(\theta)$ **when the observation is $x$** is
-> $$\mathcal{I}(\mathcal{E},p(\theta),x) = \mathcal{I}_1(x) - \mathcal{I}_0.$$
+> $$
+> \mathcal{I}(\mathcal{E},p(\theta),x) = \mathcal{I}_1(x) - \mathcal{I}_0.
+> $$
 > The **average information provided by the experiment** (Definition 2) averages over outcomes via $p(x)$:
-> $$\boxed{\;\mathcal{I}(\mathcal{E},p(\theta)) = E_x\!\left[\mathcal{I}_1(x) - \mathcal{I}_0\right] = E_x\!\left[\int p(\theta\mid x)\log p(\theta\mid x)\,d\theta\right] - \int p(\theta)\log p(\theta)\,d\theta.\;}$$
+> $$
+> \boxed{\;\mathcal{I}(\mathcal{E},p(\theta)) = E_x\!\left[\mathcal{I}_1(x) - \mathcal{I}_0\right] = E_x\!\left[\int p(\theta\mid x)\log p(\theta\mid x)\,d\theta\right] - \int p(\theta)\log p(\theta)\,d\theta.\;}
+> $$
 > This is exactly the modern **expected information gain** $\mathrm{H}[p(\theta)]-\mathbb{E}_x\mathrm{H}[p(\theta\mid x)]$ — see [[Expected Information Gain]].
 ^def-average-info
 
 > [!theorem] Equivalent forms (Lindley 1956, Eqs. 8–11)
 > The average information has several equivalent expressions, including the **symmetric joint form**
-> $$\mathcal{I}(\mathcal{E},p(\theta)) = \iint p(x,\theta)\log\frac{p(x,\theta)}{p(x)p(\theta)}\,dx\,d\theta = E_\theta E_x\log\frac{p(\theta\mid x)}{p(\theta)} = E_x E_\theta\log\frac{p(x\mid\theta)}{p(x)},$$
+> $$
+> \mathcal{I}(\mathcal{E},p(\theta)) = \iint p(x,\theta)\log\frac{p(x,\theta)}{p(x)p(\theta)}\,dx\,d\theta = E_\theta E_x\log\frac{p(\theta\mid x)}{p(\theta)} = E_x E_\theta\log\frac{p(x\mid\theta)}{p(x)},
+> $$
 > which manifestly shows the **symmetry between $x$ and $\theta$** (it is the mutual information $I(\theta;x)$) and its **invariance under one-to-one reparameterization of $\Theta$**. Lindley notes this expression "occurs in Shannon's theory for the rate of transmission along a channel." (The single-outcome $\mathcal{I}_1(x)-\mathcal{I}_0$ is *not* invariant; the average is.)
 ^thm-equiv-forms
 
@@ -103,17 +109,23 @@ This is the seed of all of [[Bayesian Experimental Design - Overview|Bayesian op
 
 > [!example] Normal experiment — smaller variance is more informative (§6, Eq. 19)
 > For $\mathcal{E}(\sigma)$ with $x\sim\mathcal{N}(\theta,\sigma^2)$, Lindley shows $\mathcal{E}(\sigma_1)>\mathcal{E}(\sigma_2)$ when $\sigma_1<\sigma_2$ (smaller-variance experiment more informative for *all* priors), via the stochastic transformation $x_2'=x_1+u$. With a normal prior $\mathcal{N}(\mu,\tau^2)$:
-> $$\mathcal{I}(\mathcal{E}(\sigma),p_\tau) = \tfrac12\log\!\left(1+\tau^2/\sigma^2\right), \qquad j_n = \tfrac12\log\!\left(1+ n\tau^2/\sigma^2\right).$$
+> $$
+> \mathcal{I}(\mathcal{E}(\sigma),p_\tau) = \tfrac12\log\!\left(1+\tau^2/\sigma^2\right), \qquad j_n = \tfrac12\log\!\left(1+ n\tau^2/\sigma^2\right).
+> $$
 > The $n$-sample formula illustrates Theorem 4 (concave, increasing) and, notably, **$j_n$ grows without limit** — contrast with the usual precision measure $n/\sigma^2$.
 
 > [!example] Multivariate normal — the determinant (D-optimality) criterion (§6)
 > For $k$-dimensional $x\sim\mathcal{N}(\theta,C)$ with prior $\theta\sim\mathcal{N}(\mu,A)$:
-> $$\mathcal{I}(\mathcal{E}(C),p_A) = \tfrac12\log\frac{|A+C|}{|C|}.$$
+> $$
+> \mathcal{I}(\mathcal{E}(C),p_A) = \tfrac12\log\frac{|A+C|}{|C|}.
+> $$
 > Under near-ignorance ($A^{-1}C$ small), comparison reduces approximately to $|C_2|>|C_1|$ — i.e. **design via the determinant of the dispersion matrix**, the criterion later known as **D-optimality** (Lindley notes the determinant criterion was used by Wald). This is the historical bridge from Lindley's measure to classical [[Information-Theoretic Design Objectives|alphabetic optimality]].
 
 > [!example] Sequential sampling = the Wald SPRT (§6, Eqs. 20–21)
 > Stopping when the posterior information first reaches a threshold $\delta$ recovers classical sequential tests. For a binomial dichotomy $\Theta=\{\theta_1,\theta_2\}$, the stopping rule "continue while $1-A<p_n(\theta_1)<A$" is *exactly* a **Wald sequential probability ratio test** of $\theta_1$ vs $\theta_2$:
-> $$\frac{1-A}{A}\,\frac{p(\theta_2)}{p(\theta_1)} < \frac{p(x_1,\dots,x_n\mid\theta_1)}{p(x_1,\dots,x_n\mid\theta_2)} < \frac{A}{1-A}\,\frac{p(\theta_2)}{p(\theta_1)}.$$
+> $$
+> \frac{1-A}{A}\,\frac{p(\theta_2)}{p(\theta_1)} < \frac{p(x_1,\dots,x_n\mid\theta_1)}{p(x_1,\dots,x_n\mid\theta_2)} < \frac{A}{1-A}\,\frac{p(\theta_2)}{p(\theta_1)}.
+> $$
 > For the normal experiment, the optimum sequential scheme is of **fixed sample size** $n\ge(2\pi e\,\sigma^2\tau^2 - \sigma^2 e^{-2\delta})/(\tau^2 e^{-2\delta})$; for repeated **binomial trials** with a Beta prior family $p_{ab}(\theta)\propto\theta^{a-1}(1-\theta)^{b-1}$ (Eq. 22), the stopping boundary is approximately $(a+b)^3=\lambda ab$ (Fig. 2) — formalizing the "common-sense" intuition that repeatedly observing the *same* outcome (e.g. "the sun rises") accumulates more information than a mixture.
 
 ## Connections

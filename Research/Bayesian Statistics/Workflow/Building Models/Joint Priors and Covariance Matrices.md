@@ -102,7 +102,9 @@ on parameters."** Existing notes: [[The Horseshoe Prior]],
 > [!example] The $t_\nu(\mu,\sigma)$ reparameterization (Ch. 5.6, p. 83)
 > Another case where the joint distribution must be thought about. "Here, we prefer to set up the prior
 > in terms of $\nu$, $\mu$, and
-> $$\tau = \sigma\sqrt{\frac{\nu}{\nu-2}}$$
+> $$
+> \tau = \sigma\sqrt{\frac{\nu}{\nu-2}}
+> $$
 > **to account for the standard deviation of the $t$ distribution being a function of both $\nu$ as
 > well as $\sigma$.** Even though $\sigma$ is the scale parameter in the conventional expression of the
 > $t$ distribution, **there is no need to set up a prior on that space.**"
@@ -166,7 +168,9 @@ Greenland (2001a, 2010).
 > ordinary, but it is also often what we want to estimate.**"
 
 > [!definition] The scale/correlation decomposition (Eq. 5.3, Ch. 5.6, p. 84)
-> $$\Sigma = \text{Diag}(\sigma_1,\dots,\sigma_K)\; \Omega\; \text{Diag}(\sigma_1,\dots,\sigma_K)$$
+> $$
+> \Sigma = \text{Diag}(\sigma_1,\dots,\sigma_K)\; \Omega\; \text{Diag}(\sigma_1,\dots,\sigma_K)
+> $$
 > for a $K \times K$ covariance matrix, where $\Omega$ is the correlation matrix.
 >
 > **The $\sigma$ parameters are ordinary scale parameters** — "since each $\sigma_k$ can be set

@@ -42,7 +42,9 @@ aliases:
 ^thm-expected-counts
 
 > [!theorem] Baum-Welch reestimation formulas (eqs 40a-c)
-> $$\bar\pi_i=\gamma_1(i),\qquad\bar a_{ij}=\frac{\sum_{t=1}^{T-1}\xi_t(i,j)}{\sum_{t=1}^{T-1}\gamma_t(i)},\qquad\bar b_j(k)=\frac{\sum_{t:\,O_t=v_k}\gamma_t(j)}{\sum_{t=1}^T\gamma_t(j)}.$$
+> $$
+> \bar\pi_i=\gamma_1(i),\qquad\bar a_{ij}=\frac{\sum_{t=1}^{T-1}\xi_t(i,j)}{\sum_{t=1}^{T-1}\gamma_t(i)},\qquad\bar b_j(k)=\frac{\sum_{t:\,O_t=v_k}\gamma_t(j)}{\sum_{t=1}^T\gamma_t(j)}.
+> $$
 > Baum et al. proved that either (1) the current model $\lambda$ is a critical point of the likelihood ($\bar\lambda=\lambda$), or (2) $P(O\mid\bar\lambda)>P(O\mid\lambda)$. Iterating converges to a critical point, a **maximum-likelihood estimate**; "the forward-backward algorithm leads to local maxima only" and the likelihood surface has many local maxima.
 ^thm-baum-welch
 

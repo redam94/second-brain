@@ -13,7 +13,7 @@ aliases:
 date_ingested: 2026-04-09
 date_updated: 2026-06-29
 folder: "Bayesian Statistics/Advanced Models"
-doc_type: concept
+doc_type: tutorial
 source: "[[raw/Baby Births Modelling with HSGPs]]"
 source_location: "raw/Baby Births Modelling with HSGPs"
 depends_on:

@@ -46,13 +46,17 @@ The intercept must be precise so the model predicts the mean outcome (continuous
 
 > [!theorem] Criterion B1: binary outcome (Fig 1, p. 9)
 > The approximate 95% CI for the overall proportion $\phi$ is $\hat\phi \pm 1.96\sqrt{\hat\phi(1-\hat\phi)/n}$. The absolute margin of error is $\delta = 1.96\sqrt{\hat\phi(1-\hat\phi)/n}$. Solving for $n$:
-> $$n = \left(\frac{1.96}{\delta}\right)^2 \hat\phi\,(1-\hat\phi).$$
+> $$
+> n = \left(\frac{1.96}{\delta}\right)^2 \hat\phi\,(1-\hat\phi).
+> $$
 > **Worked values** ($\delta = 0.05$): $\phi=0.5$ gives $n = (1.96/0.05)^2 \times 0.25 = 384.2$, so **385** participants (about $385\times0.5 = 193$ with the outcome), targeting CI 0.45-0.55. $\phi=0.1$ gives **139** and $\phi=0.2$ gives **246** (p. 2).
 ^fig1-binary
 
 > [!theorem] Criterion T1: time-to-event outcome (Fig 1, p. 9)
 > Assume an exponential survival model (constant event rate $\lambda$). The cumulative incidence at time $t$ is $F(t) = 1-\exp(-\hat\lambda t)$, with $\hat\lambda$ = events per person-year. The variance of $\hat\lambda$ is $\hat\lambda/T$, where $T$ = total person-years of follow-up. The approximate 95% CI for $F(t)$ is
-> $$1-\exp\!\left(-\left(\hat\lambda \pm 1.96\sqrt{\hat\lambda/T}\right)t\right).$$
+> $$
+> 1-\exp\!\left(-\left(\hat\lambda \pm 1.96\sqrt{\hat\lambda/T}\right)t\right).
+> $$
 > Prespecify the anticipated $\lambda$ and the key time point $t$, then choose $T$ so that both CI bounds lie within (say) 0.05 of $F(t)$.
 >
 > **Worked value:** $t = 10$ years, $\lambda = 0.10$, so $F(10) = 1-e^{-1} = 0.632$. With $T = 2366$ person-years: $1-\exp(-(0.10 \pm 1.96\sqrt{0.10/2366})\times 10) = 0.582$ to $0.676$. Both bounds are within 0.05 of 0.632 (verified numerically: 0.5821 and 0.6761).
@@ -70,9 +74,13 @@ The intercept must be precise so the model predicts the mean outcome (continuous
 
 > [!theorem] Criterion B2: van Smeden MAPE formula (Fig 2, p. 10)
 > From simulation across many scenarios, van Smeden et al. (2019) found that the main drivers of a model's mean predictive accuracy are $P$, $n$ and $\phi$. Their fitted approximation is
-> $$\ln(\text{MAPE}) = -0.508 - 0.544\ln(n) + 0.259\ln(\phi) + 0.504\ln(P).$$
+> $$
+> \ln(\text{MAPE}) = -0.508 - 0.544\ln(n) + 0.259\ln(\phi) + 0.504\ln(P).
+> $$
 > Rearranged for a target MAPE:
-> $$n = \exp\!\left(\frac{-0.508 + 0.259\ln\phi + 0.504\ln P - \ln(\text{MAPE})}{0.544}\right).$$
+> $$
+> n = \exp\!\left(\frac{-0.508 + 0.259\ln\phi + 0.504\ln P - \ln(\text{MAPE})}{0.544}\right).
+> $$
 > **Conditions:** $\phi \le 0.5$ (if the proportion exceeds 0.5, use $\phi = 1 - $ proportion); $P \le 30$. The formula was originally derived for $\le 12$ parameters and later updated by simulation to $\le 30$. Recommended MAPE $\le 0.050$, lower when wrong decisions are costly.
 >
 > **Worked values:** $\phi=0.30$, $P=10$, MAPE 0.050 gives $n = 460.9$, so **461** participants (about 138 events, EPP **13.8**). MAPE 0.04 gives **695** (about 209 events, EPP **20.8**).
@@ -84,7 +92,9 @@ Software: the interactive Shiny tool `BeyondEPV` (mvansmeden.shinyapps.io/Beyond
 
 > [!theorem] Criterion C2: continuous outcome residual SD (p. 3; supplementary S3)
 > Accurate predictions across the range require the **residual standard deviation** to be estimated precisely. To target a multiplicative error below 10% in the estimated residual SD:
-> $$n = 234 + P.$$
+> $$
+> n = 234 + P.
+> $$
 ^res-sd
 
 *Reconstruction (not in the PDF; S3 holds the authors' derivation):* the 234 matches an exact chi-square CI for a variance. With $\nu = n-P-1$ residual degrees of freedom, the upper 95% bound for $\sigma$ relative to $\hat\sigma$ is $\sqrt{\nu/\chi^2_{0.025,\nu}}$. Requiring this to be $\le 1.1$ (a multiplicative error under 10%) gives $\nu \ge 233$ (checked numerically with `scipy.stats.chi2`), so $n = \nu + P + 1 = 234 + P$. The cruder normal approximation $1.96/\sqrt{2\nu} \le 0.1$ gives only $\nu \gtrsim 192$, because the chi-square bounds are asymmetric. That this reconstruction reproduces 234 exactly is a consistency check, not a quotation of S3.

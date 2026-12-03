@@ -63,7 +63,9 @@ The GDPR's "right to explanation" reflects a sense that deciding about a person 
 #### 4.1.1 The Shapley set as a single contrastive statement (p.7)
 
 People ask for explanations when P is "unexpected" relative to Q. A Shapley explanation is a contrast with outcome $v(D)$ and implicit foil $v(\emptyset)$; locally,
-$$f(x)=\mathbb E(f(x))+\phi_1+\phi_2+\dots+\phi_d,$$
+$$
+f(x)=\mathbb E(f(x))+\phi_1+\phi_2+\dots+\phi_d,
+$$
 so the Shapley values are "a set of answers to the question, 'Why $f(x)$ rather than $\mathbb E(f(x))$?'"
 
 > [!theorem] Claim: The expected-value foil may be unrealisable (§4.1.1, p.7)

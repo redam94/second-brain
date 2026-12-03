@@ -35,12 +35,16 @@ Two technical conditions are needed. They hold automatically for the logistic-mE
 ### One potential outcome (Sec. 3.1)
 
 > [!definition] Tukey factorization for one arm (Eq. 3)
-> $$f_\psi(Y(t),T|X)=f^{obs}(Y(t)|T=t,X)\,f(T=t|X)\cdot\frac{f_\psi(T|Y(t),X)}{f_\psi(T=t|Y(t),X)}.$$
+> $$
+> f_\psi(Y(t),T|X)=f^{obs}(Y(t)|T=t,X)\,f(T=t|X)\cdot\frac{f_\psi(T|Y(t),X)}{f_\psi(T=t|Y(t),X)}.
+> $$
 > The first two factors constitute the identified observed-data density; the last (the **selection function** ratio) is unidentified but interpretable and determines the relation between observed and missing outcome distributions.
 ^def-tukey-one-arm
 
 > [!definition] Condition 1 (integral constraint, Eq. 4)
-> $$\int_{\mathcal Y}f^{obs}(Y(t)|T=t,X)\,\frac{f_\psi(T=1{-}t|Y(t),X)}{f_\psi(T=t|Y(t),X)}\,dY(t)=\frac{f(T=1{-}t|X)}{f(T=t|X)}.$$
+> $$
+> \int_{\mathcal Y}f^{obs}(Y(t)|T=t,X)\,\frac{f_\psi(T=1{-}t|Y(t),X)}{f_\psi(T=t|Y(t),X)}\,dY(t)=\frac{f(T=1{-}t|X)}{f(T=t|X)}.
+> $$
 > Arises by integrating (3) over $Y(t)$ (the odds of being in the other arm must match the marginal odds). It restricts the selection functions usable; it has caused technical difficulty in earlier work (Robins et al. 2000).
 ^cond-integral
 
@@ -52,7 +56,9 @@ Two technical conditions are needed. They hold automatically for the logistic-mE
 Under Conditions 1-2 the joint density is determined by the observed data plus **three unidentified models**: treatment given $Y(1)$ alone, treatment given $Y(0)$ alone, and a copula.
 
 > [!definition] General factorization (Eq. 5)
-> $$f(T,[Y(0),Y(1)]|X)=\Big[f(Y(0)|T{=}0,X)f(T{=}0|X)\tfrac{f(T|Y(0),X)}{f(T{=}0|Y(0),X)}\Big]\Big[f(Y(1)|T{=}1,X)f(T{=}1|X)\tfrac{f(T|Y(1),X)}{f(T{=}1|Y(1),X)}\Big]\frac{c\big(F(Y(0)|T,X),F(Y(1)|T,X)\,\big|\,T,X\big)}{f(T|X)},$$
+> $$
+> f(T,[Y(0),Y(1)]|X)=\Big[f(Y(0)|T{=}0,X)f(T{=}0|X)\tfrac{f(T|Y(0),X)}{f(T{=}0|Y(0),X)}\Big]\Big[f(Y(1)|T{=}1,X)f(T{=}1|X)\tfrac{f(T|Y(1),X)}{f(T{=}1|Y(1),X)}\Big]\frac{c\big(F(Y(0)|T,X),F(Y(1)|T,X)\,\big|\,T,X\big)}{f(T|X)},
+> $$
 > with marginal selection factors $f(T|Y(1),X)$, $f(T|Y(0),X)$ and conditional copula density
 > $c=\dfrac{f(Y(0),Y(1)|T,X)}{f(Y(0)|T,X)f(Y(1)|T,X)}$.
 > Hence the missing outcome given the observed one (Eq. 6):
@@ -68,7 +74,9 @@ Under Conditions 1-2 the joint density is determined by the observed data plus *
 ^thm-marginal-contrast-invariance
 
 *Proof (Appendix A).* It suffices to show $f(Y(t)|T)$ is free of copula parameters. $f(Y(t)|T=t)$ is modelled directly. For $T=1-t$:
-$$f(Y(t)|T{=}1{-}t)=\int f(Y(t),Y(1{-}t)|T{=}1{-}t)\,dY(1{-}t)\propto f(Y(t)|T{=}t)\frac{f(T{=}1{-}t|Y(t))}{f(T{=}t|Y(t))}\int c(\cdot)\,f(Y(1{-}t)|T{=}1{-}t)\,dY(1{-}t),$$
+$$
+f(Y(t)|T{=}1{-}t)=\int f(Y(t),Y(1{-}t)|T{=}1{-}t)\,dY(1{-}t)\propto f(Y(t)|T{=}t)\frac{f(T{=}1{-}t|Y(t))}{f(T{=}t|Y(t))}\int c(\cdot)\,f(Y(1{-}t)|T{=}1{-}t)\,dY(1{-}t),
+$$
 and by the definition of the copula density the integral equals $\int f(Y(1{-}t)|Y(t),T)\,dY(1{-}t)=1$. So the copula integrates out.
 
 > [!theorem] Corollary 1.1 (Bayesian invariance)

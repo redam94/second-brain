@@ -18,7 +18,7 @@ aliases:
   - "Benjamini-Hochberg"
   - "FWER"
   - "q-value"
-doc_type: concept
+doc_type: paper
 source_location: "PMC2907892 (review article)"
 depends_on:
   - "[[Garden of Forking Paths]]"

@@ -36,7 +36,9 @@ Notation: a finite population $U$ is partitioned into $D$ areas of size $N_d$; t
 
 > [!theorem] BLUP and EBLUP under FH (Henderson 1975)
 > $\tilde\delta_d^{\text{BLUP}}=x_d^\top\tilde\beta(A)+\tilde u_d(A)$ with $\tilde u_d=\gamma_d(\hat\delta_d^{\text{DIR}}-x_d^\top\tilde\beta)$, $\gamma_d=A/(A+\psi_d)\in(0,1)$ and $\tilde\beta(A)=\big[\sum_d(A+\psi_d)^{-1}x_dx_d^\top\big]^{-1}\sum_d(A+\psi_d)^{-1}x_d\hat\delta_d^{\text{DIR}}$. Replacing $A$ by a consistent $\hat A$ gives the EBLUP
-> $$\hat\delta_d^{\text{EBLUP}}=\hat\gamma_d\hat\delta_d^{\text{DIR}}+(1-\hat\gamma_d)x_d^\top\hat\beta.$$
+> $$
+> \hat\delta_d^{\text{EBLUP}}=\hat\gamma_d\hat\delta_d^{\text{DIR}}+(1-\hat\gamma_d)x_d^\top\hat\beta.
+> $$
 > If $\hat A$ is an even, translation-invariant function of the data (true for FH, ML, REML), the EBLUP stays unbiased (Kackar-Harville 1984). ^thm-eblup
 
 Interpretation: if $\psi_d\ll\hat A$ the EBLUP is close to the direct estimator; if $\psi_d\gg\hat A$ it is close to the regression-synthetic estimate. Regression is used only where strength must be borrowed.

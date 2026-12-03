@@ -59,7 +59,9 @@ Because these transformations make the model **nonlinear in the parameters**, or
 > **Data form (Sec. 2 intro, p. 2).** Citing Chan & Perry (2017), the paper notes that MMM data come in several forms: daily or weekly, national or geo-level. **Weekly national data is the most commonly used**, and the paper's model is written for it. Geo-level data reappear in Sec. 9 as a way to get more information (Sun et al. 2017). The paper does not try to choose the control variables, since they vary by advertiser and industry; it proposes a general model and estimation method for any MMM.
 >
 > For weekly national data over weeks $t = 1,\dots,T$, with $M$ media channels and $C$ control variables, the response (sales, or log-sales) $y_t$ is modeled as
-> $$ y_t = \tau + \sum_{m=1}^{M} \beta_m \,\text{Hill}\!\left(x^{*}_{t,m};\,\mathcal{K}_m,\mathcal{S}_m\right) + \sum_{c=1}^{C} \gamma_c z_{t,c} + \epsilon_t, $$
+> $$
+> y_t = \tau + \sum_{m=1}^{M} \beta_m \,\text{Hill}\!\left(x^{*}_{t,m};\,\mathcal{K}_m,\mathcal{S}_m\right) + \sum_{c=1}^{C} \gamma_c z_{t,c} + \epsilon_t,
+> $$
 > where
 > - $x^{*}_{t,m} = \text{adstock}(x_{t-L+1,m},\dots,x_{t,m};\,w_m,L)$ is the carryover-transformed spend of channel $m$ (Eq. 1, see [[Carryover (Adstock) Functional Forms]]);
 > - $\text{Hill}(\cdot)$ is the shape/saturation transform with shape (slope) $\mathcal{S}_m$ and half-saturation $\mathcal{K}_m$ (see [[Shape (Saturation) Effects]]);

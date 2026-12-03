@@ -7,7 +7,7 @@ tags:
   - topic/bayesian-statistics
   - topic/discrete-choice
   - type/concept
-  - doc/textbook
+  - doc/tutorial
 date_ingested: 2026-04-09
 raw: "[[raw/Discrete Choice and Random Utility Models]]"
 folder: "Econometrics/Extensions"

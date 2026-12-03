@@ -47,14 +47,26 @@ See [[Shapley Values and SHAP Value Functions#^thm-shapley-axioms]] for the axio
 
 > [!theorem] Result: Shapley values of a linear model with independent features (§3.2, eq. 14-19, p.6)
 > Let $f(x)=\beta_0+\beta_1x_1+\dots+\beta_dx_d$ with independent $X_i$. For any expectation value function and any $S$:
-> $$v_{f,x}(S)=\mathbb E_{X_{\bar S}\mid X_S}[f(x_S,X_{\bar S})] \tag{14}$$
-> $$=f(x_S,\mathbb E[X_{\bar S}]) \tag{15}$$
-> $$=\sum_{j\in S}\beta_jx_j+\sum_{j\in\bar S}\beta_j\mathbb E[X_j]+\beta_0. \tag{16}$$
+> $$
+> v_{f,x}(S)=\mathbb E_{X_{\bar S}\mid X_S}[f(x_S,X_{\bar S})] \tag{14}
+> $$
+> $$
+> =f(x_S,\mathbb E[X_{\bar S}]) \tag{15}
+> $$
+> $$
+> =\sum_{j\in S}\beta_jx_j+\sum_{j\in\bar S}\beta_j\mathbb E[X_j]+\beta_0. \tag{16}
+> $$
 > The marginal contribution of $i\notin S$ is
-> $$\Delta(i,S)=\Big[\sum_{j\in S}\beta_jx_j+\beta_ix_i+\sum_{j\in\overline{S\cup i}}\beta_j\mathbb E[X_j]+\beta_0\Big]-\Big[\sum_{j\in S}\beta_jx_j+\beta_i\mathbb E[X_i]+\sum_{j\in\overline{S\cup i}}\beta_j\mathbb E[X_j]+\beta_0\Big] \tag{17-18}$$
-> $$=\beta_i\,(x_i-\mathbb E[X_i]). \tag{19}$$
+> $$
+> \Delta(i,S)=\Big[\sum_{j\in S}\beta_jx_j+\beta_ix_i+\sum_{j\in\overline{S\cup i}}\beta_j\mathbb E[X_j]+\beta_0\Big]-\Big[\sum_{j\in S}\beta_jx_j+\beta_i\mathbb E[X_i]+\sum_{j\in\overline{S\cup i}}\beta_j\mathbb E[X_j]+\beta_0\Big] \tag{17-18}
+> $$
+> $$
+> =\beta_i\,(x_i-\mathbb E[X_i]). \tag{19}
+> $$
 > Because $\Delta(i,S)$ does not depend on $S$, the weighted average in eq. 3 is the same constant:
-> $$\phi(i)=\beta_i\,(x_i-\mathbb E[X_i]).$$
+> $$
+> \phi(i)=\beta_i\,(x_i-\mathbb E[X_i]).
+> $$
 >
 > **Interpretation (p.6):** "the Shapley value is supported by the common intuition that coefficient size, if variables are appropriately scaled, signals importance in a linear model." Additivity also aligns with additive models in a second way: the games of two models sum to the expectation game of the sum of the models — "reasonable when the models are additive in the first place."
 ^thm-additive-case
@@ -64,9 +76,13 @@ See [[Shapley Values and SHAP Value Functions#^thm-shapley-axioms]] for the axio
 > [!definition] Definition: Alternative attribution ψ satisfying symmetry and dummy but not additivity (§3.2, p.6)
 > Let $U$ be the set of dummy features. Define
 > **As printed (p.6):** "$\psi : \psi(i) = v(i)$ for $i \in U$ and $\psi(i) = \frac{1}{|U|}(v(D) - \sum_{j\in U} v(j))$ where $U$ is the set of dummy features", i.e.
-> $$\psi(i)=v(i)\ \text{ for } i\in U,\qquad \psi(i)=\frac{1}{|U|}\Big(v(D)-\sum_{j\in U}v(j)\Big)\ \text{ otherwise (as printed)}.$$
+> $$
+> \psi(i)=v(i)\ \text{ for } i\in U,\qquad \psi(i)=\frac{1}{|U|}\Big(v(D)-\sum_{j\in U}v(j)\Big)\ \text{ otherwise (as printed)}.
+> $$
 > **Reading consistent with the surrounding text:** dummies keep their (zero) stand-alone value and the remainder is split **equally** among the *non-dummy* features, so the intended normaliser is $|D\setminus U|$:
-> $$\psi(i)=\frac{1}{|D\setminus U|}\Big(v(D)-\sum_{j\in U}v(j)\Big),\quad i\notin U.$$
+> $$
+> \psi(i)=\frac{1}{|D\setminus U|}\Big(v(D)-\sum_{j\in U}v(j)\Big),\quad i\notin U.
+> $$
 > (Why $1/|U|$ looks like a typo: the authors say "any feature which did not satisfy $\beta_i(x_i-\mathbb E[X_i])=0$ would get the same attribution", an equal split over non-dummies; with the printed $1/|U|$ the attributions would not sum to $v(D)$ unless $|U|=|D\setminus U|$, breaking efficiency. The source does not comment on it.)
 >
 > **Consequence for linear models:** with the expectation value function, every non-dummy feature receives the same attribution, whatever its coefficient or deviation from the mean. "In this sense the additivity constraint seems necessary for a game-based feature attribution to provide any meaningful quantities about an additive model." Under an interventional interpretation — using attributions "to assess which data changes produce the largest model prediction change" — equal splitting "is not a helpful property".
@@ -78,12 +94,22 @@ See [[Shapley Values and SHAP Value Functions#^thm-shapley-axioms]] for the axio
 
 > [!theorem] Result: Equal attribution in a zero-centred product model (§3.2, eq. 20-23, p.6)
 > Let $f(x)=\prod_{j=1}^d x_j$ (printed as $\Pi_{j=1}^d x_d$), with the $X_j$ **independent and centred at 0**. For any $S$:
-> $$v_{f,x}(S)=\mathbb E[f(X_S,X_{\bar S})\mid X_S=x_S] \tag{20}$$
-> $$=\mathbb E\Big[\prod_{j=1}^d X_j\,\Big|\,X_S=x_S\Big] \tag{21}$$
-> $$=\prod_{j=1}^d\mathbb E[X_j\mid X_S=x_S] \tag{22}$$
-> $$=\Big(\prod_{j\in S}x_j\Big)\Big(\prod_{j\in\bar S}\mathbb E[x_j]\Big), \tag{23}$$
+> $$
+> v_{f,x}(S)=\mathbb E[f(X_S,X_{\bar S})\mid X_S=x_S] \tag{20}
+> $$
+> $$
+> =\mathbb E\Big[\prod_{j=1}^d X_j\,\Big|\,X_S=x_S\Big] \tag{21}
+> $$
+> $$
+> =\prod_{j=1}^d\mathbb E[X_j\mid X_S=x_S] \tag{22}
+> $$
+> $$
+> =\Big(\prod_{j\in S}x_j\Big)\Big(\prod_{j\in\bar S}\mathbb E[x_j]\Big), \tag{23}
+> $$
 > which, since $\mathbb E[X_j]=0$, "is always 0 unless $S=D$". Hence
-> $$\phi(i)=\frac1d f(x)\quad\text{for every feature } i,$$
+> $$
+> \phi(i)=\frac1d f(x)\quad\text{for every feature } i,
+> $$
 > "regardless of the value $x_i$. Even if, for instance, the magnitude of one of the variables is much higher than the other." The property "will, in fact, hold for all multiplicative functions of independently distributed, zero-centered data."
 >
 > **Proof sketch.** $\Delta(i,S)=0$ unless $S\cup i=D$, i.e. $S=D\setminus\{i\}$, where $\Delta(i,D\setminus i)=f(x)-0$. In eq. 3 this single term has weight $\frac{(d-1)!\,0!}{d!}=\frac1d$.

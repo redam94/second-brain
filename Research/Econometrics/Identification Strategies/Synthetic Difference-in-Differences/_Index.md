@@ -9,7 +9,7 @@ tags:
   - topic/synthetic-control
 date_ingested: 2026-09-18
 folder: "Econometrics/Identification Strategies/Synthetic Difference-in-Differences"
-parent: "[[Econometrics/Identification Strategies/_Index|Identification Strategies]]"
+parent: "[[Research/Econometrics/Identification Strategies/_Index|Identification Strategies]]"
 ---
 
 # Synthetic Difference-in-Differences - Index

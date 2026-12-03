@@ -54,9 +54,13 @@ This note covers the last part of §3 (p.6), "The problem with the symmetry axio
 > [!theorem] The reply (Janzing et al., p.6)
 > 1. **It makes intuitive sense.** "the value $x_j$ that is farther from its mean contributes more to the fact that $f(x_1,x_2)$ deviates from its mean." If $x_1=\mathbb E[X_1]$ exactly, "we would certainly say that $x_1$ does not contribute to the deviation from the mean at all." The authors therefore do not follow Sundararajan & Najmi in treating this as a problem.
 > 2. **The axiom holds where it applies.** Symmetry holds for Shapley values *of the binary function* defined by including or excluding features. Define
-> $$\tilde g(z_1,z_2):=\mathbb E\big[f(x_T,X_{\bar T})\big],\qquad T=\{j:z_j=1\}.$$
+> $$
+> \tilde g(z_1,z_2):=\mathbb E\big[f(x_T,X_{\bar T})\big],\qquad T=\{j:z_j=1\}.
+> $$
 > This $\tilde g$ is **not symmetric** in $z_1,z_2$, since
-> $$\tilde g(1,0)=x_1+\mathbb E[X_2]\;\neq\;\tilde g(0,1)=x_2+\mathbb E[X_1]$$
+> $$
+> \tilde g(1,0)=x_1+\mathbb E[X_2]\;\neq\;\tilde g(0,1)=x_2+\mathbb E[X_1]
+> $$
 > whenever $p\neq q$ (here $3+q$ vs $3+p$). Unequal credit for an asymmetric $\tilde g$ is what symmetry *requires*.
 ^thm-symmetry-reply
 
@@ -82,7 +86,9 @@ So $\phi_1=\tfrac12(1-p)+\tfrac12(1-p)=1-p$ and $\phi_2=1-q$ by eq. (2), and com
 
 > [!theorem] Generalisation: additive models with marginal dropping (derived here, not in the paper)
 > Let $f(x)=\sum_j h_j(x_j)$ be additive, with $f_T$ defined by marginal expectations (eq. 4). Then
-> $$\tilde g(T)=\sum_{j\in T}h_j(x_j)+\sum_{j\notin T}\mathbb E\,h_j(X_j),\qquad C(j\mid T)=h_j(x_j)-\mathbb E\,h_j(X_j)\ \text{for every }T,$$
+> $$
+> \tilde g(T)=\sum_{j\in T}h_j(x_j)+\sum_{j\notin T}\mathbb E\,h_j(X_j),\qquad C(j\mid T)=h_j(x_j)-\mathbb E\,h_j(X_j)\ \text{for every }T,
+> $$
 > so $\phi_j=h_j(x_j)-\mathbb E\,h_j(X_j)$. In the linear case, $h_j(x_j)=\alpha_jx_j$, this gives $\phi_j=\alpha_j(x_j-\mathbb EX_j)$, the ground truth used in §4.2. The induced game is symmetric in $i,j$ if and only if $h_i(x_i)-\mathbb Eh_i(X_i)=h_j(x_j)-\mathbb Eh_j(X_j)$. A symmetric $f$ ($h_i=h_j$, $x_i=x_j$) therefore gets equal credit **only if** $\mathbb Eh_i(X_i)=\mathbb Eh_j(X_j)$, i.e. only if the two inputs share the relevant mean. With independent features, conditional dropping (eq. 3) gives the same game, which is why the paper says the objection applies "regardless" of which definition is used. With dependent features the conditional game is generally **not** additive, even for additive $f$, because $\mathbb E[h_k(X_k)\mid X_T=x_T]$ then depends on $x_T$. That is the mechanism behind [[Janzing 2020 - Irrelevant-Feature Example and Failure of Sensitivity|Lemma 1]].
 ^thm-additive-marginal-game
 

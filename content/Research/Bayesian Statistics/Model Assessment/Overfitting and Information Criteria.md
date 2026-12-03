@@ -19,7 +19,7 @@ aliases:
   - "Information criteria"
   - "Regularization"
   - "KL divergence"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.9:267-290"
 depends_on:
   - "[[Linear Models in Statistical Rethinking]]"

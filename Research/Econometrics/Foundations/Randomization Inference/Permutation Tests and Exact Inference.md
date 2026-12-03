@@ -65,7 +65,9 @@ Wu & Ding stress the conceptual difference from the FRT. The classical permutati
 ## Examples
 
 **Monte Carlo permutation $p$-value.** With $N=20$ and $\binom{20}{10}=184{,}756$ possible label splits, full enumeration is fine, but for $N=50$ it is astronomical. Instead draw $B=10{,}000$ random permutations $\pi^{(1)},\dots,\pi^{(B)}$, compute $T_{\pi^{(b)}}$ for each, and estimate
-$$ \hat p = \frac{1 + \sum_{b=1}^{B}\mathbf 1\!\left(T_{\pi^{(b)}}\ge T\right)}{1+B}. $$
+$$
+\hat p = \frac{1 + \sum_{b=1}^{B}\mathbf 1\!\left(T_{\pi^{(b)}}\ge T\right)}{1+B}.
+$$
 The "+1" (counting the observed assignment) keeps the test valid. With $B=10{,}000$, a true $p=0.05$ is estimated with standard error $\approx\sqrt{0.05\cdot0.95/10000}\approx 0.0022$. Wu & Ding use $10^4$ Monte Carlo draws for their applied $p$-values and $2500$ permutations per run in simulations.
 
 ## Connections

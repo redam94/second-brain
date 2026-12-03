@@ -154,7 +154,9 @@ aliases:
 
 > [!definition] The CLT calculation (Ch. 11.6, pp. 203-204)
 > Assuming finite mean and variance and $S$ independent draws, the estimate of $E(\theta)$ is approximately
-> $$\text{normal}\!\left(\hat\theta,\ \hat\sigma_\theta/\sqrt{S}\right)$$
+> $$
+> \text{normal}\!\left(\hat\theta,\ \hat\sigma_\theta/\sqrt{S}\right)
+> $$
 >
 > "**Given any $\hat\theta$ and $\hat\sigma_\theta$: if $S = 100$, the uncertainty is 10% of the posterior
 > scale**, which would often be sufficient for initial experiments; **if $S = 10{,}000$, the uncertainty is 1%

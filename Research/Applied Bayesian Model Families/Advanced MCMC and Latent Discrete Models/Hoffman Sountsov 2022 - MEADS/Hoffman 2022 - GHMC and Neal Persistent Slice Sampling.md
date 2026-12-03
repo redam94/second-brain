@@ -39,14 +39,18 @@ Notation: target $p(\theta)$ unnormalised on $\mathbb R^D$; momentum $m$ with $p
 > [!definition] Generalized HMC (Horowitz 1991), eq. 1 and following text
 > Each iteration: (1) partially update momentum $m\sim\mathcal N(m\sqrt{1-\alpha},\alpha I)$ with $\alpha\in(0,1]$. This leaves $\mathcal N(0,I)$ invariant, since it adds variance $\alpha$ to variance $1-\alpha$. (2) Propose by one or more leapfrog steps followed by momentum negation and accept with the usual Metropolis ratio. (3) Unconditionally negate the momentum: after an accepted move this undoes the earlier negation; after a rejection it makes the chain "bounce" and reverse, preventing the chain from undoing progress. With $\alpha=1$ this is ordinary one-step HMC.
 > In the limit of small $\epsilon,\alpha$ with one leapfrog step per iteration all proposals are accepted and the dynamics simulate underdamped Langevin
-> $$d\theta=m\,dt,\qquad dm=(\nabla\log p(\theta)-\gamma m)\,dt+\sqrt{2\gamma}\,dW(t),\qquad \gamma=\frac{\alpha}{2\epsilon}.$$
+> $$
+> d\theta=m\,dt,\qquad dm=(\nabla\log p(\theta)-\gamma m)\,dt+\sqrt{2\gamma}\,dW(t),\qquad \gamma=\frac{\alpha}{2\epsilon}.
+> $$
 ^def-ghmc
 
 (The relation $\gamma=\alpha/(2\epsilon)$ follows from matching $\sqrt{1-\alpha}\approx1-\alpha/2$ with $e^{-\gamma\epsilon}$; consistent with the paper's later $\alpha=1-e^{-2\epsilon\gamma}$.)
 
 > [!theorem] The rejection gauntlet (eq. 2)
 > Suppose HMC and GHMC both need $T$ leapfrog steps without a rejection to make optimal progress, with energy $E_t$ after $t$ steps. GHMC accepts every step independently, so
-> $$P^{\text{accept}}_{\text{GHMC}}=\prod_t\min\{1,e^{E_{t-1}-E_t}\}=\exp\Big\{\sum_t\min\{0,E_{t-1}-E_t\}\Big\}\le\min\{1,e^{E_0-E_T}\}=P^{\text{accept}}_{\text{HMC}}.$$
+> $$
+> P^{\text{accept}}_{\text{GHMC}}=\prod_t\min\{1,e^{E_{t-1}-E_t}\}=\exp\Big\{\sum_t\min\{0,E_{t-1}-E_t\}\Big\}\le\min\{1,e^{E_0-E_T}\}=P^{\text{accept}}_{\text{HMC}}.
+> $$
 > GHMC pays each time energy increases even if later offset, whereas HMC is robust to fluctuations around a stable mean. Symplectic integrators produce stable fluctuations rather than accumulating error, so HMC enjoys them; GHMC must use a much smaller step size to avoid random-walk behaviour from rejections.
 ^thm-rejection-gauntlet
 

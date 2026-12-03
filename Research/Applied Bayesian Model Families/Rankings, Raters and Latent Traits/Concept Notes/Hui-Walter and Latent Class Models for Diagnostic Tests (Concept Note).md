@@ -30,7 +30,9 @@ aliases:
 ## Overview
 
 Observed: binary results of $R$ tests on each subject; latent: true status $D\in\{0,1\}$. Parameters: prevalence $\pi$; per test sensitivity $Se_r=P(T_r=1\mid D=1)$ and specificity $Sp_r=P(T_r=0\mid D=0)$. Under **conditional independence** given $D$:
-$$P(T_1=a,T_2=b)=\pi\,Se_1^aSe_2^b(1-Se_1)^{1-a}(1-Se_2)^{1-b}+(1-\pi)\,(1-Sp_1)^a(1-Sp_2)^b\,Sp_1^{1-a}Sp_2^{1-b}.$$
+$$
+P(T_1=a,T_2=b)=\pi\,Se_1^aSe_2^b(1-Se_1)^{1-a}(1-Se_2)^{1-b}+(1-\pi)\,(1-Sp_1)^a(1-Sp_2)^b\,Sp_1^{1-a}Sp_2^{1-b}.
+$$
 
 ## Main Content
 

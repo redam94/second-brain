@@ -34,7 +34,9 @@ aliases:
 ## Overview
 
 Recall the limitation: with only two variables and no usable conditional-independence relation, CI-based discovery gives no direction at all. FCM methods add **assumptions about the functional form and noise** so that the data distribution carries a footprint of direction. The general FCM:
-$$ Y = f(X, \varepsilon; \theta_1), \qquad \varepsilon \perp X, $$
+$$
+Y = f(X, \varepsilon; \theta_1), \qquad \varepsilon \perp X,
+$$
 where $f$ lies in a constrained function class $\mathcal{F}$ and the map $(X,\varepsilon)\to(X,Y)$ is invertible so $\varepsilon$ can be recovered. The decisive property: the **independence between estimated noise and the hypothesized cause holds for only one direction** (under the model's identifiability conditions), so one fits the FCM both ways, tests $\hat\varepsilon \perp \text{cause}$, and picks the direction giving independence.
 
 ## Main Content
@@ -48,11 +50,15 @@ where $f$ lies in a constrained function class $\mathcal{F}$ and the map $(X,\va
 > - **Estimation.** ICA-LiNGAM applies ICA $\mathbf{Z}=\mathbf{W}\mathbf{X}$ then permutes/rescales $\mathbf{W}$ to recover $\mathbf{B}$. As $n$ grows ICA may hit local optima; remedies impose **sparsity** on $\mathbf{B}$, or use **DirectLiNGAM** (recursive regression + independence tests for ordering), or the Two-Step method. Overcomplete ICA can even estimate **latent confounders** in the linear case. ^lingam
 
 > [!definition] ANM — nonlinear Additive Noise Model
-> $$ Y = f_{AN}(X) + \varepsilon, \qquad \varepsilon \perp X, $$
+> $$
+> Y = f_{AN}(X) + \varepsilon, \qquad \varepsilon \perp X,
+> $$
 > with $f_{AN}$ a (generally nonlinear) function and additive independent noise. Nonlinearity itself becomes a source of identifiability: for a nonlinear $f_{AN}$ the additive-noise model typically holds in only one direction. ^anm
 
 > [!definition] PNL — Post-Nonlinear model (most general)
-> $$ Y = f_2\big(f_1(X) + \varepsilon\big), $$
+> $$
+> Y = f_2\big(f_1(X) + \varepsilon\big),
+> $$
 > with $f_1$ nonlinear, $\varepsilon$ independent noise, and $f_2$ an invertible post-nonlinear distortion (modeling sensor/measurement nonlinearity). PNL **subsumes** LiNGAM and ANM as special cases and is identifiable in the generic case **except for five specified situations** (Zhang & Hyvärinen, 2009b) — the most notable non-identifiable case being the **linear-Gaussian** one. ^pnl
 
 > [!theorem] Why FCMs beat the equivalence class — and their cost

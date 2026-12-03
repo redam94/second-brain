@@ -56,7 +56,9 @@ Supp. C repeats the point for `treatSens` (Carnegie et al. 2016) and `konfound` 
 
 ### Related measures (Sec. 6.1)
 **Frank (2000) impact thresholds.** Impact $=R_{Y\sim Z|X}R_{D\sim Z|X}$. But bias is determined by $BF=R_{Y\sim Z|D,X}f_{D\sim Z|X}$, not by the product. Rewriting (Eq. 25):
-$$\text{relative bias}=\frac{\left|R_{Y\sim Z|X}R_{D\sim Z|X}-R_{Y\sim D|X}R^2_{D\sim Z|X}\right|}{\left|R_{Y\sim D|X}(1-R^2_{D\sim Z|X})\right|}.$$
+$$
+\text{relative bias}=\frac{\left|R_{Y\sim Z|X}R_{D\sim Z|X}-R_{Y\sim D|X}R^2_{D\sim Z|X}\right|}{\left|R_{Y\sim D|X}(1-R^2_{D\sim Z|X})\right|}.
+$$
 So (i) zero impact can still bias; (ii) non-zero impact can give zero bias (when impact $=R_{Y\sim D|X}R^2_{D\sim Z|X}$); (iii) the two terms enter asymmetrically, so same-impact confounders differ in bias. The impact needed for relative bias $q$ is $R_{Y\sim D|X}(q-(q-1)R^2_{D\sim Z|X})$, which depends on $R^2_{D\sim Z|X}$ unless $q=1$.
 
 **E-value (VanderWeele & Ding 2017).** Parameterises confounder strength with risk ratios; for risk ratio $RR>1$, $E=RR+\sqrt{RR(RR-1)}$. For other effect measures it is approximate; for OLS the $RV$ is exact. Partial $R^2$ (variance explained) vs risk-ratio scale is a context-dependent choice.

@@ -43,7 +43,9 @@ Basic composition is linear in $k$; the question is whether it can be improved, 
 
 > [!theorem] Theorem 3.20 - Advanced composition (p. 49)
 > For all $\varepsilon,\delta,\delta'\ge0$, the class of $(\varepsilon,\delta)$-differentially private mechanisms satisfies $(\varepsilon',k\delta+\delta')$-differential privacy under $k$-fold adaptive composition for
-> $$\varepsilon'=\sqrt{2k\ln(1/\delta')}\;\varepsilon+k\varepsilon\,(e^{\varepsilon}-1).$$
+> $$
+> \varepsilon'=\sqrt{2k\ln(1/\delta')}\;\varepsilon+k\varepsilon\,(e^{\varepsilon}-1).
+> $$
 ^thm-advanced-composition
 
 > [!proof]- Proof (pp. 50-52)
@@ -53,7 +55,9 @@ Basic composition is linear in $k$; the question is whether it can be improved, 
 
 > [!theorem] Corollary 3.21 - Choosing per-mechanism $\varepsilon$ (p. 52)
 > Given target $0<\varepsilon'<1$ and $\delta'>0$, to ensure $(\varepsilon',k\delta+\delta')$ cumulative privacy loss over $k$ mechanisms, it suffices that each is $(\varepsilon,\delta)$-DP with
-> $$\varepsilon=\frac{\varepsilon'}{2\sqrt{2k\ln(1/\delta')}}.$$
+> $$
+> \varepsilon=\frac{\varepsilon'}{2\sqrt{2k\ln(1/\delta')}}.
+> $$
 ^cor-per-mechanism-epsilon
 
 *Proof (p. 52).* By Thm. 3.20 the composition is $(\varepsilon^*,k\delta+\delta')$ with $\varepsilon^*=\sqrt{2k\ln(1/\delta')}\varepsilon+k\varepsilon^2$ (the printed proof writes the second term as $k\varepsilon^2$, simplifying $k\varepsilon(e^{\varepsilon}-1)$; for $\varepsilon\le1$ one has $e^{\varepsilon}-1\le(e-1)\varepsilon\le1.72\varepsilon$, and the first term equals $\varepsilon'/2$ while the second is at most $0.22\,\varepsilon'^2/\ln(1/\delta')\le\varepsilon'/2$ for $\varepsilon'<1$ and $\delta'\le0.65$, so $\varepsilon^*\le\varepsilon'$ still holds). "When one cares about optimizing constants... $\varepsilon$ can be set more tightly by appealing directly to the composition theorem."

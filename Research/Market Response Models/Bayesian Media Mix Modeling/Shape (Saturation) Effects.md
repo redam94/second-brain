@@ -49,19 +49,25 @@ A linear response curve (Guadagni & Little 1983) cannot represent ad saturation.
 ## Main Content
 
 > [!definition] Hill function (saturation)
-> $$ \text{Hill}(x_{t,m};\,\mathcal{K}_m,\mathcal{S}_m) = \frac{1}{1 + (x_{t,m}/\mathcal{K}_m)^{-\mathcal{S}_m}}, \qquad x_{t,m} \ge 0, $$
+> $$
+> \text{Hill}(x_{t,m};\,\mathcal{K}_m,\mathcal{S}_m) = \frac{1}{1 + (x_{t,m}/\mathcal{K}_m)^{-\mathcal{S}_m}}, \qquad x_{t,m} \ge 0,
+> $$
 > where $\mathcal{S}_m > 0$ is the **shape parameter** (a.k.a. *slope*) and $\mathcal{K}_m > 0$ is the **half-saturation point** — so named because $\text{Hill}(\mathcal{K}_m) = 1/2$ for any $\mathcal{S}_m$. As $x \to \infty$, $\text{Hill} \to 1$. (Eq. 4)
 ^hill-eq
 
 > [!definition] Scaled shape transform ($\beta$Hill)
 > To allow channel-specific maximum effects, multiply by the regression coefficient $\beta_m$:
-> $$ \beta_m\,\text{Hill}_m(x_{t,m}) = \beta_m - \frac{\mathcal{K}_m^{\mathcal{S}_m}\,\beta_m}{x_{t,m}^{\mathcal{S}_m} + \mathcal{K}_m^{\mathcal{S}_m}}. $$
+> $$
+> \beta_m\,\text{Hill}_m(x_{t,m}) = \beta_m - \frac{\mathcal{K}_m^{\mathcal{S}_m}\,\beta_m}{x_{t,m}^{\mathcal{S}_m} + \mathcal{K}_m^{\mathcal{S}_m}}.
+> $$
 > $\beta_m$ is the asymptotic (maximum) effect as spend grows large. Shape behavior in $\mathcal{S}$ (Figure 2, same $\mathcal{K},\beta$): $\mathcal{S}>1$ gives a convex-near-zero **S-shape** (red curve); $\mathcal{S}<1$ is more concave near zero and flattens faster (green); $\mathcal{S}=1$ is the intermediate concave case. (Eq. 5)
 ^betahill-eq
 
 > [!definition] Reach transformation (one-parameter form, $\mathcal{S}=1$)
 > A parsimonious special case used by Jin, Shobowale, Koehler & Case (2012) relating reach $R$ to GRPs/impressions $G$:
-> $$ R = a - \frac{b}{G + b/a}. $$
+> $$
+> R = a - \frac{b}{G + b/a}.
+> $$
 > Setting $a = \beta$, $b = \mathcal{K}\beta$, $G = x$ makes this equal to $\beta\text{Hill}(x)$ with $\mathcal{S} = 1$. Estimating the **reach transformation** is equivalent to fixing $\mathcal{S}=1$ in the Hill function — fewer parameters, better identifiability. (Eq. 6)
 ^reach-eq
 

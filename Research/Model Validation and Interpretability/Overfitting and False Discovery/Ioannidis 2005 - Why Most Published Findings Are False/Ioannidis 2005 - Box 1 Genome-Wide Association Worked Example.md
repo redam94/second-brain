@@ -42,20 +42,26 @@ Box 1 (p. 0699) shows that at very low $R$ a significant result changes very lit
 ^ex-box1-setup
 
 > [!example] Step 1: a single unbiased study
-> $$\text{PPV}=\frac{(1-\beta)R}{(1-\beta)R+\alpha}=\frac{0.6\times10^{-4}}{0.6\times10^{-4}+0.05}=\frac{0.00006}{0.05006}\approx1.20\times10^{-3}.$$
+> $$
+> \text{PPV}=\frac{(1-\beta)R}{(1-\beta)R+\alpha}=\frac{0.6\times10^{-4}}{0.6\times10^{-4}+0.05}=\frac{0.00006}{0.05006}\approx1.20\times10^{-3}.
+> $$
 > Paper: for a p-value "barely crossing the 0.05 threshold", the post-study probability "increases about 12-fold compared with the pre-study probability, but it is still only $12\times10^{-4}$." The 12-fold factor is the likelihood ratio $(1-\beta)/\alpha=0.6/0.05$.
 ^ex-box1-step1
 
 > [!example] Step 2: add bias $u=0.10$
 > Bias enters through manipulated design, analysis and reporting that push more relationships across $p=0.05$ than a perfectly adhered-to protocol with complete reporting would. Box 1 lists: "serendipitous inclusion or exclusion of certain patients or controls, post hoc subgroup analyses, investigation of genetic contrasts that were not originally specified, changes in the disease or control definitions, and various combinations of selective or distorted reporting of the results." It adds that commercially available "data mining" packages "are proud of their ability to yield statistically significant results through data dredging."
-> $$\text{PPV}_u=\frac{0.6\times10^{-4}+0.1\cdot0.4\times10^{-4}}{10^{-4}+0.05-0.4\times10^{-4}+0.1-0.005+0.1\cdot0.4\times10^{-4}}=\frac{0.64\times10^{-4}}{0.14506}\approx4.4\times10^{-4}.$$
+> $$
+> \text{PPV}_u=\frac{0.6\times10^{-4}+0.1\cdot0.4\times10^{-4}}{10^{-4}+0.05-0.4\times10^{-4}+0.1-0.005+0.1\cdot0.4\times10^{-4}}=\frac{0.64\times10^{-4}}{0.14506}\approx4.4\times10^{-4}.
+> $$
 > Matches the paper's $4.4\times10^{-4}$. Bias cuts the PPV by almost two-thirds. The ten true associations are swamped: about 5,000 nulls reach significance by chance ($\alpha$) and bias tips roughly 9,500 more ($u(1-\alpha)$ of 99,990) into significance.
 ^ex-box1-step2
 
 > [!example] Step 3: ten independent bias-free teams
 > Paper: when ten teams perform similar experiments and one finds a formally significant association, "the probability that the research finding is true is only $1.5\times10^{-4}$, hardly any higher than the probability we had before any of this extensive research was undertaken!"
 > Recomputation with the Table 3 formula, $n=10$:
-> $$\text{PPV}_{10}=\frac{R(1-0.4^{10})}{R+1-0.95^{10}-R\cdot0.4^{10}}=\frac{0.99990\times10^{-4}}{10^{-4}+1-0.59874}\approx\frac{10^{-4}}{0.40136}\approx2.5\times10^{-4}.$$
+> $$
+> \text{PPV}_{10}=\frac{R(1-0.4^{10})}{R+1-0.95^{10}-R\cdot0.4^{10}}=\frac{0.99990\times10^{-4}}{10^{-4}+1-0.59874}\approx\frac{10^{-4}}{0.40136}\approx2.5\times10^{-4}.
+> $$
 > **Discrepancy (flagged by this note, not by the paper):** the printed value $1.5\times10^{-4}$ does not follow from Table 3 with these inputs. Getting 1.5 would need a family-wise false-positive rate of about 0.67 rather than 0.40. That would mean more than ten looks, or a different definition of the event, and the paper does not state either. The candidates are tested in the table below. Either value leaves PPV within a factor of about 2.5 of the prior and about five to eight times lower than the single-study value, so the conclusion stands.
 ^ex-box1-step3
 

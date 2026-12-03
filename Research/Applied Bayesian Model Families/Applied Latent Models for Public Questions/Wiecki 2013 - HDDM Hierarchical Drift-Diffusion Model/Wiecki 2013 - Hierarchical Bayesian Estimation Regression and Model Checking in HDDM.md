@@ -34,13 +34,15 @@ Two classical extremes are rejected: fitting each subject independently (ignores
 
 > [!definition] The HDDM hierarchical model (Figure 2, p. 3)
 > For subject $j$ with trials $i$ and group means/SDs $(\mu,\sigma)$:
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > \mu_a&\sim\Gamma(1.5,0.75), & \sigma_a&\sim HN(0.1), & a_j&\sim\Gamma(\mu_a,\sigma_a^2)\\
 > \mu_v&\sim N(2,3), & \sigma_v&\sim HN(2), & v_j&\sim N(\mu_v,\sigma_v^2)\\
 > \mu_z&\sim N(0.5,0.5), & \sigma_z&\sim HN(0.05), & z_j&\sim \text{invlogit}\big(N(\mu_z,\sigma_z^2)\big)\\
 > \mu_t&\sim\Gamma(0.4,0.2), & \sigma_t&\sim HN(1), & t_j&\sim N(\mu_t,\sigma_t^2)\\
 > s_v&\sim HN(2), & s_t&\sim HN(0.3), & s_z&\sim B(1,3)
-> \end{aligned}$$
+> \end{aligned}
+> $$
 > and $x_{i,j}\sim F(a_j,z_j,v_j,t_j,s_v,s_t,s_z)$, the full-DDM likelihood of Navarro and Fuss (2009). $N$ is parameterized by mean and SD, $HN$ is half-normal (SD), $\Gamma$ by mean and rate, $B$ by $(\alpha,\beta)$. Inter-trial variabilities $s_v,s_t,s_z$ are **group-only**: they have too small an influence on the likelihood to be estimable per subject. A non-informative-prior variant also exists, but informative priors are recommended because they keep estimates in the literature's plausible range, reduce parameter collinearity and improve recovery with few trials.
 ^def-hddm-model
 

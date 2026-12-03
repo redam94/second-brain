@@ -70,7 +70,9 @@ MMMs are usually built on contract by a third party, sometimes in-house (p.4). D
 ### §3.2 A general regression model (pp.5-6)
 
 > [!definition] General regression MMM (§3.2, Eq. 2, p.5)
-> $$y_t=F\big(x_{t-L+1},\ldots,x_t,\;z_{t-L+1},\ldots,z_t;\;\Phi\big),\qquad t=1,\ldots,T \qquad (2)$$
+> $$
+> y_t=F\big(x_{t-L+1},\ldots,x_t,\;z_{t-L+1},\ldots,z_t;\;\Phi\big),\qquad t=1,\ldots,T \qquad (2)
+> $$
 > - $y_t$: sales at time $t$.
 > - $F(\cdot)$: the regression function, chosen by the modeler.
 > - $x_t=\{x_{t,m},\ m=1,\ldots,M\}$: vector of $M$ ad-channel variables at $t$.
@@ -84,7 +86,9 @@ by a one-dimensional **response curve** for that channel (p.5). The common simpl
 controls linearly without lags:
 
 > [!definition] Additive MMM (§3.2, Eq. 3, p.5)
-> $$y_t=\sum_{m=1}^{M}\beta_m\, f_m\big(x_{t-L+1,m},\ldots,x_{t,m}\big)+\gamma^{\top} z_t+\epsilon_t \qquad (3)$$
+> $$
+> y_t=\sum_{m=1}^{M}\beta_m\, f_m\big(x_{t-L+1,m},\ldots,x_{t,m}\big)+\gamma^{\top} z_t+\epsilon_t \qquad (3)
+> $$
 > - $\beta_m$: channel-specific coefficient.
 > - $f_m(\cdot)$: nonlinear transform of channel $m$'s current and lagged values, capturing carryover and reach/frequency
 >   (diminishing-returns) effects.

@@ -110,7 +110,9 @@ two built-in modules are examples, not a closed list.
 ### The Hill effect curve
 
 > [!definition] Hill transformation of frequency (§2.3.1, Eq. 3, p.14)
-> $$H(f;\kappa,\zeta)=\frac{1}{1+(f/\kappa)^{-\zeta}}\tag{3}$$
+> $$
+> H(f;\kappa,\zeta)=\frac{1}{1+(f/\kappa)^{-\zeta}}\tag{3}
+> $$
 > $\kappa$ is the **EC50**, the frequency at which $H=1/2$. $\zeta$ is the slope parameter; the paper calls it "the
 > maximal slope of the curve". $H$ is sigmoidal in $f$ for $\zeta>1$ and concave for $\zeta\le1$. $H(0)=0$ and
 > $H(\infty)=1$, so $\mathcal Q^{(k)}$ really is the *maximal* migration matrix, reached only at very high frequency.
@@ -118,7 +120,9 @@ two built-in modules are examples, not a closed list.
 ^def-amss-hill
 
 > [!definition] Effect-scaled transition matrix (App. C.1, p.38)
-> $$q^{(t,k)}_{s,s'}=\begin{cases}e_{t,s}\,\varrho^{(k)}_{s,s'} & s\neq s'\\(1-e_{t,s})+e_{t,s}\,\varrho^{(k)}_{s,s}& s=s'\end{cases}$$
+> $$
+> q^{(t,k)}_{s,s'}=\begin{cases}e_{t,s}\,\varrho^{(k)}_{s,s'} & s\neq s'\\(1-e_{t,s})+e_{t,s}\,\varrho^{(k)}_{s,s}& s=s'\end{cases}
+> $$
 > The probability of leaving $s$ is proportional to $e_{t,s}$. At saturating volume, $Q^{(t,k)}=\mathcal Q^{(k)}$.
 ^def-amss-tv-effect
 
@@ -128,9 +132,13 @@ two built-in modules are examples, not a closed list.
 > Specifying a $198\times198$ matrix directly is tedious, so the modeler gives one small matrix per marketing-actionable
 > dimension, $\mathcal Q^{(k,l)}=(\varrho^{(k,l)}_{i,j})_{S_l\times S_l}$ for $l=3,4,5,6$. Each is lifted to
 > $\mathcal S\times\mathcal S$:
-> $$\varrho^{*(k,l)}_{s,s'}=\begin{cases}\varrho^{(k,l)}_{s_l,s'_l}\prod_{l'\neq l}\mathbf 1_{\{s_{l'}\}}(s'_{l'}) & s\in R_l\\ \mathbf 1_{\{s\}}(s')&\text{otherwise}\end{cases}$$
+> $$
+> \varrho^{*(k,l)}_{s,s'}=\begin{cases}\varrho^{(k,l)}_{s_l,s'_l}\prod_{l'\neq l}\mathbf 1_{\{s_{l'}\}}(s'_{l'}) & s\in R_l\\ \mathbf 1_{\{s\}}(s')&\text{otherwise}\end{cases}
+> $$
 > These are then composed in sequence:
-> $$\mathcal Q^{(k)}=\mathcal Q^{*(k,3)}\mathcal Q^{*(k,4)}\mathcal Q^{*(k,5)}\mathcal Q^{*(k,6)} .$$
+> $$
+> \mathcal Q^{(k)}=\mathcal Q^{*(k,3)}\mathcal Q^{*(k,4)}\mathcal Q^{*(k,5)}\mathcal Q^{*(k,6)} .
+> $$
 > The valid origin sets are $R_3=\mathcal A\cap\mathcal B$ (in-market and unsatiated), $R_4=\mathcal S\setminus\mathcal E$
 > (not loyal), $R_5=\mathcal D$ (favorable) and $R_6=\mathcal S$.
 >
@@ -150,7 +158,9 @@ two built-in modules are examples, not a closed list.
 > TV reaches 40% of every segment ($\pi^{(a)}\equiv0.4$, untargeted). Its yearly budgets are \$109M, \$95M, \$84M and
 > \$91M. It moves **favorability only**, with maximal matrix (rows and columns ordered unaware, negative (the paper's §4.1.1 word for Table 1's *unfavorable*), neutral,
 > somewhat favorable, favorable):
-> $$\mathcal Q^{(tv,4)}=\begin{pmatrix}0.4&0&0.4&0.2&0\\0&0.9&0.1&0&0\\0&0&0.6&0.4&0\\0&0&0&0.8&0.2\\0&0&0&0&1\end{pmatrix}$$
+> $$
+> \mathcal Q^{(tv,4)}=\begin{pmatrix}0.4&0&0.4&0.2&0\\0&0.9&0.1&0&0\\0&0&0.6&0.4&0\\0&0&0&0.8&0.2\\0&0&0&0&1\end{pmatrix}
+> $$
 > At full effect, 60% of the unaware are lifted (40% to neutral, 20% to somewhat favorable). 40% of neutrals move to
 > somewhat favorable, 20% of somewhat-favorables move to favorable, and 10% of negatives move to neutral. Hill
 > parameters: $\kappa=1.56$, $\zeta=1$. **Fig. 9** plots $H(f)$ for $f\in[0,10]$. It is concave, at 0.5 when $f=1.56$

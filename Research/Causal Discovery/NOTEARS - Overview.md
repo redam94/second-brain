@@ -108,4 +108,4 @@ case — though unlike the undirected case the resulting program is **nonconvex*
 - [[NOTEARS Algorithm]] — how the continuous program is actually solved
 - [[NOTEARS Experiments]] — empirical results and benchmarks
 - [[Causal Discovery - Overview]] — the broader constraint-/score-based discovery landscape
-- [[Causal Discovery/_Index|Causal Discovery Index]]
+- [[Research/Causal Discovery/_Index|Causal Discovery Index]]

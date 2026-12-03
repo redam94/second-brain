@@ -14,7 +14,7 @@ aliases:
 date_ingested: 2026-04-09
 date_updated: 2026-06-29
 folder: "Bayesian Statistics/Regression Models"
-doc_type: concept
+doc_type: tutorial
 source: "[[raw/Bayesian moderation analysis]]"
 source_location: "raw/Bayesian moderation analysis"
 depends_on:

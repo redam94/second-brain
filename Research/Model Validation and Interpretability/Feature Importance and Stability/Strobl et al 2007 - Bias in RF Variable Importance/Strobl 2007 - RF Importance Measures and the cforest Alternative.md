@@ -85,9 +85,13 @@ The paper restricts attention to **classification** (Methods, para. 1); regressi
 
 > [!definition] Gini importance
 > A (weighted) mean, over trees, of the improvement in the splitting criterion produced by each variable; in classification forests the criterion is the **Gini gain**. With standard CART notation (not spelled out in the paper): for a node $\tau$ with class proportions $\hat p_k(\tau)$,
-> $$G(\tau)=1-\sum_k \hat p_k(\tau)^2 \quad(\text{binary } Y:\ G(\tau)=2\hat p(\tau)\{1-\hat p(\tau)\}),$$
+> $$
+> G(\tau)=1-\sum_k \hat p_k(\tau)^2 \quad(\text{binary } Y:\ G(\tau)=2\hat p(\tau)\{1-\hat p(\tau)\}),
+> $$
 > a split of $\tau$ into $\tau_L,\tau_R$ with $n_L+n_R=n_\tau$ has Gini gain
-> $$\Delta G=G(\tau)-\tfrac{n_L}{n_\tau}G(\tau_L)-\tfrac{n_R}{n_\tau}G(\tau_R),$$
+> $$
+> \Delta G=G(\tau)-\tfrac{n_L}{n_\tau}G(\tau_L)-\tfrac{n_R}{n_\tau}G(\tau_R),
+> $$
 > and the Gini importance of $X_j$ sums the (node-size-weighted) $\Delta G$ of every split on $X_j$, averaged over the $T$ trees. Because it re-uses the *same* criterion that chose the split, it inherits any bias of the split search ([[Strobl 2007 - Split-Selection Bias in CART Trees]]).
 
 ^def-gini-importance
@@ -96,7 +100,9 @@ The paper restricts attention to **classification** (Methods, para. 1); regressi
 > Rationale (Methods, verbatim): "By randomly permuting the predictor variable $X_j$, its original association with the response $Y$ is broken." If $X_j$ was associated with $Y$, prediction accuracy "decreases substantially" when the permuted $X_j$ and the unpermuted other predictors are used to predict. Importance is the **difference in prediction accuracy (number of observations classified correctly) before and after permuting $X_j$**.
 >
 > In the per-tree, out-of-bag form used by `randomForest` and `cforest` (formalised in the follow-up paper, see [[Strobl et al 2008 - Conditional Variable Importance - Overview]]), with $\bar{\mathcal B}^{(t)}$ the out-of-bag observations of tree $t$, $\hat y_i^{(t)}$ the tree's prediction and $\hat y^{(t)}_{i,\pi_j}$ its prediction after permuting $X_j$ within $\bar{\mathcal B}^{(t)}$:
-> $$VI^{(t)}(X_j)=\frac{\sum_{i\in\bar{\mathcal B}^{(t)}}I(y_i=\hat y_i^{(t)})-\sum_{i\in\bar{\mathcal B}^{(t)}}I(y_i=\hat y^{(t)}_{i,\pi_j})}{|\bar{\mathcal B}^{(t)}|},\qquad VI(X_j)=\frac1T\sum_{t=1}^{T}VI^{(t)}(X_j).$$
+> $$
+> VI^{(t)}(X_j)=\frac{\sum_{i\in\bar{\mathcal B}^{(t)}}I(y_i=\hat y_i^{(t)})-\sum_{i\in\bar{\mathcal B}^{(t)}}I(y_i=\hat y^{(t)}_{i,\pi_j})}{|\bar{\mathcal B}^{(t)}|},\qquad VI(X_j)=\frac1T\sum_{t=1}^{T}VI^{(t)}(X_j).
+> $$
 > - **Unscaled** importance: $VI(X_j)$ itself.
 > - **Scaled** importance: $VI(X_j)$ divided by its standard error, $z_j=VI(X_j)/(\hat\sigma_j/\sqrt T)$ with $\hat\sigma_j$ the across-tree standard deviation. This is the **default output of `randomForest`**.
 >

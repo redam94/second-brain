@@ -108,7 +108,9 @@ See [[AMSS Ground Truth - Counterfactual Scenarios and Simulated ROAS#^def-amss-
 ### 4.1.4 Model 1 and results (Eq. 6, Table 5, Fig. 13)
 
 > [!definition] Model 1: regression MMM with seasonal interactions and TV curvature (Eq. 6, p.28)
-> $$\begin{aligned}y_t={}&\beta_0+\beta_{tv}x^{(tv)}_t+\beta_{search}x^{(search)}_t+\beta_{seas}x^{(seas)}_t\\&+\beta_{tv,seas}x^{(tv)}_tx^{(seas)}_t+\beta_{search,seas}x^{(search)}_tx^{(seas)}_t\\&+\beta_{tv^{1/2}}\bigl(x^{(tv)}_t\bigr)^{1/2}+\beta_{tv^{1/3}}\bigl(x^{(tv)}_t\bigr)^{1/3}+\epsilon_t,\qquad\epsilon_t\sim N(0,\sigma^2).\end{aligned}$$
+> $$
+> \begin{aligned}y_t={}&\beta_0+\beta_{tv}x^{(tv)}_t+\beta_{search}x^{(search)}_t+\beta_{seas}x^{(seas)}_t\\&+\beta_{tv,seas}x^{(tv)}_tx^{(seas)}_t+\beta_{search,seas}x^{(search)}_tx^{(seas)}_t\\&+\beta_{tv^{1/2}}\bigl(x^{(tv)}_t\bigr)^{1/2}+\beta_{tv^{1/3}}\bigl(x^{(tv)}_t\bigr)^{1/3}+\epsilon_t,\qquad\epsilon_t\sim N(0,\sigma^2).\end{aligned}
+> $$
 > $y_t$ is weekly sales (revenue), $x^{(\cdot)}_t$ is weekly spend, and $x^{(seas)}_t$ is observed base sales. The
 > seasonal interactions let media effects scale with market size. The square- and cube-root TV terms approximate
 > diminishing returns. The paper calls it "clearly a very simplified representation of the data-generating model, but
@@ -168,7 +170,9 @@ next year (p.30). Search is unaffected because it does not act through favorabil
 (1.69-1.94), within its Monte Carlo noise (margin about 0.08 in Table 4).
 
 > [!definition] Model 2: Model 1 plus distributed TV lags (Eq. 7, p.30)
-> $$\begin{aligned}y_t={}&\beta_0+\beta_{tv}x^{(tv)}_t+\textstyle\sum_{j=1}^{3}\beta_{tv,j}x^{(tv)}_{t-j}\\&+\beta_{tv^{1/2}}\bigl(x^{(tv)}_t\bigr)^{1/2}+\textstyle\sum_{j=1}^{3}\beta_{tv^{1/2},j}\bigl(x^{(tv)}_{t-j}\bigr)^{1/2}+\beta_{tv^{1/3}}\bigl(x^{(tv)}_t\bigr)^{1/3}\\&+\beta_{search}x^{(search)}_t+\beta_{seas}x^{(seas)}_t+\beta_{tv,seas}x^{(tv)}_tx^{(seas)}_t+\beta_{search,seas}x^{(search)}_tx^{(seas)}_t .\end{aligned}$$
+> $$
+> \begin{aligned}y_t={}&\beta_0+\beta_{tv}x^{(tv)}_t+\textstyle\sum_{j=1}^{3}\beta_{tv,j}x^{(tv)}_{t-j}\\&+\beta_{tv^{1/2}}\bigl(x^{(tv)}_t\bigr)^{1/2}+\textstyle\sum_{j=1}^{3}\beta_{tv^{1/2},j}\bigl(x^{(tv)}_{t-j}\bigr)^{1/2}+\beta_{tv^{1/3}}\bigl(x^{(tv)}_t\bigr)^{1/3}\\&+\beta_{search}x^{(search)}_t+\beta_{seas}x^{(seas)}_t+\beta_{tv,seas}x^{(tv)}_tx^{(seas)}_t+\beta_{search,seas}x^{(search)}_tx^{(seas)}_t .\end{aligned}
+> $$
 > That is six added terms: linear and square-root TV spend at lags 1-3. There is an unrestricted
 > distributed-lag structure ([[Carryover Effects and Distributed Lags]]) and no parametric adstock.
 ^def-amss-model2

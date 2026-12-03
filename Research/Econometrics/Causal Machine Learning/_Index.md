@@ -8,7 +8,7 @@ tags:
   - topic/treatment-effects
 date_ingested: 2026-09-18
 folder: "Econometrics/Causal Machine Learning"
-parent: "[[Econometrics/_Index|Econometrics]]"
+parent: "[[Research/Econometrics/_Index|Econometrics]]"
 ---
 
 # Causal Machine Learning - Index

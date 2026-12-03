@@ -31,7 +31,9 @@ aliases:
 
 > [!summary]
 > Bias is modelled as a fraction $u$ of analyses that "would not have been research findings" but get reported as findings anyway because of design, data, analysis or presentation choices. Assuming $u$ is the same whether or not the relationship is true, Table 2 gives
-> $$\text{PPV}_u=\frac{(1-\beta)R+u\beta R}{R+\alpha-\beta R+u-u\alpha+u\beta R}.$$
+> $$
+> \text{PPV}_u=\frac{(1-\beta)R+u\beta R}{R+\alpha-\beta R+u-u\alpha+u\beta R}.
+> $$
 > PPV falls as $u$ grows whenever $1-\beta>\alpha$, and at $u=1$ it collapses to the pre-study probability $R/(R+1)$: a fully biased literature is uninformative. Figure 1 plots PPV against $R\in[0,1]$ for four bias levels at power 0.80, 0.50 and 0.20. Reverse bias, where true findings get lost, is modelled the same way but is argued to be less common.
 
 ## Overview
@@ -65,11 +67,15 @@ $u$ moves a fraction of the **"No" row** of Table 1 into the "Yes" row, in both 
 *Transcription note:* the PDF prints the Yes/No cell as "$c\alpha+uc(1-\alpha)/(R+1)$" without outer parentheses. The row total and the PPV formula only add up with the whole numerator divided by $(R+1)$, as written above.
 
 > [!theorem] PPV with bias and its monotonicity in $u$ (p. 0697)
-> $$\text{PPV}_u=\frac{[1-\beta]R+u\beta R}{R+\alpha-\beta R+u-u\alpha+u\beta R}.$$
+> $$
+> \text{PPV}_u=\frac{[1-\beta]R+u\beta R}{R+\alpha-\beta R+u-u\alpha+u\beta R}.
+> $$
 > PPV decreases with increasing $u$ "unless $1-\beta\le\alpha$, i.e., $1-\beta\le0.05$ for most situations."
 >
 > **Proof sketch (added here; the paper states the result without proof).** Write $\text{PPV}_u=(A+uB)/(C+uD)$ with $A=(1-\beta)R$, $B=\beta R$, $C=R+\alpha-\beta R$, $D=1-\alpha+\beta R$. A linear-fractional function of $u$ is monotone, with derivative sign equal to $\operatorname{sign}(BC-AD)$. Dividing by $R>0$:
-> $$\tfrac{1}{R}(AD-BC)=(1-\beta)(1-\alpha+\beta R)-\beta(R+\alpha-\beta R)=1-\alpha-\beta .$$
+> $$
+> \tfrac{1}{R}(AD-BC)=(1-\beta)(1-\alpha+\beta R)-\beta(R+\alpha-\beta R)=1-\alpha-\beta .
+> $$
 > So $\text{PPV}_u$ is strictly decreasing in $u$ iff $1-\beta>\alpha$, constant iff $1-\beta=\alpha$, and increasing iff power is below $\alpha$. $\square$
 ^thm-ppv-bias
 

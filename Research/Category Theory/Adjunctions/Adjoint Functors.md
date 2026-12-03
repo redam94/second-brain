@@ -40,13 +40,19 @@ Adjunctions are one of the central concepts of category theory. The slogan is: "
 
 > [!definition] Definition 2.1.1: Adjunction (Hom-Set Form)
 > Let $F: \mathcal{A} \to \mathcal{B}$ and $G: \mathcal{B} \to \mathcal{A}$ be functors. An **adjunction** between $F$ and $G$, written $F \dashv G$, consists of a bijection
-> $$\overline{(-)}: \mathcal{B}(FA, B) \xrightarrow{\sim} \mathcal{A}(A, GB)$$
+> $$
+> \overline{(-)}: \mathcal{B}(FA, B) \xrightarrow{\sim} \mathcal{A}(A, GB)
+> $$
 > natural in $A \in \mathcal{A}$ and $B \in \mathcal{B}$. We call $F$ the **left adjoint** and $G$ the **right adjoint**.
 >
 > Naturality in $A$: for any $h: A' \to A$, the square
-> $$\overline{f \circ Fh} = \bar{f} \circ h$$
+> $$
+> \overline{f \circ Fh} = \bar{f} \circ h
+> $$
 > Naturality in $B$: for any $k: B \to B'$, 
-> $$\overline{k \circ f} = Gk \circ \bar{f}$$
+> $$
+> \overline{k \circ f} = Gk \circ \bar{f}
+> $$
 ^adjunction-def
 
 **Notation**: For $f: FA \to B$, write $\bar{f}: A \to GB$ for its **transpose** (or adjunct). The bijection and its inverse are mutual transposes.

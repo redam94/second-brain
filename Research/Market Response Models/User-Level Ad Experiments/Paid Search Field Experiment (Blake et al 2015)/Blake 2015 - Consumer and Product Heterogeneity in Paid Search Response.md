@@ -43,7 +43,9 @@ The question is *who* paid search moves. The authors use two RFM dimensions from
 ### Segment-interacted DiD
 
 > [!definition] Segment-interacted DiD (eq. 5, p. 15)
-> $$\ln(\text{Sales}_{imt})=\beta_m\,(\text{AdsOn}_{imt}\times\theta_m)+\delta_t+\gamma_i+\theta_m+\varepsilon_{imt}\qquad(5)$$
+> $$
+> \ln(\text{Sales}_{imt})=\beta_m\,(\text{AdsOn}_{imt}\times\theta_m)+\delta_t+\gamma_i+\theta_m+\varepsilon_{imt}\qquad(5)
+> $$
 > - $m\in\{0,1,\dots,10\}$ indexes user segments by number of purchases in the 12 months before the experiment. $m=0$ is **new registered users**, $m=1$ bought once, and so on.
 > - $\text{Sales}_{imt}$ is the log of total sales to all users in segment $m$, DMA $i$, period $t$.
 > - $\theta_m$ are segment dummies, $\delta_t$ and $\gamma_i$ are period and DMA fixed effects.

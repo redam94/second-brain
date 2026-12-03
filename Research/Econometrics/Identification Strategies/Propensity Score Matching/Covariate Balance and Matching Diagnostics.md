@@ -44,7 +44,9 @@ Balance diagnostics serve two purposes:
 
 > [!definition] Definition: Standardised Mean Difference (SMD)
 > For covariate $X_j$, the SMD in the matched sample is:
-> $$\text{SMD}_j = \frac{\bar{X}_{j,T=1} - \bar{X}_{j,T=0}}{\sqrt{(s^2_{j,T=1} + s^2_{j,T=0})/2}}$$
+> $$
+> \text{SMD}_j = \frac{\bar{X}_{j,T=1} - \bar{X}_{j,T=0}}{\sqrt{(s^2_{j,T=1} + s^2_{j,T=0})/2}}
+> $$
 > where $\bar{X}_{j,T=t}$ and $s^2_{j,T=t}$ are the mean and variance of $X_j$ in treatment group $t$ **in the matched sample**.
 >
 > The denominator uses the **pre-matched** pooled SD to make before/after comparisons interpretable on the same scale.
@@ -115,7 +117,9 @@ lines(density(m.data$logit_ps[m.data$T==0]), col="grey50")
 ### Variance Ratio
 
 > [!definition] Definition: Variance Ratio (Rubin 2001)
-> $$\text{VR}_j = \frac{s^2_{j,T=1}}{s^2_{j,T=0}}$$
+> $$
+> \text{VR}_j = \frac{s^2_{j,T=1}}{s^2_{j,T=0}}
+> $$
 > measured in the matched sample. Values near 1 indicate equal variances; Rubin (2001) recommends $\text{VR}_j \in [0.5, 2]$ for adequate balance.
 ^def-variance-ratio
 
@@ -125,7 +129,9 @@ The variance ratio detects distributional imbalance beyond the mean — even wit
 
 The KS statistic measures the maximum difference between empirical CDFs of the covariate in treatment and control:
 
-$$\text{KS}_j = \sup_x |F_{j,T=1}(x) - F_{j,T=0}(x)|$$
+$$
+\text{KS}_j = \sup_x |F_{j,T=1}(x) - F_{j,T=0}(x)|
+$$
 
 Values near 0 indicate distributional balance. The KS statistic is sensitive to distributional differences beyond the mean and variance (e.g., multimodality, tail differences). Available in `cobalt::bal.tab()`.
 
@@ -133,7 +139,9 @@ Values near 0 indicate distributional balance. The KS statistic is sensitive to 
 
 For weighting estimators (IPW, overlap weights), the **effective sample size** measures how much the weights reduce information:
 
-$$\text{ESS} = \frac{\left(\sum_i w_i\right)^2}{\sum_i w_i^2}$$
+$$
+\text{ESS} = \frac{\left(\sum_i w_i\right)^2}{\sum_i w_i^2}
+$$
 
 ESS $\ll N$ signals extreme weights and inflated variance; recommend weight trimming or alternative weighting. For PSM (not weighting), the equivalent is the caliper exclusion rate.
 

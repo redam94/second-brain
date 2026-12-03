@@ -40,4 +40,4 @@ concept_count: 4
 
 ## See Also
 - [[Hierarchical Models]], [[Model Comparison]], [[MCMC Basics]], [[Survival Analysis]]
-- [[Simoiu 2017 - Infra-Marginality and the Threshold Test/_Index|Simoiu 2017]] - a latent-threshold model in a different field
+- [[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Simoiu 2017 - Infra-Marginality and the Threshold Test/_Index|Simoiu 2017]] - a latent-threshold model in a different field

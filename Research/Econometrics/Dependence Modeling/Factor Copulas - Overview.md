@@ -36,7 +36,9 @@ aliases:
 The financial crisis of 2007-2008 exposed a failure of dependence models: assets that had previously moved mostly independently suddenly crashed together. Correlation-based models built on **multivariate Gaussianity** capture dependence through the second moment but impose **zero tail dependence** and **symmetric** treatment of booms and crashes — they neglect the possibility that large crashes are correlated across assets. At the same time, the econometric toolkit for modelling risk across *many* variables was thin: most copula methods in the literature did not scale beyond ~20 dimensions.
 
 A copula decomposes a joint distribution into marginal distributions and a dependence structure (Sklar's theorem). For a vector $\mathbf{Y} = [Y_1, \dots, Y_N]'$ with joint distribution $\mathbf{F}$, marginals $F_i$, and copula $\mathbf{C}$:
-$$ \mathbf{Y} \sim \mathbf{F} = \mathbf{C}(F_1, \dots, F_N) $$
+$$
+\mathbf{Y} \sim \mathbf{F} = \mathbf{C}(F_1, \dots, F_N)
+$$
 This separation lets the researcher (i) estimate marginals using the large univariate-modelling literature, and (ii) model the copula separately — useful in high dimensions where data sparseness and parameter proliferation cause problems, enabling **multi-stage estimation**.
 
 ## Main Content

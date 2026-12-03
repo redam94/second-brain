@@ -13,7 +13,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Golem of Prague"
   - "Statistical golems"
-doc_type: overview
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.1, pp. 1-17"
 depends_on:
   - "[[raw/StatRethink-Bayes.pdf]]"

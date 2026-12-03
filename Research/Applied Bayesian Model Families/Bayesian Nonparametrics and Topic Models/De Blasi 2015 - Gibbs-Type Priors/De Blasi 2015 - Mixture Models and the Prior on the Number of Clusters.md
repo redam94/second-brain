@@ -30,7 +30,9 @@ aliases:
 **Random density** $\tilde f(y)=\int f(y\mid x)\tilde p(dx)$ (Eq. 26). Posterior on the number of components: $P(K_n=k\mid Y_{1:n})\propto\sum_{p_n\in\mathcal P_{[n]}^k}p_k^{(n)}(n_1,\dots,n_k)\prod_{j=1}^k\int\prod_{i\in C_j}f(y_i\mid x_j)P^*(dx_j)$ - the sum over all partitions of $[n]$ into $k$ clusters.
 
 > [!theorem] Prior distribution of $K_n$ (Eq. 27)
-> $$P(K_n=k)=\frac{V_{n,k}}{\sigma^k}\,\mathscr C(n,k;\sigma),\qquad\mathscr C(n,k;\sigma)=\frac1{k!}\sum_{i=0}^k(-1)^i\binom ki(-i\sigma)_n,$$
+> $$
+> P(K_n=k)=\frac{V_{n,k}}{\sigma^k}\,\mathscr C(n,k;\sigma),\qquad\mathscr C(n,k;\sigma)=\frac1{k!}\sum_{i=0}^k(-1)^i\binom ki(-i\sigma)_n,
+> $$
 > a generalised factorial coefficient. For the DP ($\sigma\to0$): $P(K_n=k)=\dfrac{\theta^k}{(\theta)_n}|s(n,k)|$ with $s$ the Stirling number of the first kind.
 
 ^thm-prior-kn

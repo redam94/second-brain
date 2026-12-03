@@ -39,7 +39,9 @@ Proof (Appendix): EPPF of product form iff Gibbs-type (Gnedin and Pitman 2005), 
 
 > [!definition] Gibbs-type prior (Eqs. 13-14)
 > A species sampling model is of Gibbs-type with $\sigma<1$ if its EPPF is
-> $$p_k^{(n)}(n_1,\dots,n_k)=V_{n,k}\prod_{i=1}^k(1-\sigma)_{n_i-1},$$
+> $$
+> p_k^{(n)}(n_1,\dots,n_k)=V_{n,k}\prod_{i=1}^k(1-\sigma)_{n_i-1},
+> $$
 > with non-negative weights satisfying the forward recursion $V_{n,k}=(n-\sigma k)V_{n+1,k}+V_{n+1,k+1}$, $V_{1,1}=1$.
 
 ^def-gibbs-type

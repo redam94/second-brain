@@ -35,7 +35,9 @@ Ji et al. (Sec. 2.2): "For the broader class of approaches that choose a likelih
 
 > [!definition] Gibbs posterior with learning rate
 > For a loss $\ell_\beta(y,x)$ with risk minimiser $\beta^*=\arg\min_\beta E\,\ell_\beta$, prior $\pi$, and learning rate $\omega>0$:
-> $$\pi_\omega(\beta\mid D)\propto\exp\Big\{-\omega\sum_{i=1}^n\ell_\beta(y_i,x_i)\Big\}\,\pi(\beta).$$
+> $$
+> \pi_\omega(\beta\mid D)\propto\exp\Big\{-\omega\sum_{i=1}^n\ell_\beta(y_i,x_i)\Big\}\,\pi(\beta).
+> $$
 > For quantile regression with $\ell_\beta=\rho_\tau(y-x'\beta)$, $\omega=1/\sigma$ reproduces the AL posterior with fixed $\sigma$ (up to the constant $\tau(1-\tau)/\sigma$ factor in $\sigma$ that does not depend on $\beta$). Bissiri, Holmes and Walker (2016) justify it as a coherent belief update for a loss-targeted parameter. $\omega=1$ is "Bayes" only if the loss is a true negative log-likelihood.
 ^def-gibbs
 

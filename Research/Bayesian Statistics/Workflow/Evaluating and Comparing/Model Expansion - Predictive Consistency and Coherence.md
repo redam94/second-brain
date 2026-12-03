@@ -43,7 +43,9 @@ aliases:
 > "**If the data could be explained by model A or model B, rather than choosing between these alternative
 > explanations, or performing discrete model expansion in which either A or B is true, we prefer to imagine
 > a family of models,**
-> $$\lambda A + (1-\lambda) B$$
+> $$
+> \lambda A + (1-\lambda) B
+> $$
 > **that includes both.**"
 ^def-continuous-expansion
 
@@ -182,18 +184,28 @@ sequence. **Predictive consistency is what makes a model sequence comparable.**
 > [!example] Exercises 9.5-9.7 — one- vs. two-compartment pharmacokinetics (Ch. 9.8, pp. 172-173)
 > **The data.** A patient orally receives 1200 mg at $t=0$; blood concentration (mg/L) is measured at 12
 > times over 8 hours:
-> $$y = (3.79, 5.80, 12.79, 15.52, 9.98, 18.65, 13.21, 13.91, 8.16, 4.81, 4.59, 2.23)$$
-> $$t = (0.083, 0.167, 0.25, 0.5, 0.75, 1, 1.5, 2, 3, 4, 6, 8)$$
+> $$
+> y = (3.79, 5.80, 12.79, 15.52, 9.98, 18.65, 13.21, 13.91, 8.16, 4.81, 4.59, 2.23)
+> $$
+> $$
+> t = (0.083, 0.167, 0.25, 0.5, 0.75, 1, 1.5, 2, 3, 4, 6, 8)
+> $$
 >
 > **The one-compartment model (Ex. 9.5):**
-> $$u_{\text{gut}}'(t) = -k_a u_{\text{gut}}(t), \qquad u_{\text{cent}}'(t) = k_a u_{\text{gut}}(t) - \frac{CL}{V_{\text{cent}}} u_{\text{cent}}(t)$$
+> $$
+> u_{\text{gut}}'(t) = -k_a u_{\text{gut}}(t), \qquad u_{\text{cent}}'(t) = k_a u_{\text{gut}}(t) - \frac{CL}{V_{\text{cent}}} u_{\text{cent}}(t)
+> $$
 > with $u_{\text{gut}}(0) = 1200$, $u_{\text{cent}}(0)=0$; concentration
 > $c(t) = u_{\text{cent}}(t)/V_{\text{cent}}$; measurement model
 > $y(t) \sim \text{lognormal}(\log c(t), \sigma)$.
 >
 > **Priors from other patients:**
-> $$CL \sim \text{lognormal}(\log 10,\, 0.25), \quad V_{\text{cent}} \sim \text{lognormal}(\log 35,\, 0.25)$$
-> $$k_a \sim \text{lognormal}(\log 2.5,\, 1), \quad \sigma \sim \text{normal}_+(0,1)$$
+> $$
+> CL \sim \text{lognormal}(\log 10,\, 0.25), \quad V_{\text{cent}} \sim \text{lognormal}(\log 35,\, 0.25)
+> $$
+> $$
+> k_a \sim \text{lognormal}(\log 2.5,\, 1), \quad \sigma \sim \text{normal}_+(0,1)
+> $$
 >
 > **The two-compartment model (Ex. 9.6)** adds a peripheral compartment into which the drug diffuses slowly,
 > introducing $Q$ (intercompartmental clearance, L/hour) and $V_{\text{peri}}$, with

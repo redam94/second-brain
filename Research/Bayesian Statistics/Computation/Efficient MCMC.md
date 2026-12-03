@@ -14,7 +14,7 @@ aliases:
   - "Hamiltonian Monte Carlo"
   - "HMC"
   - "NUTS"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.12, pp. 293-310"
 depends_on:
   - "[[MCMC Basics]]"
@@ -47,7 +47,9 @@ used_by:
 
 Treats sampling as simulating Hamiltonian dynamics with position $\theta$ and momentum $\phi$:
 
-$$H(\theta, \phi) = -\log p(\theta \mid y) + \frac{1}{2}\phi^T M^{-1} \phi$$
+$$
+H(\theta, \phi) = -\log p(\theta \mid y) + \frac{1}{2}\phi^T M^{-1} \phi
+$$
 
 Key properties:
 - Uses **gradient** $\nabla \log p(\theta \mid y)$ to guide proposals — far more efficient than random walks

@@ -33,7 +33,9 @@ The exposition treats the one-level hierarchy as typical of all hierarchical pat
 
 > [!definition] One-level hierarchical model (eq. 1, Fig. 1)
 > Data $D=(D_i)$, local parameters $\theta=(\theta_i)$, global parameters $\phi$:
-> $$\pi(\theta,\phi\mid D)\propto\prod_{i=1}^n\pi(D_i\mid\theta_i)\,\pi(\theta_i\mid\phi)\,\pi(\phi).$$
+> $$
+> \pi(\theta,\phi\mid D)\propto\prod_{i=1}^n\pi(D_i\mid\theta_i)\,\pi(\theta_i\mid\phi)\,\pi(\phi).
+> $$
 > The $\theta_i$ interact only through $\phi$, which lets data inform all of the $\theta_i$ (partial pooling).
 ^def-one-level-hierarchy
 
@@ -45,7 +47,9 @@ The exposition treats the one-level hierarchy as typical of all hierarchical pat
 
 > [!definition] The funnel distribution (Neal 2003; Fig. 2)
 > With no data, $\mu=0$ and a log-normal prior on the variance $\tau^2=e^v$:
-> $$\pi(\theta_1,\dots,\theta_n,v)\propto\prod_{i=1}^n\mathcal N\big(\theta_i\mid0,(e^{-v/2})^2\big)\,\mathcal N(v\mid0,3^2).$$
+> $$
+> \pi(\theta_1,\dots,\theta_n,v)\propto\prod_{i=1}^n\mathcal N\big(\theta_i\mid0,(e^{-v/2})^2\big)\,\mathcal N(v\mid0,3^2).
+> $$
 > Notation note: the formula as printed in Sec. I uses $x_i$ for the local variables and scale $e^{-v/2}$, while the Appendix Stan model is `theta ~ normal(0, exp(v/2))`. The two differ by $v\to-v$ and describe the same funnel up to reflection; $v\sim\mathcal N(0,3^2)$ marginally either way. Footnote 2: the exponential link between latent $v$ and variance arises naturally whenever a positive parameter is transformed to an unconstrained one for sampling.
 ^def-funnel
 

@@ -50,7 +50,9 @@ Estimate marginal standard deviations $\hat\sigma_d$ from a fold's states and mu
 
 > [!definition] Momentum memory and damping
 > Ignoring leapfrog half-steps, $m_{t+i}\approx(1-\alpha)^{i/2}m_t+\sum_{j=1}^i\epsilon\nabla\log p(\theta_{t+j})+\sqrt\alpha\,\xi_j$ with $\xi_j\sim\mathcal N(0,I)$ (eq. 5): the influence of $m_t$ decays exponentially in $i$. We want to forget momentum once the chain has had time to traverse the highest-variance direction. On a Gaussian with covariance $\Sigma$ leapfrog needs $O(\lambda_{\max}(\Sigma)/\epsilon)$ steps (in the paper's notation; dimensionally this is the largest scale) to progress along the least-constrained direction, so choose $-\tfrac12\log(1-\alpha)\propto\epsilon/\lambda_{\max}$, i.e. for small $\alpha$
-> $$\gamma:=1/\lambda_{\max}(\hat\Sigma),\qquad\alpha=1-e^{-2\epsilon\gamma}\quad(\text{eq. 6}).$$
+> $$
+> \gamma:=1/\lambda_{\max}(\hat\Sigma),\qquad\alpha=1-e^{-2\epsilon\gamma}\quad(\text{eq. 6}).
+> $$
 > $\hat\Sigma$ is the empirical covariance of the neighbour fold's (preconditioned) states $\bar\theta$. **Note.** Algorithm 3 line 9 implements $\gamma=1/\sqrt{\text{MAX\_EIG}(\bar\theta)}$, i.e. the inverse of the largest *scale* rather than of the largest variance; eq. 6 as typeset omits the square root, so follow Algorithm 3.
 ^def-damping
 

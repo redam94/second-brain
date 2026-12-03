@@ -33,7 +33,9 @@ Euclidean HMC fails on hierarchies because of limited density variation and step
 
 > [!definition] Riemannian HMC
 > Allow position-dependent covariance: $\pi(p\mid q)=\mathcal N(p\mid0,\Sigma(q))$ with kinetic energy
-> $$T(p,q)=\tfrac12p^\top\Sigma^{-1}(q)p+\tfrac12\log|\Sigma(q)|.$$
+> $$
+> T(p,q)=\tfrac12p^\top\Sigma^{-1}(q)p+\tfrac12\log|\Sigma(q)|.
+> $$
 > The Hamiltonian now generates dynamics on a Riemannian manifold with metric $\Sigma$. The dynamic metric acts as a local correction to the target; if well chosen it compensates position-dependent correlations, reducing computational burden and sensitivity to step size.
 ^def-rhmc
 

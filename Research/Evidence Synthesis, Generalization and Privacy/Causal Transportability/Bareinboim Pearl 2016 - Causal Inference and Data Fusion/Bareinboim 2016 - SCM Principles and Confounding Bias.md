@@ -52,7 +52,9 @@ Query throughout: $Q=P(Y=y\mid do(X=x))$ (task 4: $P(y\mid do(X=x),S=s)$).
 ^def-scm-2016
 
 **Counterfactuals.** For $M_x$ = $M$ with equations for $X$ replaced by $X=x$:
-$$Y_x(u)\triangleq Y_{M_x}(u)\qquad[1]$$
+$$
+Y_x(u)\triangleq Y_{M_x}(u)\qquad[1]
+$$
 "$Y$ would be $y$ had $X$ been $x$ in unit $U=u$." $P(u)$ induces $P(Y_x=y)$ and probabilities of any combination of counterfactuals. Galles and Pearl (1998) and Halpern (1998) give complete axiomatizations; the axioms coincide with those governing Rubin's potential outcomes, so the two systems are logically equivalent (any valid inference in one is valid in the other); they differ in how assumptions are articulated and scrutinized. The SCM framework is described as a "symbiosis" of Neyman-Rubin-Robins counterfactuals and the Haavelmo-Marschak-Heckman econometric tradition.
 
 > [!theorem] The two principles of causal inference
@@ -69,14 +71,20 @@ Illustration (Fig. 2A): $Z_1\perp Y\mid\{X,Z_3,W_2\}$ because that set blocks al
 ### Policy evaluation and the problem of confounding
 
 **Intervention.** For atomic intervention:
-$$P(y\mid do(x))\triangleq P(Y_x=y)\qquad[2]$$
+$$
+P(y\mid do(x))\triangleq P(Y_x=y)\qquad[2]
+$$
 Fig. 2B shows $M_x$ with the arrows into $X$ (the *assignment mechanism*, e.g. $\{W_1,Z_3\}$) cut. Stratum-specific effect:
-$$P(y\mid do(x),z)\triangleq P(y,z\mid do(x))/P(z\mid do(x))=P(Y_x=y\mid Z_x=z)\qquad[3]$$
+$$
+P(y\mid do(x),z)\triangleq P(y,z\mid do(x))/P(z\mid do(x))=P(Y_x=y\mid Z_x=z)\qquad[3]
+$$
 For pretreatment $Z$ (sex, age, ethnicity), $Z_x=Z$.
 
 > [!definition] Definition 2 (Identifiability; Pearl 2009 p. 77)
 > A causal query $Q$ is identifiable from a distribution $P(v)$ compatible with graph $G$ if for any two fully specified models $M_1,M_2$ satisfying the assumptions in $G$,
-> $$P_1(v)=P_2(v)\Rightarrow Q(M_1)=Q(M_2).\qquad[4]$$
+> $$
+> P_1(v)=P_2(v)\Rightarrow Q(M_1)=Q(M_2).\qquad[4]
+> $$
 > Then $Q$ depends on $P(v)$ and $G$ only and can be expressed in terms of $P(v)$'s parameters regardless of the true mechanisms $F$ and $P(u)$.
 ^def-identifiability-2016
 
@@ -103,9 +111,13 @@ In Fig. 2A: $\{Z_1,Z_2,Z_3\}$, $\{Z_1,Z_3\}$, $\{W_1,Z_3\}$, $\{W_2,Z_3\}$ are e
 
 > [!theorem] Adjustment formula and the definition of confounding bias
 > If $Z$ is admissible,
-> $$P(Y=y\mid do(X=x))=\sum_z P(y\mid x,Z=z)\,P(Z=z)\qquad[8]$$
+> $$
+> P(Y=y\mid do(X=x))=\sum_z P(y\mid x,Z=z)\,P(Z=z)\qquad[8]
+> $$
 > whereas the plain conditional is
-> $$P(Y=y\mid X=x)=\sum_z P(y\mid x,Z=z)\,P(Z=z\mid x).\qquad[9]$$
+> $$
+> P(Y=y\mid X=x)=\sum_z P(y\mid x,Z=z)\,P(Z=z\mid x).\qquad[9]
+> $$
 > The difference between [8] and [9] (weight $P(z)$ versus $P(z\mid x)$) defines **confounding bias**.
 ^thm-adjustment
 
@@ -114,7 +126,9 @@ Further points: (a) the backdoor criterion implies conditional ignorability $X\p
 ### Beyond adjustment: front-door
 
 If only $\{X,Y,W_3\}$ are observed in Fig. 2A, backdoor admissibility fails, but the do-calculus gives the **front-door** expression:
-$$P(Y=y\mid do(X=x))=\sum_{w_3}P(w_3\mid x)\sum_{x'}P(y\mid x',w_3)\,P(x')\qquad[10]$$
+$$
+P(Y=y\mid do(X=x))=\sum_{w_3}P(w_3\mid x)\sum_{x'}P(y\mid x',w_3)\,P(x')\qquad[10]
+$$
 (almost always different from [8]). If $W_3$ is also unobserved, only $P(x,y)$ is available and the calculus finds no reduction: by completeness the query is **not identifiable** without further assumptions.
 
 ### Identification through auxiliary experiments (task 2): z-identification
@@ -122,7 +136,9 @@ $$P(Y=y\mid do(X=x))=\sum_{w_3}P(w_3\mid x)\sum_{x'}P(y\mid x',w_3)\,P(x')\qquad
 Example (Fig. 3A): effect of cholesterol $X$ on heart disease $Y$ with diet $Z$ recorded. Cholesterol cannot be directly controlled, so $P(y\mid do(x))$ cannot be obtained from a trial of $X$, but a trial in which $Z$ is randomized is feasible. The extended identifiability problem adds the interventional input $P(v\mid do(z))$ to $P(v)$ and $G$; it is the nonparametric version of instrumental variables, named **z-identification**.
 
 Under the Fig. 3A assumptions the target reduces to
-$$Q=P(Y=y\mid do(X=x))=P(y,x\mid do(z))/P(x\mid do(z))\qquad[11]$$
+$$
+Q=P(Y=y\mid do(X=x))=P(y,x\mid do(z))/P(x\mid do(z))\qquad[11]
+$$
 for any level $Z=z$. Since all $do$-terms apply only to $Z$, $Q$ is estimable from the available data (the Wald-ratio analogue).
 
 > [!theorem] z-identifiability criterion (ref. 24)
@@ -132,7 +148,9 @@ for any level $Z=z$. Since all $do$-terms apply only to $Z$, $Q$ is estimable fr
 Note: these conditions are stronger than those for LATE (Angrist-Imbens-Rubin) or other functionally restricted IV analyses because the problem is nonparametric.
 
 **Fig. 3B example.** $Z_1$ serves as an auxiliary variable because (i) there is no directed path from $Z_1$ to $Y$ in $G_{\overline X}$ and (ii) $Z_2$ is a sufficient set in $G_{\overline{Z_1}}$. The result needs both experimental and observational data:
-$$P(Y=y\mid do(X=x))=\sum_{z_2}P(y\mid x,do(z_1),z_2)\,P(z_2)\qquad[12]$$
+$$
+P(Y=y\mid do(X=x))=\sum_{z_2}P(y\mid x,do(z_1),z_2)\,P(z_2)\qquad[12]
+$$
 The first factor is estimable from the experimental dataset and the second from the observational one. Figs. 3C and 3D are negative examples where $Q$ is not estimable even with both distributions available; "contrary to intuition, non-confoundedness of $X$ and $Y$ in $G_{\overline Z}$ is not sufficient."
 
 > [!summary] Summary Result 1 (Identification in policy evaluation)

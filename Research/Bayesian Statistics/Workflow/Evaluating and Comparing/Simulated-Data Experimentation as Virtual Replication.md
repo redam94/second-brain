@@ -104,7 +104,9 @@ aliases:
 > ```
 >
 > **Result under pure coin flips ($p = 0.5$, independent):**
-> $$\textbf{46\% after three hits}, \qquad \textbf{54\% after three misses}$$
+> $$
+> \textbf{46\% after three hits}, \qquad \textbf{54\% after three misses}
+> $$
 >
 > "**a surprising result given that, by construction, the shots were independent with a constant 50% success
 > probability. A difference of 8 percentage points in the probability of making a shot is huge in basketball,
@@ -114,7 +116,9 @@ aliases:
 > **A sine-curve hot hand.** "We suppose the underlying probability of success for any player follows a sine
 > curve, starting at 50%, rising to 70%, then declining down to 50% and then to 30%, finally returning to
 > 50%":
-> $$\Pr(y_t = 1) = 0.5 + 0.2\sin(2\pi t/100), \quad t = 1,\dots,100$$
+> $$
+> \Pr(y_t = 1) = 0.5 + 0.2\sin(2\pi t/100), \quad t = 1,\dots,100
+> $$
 > ```r
 > result[k,] <- expt(p = 0.5 + 0.2*sin((1:100)*2*pi/100))
 > ```
@@ -174,8 +178,12 @@ aliases:
 >
 > **Why the signal is so small — a hand calculation worth reproducing.** Imagine two states: "hot" with 60%
 > success, "cold" with 40%, half the time in each (so 50% overall).
-> $$\Pr(\text{two successive hits}) = 0.5 \cdot 0.6^2 + 0.5 \cdot 0.4^2 = 0.26$$
-> $$\Pr(\text{hit} \mid \text{previous hit}) = 0.26/0.5 = \mathbf{0.52}$$
+> $$
+> \Pr(\text{two successive hits}) = 0.5 \cdot 0.6^2 + 0.5 \cdot 0.4^2 = 0.26
+> $$
+> $$
+> \Pr(\text{hit} \mid \text{previous hit}) = 0.26/0.5 = \mathbf{0.52}
+> $$
 > and symmetrically $\Pr(\text{hit} \mid \text{previous miss}) = 0.48$ — **"a difference of only 0.04. This
 > declines to something less than 0.02 once we allow the transition between hot and cold status to be more
 > gradual, as with our sine-curve model.**"
@@ -186,7 +194,9 @@ aliases:
 > [!example] Re-reading the original data (Ch. 10.5, p. 186)
 > Gilovich, Vallone, and Tversky's own data show average success rates following **three misses, one miss,
 > one hit, and three hits** of:
-> $$44.9\%, \quad 46.7\%, \quad 48.7\%, \quad 48.7\%$$
+> $$
+> 44.9\%, \quad 46.7\%, \quad 48.7\%, \quad 48.7\%
+> $$
 > "So the average success rate is **4 percentage points higher after three hits than after three misses**,
 > and **2 percentage points higher after one hit than one miss.**
 >

@@ -9,13 +9,14 @@ tags:
   - topic/advertising
   - topic/empirical-findings
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_ingested: 2026-04-11
 date_updated: 2026-04-11
 folder: "Market Response Models/Empirical Findings and Applications"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 8"
 chapter: "8"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 8, pp. 328-355"
 depends_on:
   - "[[Marketing Generalizations Overview]]"
@@ -54,7 +55,9 @@ used_by:
 > *The 90% duration interval for advertising of mature, frequently purchased, low-priced packaged goods is brief, averaging between six and nine months.* [C]
 >
 > Derivation: 90% of cumulative effect dissipates when:
-> $$T \geq \frac{\log(1 - 0.9)}{\log(\lambda)} = \frac{-1}{\log(0.7)} = 6.5 \text{ months} \tag{Eq 8.13}$$
+> $$
+> T \geq \frac{\log(1 - 0.9)}{\log(\lambda)} = \frac{-1}{\log(0.7)} = 6.5 \text{ months} \tag{Eq 8.13}
+> $$
 >
 > This is a short duration — contradicting common managerial beliefs that advertising effects persist for years. The finding implies advertising must be maintained continuously to sustain sales levels.
 > ^thm-duration

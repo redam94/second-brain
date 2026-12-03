@@ -36,14 +36,18 @@ Let $Z_i=(\theta_i-\mu_i)/\sigma_i$ and $f(z)=P(D\mid z)$ the outcome probabilit
 
 > [!definition] Proposed approximation (Eqs. 27-30)
 > Replace expectations by their value at $z=0$ (i.e. $\theta=\mu$):
-> $$\mu_i\leftarrow\mu_i+\Omega_i,\;\;\Omega_i=\sigma_i\frac{\partial_{z_i}f(z)}{f(z)}\Big|_{z=0};\qquad\sigma_i^2\leftarrow\sigma_i^2\max(1-\Delta_i,\kappa),\;\;\Delta_i=-\frac{\partial}{\partial z_i}\!\left(\frac{\partial_{z_i}f}{f}\right)\Big|_{z=0}.$$
+> $$
+> \mu_i\leftarrow\mu_i+\Omega_i,\;\;\Omega_i=\sigma_i\frac{\partial_{z_i}f(z)}{f(z)}\Big|_{z=0};\qquad\sigma_i^2\leftarrow\sigma_i^2\max(1-\Delta_i,\kappa),\;\;\Delta_i=-\frac{\partial}{\partial z_i}\!\left(\frac{\partial_{z_i}f}{f}\right)\Big|_{z=0}.
+> $$
 > $\kappa>0$ is a small floor because $1-\Delta_i$ can be negative. $\Omega_i$ is the average relative rate of change of the outcome probability with respect to $\theta_i$; $\Delta_i$ the rate of change of that score.
 > ^def-omega-delta
 
 ### 3.2 Error analysis (two-team TM)
 
 For two teams with $X_i\sim N(\theta_i,\beta_i^2)$ the joint posterior is $\propto\phi(\tfrac{\theta_1-\mu_1}{\sigma_1})\phi(\tfrac{\theta_2-\mu_2}{\sigma_2})\Phi\bigl(\tfrac{\theta_1-\theta_2}{\sqrt{\beta_1^2+\beta_2^2}}\bigr)$ and the exact posterior mean is (Eq. 33)
-$$E[\theta_1]=\mu_1+\frac{\sigma_1^2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\;\frac{\phi\bigl(\tfrac{\mu_1-\mu_2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\bigr)}{\Phi\bigl(\tfrac{\mu_1-\mu_2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\bigr)}.$$
+$$
+E[\theta_1]=\mu_1+\frac{\sigma_1^2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\;\frac{\phi\bigl(\tfrac{\mu_1-\mu_2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\bigr)}{\Phi\bigl(\tfrac{\mu_1-\mu_2}{\sqrt{\sum_i(\beta_i^2+\sigma_i^2)}}\bigr)}.
+$$
 The approximation (Eq. 36) has the same form with $\sum\beta_i^2$ only. **Correction:** use $\beta_i^2\leftarrow\beta^2+\sigma_i^2$ (with a constant $\beta^2$). Appendix C shows the same argument applies to Bradley-Terry, giving $c_{iq}^2=\sigma_i^2+\sigma_q^2+2\beta^2$.
 
 ### 3.3 Factorisation of multi-team outcomes

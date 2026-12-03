@@ -50,7 +50,9 @@ Twenty rats received four doses of a toxin, five rats per dose. The data:
 
 > [!definition] The model (Eq. 3.1, Ch. 3.5, p. 28)
 > Independent binomial data with logistic probability of death linear in dose:
-> $$y_j \sim \text{binomial}\!\left(n_j,\; \text{logit}^{-1}(a + b x_j)\right), \quad j = 1, \dots, J = 4$$
+> $$
+> y_j \sim \text{binomial}\!\left(n_j,\; \text{logit}^{-1}(a + b x_j)\right), \quad j = 1, \dots, J = 4
+> $$
 > where $x$ is measured in log g/ml.
 ^def-bioassay-model
 
@@ -251,7 +253,9 @@ draws1 |>
 > [!definition] LD50 (Ch. 3.5, p. 32)
 > The **lethal dose 50%** is the dose at which the probability of death is 50%. Solving
 > $\text{logit}^{-1}(a + bx) = 0.5$:
-> $$x_{\text{LD50}} = -\frac{a}{b}$$
+> $$
+> x_{\text{LD50}} = -\frac{a}{b}
+> $$
 >
 > "In addition to the model parameters and predictions of data, the goals of inference can include
 > other quantities that can be expressed as functions of parameters, observed and latent data, and
@@ -292,7 +296,7 @@ not only data frames.
 >
 > **The forward-looking remark:** "If there were much uncertainty as to which category a toxin would
 > belong, it would be possible to **design a future experiment to maximize the expected information
-> gain**." This is the bridge to [[Bayesian Experimental Design/Foundations/_Index|Bayesian experimental design]]
+> gain**." This is the bridge to [[Research/Bayesian Experimental Design/Foundations/_Index|Bayesian experimental design]]
 > and to [[From Inference to Decision]].
 
 ### Step 8 — The same model in brms

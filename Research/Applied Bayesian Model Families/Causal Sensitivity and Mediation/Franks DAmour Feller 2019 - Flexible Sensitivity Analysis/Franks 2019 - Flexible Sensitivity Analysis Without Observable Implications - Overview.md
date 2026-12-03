@@ -32,7 +32,9 @@ aliases:
 **Problem.** Latent-confounder sensitivity models (Rosenbaum & Rubin 1983; Imbens 2003; Dorie et al. 2016; Carnegie et al. 2016) put the sensitivity parameters *inside* the observed-data likelihood, so the data inform them (e.g. a mixture of normals reveals the confounder), blurring sensitivity analysis with model checking and forcing a refit for every parameter value.
 
 **Idea.** Parameterise the missing outcome distribution as a tilt of the observed one:
-$$f^{mis}_{\psi,t}(Y(t)|T=1{-}t,X)\;\propto\;\frac{f_\psi(T=t|Y(t),X)}{f_\psi(T=1{-}t|Y(t),X)}\,f^{obs}_t(Y(t)|T=t,X)\qquad(1)$$
+$$
+f^{mis}_{\psi,t}(Y(t)|T=1{-}t,X)\;\propto\;\frac{f_\psi(T=t|Y(t),X)}{f_\psi(T=1{-}t|Y(t),X)}\,f^{obs}_t(Y(t)|T=t,X)\qquad(1)
+$$
 (importance weights equal to the odds of observing the outcome). Estimands: ATE, ATT, ATC, quantile effects (QTE).
 
 **Contributions.** (1) Tukey's factorization extended to causal inference ("causal inference is missing data twice") with a copula for the dependence of $Y(0),Y(1)$; (2) Theorem 1: marginal-contrast estimands do not depend on the copula; (3) logistic selection with mixtures of exponential families (logistic-mEF) gives closed-form missing distributions and automatically satisfies the integral constraint; (4) interpretation by sign and calibration by "implicit $R^2$" (Proposition 3); (5) applications: NHANES blood pressure with BART, JTPA job training with a Dirichlet-process mixture.

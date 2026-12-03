@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Li 2019 - Graphical Horseshoe Model and Gibbs Sampler]]"
 used_by:
-  - "[[Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]"
 aliases:
   - "Li Craig Bhadra 2019"
   - "graphical horseshoe overview"
@@ -53,4 +53,4 @@ Working Gibbs-sampler code and a small check: [[Li 2019 - Graphical Horseshoe Mo
 - Existing vault: [[Joint Priors and Covariance Matrices]] (LKJ and covariance priors), [[Meinshausen Buhlmann 2010 - Stability Selection - Overview]] and [[Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso]] (frequentist graphical lasso selection), [[Hierarchical Models]].
 
 ## See Also
-[[Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]

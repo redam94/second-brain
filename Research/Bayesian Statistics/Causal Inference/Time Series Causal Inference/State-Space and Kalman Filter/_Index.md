@@ -3,7 +3,7 @@ title: "Index: State-Space and Kalman Filter"
 tags:
   - type/index
   - source/ingested
-parent: "[[Bayesian Statistics/Causal Inference/Time Series Causal Inference/_Index|Time Series Causal Inference]]"
+parent: "[[Research/Bayesian Statistics/Causal Inference/Time Series Causal Inference/_Index|Time Series Causal Inference]]"
 date_updated: 2026-06-28
 concept_count: 5
 ---

@@ -154,7 +154,9 @@ Bayesian thinking leads naturally to hierarchy. For exam scores from students in
 $y_i = a_{j[i]} + b x_i + \text{error}_i$, the model $a_j \sim \text{normal}(\mu_a, \sigma_a)$
 contains both extremes as special cases:
 
-$$\sigma_a = \infty \;\Rightarrow\; \text{no pooling}, \qquad \sigma_a = 0 \;\Rightarrow\; \text{complete pooling}$$
+$$
+\sigma_a = \infty \;\Rightarrow\; \text{no pooling}, \qquad \sigma_a = 0 \;\Rightarrow\; \text{complete pooling}
+$$
 
 with intermediate $\sigma_a$ giving **partial pooling**. More generally the prior and data
 distributions form a hierarchy where $p(y|\theta)$ is an "urn" from which data are sampled — a

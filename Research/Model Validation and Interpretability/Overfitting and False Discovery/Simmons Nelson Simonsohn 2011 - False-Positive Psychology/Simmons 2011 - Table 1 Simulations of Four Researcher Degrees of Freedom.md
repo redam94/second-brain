@@ -55,7 +55,9 @@ Note 2 (p. 1365) explains the choice of simulation over closed-form results: the
 
 > [!definition] Definition: Flexible-analysis false-positive rate
 > Let $\mathcal{A}=\{a_1,\dots,a_k\}$ be the analyses the researcher is willing to report, each giving a p-value $p_j$ for "the effect of condition". Under $H_0$ each $p_j\sim U(0,1)$ marginally. The researcher reports significance if any $p_j<\alpha$. The **realised false-positive rate** is
-> $$\text{FPR}(\mathcal{A},\alpha)=\Pr\Big(\min_{j\le k}p_j<\alpha\;\Big|\;H_0\Big)\;\in\;\big[\alpha,\;\min(1,k\alpha)\big].$$
+> $$
+> \text{FPR}(\mathcal{A},\alpha)=\Pr\Big(\min_{j\le k}p_j<\alpha\;\Big|\;H_0\Big)\;\in\;\big[\alpha,\;\min(1,k\alpha)\big].
+> $$
 > The lower bound holds when the analyses are perfectly correlated. The Bonferroni upper bound $k\alpha$ is approached when the rejection events are nearly disjoint. If the tests were independent the rate would be $1-(1-\alpha)^k$.
 ^def-flexible-fpr
 

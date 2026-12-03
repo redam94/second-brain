@@ -33,13 +33,19 @@ The intuition (p. 36): "if removing or adding one entry to $x$ induces a small c
 
 > [!definition] Definition 3.6 - sensitivity in a metric space (p. 36)
 > Let $Z$ be a metric space with distance $d_Z$. The sensitivity of $f:D^*\to Z$ is the largest amount the value varies when a single entry changes:
-> $$S_Z(f)\overset{\text{def}}{=}\sup_{x,x':\,d_\triangle(x,x')=1}d_Z(f(x),f(x')).$$
+> $$
+> S_Z(f)\overset{\text{def}}{=}\sup_{x,x':\,d_\triangle(x,x')=1}d_Z(f(x),f(x')).
+> $$
 ^def-metric-sensitivity
 
 Given a point $z\in Z$ (and a base measure on $Z$) try the density
-$$p_{z,\varepsilon}(y)\propto\exp\!\left(-\frac{\varepsilon\,d_Z(y,z)}{2S_Z(f)}\right).$$
+$$
+p_{z,\varepsilon}(y)\propto\exp\!\left(-\frac{\varepsilon\,d_Z(y,z)}{2S_Z(f)}\right).
+$$
 (The printed text shows the exponent without an explicit minus sign in the extracted PDF; the proof and normalisation require the decaying form.) This may fail to exist if the right-hand side is not integrable; if it is finite, $p_{z,\varepsilon}$ is a well-defined distribution. To reveal an approximate version of $f(x)$ with sensitivity $S_Z(f)$, sample $y$ from $p_{f(x),\varepsilon/S_Z(f)}$:
-$$p[\mathcal{M}(x)=y]=\frac{\exp\!\big(-\frac{\varepsilon}{2S_Z(f)}d_Z(y,f(x))\big)}{\int_{z\in Z}\exp\!\big(-\frac{\varepsilon}{2S_Z(f)}d_Z(z,f(x))\big)dz}.\tag{6}$$
+$$
+p[\mathcal{M}(x)=y]=\frac{\exp\!\big(-\frac{\varepsilon}{2S_Z(f)}d_Z(y,f(x))\big)}{\int_{z\in Z}\exp\!\big(-\frac{\varepsilon}{2S_Z(f)}d_Z(z,f(x))\big)dz}.\tag{6}
+$$
 
 > [!theorem] Theorem 3.7 - metric-space noise is $\varepsilon$-DP (p. 37)
 > In a metric space where $p_{f(x),\varepsilon/S_Z(f)}(\cdot)$ is well defined for all $x$, adding noise to $f(x)$ as in Eq. (6) preserves $\varepsilon$-differential privacy.
@@ -47,7 +53,9 @@ $$p[\mathcal{M}(x)=y]=\frac{\exp\!\big(-\frac{\varepsilon}{2S_Z(f)}d_Z(y,f(x))\b
 
 > [!proof]- Proof (p. 37)
 > Let $x,x'$ be neighbours; $d_Z(f(x),f(x'))\le S_Z(f)$. For any $y$, the numerators' ratio is
-> $$\exp\!\left(\tfrac{\varepsilon}{2S_Z(f)}\big(d_Z(y,f(x'))-d_Z(y,f(x))\big)\right)\le\exp\!\left(\tfrac{\varepsilon}{2S_Z(f)}d_Z(f(x),f(x'))\right)\le e^{\varepsilon/2},$$
+> $$
+> \exp\!\left(\tfrac{\varepsilon}{2S_Z(f)}\big(d_Z(y,f(x'))-d_Z(y,f(x))\big)\right)\le\exp\!\left(\tfrac{\varepsilon}{2S_Z(f)}d_Z(f(x),f(x'))\right)\le e^{\varepsilon/2},
+> $$
 > by the triangle inequality and the definition of $S_Z$. The same argument applied to the integrand shows the normalising constants at $x$ and $x'$ differ by at most a factor $e^{\varepsilon/2}$. The density ratio is therefore at most $e^{\varepsilon/2}\cdot e^{\varepsilon/2}=e^{\varepsilon}$.
 
 > [!remark] Remark 3.1

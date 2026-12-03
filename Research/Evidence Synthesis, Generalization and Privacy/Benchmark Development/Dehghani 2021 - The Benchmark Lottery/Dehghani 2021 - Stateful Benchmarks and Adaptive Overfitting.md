@@ -36,7 +36,9 @@ aliases:
 
 > [!theorem] Adaptivity and test-set reuse (as stated in the paper)
 > Let the test set have size $N$. If the designer of the $i$-th model can see the errors of the first $i-1$ models on the test set, then, by the **boosting attack** (Blum and Hardt, 2015), one can ensure the $i$-th model's test accuracy is as high as
-> $$\Omega\!\left(\sqrt{i/N}\right)$$
+> $$
+> \Omega\!\left(\sqrt{i/N}\right)
+> $$
 > above its true accuracy. Hence (Dwork et al., 2015) once $i \gg N$ the test-set results "are no longer an indication of model quality." The adaptive data analysis framework instead provides evaluation mechanisms with guaranteed upper bounds on the difference between the average error on test examples and the population error.
 ^thm-adaptive-reuse
 

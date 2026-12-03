@@ -33,7 +33,9 @@ aliases:
 **Problem.** Online systems must rate many players after each game. Elo and Glicko (Glickman 1999) handle two-player games; TrueSkill (Herbrich et al. 2007) handles multi-team games with factor graphs and expectation propagation but has no closed-form update there.
 
 **Idea.** Give each player a Gaussian belief $\theta_{ij}\sim N(\mu_{ij},\sigma_{ij}^2)$; approximate the posterior mean and variance by evaluating Stein-identity expectations at the prior mean:
-$$\mu_i\leftarrow\mu_i+\Omega_i,\qquad\sigma_i^2\leftarrow\sigma_i^2\max(1-\Delta_i,\kappa).$$
+$$
+\mu_i\leftarrow\mu_i+\Omega_i,\qquad\sigma_i^2\leftarrow\sigma_i^2\max(1-\Delta_i,\kappa).
+$$
 Under Bradley-Terry, $\Omega_i=\sum_{q\ne i}\frac{\sigma_i^2}{c_{iq}}(s_{iq}-\hat p_{iq})$ is an **Elo update whose step size $\sigma_i^2/c_{iq}$ is player-specific and shrinks as uncertainty falls**.
 
 ## Motivating PyMC examples

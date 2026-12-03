@@ -50,7 +50,9 @@ A game with $k$ teams gives ranks $r(i)$ (smaller is better). Ties share a rank 
 
 > [!theorem] Lemma 1 (W-Stein identity, Woodroofe 1989)
 > Let $d\Gamma(z)=f(z)\phi_k(z)\,dz$ with $f$ almost differentiable, $\phi_k$ the standard $k$-variate normal density, and $h$ a real function. Then
-> $$\int h\,d\Gamma=\int f\,d\Phi_k\cdot\int h\,d\Phi_k+\int (Uh)^\top\nabla f\,d\Phi_k,$$
+> $$
+> \int h\,d\Gamma=\int f\,d\Phi_k\cdot\int h\,d\Phi_k+\int (Uh)^\top\nabla f\,d\Phi_k,
+> $$
 > provided integrals are finite, where $Uh=[g_1,\dots,g_k]^\top$, $g_j(z)=e^{z_j^2/2}\int_{z_j}^\infty[h_j(z_{1:j-1},w)-h_{j-1}(z_{1:j-1})]e^{-w^2/2}\,dw$.
 > ^thm-w-stein
 

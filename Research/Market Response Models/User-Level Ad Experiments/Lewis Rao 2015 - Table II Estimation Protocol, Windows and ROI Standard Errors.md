@@ -66,7 +66,9 @@ Panel techniques "predict and absorb residual variation" using W.
 
 > [!theorem] Covariate adjustment reduces standard errors sub-linearly (§III.B p. 1957, fn. 16)
 > Lagged sales were the best predictor, reducing outcome variance by up to 40% (consistent with Deng et al. 2013). Going from $R^2=0$ to $R^2_{|W}=0.40$ reduces the treatment standard error by
-> $$1-\frac{\sqrt{1-R^2_{|W}}}{\sqrt{1-R^2}}=1-\sqrt{1-0.40}=23\%.$$
+> $$
+> 1-\frac{\sqrt{1-R^2_{|W}}}{\sqrt{1-R^2}}=1-\sqrt{1-0.40}=23\%.
+> $$
 > An order-of-magnitude reduction requires $\sqrt{1-R^2_{|W}}=0.1$, i.e. $R^2_{|W}=0.99$.
 ^thm-lr-covariate-sublinear
 

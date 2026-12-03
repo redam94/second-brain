@@ -7,7 +7,7 @@ tags:
   - method/pymc
   - topic/bayesian-statistics
   - type/concept
-  - doc/textbook
+  - doc/tutorial
 aliases:
   - Bayesian DiD
 date_ingested: 2026-04-09

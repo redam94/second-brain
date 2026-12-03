@@ -59,7 +59,9 @@ The conceptual move is to measure closeness of the output distributions by a one
 
 > [!definition] Definition 3: Renyi divergence
 > For distributions $P,Q$ over $\mathbb R$, the Renyi divergence of order $\alpha>1$ is
-> $$D_\alpha(P\Vert Q)\triangleq\frac1{\alpha-1}\log\mathbb E_{x\sim Q}\Big[\Big(\frac{P(x)}{Q(x)}\Big)^{\alpha}\Big].$$
+> $$
+> D_\alpha(P\Vert Q)\triangleq\frac1{\alpha-1}\log\mathbb E_{x\sim Q}\Big[\Big(\frac{P(x)}{Q(x)}\Big)^{\alpha}\Big].
+> $$
 > All logarithms are natural. At the endpoints, by continuity: $D_1(P\Vert Q)=\lim_{\alpha\to1}D_\alpha=\mathbb E_{x\sim P}\log\frac{P(x)}{Q(x)}$ (the Kullback-Leibler divergence; note the expectation is over $P$), and $D_\infty(P\Vert Q)=\sup_{x\in\text{supp}Q}\log\frac{P(x)}{Q(x)}$. It is possible that $D_1$ is finite while $D_\alpha=+\infty$ for every $\alpha>1$.
 ^def-renyi-divergence
 
@@ -67,7 +69,9 @@ A mechanism $f$ is $\varepsilon$-DP **if and only if** $D_\infty(f(D)\Vert f(D')
 
 > [!definition] Definition 4: $(\alpha,\varepsilon)$-RDP
 > A randomized mechanism $f:\mathcal D\mapsto\mathcal R$ has $\varepsilon$-Renyi differential privacy of order $\alpha$, or $(\alpha,\varepsilon)$-RDP, if for any adjacent $D,D'\in\mathcal D$,
-> $$D_\alpha\big(f(D)\,\Vert\,f(D')\big)\le\varepsilon.$$
+> $$
+> D_\alpha\big(f(D)\,\Vert\,f(D')\big)\le\varepsilon.
+> $$
 ^def-rdp
 
 **Remark 1.** A finite $\varepsilon$ implies that feasible outcomes of $f(D)$ for some $D$ are feasible (non-zero density) for all inputs, except on a measure-zero set; the event space is taken to be the support. **Remark 2.** Renyi divergence can be defined for $\alpha<1$, including negative orders, but those are not used in the definition.

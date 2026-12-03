@@ -54,12 +54,16 @@ Across every worked example in the tutorial (Bernoulli bandit, shortest path, ne
 
 > [!definition] Prototypical UCB algorithm
 > Generate, from history $\mathbb{H}_{t-1}$, a function $U_t(x)$ that is a **statistically plausible optimistic** (upper-confidence) estimate of the expected reward of $x$ — e.g. the $(1-1/t)$-quantile of the posterior of $\mu(x,\theta)$, or the simple heuristic
-> $$U_t(x) = \mathbb{E}[\mu(x,\theta)\mid \mathbb{H}_{t-1}] + \sqrt{2\ln(t)/t_x},$$
+> $$
+> U_t(x) = \mathbb{E}[\mu(x,\theta)\mid \mathbb{H}_{t-1}] + \sqrt{2\ln(t)/t_x},
+> $$
 > where $t_x$ is the number of times $x$ has been played ($U_t(x)=\infty$ if $t_x=0$, forcing initial exploration of every action). Play $\bar x_t = \arg\max_x U_t(x)$.
 ^def-ucb-general
 
 The per-period regret bound for UCB decomposes as
-$$\mu(x^*,\theta) - \mu(\bar x_t,\theta) \le \underbrace{\mu(x^*,\theta)-U_t(x^*)}_{\text{pessimism (}\le 0\text{ w.h.p.)}} + \underbrace{U_t(\bar x_t) - \mu(\bar x_t,\theta)}_{\text{width (shrinks with plays)}},$$
+$$
+\mu(x^*,\theta) - \mu(\bar x_t,\theta) \le \underbrace{\mu(x^*,\theta)-U_t(x^*)}_{\text{pessimism (}\le 0\text{ w.h.p.)}} + \underbrace{U_t(\bar x_t) - \mu(\bar x_t,\theta)}_{\text{width (shrinks with plays)}},
+$$
 i.e. regret is controlled once the pessimism term is non-positive (the true optimum's UCB isn't accidentally too low) and the width term (slack at the played action) vanishes with repeated play.
 
 > [!example] UCB1

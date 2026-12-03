@@ -14,7 +14,7 @@ source: "[[raw/StatRethink-Bayes.pdf]]"
 source_location: "Full text (Ch. 1–17)"
 date_ingested: 2026-04-08
 folder: "Bayesian Statistics"
-doc_type: overview
+doc_type: textbook
 depends_on: []
 used_by:
   - "[[Statistical Rethinking - The Golem of Prague]]"

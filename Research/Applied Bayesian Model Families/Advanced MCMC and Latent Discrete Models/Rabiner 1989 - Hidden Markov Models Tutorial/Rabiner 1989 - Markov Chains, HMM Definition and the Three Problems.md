@@ -39,7 +39,9 @@ The paper restricts to the HMM among signal models (rather than Gaussian process
 
 > [!example] Weather Markov chain (eq. 4 example, Fig. 1 text)
 > States: 1 rain/snow, 2 cloudy, 3 sunny; $A=\begin{pmatrix}0.4&0.3&0.3\\0.2&0.6&0.2\\0.1&0.1&0.8\end{pmatrix}$. Given sunny on day 1, the probability of the 8-day sequence $O=(S_3,S_3,S_3,S_1,S_1,S_3,S_2,S_3)$ is
-> $$\pi_3a_{33}a_{33}a_{31}a_{11}a_{13}a_{32}a_{23}=1\cdot0.8\cdot0.8\cdot0.1\cdot0.4\cdot0.3\cdot0.1\cdot0.2=1.536\times10^{-4}.$$
+> $$
+> \pi_3a_{33}a_{33}a_{31}a_{11}a_{13}a_{32}a_{23}=1\cdot0.8\cdot0.8\cdot0.1\cdot0.4\cdot0.3\cdot0.1\cdot0.2=1.536\times10^{-4}.
+> $$
 > *Solution check:* $0.8\cdot0.8=0.64$; $\times0.1=0.064$; $\times0.4=0.0256$; $\times0.3=0.00768$; $\times0.1=0.000768$; $\times0.2=1.536\times10^{-4}$. Interpretation: an observable Markov model where each state is a physical observation.
 ^ex-weather-chain
 

@@ -45,7 +45,9 @@ aliases:
 ## Overview
 
 > [!definition] The variational problem (Eq. 13.1, Ch. 13.2, p. 241)
-> $$q^* = \operatorname*{argmin}_{q \in \mathcal{Q}} D(q \| p)$$
+> $$
+> q^* = \operatorname*{argmin}_{q \in \mathcal{Q}} D(q \| p)
+> $$
 >
 > "**The two main design choices of VI are the family $\mathcal{Q}$ of approximations and the divergence $D$
 > … These choices need to balance inferential accuracy and computational cost, and finding a good balance is
@@ -76,7 +78,9 @@ aliases:
 ### The divergence $D$
 
 > [!definition] Reverse KL, and why it is the default (Eq. 13.2)
-> $$\text{KL}(q\|p) = \int \big(\log q(z) - \log p(z)\big)\, q(z)\, dz$$
+> $$
+> \text{KL}(q\|p) = \int \big(\log q(z) - \log p(z)\big)\, q(z)\, dz
+> $$
 > "**which can be minimized with respect to $q$, even if $p$ is only known up to a normalizing constant**" —
 > the property that makes it usable at all.
 >

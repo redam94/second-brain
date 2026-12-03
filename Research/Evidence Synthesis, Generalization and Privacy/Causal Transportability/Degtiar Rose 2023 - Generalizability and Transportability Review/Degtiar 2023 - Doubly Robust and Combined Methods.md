@@ -43,14 +43,20 @@ Three asymptotically locally efficient double robust approaches exist for random
 
 > [!definition] TMLE for transportability in an encouragement design (Rudolph and van der Laan 2017)
 > A semiparametric substitution estimator developed for transportability with instrumental variables, used for generalizability by Schmid et al. (2020). Three PATE estimators: intent-to-treat, complier, as-treated. Steps: (1) obtain an initial estimate from an outcome regression; (2) bias-reduction step: adjust via a **fluctuation function** using a "clever covariate" $C$ derived from the efficient influence curve and incorporating selection-propensity information. For the intent-to-treat PATE the fluctuation takes the form $\text{logit}\big(\hat E(Y\mid S=1,A,Z,X)\big)+C$ with
-> $$C=\frac{\mathbb I(S=1,A=a)}{P(A=a\mid S=1,X)\,P(S=1)}\cdot\frac{P(Z=z\mid S=0,A=a,X)\,P(X\mid S=0)}{P(Z=z\mid S=1,A=a,X)\,P(X\mid S=1)}$$
+> $$
+> C=\frac{\mathbb I(S=1,A=a)}{P(A=a\mid S=1,X)\,P(S=1)}\cdot\frac{P(Z=z\mid S=0,A=a,X)\,P(X\mid S=0)}{P(Z=z\mid S=1,A=a,X)\,P(X\mid S=1)}
+> $$
 > where $Z$ is the intervention actually taken and $A$ the assigned intervention. (As printed in the review; in TMLE practice the clever covariate enters with a fitted coefficient $\epsilon$.) Outcome and propensity regressions can be fit flexibly, e.g. with ensemble machine learning. Variances come from the influence curve.
 ^def-tmle-transport
 
 > [!definition] Augmented IPPW (A-IPPW; Dahabreh et al. 2018, 2019a,c)
 > Estimating-equation based, with $w_i$ as in IPPW ([[Degtiar 2023 - Weighting and Matching Methods]]). Three double robust estimators: A-IPPW, A-IPPW with normalized weights summing to 1 (ensuring bounded estimates), and a weighted outcome regression using participation weights. Non-normalized forms, with $\hat m_a(X_i)=\hat E(Y_i\mid S_i=1,A_i=a,X_i)$:
-> $$\text{generalizability:}\quad\frac1n\sum_{i=1}^n\Big\{w_i\big(Y_i-\hat m_a(X_i)\big)+\hat m_a(X_i)\Big\}$$
-> $$\text{transportability:}\quad\frac1n\sum_{i=1}^N\Big\{w_i\big(Y_i-\hat m_a(X_i)\big)+\big(1-\mathbb I(S_i=1)\big)\hat m_a(X_i)\Big\}.$$
+> $$
+> \text{generalizability:}\quad\frac1n\sum_{i=1}^n\Big\{w_i\big(Y_i-\hat m_a(X_i)\big)+\hat m_a(X_i)\Big\}
+> $$
+> $$
+> \text{transportability:}\quad\frac1n\sum_{i=1}^N\Big\{w_i\big(Y_i-\hat m_a(X_i)\big)+\big(1-\mathbb I(S_i=1)\big)\hat m_a(X_i)\Big\}.
+> $$
 > Developed for generalizing to all trial-eligible individuals (Dahabreh et al. 2019a,c) and for transporting to trial-eligible individuals *not* in the trial (Dahabreh et al. 2018).
 ^def-aippw
 

@@ -37,7 +37,9 @@ Example list: <https://redam94.github.io/pymc-challenges/examples.html>, **E20**
 
 > [!definition] BGe score (Geiger & Heckerman 1994, 2002)
 > With a Normal-Wishart prior ($\mu\mid\Omega\sim N(\mu_0,(\alpha_\mu\Omega)^{-1})$, $\Omega\sim W(\alpha_w,T)$) over $m$ variables, the marginal likelihood of $n$ complete observations of a subset of $k$ variables is
-> $$p(D_k)=(2\pi)^{-nk/2}\Big(\tfrac{\alpha_\mu}{\alpha_\mu+n}\Big)^{k/2}\tfrac{c(k,\alpha_w^{(k)})}{c(k,\alpha_w^{(k)}+n)}|T_k|^{\alpha_w^{(k)}/2}|R_k|^{-(\alpha_w^{(k)}+n)/2},$$
+> $$
+> p(D_k)=(2\pi)^{-nk/2}\Big(\tfrac{\alpha_\mu}{\alpha_\mu+n}\Big)^{k/2}\tfrac{c(k,\alpha_w^{(k)})}{c(k,\alpha_w^{(k)}+n)}|T_k|^{\alpha_w^{(k)}/2}|R_k|^{-(\alpha_w^{(k)}+n)/2},
+> $$
 > $R_k=T_k+S_n+\tfrac{\alpha_\mu n}{\alpha_\mu+n}(\mu_0-\bar x)(\mu_0-\bar x)^\top$, $c(k,\alpha)=[2^{\alpha k/2}\pi^{k(k-1)/4}\prod_{i=1}^k\Gamma(\tfrac{\alpha+1-i}2)]^{-1}$, $\alpha_w^{(k)}=\alpha_w-m+k$. Local score $\text{score}(X_i,U\mid D)=p(D_{\{i\}\cup U})/p(D_U)$; $P(D\mid G)=\prod_i\text{score}(X_i,\text{Pa}_G(X_i)\mid D)$, as in [[Friedman 2000 - Bayesian Structure Learning Framework]]. BGe is *score equivalent*: Markov-equivalent DAGs have equal scores.
 
 ^def-bge-score
@@ -80,4 +82,4 @@ Marketing relevance: causal structure among marketing variables (spend, brand se
 [[Causal Discovery - Overview]], [[PC Algorithm and Constraint-Based Discovery]], [[GES and Score-Based Discovery]], [[Markov and Faithfulness Assumptions]], [[Functional Causal Models (LiNGAM, ANM)]], [[Joint Priors and Covariance Matrices]].
 
 ## See Also
-[[Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Friedman 2000 - Being Bayesian about Network Structure/_Index|Friedman 2000 - Being Bayesian about Network Structure]]

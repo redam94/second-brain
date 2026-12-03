@@ -38,7 +38,9 @@ The paper motivates the DP definition with a statistical scenario: "suppose that
 
 > [!proof]- Proof (Sec. 9.1, p. 20)
 > Without loss of generality take $i=1$. Define the marginal laws of $Z$ under the two hypotheses by averaging over the other entries, which are i.i.d. from $P$ and independent of the test:
-> $$M_0(B)=\int Q(B\mid s,x_2,\dots,x_n)\,dP(x_2,\dots,x_n),\qquad M_1(B)=\int Q(B\mid t,x_2,\dots,x_n)\,dP(x_2,\dots,x_n).$$
+> $$
+> M_0(B)=\int Q(B\mid s,x_2,\dots,x_n)\,dP(x_2,\dots,x_n),\qquad M_1(B)=\int Q(B\mid t,x_2,\dots,x_n)\,dP(x_2,\dots,x_n).
+> $$
 > By the Neyman-Pearson lemma the most powerful test rejects $H_0$ when $U>u$, where $U(z)=\frac{dM_1}{dM_0}(z)$ and $u$ is chosen so that $\int I(U(z)>u)\,dM_0(z)\le\gamma$. Since $(s,x_2,\dots,x_n)$ and $(t,x_2,\dots,x_n)$ differ in only one coordinate, DP gives $M_1(B)\le e^{\alpha}M_0(B)$ for every $B$ (integrate the pointwise bound over $dP$). Hence the power is $M_1(U>u)\le e^{\alpha}M_0(U>u)\le\gamma e^{\alpha}$.
 
 **Bayes factors (p. 7).** "A similar calculation shows that if one does a Bayes test between $H_0$ and $H_1$ then the Bayes factor is always between $e^{-2\alpha}$ and $e^{2\alpha}$." (Own check: the same argument gives $M_1(B)\le e^{\alpha}M_0(B)$ and $M_0(B)\le e^{\alpha}M_1(B)$ for replace-one neighbours, so $\frac{dM_1}{dM_0}\in[e^{-\alpha},e^{\alpha}]$ and the Bayes factor lies in $[e^{-\alpha},e^{\alpha}]$ for a pair $s\to t$; the printed $e^{\pm2\alpha}$ is a valid but looser statement.) The paper points to Dwork et al. (2006), Dwork (2006), Ganta et al. (2008) and Rastogi et al. (2009) for more on motivation and consequences.

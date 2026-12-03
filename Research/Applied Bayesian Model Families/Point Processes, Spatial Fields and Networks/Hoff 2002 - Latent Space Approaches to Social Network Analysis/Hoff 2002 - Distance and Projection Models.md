@@ -31,12 +31,16 @@ Background: $p_1$ (Holland & Leinhardt 1981) assumes dyad independence; $p^*$/ER
 
 > [!definition] Conditional independence latent position model
 > $Y$ is the $n\times n$ sociomatrix, $x_{ij}$ pair covariates, $\theta$ parameters, $Z=(z_1,\dots,z_n)$ latent positions:
-> $$P(Y\mid Z,X,\theta)=\prod_{i\neq j}P(y_{ij}\mid z_i,z_j,x_{ij},\theta).$$
+> $$
+> P(Y\mid Z,X,\theta)=\prod_{i\neq j}P(y_{ij}\mid z_i,z_j,x_{ij},\theta).
+> $$
 
 ^def-latent-position-model
 
 > [!definition] Distance model (eq. 1)
-> $$\eta_{ij}=\text{log odds}(y_{ij}=1\mid z_i,z_j,x_{ij},\alpha,\beta)=\alpha+\beta^\top x_{ij}-|z_i-z_j|.$$
+> $$
+> \eta_{ij}=\text{log odds}(y_{ij}=1\mid z_i,z_j,x_{ij},\alpha,\beta)=\alpha+\beta^\top x_{ij}-|z_i-z_j|.
+> $$
 > Interpretation: for $j$ and $k$ equidistant from $i$ the odds ratio of $i\to j$ vs $i\to k$ is $\exp\{\beta^\top(x_{ij}-x_{ik})\}$. Distances could be any set satisfying the triangle inequality; Euclidean in low dimension is chosen for parsimony and interpretability. Reciprocity and transitivity: if $i\to j$ and $j\to k$ then $d_{ij},d_{jk}$ are probably small, so $d_{ji}$ (reciprocity) and $d_{ik}$ (transitivity) are small.
 
 ^def-distance-model
@@ -50,7 +54,9 @@ Examples of low-dimensional representability: an $n$-star is trivially $d_{2}$ r
 
 > [!definition] Projection model (Sec. 2.2)
 > To allow $p(i\to j)\ne p(j\to i)$, give each actor an unit-length $k$-vector $v_i$ and activity $a_i>0$, $z_i=a_iv_i$ ($v_i^\top v_j>0$, $=0$, $<0$ means the characteristics point in the same, orthogonal, opposite direction). Then
-> $$\text{logodds}(y_{ij}=1\mid z_i,z_j,x_{ij},\alpha,\beta)=\alpha+\beta^\top x_{ij}+\frac{z_i^\top z_j}{|z_j|}.$$
+> $$
+> \text{logodds}(y_{ij}=1\mid z_i,z_j,x_{ij},\alpha,\beta)=\alpha+\beta^\top x_{ij}+\frac{z_i^\top z_j}{|z_j|}.
+> $$
 > The term is the signed magnitude of the projection of $z_i$ on the direction of $z_j$. Variant: acceptance rates via $z_i^\top z_j/|z_i|$.
 
 ^def-projection-model

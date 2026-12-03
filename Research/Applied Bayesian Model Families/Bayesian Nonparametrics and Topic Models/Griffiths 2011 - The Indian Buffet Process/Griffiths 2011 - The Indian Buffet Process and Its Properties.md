@@ -35,7 +35,9 @@ aliases:
 
 > [!theorem] Probability of a generated matrix (Eq. 15)
 > With $K_1^{(i)}$ the number of new dishes of customer $i$,
-> $$P(Z)=\frac{\alpha^{K_+}}{\prod_{i=1}^NK_1^{(i)}!}\exp\{-\alpha H_N\}\prod_{k=1}^{K_+}\frac{(N-m_k)!(m_k-1)!}{N!}.$$
+> $$
+> P(Z)=\frac{\alpha^{K_+}}{\prod_{i=1}^NK_1^{(i)}!}\exp\{-\alpha H_N\}\prod_{k=1}^{K_+}\frac{(N-m_k)!(m_k-1)!}{N!}.
+> $$
 > Customers are not exchangeable under $P(Z)$ because the labelling $K_1^{(i)}$ depends on order. But $\prod_{i=1}^NK_1^{(i)}!\big/\prod_{h=1}^{2^N-1}K_h!$ generated matrices map to the same left-ordered form, and multiplying gives the exchangeable class probability $P([Z])$ of Eq. 14.
 
 ^thm-ibp-prob

@@ -66,7 +66,9 @@ aliases:
 
 The foundation is a tautology of the joint distribution: averaging exact posteriors over data simulated from the prior predictive returns the prior,
 
-$$\pi(\theta)=\int \mathrm d\tilde y\,\mathrm d\tilde\theta\;\pi(\theta\mid\tilde y)\,\pi(\tilde y\mid\tilde\theta)\,\pi(\tilde\theta)$$
+$$
+\pi(\theta)=\int \mathrm d\tilde y\,\mathrm d\tilde\theta\;\pi(\theta\mid\tilde y)\,\pi(\tilde y\mid\tilde\theta)\,\pi(\tilde\theta)
+$$
 
 ([[Data-Averaged Posterior Self-Consistency]]). [[Rank Statistics and Uniformity]] turns this into an exact finite-sample test, requiring *independent* draws from the *exact* posterior and that "the model used to simulate the data is the same as the one used to fit it". Deviations are interpretable: $\cup$ = over-confident, $\cap$ = over-dispersed, slope = bias, and boundary spikes can be mere autocorrelation ([[Interpreting SBC Histograms]]).
 

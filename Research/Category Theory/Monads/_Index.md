@@ -4,7 +4,7 @@ tags:
   - type/index
   - source/ingested
   - topic/category-theory
-parent: "[[Category Theory/_Index|Category Theory]]"
+parent: "[[Research/Category Theory/_Index|Category Theory]]"
 date_updated: 2026-06-28
 concept_count: 5
 aliases:

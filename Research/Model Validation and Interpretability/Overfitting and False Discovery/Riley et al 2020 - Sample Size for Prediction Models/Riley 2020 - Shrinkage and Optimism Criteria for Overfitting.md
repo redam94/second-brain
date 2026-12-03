@@ -65,7 +65,9 @@ The paper sets this step up around one definition and one paradox. Small samples
 
 > [!theorem] Criterion B3 / T2: sample size for expected shrinkage $S$ (Fig 3, p. 10; Riley et al. 2019 Part II)
 > For binary or time-to-event outcomes, the number of participants needed for an expected uniform shrinkage factor $S$ is
-> $$n = \frac{P}{(S-1)\,\ln\!\left(1 - \dfrac{R^2_{cs}}{S}\right)}$$
+> $$
+> n = \frac{P}{(S-1)\,\ln\!\left(1 - \dfrac{R^2_{cs}}{S}\right)}
+> $$
 > where $P$ = number of candidate predictor parameters, $R^2_{cs}$ = anticipated (optimism-adjusted) Cox-Snell $R^2$ of the new model ([[Riley 2020 - Anticipating the Cox-Snell R2 and Its Maximum#^def-r2cs|definition]]), and the recommended target is $S \ge 0.9$.
 >
 > **Requirements:** prespecify $P$; for binary/survival outcomes the anticipated outcome proportion or rate (to translate $n$ into events and to bound $R^2_{cs}$); a **conservative** anticipated $R^2_{cs}$ (Fig 4). Note $R^2_{cs} < S$ is needed for the log to exist.
@@ -75,7 +77,9 @@ The paper sets this step up around one definition and one paradox. Small samples
 
 > [!example] Fig 3 worked example (p. 10)
 > $P=20$, $R^2_{cs}=0.1$, $S=0.9$:
-> $$n = \frac{20}{(0.9-1)\ln(1 - 0.1/0.9)} = 1698.$$
+> $$
+> n = \frac{20}{(0.9-1)\ln(1 - 0.1/0.9)} = 1698.
+> $$
 > - Outcome proportion 0.1: $1698\times0.1 = 169.8$ events, EPP $=169.8/20 = 8.5$.
 > - Outcome proportion 0.3: EPP $=25.5$.
 >
@@ -98,13 +102,17 @@ The paper sets this step up around one definition and one paradox. Small samples
 
 > [!theorem] Criterion B4 / T3: sample size for optimism $\delta$ (Fig 5, p. 12; continuous C4 uses supplementary S6 instead)
 > First find the shrinkage factor corresponding to expected optimism $\delta$ in $R^2_{Nagelkerke}$:
-> $$S = \frac{R^2_{cs}}{R^2_{cs} + \delta\,\max(R^2_{cs})}.$$
+> $$
+> S = \frac{R^2_{cs}}{R^2_{cs} + \delta\,\max(R^2_{cs})}.
+> $$
 > Then substitute $S$ into the Fig 3 formula $n = P / [(S-1)\ln(1-R^2_{cs}/S)]$.
 >
 > **Proof sketch (reconstruction).** Apparent $R^2_{cs} \approx R^2_{cs}/S$, so optimism in the Nagelkerke scale is $(R^2_{cs}/S - R^2_{cs})/\max(R^2_{cs}) = \delta$. Solving for $S$ gives the expression above.
 >
 > **Worked example:** logistic model, anticipated $R^2_{cs} \ge 0.2$, $\phi = 0.05$ so $\max(R^2_{cs}) = 0.33$, $\delta = 0.05$:
-> $$S = \frac{0.2}{0.2 + 0.05\times0.33} = 0.924, \qquad n = \frac{20}{(0.924-1)\ln(1 - 0.2/0.924)} = 1078.9,$$
+> $$
+> S = \frac{0.2}{0.2 + 0.05\times0.33} = 0.924, \qquad n = \frac{20}{(0.924-1)\ln(1 - 0.2/0.924)} = 1078.9,
+> $$
 > so at least **1079** participants for $P=20$.
 ^fig5-optimism
 

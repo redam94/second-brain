@@ -14,7 +14,7 @@ folder: "Research Methodology"
 aliases:
   - "Forking paths"
   - "p-hacking"
-doc_type: concept
+doc_type: paper
 source_location: "p_hacking.pdf pp. 1-14"
 depends_on:
   - "[[The Experimental Ideal]]"

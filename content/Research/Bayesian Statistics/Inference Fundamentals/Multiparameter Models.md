@@ -12,7 +12,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Nuisance parameters"
   - "Marginal posterior"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.3, pp. 63-82"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

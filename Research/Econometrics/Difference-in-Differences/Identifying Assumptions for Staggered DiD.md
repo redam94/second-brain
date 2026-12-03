@@ -37,25 +37,33 @@ These conditions extend the canonical parallel-trends assumption to multiple gro
 
 > [!definition] Assumption 3 — Limited Treatment Anticipation
 > There is a **known** $\delta \ge 0$ such that
-> $$ \mathbb{E}[Y_t(g)\mid X, G_g=1] = \mathbb{E}[Y_t(0)\mid X, G_g=1]\ \text{a.s. for all } g\in\mathcal{G},\ t < g-\delta. $$
+> $$
+> \mathbb{E}[Y_t(g)\mid X, G_g=1] = \mathbb{E}[Y_t(0)\mid X, G_g=1]\ \text{a.s. for all } g\in\mathcal{G},\ t < g-\delta.
+> $$
 > When $\delta = 0$ this is the standard **no-anticipation** condition (units do not respond before treatment starts). $\delta > 0$ permits anticipation up to $\delta$ periods (e.g. $\delta=1$ if units react one period early). Under Assumption 3, $ATT(g,t) = 0$ for all pre-treatment periods $t < g-\delta$. **The parallel-trends assumptions become stronger as $\delta$ grows** (Remark 1) — a previously-unnoticed trade-off.
 > ^a3-anticipation
 
 > [!definition] Assumption 4 — Conditional Parallel Trends (Never-Treated comparison)
 > Let $\delta$ be as in Assumption 3. For each $g \in \mathcal{G}$ and $t \in \{2,\dots,\mathcal{T}\}$ with $t \ge g-\delta$,
-> $$ \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, G_g=1] = \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, C=1]\ \text{a.s.} $$
+> $$
+> \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, G_g=1] = \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, C=1]\ \text{a.s.}
+> $$
 > Conditional on covariates, group-$g$ and the **never-treated** group ($C=1$) would have followed parallel untreated paths. Favored when a sizable never-treated group exists that is similar to the eventually-treated. Under $\delta=0$ it places **no** restriction on observed pre-treatment trends.
 > ^a4-never-treated
 
 > [!definition] Assumption 5 — Conditional Parallel Trends (Not-Yet-Treated comparison)
 > Let $\delta$ be as in Assumption 3. For each $g\in\mathcal{G}$ and $(s,t)\in\{2,\dots,\mathcal{T}\}^2$ with $t \ge g-\delta$ and $t+\delta \le s < \bar g$,
-> $$ \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, G_g=1] = \mathbb{E}[Y_t(0)-Y_{t-1}(0)\mid X, D_s=0, G_g=0]\ \text{a.s.} $$
+> $$
+> \mathbb{E}[Y_t(0) - Y_{t-1}(0)\mid X, G_g=1] = \mathbb{E}[Y_t(0)-Y_{t-1}(0)\mid X, D_s=0, G_g=0]\ \text{a.s.}
+> $$
 > Uses groups **not-yet-treated by time $t+\delta$** as comparison. Favored when no/too-small never-treated group exists, as it exploits more comparison units (more informative inference). Drawback: unlike Assumption 4 it **does** restrict pre-treatment trends, which can fail when early periods experienced different shocks than later ones (Marcus & Sant'Anna 2020). Practitioners uncomfortable using never-treated units (who may behave differently) can drop them and proceed under Assumption 5 (Remark 2).
 > ^a5-not-yet-treated
 
 > [!definition] Assumption 6 — Overlap (common support)
 > For each $t \in \{2,\dots,\mathcal{T}\}$, $g \in \mathcal{G}$, there exists $\varepsilon > 0$ with
-> $$ P(G_g = 1) > \varepsilon \quad\text{and}\quad p_{g,t}(X) < 1 - \varepsilon\ \text{a.s.} $$
+> $$
+> P(G_g = 1) > \varepsilon \quad\text{and}\quad p_{g,t}(X) < 1 - \varepsilon\ \text{a.s.}
+> $$
 > A positive fraction starts treatment in $g$, and the generalized propensity score is uniformly bounded away from one. Rules out "irregular identification" (Khan & Tamer 2010). Extends the overlap conditions of Heckman et al., Abadie (2005), and Sant'Anna & Zhao (2020).
 > ^a6-overlap
 

@@ -79,7 +79,9 @@ Shrinkage controls variance, but to actually *learn* the decision-relevant inter
 
 > [!definition] Expected Information Gain ([[Expected Information Gain]])
 > For a candidate experiment (design) $\xi$ — e.g. a geo-holdout, a spend perturbation, a channel on/off pattern — the **EIG** is the expected reduction in posterior entropy about the latent effects $\theta$, equivalently the mutual information $\mathrm{MI}_\xi(\theta;y)$:
-> $$\mathrm{EIG}(\xi)=\mathbb E_{p(y\mid\xi)}\big[\mathrm H[p(\theta)]-\mathrm H[p(\theta\mid y,\xi)]\big].$$
+> $$
+> \mathrm{EIG}(\xi)=\mathbb E_{p(y\mid\xi)}\big[\mathrm H[p(\theta)]-\mathrm H[p(\theta\mid y,\xi)]\big].
+> $$
 > The optimal next experiment is $\xi^\*=\arg\max_\xi \mathrm{EIG}(\xi)$.
 
 Point $\theta$ at the **interaction coefficients you are still uncertain about and that move the budget decision**, and EIG-maximization automatically proposes the test that best resolves them — instead of testing all cells, you test the few that pay for themselves in information.

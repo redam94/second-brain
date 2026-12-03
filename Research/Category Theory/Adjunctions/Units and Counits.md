@@ -57,13 +57,19 @@ The hom-set bijection $\mathcal{B}(FA,B) \cong \mathcal{A}(A,GB)$ of an adjuncti
 
 **Mnemonic**: The triangle identities say that going "around the triangle" composed with the unit/counit is the identity. Diagrammatically:
 
-$$G \xrightarrow{\eta G} GFG \xrightarrow{G\varepsilon} G \quad = \quad G \xrightarrow{1_G} G$$
+$$
+G \xrightarrow{\eta G} GFG \xrightarrow{G\varepsilon} G \quad = \quad G \xrightarrow{1_G} G
+$$
 
 ### Recovering the Bijection from Unit/Counit
 
 Given $\eta$ and $\varepsilon$ satisfying the triangle identities, the bijection $\overline{(-)}$ and its inverse are:
-$$\bar{f} = Gf \circ \eta_A \quad \text{for } f: FA \to B$$
-$$\tilde{g}^{-1} = \varepsilon_B \circ Fg \quad \text{for } g: A \to GB$$
+$$
+\bar{f} = Gf \circ \eta_A \quad \text{for } f: FA \to B
+$$
+$$
+\tilde{g}^{-1} = \varepsilon_B \circ Fg \quad \text{for } g: A \to GB
+$$
 
 One checks that these are mutual inverses using the triangle identities.
 

@@ -9,13 +9,14 @@ tags:
   - topic/functional-forms
   - topic/econometrics
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_ingested: 2026-04-11
 date_updated: 2026-04-11
 folder: "Market Response Models/Static Response Models"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 3"
 chapter: "3"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 3, Sec. 3.2, pp. 94-128"
 depends_on:
   - "[[Markets Data and Sales Drivers]]"

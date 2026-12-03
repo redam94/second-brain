@@ -48,7 +48,9 @@ aliases:
 
 > [!definition] Definition 2.4 - Differential privacy (pp. 17-18)
 > A randomized algorithm $\mathcal{M}$ with domain $\mathbb{N}^{|\mathcal{X}|}$ is **$(\varepsilon,\delta)$-differentially private** if for all $S\subseteq\mathrm{Range}(\mathcal{M})$ and for all $x,y\in\mathbb{N}^{|\mathcal{X}|}$ such that $\|x-y\|_1\le1$:
-> $$\Pr[\mathcal{M}(x)\in S]\le\exp(\varepsilon)\Pr[\mathcal{M}(y)\in S]+\delta,$$
+> $$
+> \Pr[\mathcal{M}(x)\in S]\le\exp(\varepsilon)\Pr[\mathcal{M}(y)\in S]+\delta,
+> $$
 > where the probability space is over the coin flips of the mechanism $\mathcal{M}$. If $\delta=0$, $\mathcal{M}$ is **$\varepsilon$-differentially private**.
 ^def-dp
 
@@ -59,7 +61,9 @@ aliases:
 
 > [!definition] Privacy loss (p. 18)
 > The privacy loss incurred by observing output $\xi$ is
-> $$\mathcal{L}^{(\xi)}_{\mathcal{M}(x)\|\mathcal{M}(y)}=\ln\left(\frac{\Pr[\mathcal{M}(x)=\xi]}{\Pr[\mathcal{M}(y)=\xi]}\right).$$
+> $$
+> \mathcal{L}^{(\xi)}_{\mathcal{M}(x)\|\mathcal{M}(y)}=\ln\left(\frac{\Pr[\mathcal{M}(x)=\xi]}{\Pr[\mathcal{M}(y)=\xi]}\right).
+> $$
 > It is positive when the output is more likely under $x$ and negative when more likely under $y$. By Lemma 3.17 (see [[Dwork Roth 2014 - Basic Composition and Divergence Tools]]), $(\varepsilon,\delta)$-DP ensures that for all adjacent $x,y$ the absolute value of the privacy loss is bounded by $\varepsilon$ with probability at least $1-\delta$.
 ^def-privacy-loss
 

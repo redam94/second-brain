@@ -40,6 +40,6 @@ concept_count: 4
 - [[../raw/Foster et al 2020 - Unified Stochastic Gradient BOED.pdf]] — §2 (background), §3.5 (iterated design)
 
 ## See Also
-- [[Variational EIG Estimators/_Index|Variational EIG Estimators]] — the fast estimators that beat NMC
+- [[Research/Bayesian Experimental Design/Variational EIG Estimators/_Index|Variational EIG Estimators]] — the fast estimators that beat NMC
 - [[Decision Analysis]] — expected-utility framing of the EIG
 - [[Introduction to Bayesian Computation]] — the inference machinery these methods rely on

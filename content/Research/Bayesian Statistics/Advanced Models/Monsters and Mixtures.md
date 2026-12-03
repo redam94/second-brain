@@ -16,7 +16,7 @@ aliases:
   - "GLM in Statistical Rethinking"
   - "Zero-inflated models"
   - "Overdispersion"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.9:267-290, Ch.10:291-329, Ch.11:331-353"
 depends_on:
   - "[[Generalized Linear Models]]"

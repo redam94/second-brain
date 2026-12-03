@@ -15,7 +15,7 @@ depends_on:
   - "[[Hilbert Space Gaussian Processes]]"
   - "[[Gaussian Process Regression]]"
 used_by:
-  - "[[Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
+  - "[[Research/Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
 aliases:
   - Exact GP cost versus value
   - When an exact GP does not earn its price

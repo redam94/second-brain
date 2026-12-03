@@ -59,4 +59,4 @@ Detail notes give the formal statements. Practical guidance from the paper: use 
 > Rank-1 "level times shape" decompositions are common (seasonality profiles times a trend; cohort retention curves). The paper's lesson (one linear factor extrapolated linearly makes shape differences grow without limit) applies to any such forecast.
 
 ## See Also
-[[Girosi King 2007 - Understanding the Lee-Carter Mortality Forecasting Method/_Index]]
+[[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Girosi King 2007 - Understanding the Lee-Carter Mortality Forecasting Method/_Index]]

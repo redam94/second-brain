@@ -4,12 +4,12 @@ tags:
   - source/ingested
   - topic/advanced-mcmc
   - type/concept
-  - doc/concept
+  - doc/concept-note
 source: "concept note, no raw source"
 source_location: "Concept note, no raw source (Stan User's Guide on latent discrete parameters; Carlin, Gelfand and Smith 1992; Neal 2020 as cited in MEADS)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Advanced MCMC and Latent Discrete Models/Concept Notes - Discrete Latents and Inference Frontier"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Efficient MCMC]]"
   - "[[HMC and Stan in Practice]]"

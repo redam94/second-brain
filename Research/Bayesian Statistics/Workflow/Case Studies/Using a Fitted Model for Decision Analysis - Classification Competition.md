@@ -198,7 +198,9 @@ aliases:
 > expected_correct <- sum(max_prob)
 > sd_correct <- sqrt(sum(max_prob * (1 - max_prob)))
 > ```
-> $$\text{expected correct} = 854.0, \qquad \text{sd} = 10.3$$
+> $$
+> \text{expected correct} = 854.0, \qquad \text{sd} = 10.3
+> $$
 >
 > "**An expectation of 854 does not reach the 900 that's needed to win; indeed, with a standard error of 10.3,
 > the target of 900 is about 5 standard errors away.**"
@@ -211,7 +213,9 @@ aliases:
 > ```r
 > 1 / pnorm(expected_correct, 900, sd_correct)
 > ```
-> $$\Pr(\ge 900) \approx 4.2 \times 10^{-6} \quad\Longrightarrow\quad \text{about 1 in } 240{,}000$$
+> $$
+> \Pr(\ge 900) \approx 4.2 \times 10^{-6} \quad\Longrightarrow\quad \text{about 1 in } 240{,}000
+> $$
 > With a continuity correction (evaluating at 899.5): **about 1 in 190,000.**
 >
 > "**But a probability of 1 in 190,000 is still not enough. For the bet to be worth it, even in the crudest

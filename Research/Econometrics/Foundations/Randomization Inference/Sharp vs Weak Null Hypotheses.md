@@ -36,7 +36,9 @@ Both nulls live in the [[Potential Outcomes Framework]] with fixed potential out
 - A **weak / average / Neyman** null confines *only averages* of the potential outcomes. It is, by Rubin's (2005) definition, "any hypothesis that is not sharp." It does **not** recover the missing potential outcomes, because many heterogeneous Science Tables share the same averages.
 
 The general weak hypothesis in this paper is written as a linear contrast of mean potential outcomes:
-$$ H_{0\text N}(C, x):\quad C\bar Y = x, $$
+$$
+H_{0\text N}(C, x):\quad C\bar Y = x,
+$$
 where $\bar Y = (\bar Y(1),\dots,\bar Y(J))^{\mathsf T}$, $C \in \mathbb R^{m\times J}$ is a full-row-rank contrast matrix with $C\mathbf 1_J = 0_m$, and $x \in \mathbb R^m$ (usually $x = 0_m$). The treatment-control ATE null $\tau = \bar Y(1)-\bar Y(2)=0$ is the case $C=(1,-1)$; one-way ANOVA $\bar Y(1)=\cdots=\bar Y(J)$ is another.
 
 ## Main Content
@@ -58,7 +60,9 @@ where $\bar Y = (\bar Y(1),\dots,\bar Y(J))^{\mathsf T}$, $C \in \mathbb R^{m\ti
 
 > [!theorem] Why the gap breaks the naive FRT — variance heterogeneity
 > To FRT a weak null one imputes the Science Table via a *compatible artificial sharp null* $H_{0\text F}(C,x,\tilde C,\tilde x)$ that imposes **treatment-unit additivity** (constant effects beyond the tested contrast):
-> $$ \begin{pmatrix} C \\ \tilde C \end{pmatrix} Y_i = \begin{pmatrix} x \\ \tilde x \end{pmatrix}\quad\text{for all } i, $$
+> $$
+> \begin{pmatrix} C \\ \tilde C \end{pmatrix} Y_i = \begin{pmatrix} x \\ \tilde x \end{pmatrix}\quad\text{for all } i,
+> $$
 > implying $Y_i^*(j) = Y_i^{\text{obs}} + z_j - z_{W_i}$. The catch: under the *true* weak null the potential outcomes may have **unequal variances** $S(1,1)\neq\cdots\neq S(J,J)$ (heteroscedasticity). A non-studentized statistic such as the difference in means $|\hat\tau|$ then has a randomization distribution that does **not** match its true sampling distribution — the FRT with $|\hat\tau|$ (or the classical $F$) **fails to control type I error**, even asymptotically, unless variances are equal or the design is balanced ($N_1=N_2$). This is the modern face of the Neyman–Fisher controversy (Neyman 1935; Ding & Dasgupta 2018). For $J>2$ even balanced designs do not rescue $F$ or $|\hat\tau|$.
 
 ^thm-frt-invalid

@@ -15,7 +15,7 @@ aliases:
   - "Bayesian updating"
   - "Grid approximation"
   - "Small world vs large world"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.2, pp. 19-47"
 depends_on:
   - "[[Statistical Rethinking - The Golem of Prague]]"

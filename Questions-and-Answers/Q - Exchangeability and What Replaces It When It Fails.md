@@ -93,7 +93,9 @@ The first two coincide *numerically* under Fisher's sharp null — "re-assigning
 
 > [!theorem] Coverage under drift ([[Conformal Prediction - Overview#^thm-drift]])
 > With fixed weights $\tilde w_i$ and $\epsilon_i=d_{\mathrm{TV}}\big((X_i,Y_i),(X_{\text{test}},Y_{\text{test}})\big)$,
-> $$\mathbb P\big(Y_{\text{test}}\in\mathcal C(X_{\text{test}})\big)\ge 1-\alpha-2\sum_i\tilde w_i\epsilon_i .$$
+> $$
+> \mathbb P\big(Y_{\text{test}}\in\mathcal C(X_{\text{test}})\big)\ge 1-\alpha-2\sum_i\tilde w_i\epsilon_i .
+> $$
 > "This is the honest route for time-series data, where exchangeability is false."
 
 Panels are easier because the symmetry survives *across units*: "stores-within-week may be treated as exchangeable, weeks-within-store generally not" ([[Conformalized Quantile Regression]]), and SDID's bootstrap resamples whole rows because "unit-level resampling respects serial correlation" ([[SDID Inference - Bootstrap, Jackknife and Placebo]]). Most striking is the [[Switchback Experiment Design and Analysis|switchback]]: a single autocorrelated series, yet the FRT is exact because paths are re-drawn from the design with $Y^{\text{obs}}$ held fixed — "no time-series model is needed despite arbitrary autocorrelation in the outcomes." Exchangeability of *outcomes* has been replaced by knowledge of the *assignment law*, at the cost of the $m$-carryover assumption and a variance "governed by the number of *assignments*, not the number of users".

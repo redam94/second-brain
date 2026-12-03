@@ -44,7 +44,9 @@ The DGP is defined as a *model over DGPs*: because the functions are generated r
 
 > [!definition] ACIC data-generating factorisation
 > The joint distribution of potential outcomes and treatment given covariates factors as
-> $$p\bigl(Y(1),Y(0),Z\mid X\bigr)=\underbrace{p\bigl(Y(1),Y(0)\mid X\bigr)}_{\text{response surface}}\;\underbrace{p(Z\mid X)}_{\text{assignment mechanism}},$$
+> $$
+> p\bigl(Y(1),Y(0),Z\mid X\bigr)=\underbrace{p\bigl(Y(1),Y(0)\mid X\bigr)}_{\text{response surface}}\;\underbrace{p(Z\mid X)}_{\text{assignment mechanism}},
+> $$
 > which encodes ignorability because $p(Y(1),Y(0)\mid Z,X)=p(Y(1),Y(0)\mid X)$. Both pieces are generalised additive functions: covariates pass through transformations $f_j$ (polynomial terms, indicators, step functions) that are added or multiplied, e.g. $f(x_i)=f_1(x_{i1})+f_2(x_{i2})+f_3(x_{i1})f_4(x_{i2})$, and the sum may pass through a link such as $g(x_i)=\exp\{f_3(x_{i1})+f_4(x_{i2})+f_3(x_{i1})f_4(x_{i2})\}$.
 ^def-acic-dgp
 

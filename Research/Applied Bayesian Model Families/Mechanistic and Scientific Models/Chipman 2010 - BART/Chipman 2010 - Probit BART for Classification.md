@@ -32,13 +32,17 @@ Instead of voting among classification trees (Amit-Geman, Breiman), BART obtains
 ## Main Content
 
 > [!definition] BART probit model (eqs. 21-22)
-> $$p(x)\equiv P[Y=1\mid x]=\Phi[G(x)],\qquad G(x)=\sum_{j=1}^m g(x;T_j,M_j),$$
+> $$
+> p(x)\equiv P[Y=1\mid x]=\Phi[G(x)],\qquad G(x)=\sum_{j=1}^m g(x;T_j,M_j),
+> $$
 > with $\Phi$ the standard normal cdf. The model implicitly sets $\sigma=1$, so the prior is on $(T_j,M_j)$ only: $p((T_1,M_1),\dots,(T_m,M_m))=\prod_j p(T_j)\prod_i p(\mu_{ij}\mid T_j)$ (eq. 23).
 ^def-bart-probit
 
 > [!definition] Probit leaf prior (eq. 24)
 > Taking $(\Phi[-3],\Phi[3])$ as the plausible range of $p(x)$,
-> $$\mu_{ij}\sim N(0,\sigma_\mu^2),\qquad \sigma_\mu=\frac{3.0}{k\sqrt m},$$
+> $$
+> \mu_{ij}\sim N(0,\sigma_\mu^2),\qquad \sigma_\mu=\frac{3.0}{k\sqrt m},
+> $$
 > where $k$ is such that $G(x)\in(-3,3)$ with high probability. Default $k=2$. This shrinks $G$ toward 0 and $p(x)$ toward 0.5. To shrink toward $p_0$, use $G_c=G(x)+c$ with offset $c=\Phi^{-1}[p_0]$.
 ^def-bart-probit-prior
 

@@ -40,7 +40,9 @@ aliases:
 ### Data-generating process (§2, eq. (2), p. 5)
 
 > [!definition] Definition: Simulation model (eq. (2))
-> $$y_i=x_{i1}+x_{i2}+x_{i3}+x_{i4}+x_{i5}+0x_{i6}+0.5x_{i7}+0.8x_{i8}+1.2x_{i9}+1.5x_{i10}+\epsilon_i,\qquad \epsilon_i\sim N(0,0.1^2).$$
+> $$
+> y_i=x_{i1}+x_{i2}+x_{i3}+x_{i4}+x_{i5}+0x_{i6}+0.5x_{i7}+0.8x_{i8}+1.2x_{i9}+1.5x_{i10}+\epsilon_i,\qquad \epsilon_i\sim N(0,0.1^2).
+> $$
 > - Each $x_{ij}\sim U[0,1]$ marginally.
 > - All features are independent **except** $(x_1,x_2)$, which are coupled by a Gaussian copula with correlation parameter $\rho$.
 > - The noise is deliberately small so the effects are clear.
@@ -71,7 +73,9 @@ aliases:
 
 > [!theorem] Proof sketch (Appendix A, p. 21)
 > Note $E_\pi x^{\pi,j}_{ij}=\bar x_j$. Expand
-> $$\mathrm{VI}^\pi_j=\sum_i\big(f(x_i)-f(x_i^{\pi,j})\big)^2+2\big(y_i-f(x_i)\big)\big(f(x_i)-f(x_i^{\pi,j})\big).$$
+> $$
+> \mathrm{VI}^\pi_j=\sum_i\big(f(x_i)-f(x_i^{\pi,j})\big)^2+2\big(y_i-f(x_i)\big)\big(f(x_i)-f(x_i^{\pi,j})\big).
+> $$
 > The cross term has zero permutation expectation: least-squares residuals are orthogonal to $x_i$, so $\sum_i(y_i-x_i\hat\beta)x_i=0$, and $E_\pi\sum_i(y_i-x_i\hat\beta)x^{\pi,j}_{ij}=\sum_i(y_i-x_i\hat\beta)\bar x_j=0$. The first term equals $\hat\beta_j^2\sum_i(x_{ij}-x^{\pi,j}_{ij})^2$. Add and subtract $\bar x_j$: its permutation expectation is $2\hat\beta_j^2\sum_i(x_{ij}-\bar x_j)^2$, because the original and the permuted value each contribute one variance. PD and ICE follow by direct calculation.
 ^proof-thm-1
 

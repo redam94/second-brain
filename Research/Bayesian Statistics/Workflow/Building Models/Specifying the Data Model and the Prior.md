@@ -83,7 +83,9 @@ aliases:
 > 10 balls with replacement** and find that $y$ are black, and you want to estimate $\theta$."
 >
 > **The binomial likelihood is known exactly:**
-> $$p(y|\theta) \propto \theta^y (1-\theta)^{10-y}$$
+> $$
+> p(y|\theta) \propto \theta^y (1-\theta)^{10-y}
+> $$
 >
 > "But **without further background there is no uniquely correct way to specify a prior distribution
 > $p(\theta)$.** We could assume $\theta \sim \text{uniform}(0,1)$ as some sort of default choice, but
@@ -173,7 +175,9 @@ aliases:
 
 > [!example] The 8 schools model, re-partitioned (Ch. 5.7, p. 88)
 > The posterior is
-> $$p(\theta,\mu,\tau \mid y) \propto \prod_{j=1}^J \text{normal}(\theta_j \mid \mu,\tau)\,\text{normal}(y_j \mid \theta_j, \sigma_j)$$
+> $$
+> p(\theta,\mu,\tau \mid y) \propto \prod_{j=1}^J \text{normal}(\theta_j \mid \mu,\tau)\,\text{normal}(y_j \mid \theta_j, \sigma_j)
+> $$
 > with parameters $\theta_1,\dots,\theta_J,\mu,\tau$, modeled data $y$, and unmodeled data $J,\sigma$.
 >
 > **The prior $p(\theta,\mu,\tau)$ is *partially* generative: $p(\theta|\mu,\tau)$ is generative but
@@ -192,7 +196,9 @@ aliases:
 >
 > **The reframing.** Partition $y = (y_1, y_2)$ with $y_1$ the calibration data and $y_2$ the new sample.
 > Then
-> $$p(\theta \mid y) \propto \underbrace{p(\theta)\,p(y_1 \mid \theta)}_{\text{the "prior"}} \; p(y_2 \mid \theta)$$
+> $$
+> p(\theta \mid y) \propto \underbrace{p(\theta)\,p(y_1 \mid \theta)}_{\text{the "prior"}} \; p(y_2 \mid \theta)
+> $$
 > "**taking advantage of the independence of $y_1$ and $y_2$ conditional on the model parameters.**"
 >
 > **Why bother:** "**we can think of this new 'prior,' $p(\theta)p(y_1|\theta)$, as approximating a

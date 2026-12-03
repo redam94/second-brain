@@ -10,14 +10,15 @@ tags:
   - topic/distribution
   - topic/empirical-findings
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 date_ingested: 2026-04-11
 folder: "Market Response Models/Empirical Findings and Applications"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 8"
 chapter: "8"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 8, pp. 328-355"
 depends_on:
   - "[[Marketing Generalizations Overview]]"
@@ -73,9 +74,13 @@ used_by:
 >
 > This phenomenon is captured by competitive clout and vulnerability measures (Cooper 1988):
 >
-> $$\text{competitive clout}_i = \sum_{j \neq i} \eta_{ji}^2 \tag{Eq 8.14}$$
+> $$
+> \text{competitive clout}_i = \sum_{j \neq i} \eta_{ji}^2 \tag{Eq 8.14}
+> $$
 >
-> $$\text{vulnerability}_i = \sum_{j \neq i} \eta_{ij}^2 \tag{Eq 8.15}$$
+> $$
+> \text{vulnerability}_i = \sum_{j \neq i} \eta_{ij}^2 \tag{Eq 8.15}
+> $$
 >
 > where $\eta_{ji}$ = cross-price elasticity of brand $j$ with respect to brand $i$'s price.
 > ^thm-cross-asymmetry
@@ -86,7 +91,9 @@ used_by:
 > *A brand is affected the most by discounts of its closest higher-priced brand, followed closely by discounts of its closest lower-priced brand.* [SSK]
 >
 > The category-adjusted cross-effects response sensitivity (Eq 8.16):
-> $$\gamma_{ij} = \frac{\partial MS_i}{\partial P_j} \times (0.01 P_C) = \eta_{MS,ij} \times \frac{MS_i}{P_j} \times (0.01 P_C)$$
+> $$
+> \gamma_{ij} = \frac{\partial MS_i}{\partial P_j} \times (0.01 P_C) = \eta_{MS,ij} \times \frac{MS_i}{P_j} \times (0.01 P_C)
+> $$
 >
 > where $P_C$ is the category-weighted average price. Using this measure eliminates the "scaling bias" that makes national brand cross-effects appear larger.
 > ^thm-neighborhood
@@ -119,7 +126,9 @@ Distribution is consistently found to be a **strong driver of long-run market pe
 
 The **Latent Symmetric Elasticity Structure (LSES)** model decomposes cross-price elasticity as:
 
-$$\eta_{ij} = \text{clout}_j \times \text{substitution index}_{ij}$$
+$$
+\eta_{ij} = \text{clout}_j \times \text{substitution index}_{ij}
+$$
 
 Powdered detergents example (Table 8-7, Russell & Kamakura 1994):
 - Tide: highest momentum (0.294), highest vulnerability

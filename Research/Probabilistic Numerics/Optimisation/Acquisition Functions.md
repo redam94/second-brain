@@ -41,29 +41,39 @@ All four are **myopic** (one-step look-ahead). PI, EI and UCB are *local* (value
 ### Probability of Improvement (PI)
 > [!definition] Probability of Improvement (33.1)
 > One of the earliest acquisitions (Kushner 1964), a.k.a. **maximum PI**. With exploration hyperparameter $\epsilon_n\ge0$, the per-step loss is $\lambda_{n,\text{PI}}(\mathcal{D}_{n+1})=\mathbb{I}\big(f(x_n)\ge\eta_n-\epsilon_n\big)$ (indicator: 0 if improved, 1 otherwise), giving the expected loss / acquisition
-> $$\alpha_{n,\text{PI}}(x_n)=P\big(f(x_n)\ge\eta_n-\epsilon_n\mid\mathcal{D}_n\big)=\Phi\big(\eta_n-\epsilon_n;m(x_n),\mathbb{V}(x_n)\big)\ \ \text{(prob. of improvement to minimise)}.$$
+> $$
+> \alpha_{n,\text{PI}}(x_n)=P\big(f(x_n)\ge\eta_n-\epsilon_n\mid\mathcal{D}_n\big)=\Phi\big(\eta_n-\epsilon_n;m(x_n),\mathbb{V}(x_n)\big)\ \ \text{(prob. of improvement to minimise)}.
+> $$
 > Equivalently one *maximises* the probability of improvement $P(f(x_n)\le\eta_n-\epsilon_n\mid\mathcal{D}_n)\in[0,1]$. **Trade-off:** larger $\epsilon_n$ ⇒ more exploration; $\epsilon_n=0$ is aggressively **exploitative**. Kushner suggested large $\epsilon_n$ early, small late; Jones (2001) recommends scanning several $\epsilon_n$. **Deficiency:** PI does not distinguish improvement *magnitudes* — any improvement above threshold is equally valued (Eq. 33.2 shows it oddly rewards incremental improvement at each step equally). Its fixed range $[0,1]$ makes it useful for *retrospectively scoring* the exploitativeness of any acquisition's evaluations.
 ^def-pi
 
 ### Expected Improvement (EI)
 > [!definition] Expected Improvement (32.1–32.2)
 > The canonical myopic **value-loss** acquisition (Mockus et al. 1978). It integrates the *magnitude* of improvement over $\eta$:
-> $$\alpha_{\text{EI}}(x_n)=\int_{-\infty}^{\eta}\big(f(x_n)-\eta\big)\,p(f(x_n)\mid\mathcal{D}_n)\,\mathrm{d}f(x_n)\tag{32.1}$$
-> $$=-\mathbb{V}(x_n)\,\mathcal{N}\big(\eta;m(x_n),\mathbb{V}(x_n)\big)+\big(m(x_n)-\eta\big)\,\Phi\big(\eta;m(x_n),\mathbb{V}(x_n)\big).\tag{32.2}$$
+> $$
+> \alpha_{\text{EI}}(x_n)=\int_{-\infty}^{\eta}\big(f(x_n)-\eta\big)\,p(f(x_n)\mid\mathcal{D}_n)\,\mathrm{d}f(x_n)\tag{32.1}
+> $$
+> $$
+> =-\mathbb{V}(x_n)\,\mathcal{N}\big(\eta;m(x_n),\mathbb{V}(x_n)\big)+\big(m(x_n)-\eta\big)\,\Phi\big(\eta;m(x_n),\mathbb{V}(x_n)\big).\tag{32.2}
+> $$
 > (Written as an expected *loss* to be minimised — most negative where best.) **Terms:** low (desirable) where $m(x_n)$ is low (**exploitation**) and/or $\mathbb{V}(x_n)$ is large (**exploration**), so EI *balances* both. **Trade-off/when to use:** cheap, multimodal, admits gradient/Hessian; a good general default, but empirically **under-exploratory** (weights exploitation too heavily) — a consequence of myopia. Unlike PI it *does* weigh improvement magnitude.
 ^def-ei
 
 ### Upper Confidence Bound (GP-UCB)
 > [!definition] (Lower) Confidence Bound (33.3)
 > Rooted in the multi-armed bandit literature (Srinivas et al. 2010), UCB is *optimistic*: assume $y_n$ takes a value better than its expectation by some fixed probability. Given the GP posterior,
-> $$\alpha_{\text{UCB}}(x_n):=m(x_n)-\beta_n\,\mathbb{V}(x_n)^{1/2}\quad\text{(to be minimised)},\qquad \beta_n\in\mathbb{R}^+.$$
+> $$
+> \alpha_{\text{UCB}}(x_n):=m(x_n)-\beta_n\,\mathbb{V}(x_n)^{1/2}\quad\text{(to be minimised)},\qquad \beta_n\in\mathbb{R}^+.
+> $$
 > (For minimisation this is a *lower* confidence bound; "UCB" kept by tradition.) **Terms:** the mean $m(x_n)$ rewards **exploitation** (evaluate near existing low values); the standard deviation $\mathbb{V}(x_n)^{1/2}$ promotes **exploration**; $\beta_n$ **explicitly** sets the trade-off. **When to use:** large $\beta_n$ ⇒ more explorative than EI, often yielding superior performance to EI/PI; simplicity enables **theoretical regret bounds** and schedules for adapting $\beta_n$ with $n$ (Srinivas et al. 2010; Freitas et al. 2012). Caveat: no known *sensible probabilistic-numerical* interpretation as a myopic expected loss under a GP (Exercise 33.1).
 ^def-ucb
 
 ### Knowledge Gradient (KG)
 > [!definition] Knowledge Gradient (32.3)
 > KG (Frazier, Powell & Dayanik 2009) relaxes EI's restriction that the returned $x_N$ be an evaluated point. With $\check x_{n+1}:=\arg\min_{x'}m_{n+1}(x')$ the minimiser of the *posterior mean after the next evaluation* and $m_{n+1}(x')=\mathbb{E}(f(x')\mid\mathcal{D}_{n+1})$, the loss is $\lambda_{\text{KG}}(\mathcal{D}_{n+1})=f(\check x_{n+1})$, giving
-> $$\alpha_{\text{KG}}(x_n)=\int\min_{x'} m_{n+1}(x')\;p\big(f(x_n)\mid\mathcal{D}_n\big)\,\mathrm{d}f(x_n).$$
+> $$
+> \alpha_{\text{KG}}(x_n)=\int\min_{x'} m_{n+1}(x')\;p\big(f(x_n)\mid\mathcal{D}_n\big)\,\mathrm{d}f(x_n).
+> $$
 > **Not closed-form** (inner minimisation inside the integral); useful approximations exist. **When to use:** values improvements in the **posterior mean** (a *global* method) rather than in evaluations (EI/PI/UCB are *local*); need not evaluate at the minimum; **more robust to noise** than EI (avoids the winner's curse). Risk: the returned $f(x_N)$ may have high posterior variance, i.e. an unreliable putative minimum.
 ^def-kg
 

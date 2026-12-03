@@ -65,14 +65,18 @@ Section 4 (p.7) adds actors: "The discussion of causal relationships is importan
 > **Footnote 6.** "They could instead alter causal structure to create the same effect. It seems unclear that this difference is critical to the dynamics considered."
 >
 > **Simple model, eq. (7).** $G_R, M_R$ are the regulator's goal and metric. $G_A, M_A$ are the agent's goal and metric. The agent selects $M_A$ *after* seeing the regulator's choice of metric.
-> $$M_R=G_R+X,\qquad M_A=G_A\cdot X \tag{7}$$
+> $$
+> M_R=G_R+X,\qquad M_A=G_A\cdot X \tag{7}
+> $$
 >
 > "the agent selects for values with high $M_A$, and the regulator's later selection then creates a relationship between X and their goal, especially at the extremes. The agent does this by selecting for a metric such that even weak selection on $M_A$ hijacks the regulator's selection on $M_R$ to acheive [sic] their goal. The agent choice of metric need not be a useful proxy for their goal absent the regulator's action. In the example given, if $X\sim\text{normal}(\mu,\sigma^2)$, the correlation between $G_A$ and $M_A$ is zero over the full set of states, but becomes positive on the subspace selected by the regulator."
 ^def-campbells-law
 
 > [!theorem] Correlation claim for eq. (7), with the needed condition made explicit (vault check)
 > Assume $G_A$, $G_R$ and $X$ are mutually independent. (No zero-mean assumption on $G_A$ is needed.) Then
-> $$\operatorname{Cov}(G_A,\,G_A X)=E[G_A^2]E[X]-E[G_A]^2E[X]=\operatorname{Var}(G_A)\,\mu .$$
+> $$
+> \operatorname{Cov}(G_A,\,G_A X)=E[G_A^2]E[X]-E[G_A]^2E[X]=\operatorname{Var}(G_A)\,\mu .
+> $$
 > The paper's statement that the full-population correlation is **zero** therefore holds **only when $\mu=E[X]=0$**. The paper's "if $X\sim\text{normal}(\mu,\sigma^2)$" leaves $\mu$ general.
 >
 > On the regulator-selected subspace $\{M_R\ge c\}$, $X$ is shifted upwards ($E[X\mid M_R\ge c]>0$). The correlation between $G_A$ and $M_A$ is therefore positive and grows with $c$.
@@ -101,7 +105,9 @@ Section 4 (p.7) adds actors: "The discussion of causal relationships is importan
 > **Simple model.** "The agent finds cause Y (an 'Ignored Additional Cause') which is unobserved or constant in the structure the regulator initially considered, and the agent changes the value of Y in order to maximize the metric. (This is a form of causal Goodhart using metric manipulation.)"
 >
 > **Figure (p.9), "Cobra Effect":** $Y\rightarrow\text{Metric}\leftarrow\text{Goal}$, with $Y$ shaded as the node the agent intervenes on (the same shading convention as the p.5 causal figure). All edges are solid.
-> $$G_{AR}=G_{A0}+M_R \tag{8}$$
+> $$
+> G_{AR}=G_{A0}+M_R \tag{8}
+> $$
 > "The Cobra effect can also occur via an agent action that creates any of the above-mentioned causal Goodhart effects, namely shared cause, intermediary, or metric manipulation."
 ^def-normal-cobra
 
@@ -115,7 +121,9 @@ flowchart LR
 > "The regulator modifies the agent goal to make agent actions aligned with the regulator's metric. Under selection pressure from the agent, extremal Goodhart effects occur or regressional Goodhart effects are worsened."
 >
 > **Simple model.** $G_R, M_R$ are the regulator's goal and metric. $G_{A0}$ and $G_{AR}$ are "the agent's goal before and after regulator modification."
-> $$G_{AR}=G_{A0}+M_R \tag{9}$$
+> $$
+> G_{AR}=G_{A0}+M_R \tag{9}
+> $$
 > "When the agent applies selection pressure, it creates a Goodhart effect on the regulator metric."
 ^def-noncausal-cobra
 

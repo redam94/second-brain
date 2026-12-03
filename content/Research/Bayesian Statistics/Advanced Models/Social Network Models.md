@@ -12,7 +12,7 @@ aliases:
   - Social Networks SR
   - Dyadic Models
 date_ingested: 2026-04-09
-doc_type: concept
+doc_type: tutorial
 source: "[[raw/Social Networks]]"
 source_location: "raw/Social Networks"
 depends_on:

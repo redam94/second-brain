@@ -12,7 +12,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Bayes' theorem"
   - "Bayesian inference"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.1, pp. 3-28"
 depends_on:
   - "[[raw/BDA3.pdf]]"
@@ -42,7 +42,9 @@ used_by:
 
 Bayes' theorem is the foundation:
 
-$$p(\theta \mid y) = \frac{p(y \mid \theta)\, p(\theta)}{p(y)} \propto p(y \mid \theta)\, p(\theta)$$
+$$
+p(\theta \mid y) = \frac{p(y \mid \theta)\, p(\theta)}{p(y)} \propto p(y \mid \theta)\, p(\theta)
+$$
 
 where $p(\theta)$ is the **prior**, $p(y \mid \theta)$ is the **likelihood**, and $p(\theta \mid y)$ is the **posterior**.
 

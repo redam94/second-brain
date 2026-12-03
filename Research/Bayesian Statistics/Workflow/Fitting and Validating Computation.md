@@ -9,7 +9,7 @@ tags:
 source: "[[raw/BayesWorkflow.pdf]]"
 date_ingested: 2026-04-08
 folder: "Bayesian Statistics/Workflow"
-doc_type: concept
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Choosing and Building Models]]"
@@ -30,7 +30,7 @@ expanded_by:
 ---
 
 > [!info] Expanded in the 2026 textbook
-> The 2020 paper's material on fitting and validating computation is expanded across [[Computational Workflow/_Index|Computational Workflow]] and the SBC notes of [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]].
+> The 2020 paper's material on fitting and validating computation is expanded across [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]] and the SBC notes of [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]].
 >
 > **Closest book counterparts:**
 > - [[Initial Values, Adaptation, and Warmup]] — initialization as a workflow decision, not a default

@@ -39,7 +39,9 @@ In $x_{i+1}=x_i+\alpha_i d_i$, how should $d_i$ be chosen? Roughly, methods spli
 > [!definition] Classic element-wise update rules
 > - **Gradient descent:** $x_{i+1}=x_i-\alpha_i\nabla f$.
 > - **Momentum (heavy ball, Polyak 1964):** auxiliary velocity $v_i$,
-> $$v_i=-\alpha_i(1-\beta_i)\nabla f(x_i)+\beta_i v_{i-1},\quad x_{i+1}=x_i+v_i,\qquad \beta_i\in(0,1).\tag{28.3}$$
+> $$
+> v_i=-\alpha_i(1-\beta_i)\nabla f(x_i)+\beta_i v_{i-1},\quad x_{i+1}=x_i+v_i,\qquad \beta_i\in(0,1).\tag{28.3}
+> $$
 > Derived from the Newtonian dynamics of a mass-$m$ particle in potential $f$ with friction $\varkappa$: $m\ddot x(t)=-\varkappa\dot x(t)-\nabla f(x(t))$ (28.1), whose locally-linear explicit-Euler discretisation gives (28.3) with $\alpha_i=1/\varkappa$, $\beta_i=\exp(-\tfrac{\varkappa}{m}\tau)$. In the massless limit $m\to0$ ($\beta\to0$) it reverts to gradient descent.
 > - **Nesterov's accelerated method:** a *look-ahead* variant $v_i=-\alpha_i(1-\beta_i)\nabla f(x_i+\alpha_i(1-\beta_i)v_i)+\beta_i v_{i-1}$ — implicit ($v_i$ on both sides), understood via *implicit ODE solvers*.
 > - **AdaDelta, Adam:** retain a running average of the element-wise **square** of the gradient (cf. Eq. 27.2), giving a form of "uncertainty-damping" — each coordinate's step is scaled by its signal-to-noise ratio.
@@ -49,31 +51,43 @@ The first three (GD, momentum, Nesterov) are motivated *purely on noise-free* ob
 
 ### Probabilistic element-wise gradient descent as Kalman filtering
 Assuming gradient elements evolve independently, $p(\nabla f(x))=\prod_{n=1}^N p_n(f_n'(x))$, and treating each coordinate's gradient as a scalar time series $f_n'(t_i)$ (with $t_{i+1}=t_i+\tau$, $\tau=\|x_{i+1}-x_i\|$), inference uses the [[Bayesian Filtering and Smoothing|Kalman filter]]. Two SDE priors:
-$$\mathrm{d}f_n'(t)=0\,\mathrm{d}t+\theta_n\,\mathrm{d}\omega_t\ \ \text{(Wiener, 28.4)},\qquad \mathrm{d}f_n'(t)=-\gamma_n f'(t)\,\mathrm{d}t+\theta_n\,\mathrm{d}\omega_t\ \ \text{(OU, 28.5)},$$
+$$
+\mathrm{d}f_n'(t)=0\,\mathrm{d}t+\theta_n\,\mathrm{d}\omega_t\ \ \text{(Wiener, 28.4)},\qquad \mathrm{d}f_n'(t)=-\gamma_n f'(t)\,\mathrm{d}t+\theta_n\,\mathrm{d}\omega_t\ \ \text{(OU, 28.5)},
+$$
 with Kalman parameters $A_n=1,\ Q=\theta_n^2\tau$ (Wiener) or $A_n=e^{-\gamma_n\tau},\ Q=\tfrac{\theta_n^2}{2\gamma_n}(1-e^{-2\gamma_n\tau})$ (OU). Wiener expects free random-walk drift; OU expects gradients to revert to zero (arguably more realistic for an optimiser driving gradients down).
 > [!theorem] Probabilistic gradient descent (Wiener prior)
 > With prior mean/variance $m_{i-1},P_{i-1}\in\mathbb{R}^N$ (element-wise) and the optimiser moving $x_i=x_{i-1}+\alpha_i m_{i-1}$, observe $y_i$ with likelihood $p(y_i\mid\nabla f(x_i))=\mathcal{N}(y_i;\nabla f(x_i),\operatorname{diag}R)$ ($R$ estimated as in Eq. 26.18/27.2, $H=1$). The element-wise Kalman update is
-> $$m_i=(1-K)m_{i-1}+K y_i,\qquad P_i=(1-K)P_i^-=\frac{(P_{i-1}+\theta^2\tau)R}{P_{i-1}+\theta^2\tau+R},$$
+> $$
+> m_i=(1-K)m_{i-1}+K y_i,\qquad P_i=(1-K)P_i^-=\frac{(P_{i-1}+\theta^2\tau)R}{P_{i-1}+\theta^2\tau+R},
+> $$
 > with Kalman gain $K=(P_{i-1}+\theta^2\tau)/(P_{i-1}+\theta^2\tau+R)$, and the step
-> $$x_{i+1}=x_i-\alpha_i m_i=x_i-\alpha_i\big((1-K)m_{i-1}+Ky_i\big).\tag{28.9}$$
+> $$
+> x_{i+1}=x_i-\alpha_i m_i=x_i-\alpha_i\big((1-K)m_{i-1}+Ky_i\big).\tag{28.9}
+> $$
 > **Remarks.** (i) For noise-free observations $R=0$ this reverts to plain gradient descent. (ii) The diffusion scale $\theta$ (equivalently $K$) is a new free parameter, as hard to set as the momentum $\beta$. (iii) Despite superficial similarity to momentum (28.3), the rules differ (note $\alpha_i$ inside vs. outside the bracket) and address *different problems*: momentum dampens under-damped oscillations in *noise-free* optimisation, whereas this filter addresses *evaluation noise*. Conflating the two (common in ML) is a conceptual error; one can combine both into a probabilistic, smoothed momentum method.
 ^thm-prob-gd
 
 ### Second-order: Newton and quasi-Newton methods
 > [!definition] Newton's method
 > From the second-order Taylor expansion $f(x_i+d)\approx f(x_i)+d^\top\nabla f(x_i)+\tfrac12 d^\top B(x_i)d$, if $B(x_i)$ is spd the quadratic has a unique minimum, giving
-> $$x_{i+1}=x_i-B^{-1}(x_i)\nabla f(x_i).$$
+> $$
+> x_{i+1}=x_i-B^{-1}(x_i)\nabla f(x_i).
+> $$
 > Newton converges **quadratically** near a spd minimum but requires forming and inverting the Hessian $B(x_i)$ (solving $B(x_i)z=\nabla f(x_i)$) — the dominant cost.
 ^def-newton
 
 > [!definition] Quasi-Newton / secant equation
 > Quasi-Newton methods build an approximation $\hat B(x_i)$ from subsequent gradient observations. Since the Hessian is the rate of change of the gradient,
-> $$y_i:=\nabla f(x_i)-\nabla f(x_{i-1})=\bar B(x_{i-1}-x_i)=:\bar B s_i,\qquad \bar B:=\int_0^1 B(x_{i-1}+t(x_i-x_{i-1}))\,\mathrm{d}t,$$
+> $$
+> y_i:=\nabla f(x_i)-\nabla f(x_{i-1})=\bar B(x_{i-1}-x_i)=:\bar B s_i,\qquad \bar B:=\int_0^1 B(x_{i-1}+t(x_i-x_{i-1}))\,\mathrm{d}t,
+> $$
 > so any $\hat B$ satisfying the **secant equation** $y_i=\hat B s_i$ (28.10) is a Hessian candidate (or, with noise-free gradients, the *inverse* secant equation $s_i=\hat H y_i$ estimates $H=B^{-1}$).
 ^def-secant
 
 > [!definition] The Dennis family
-> $$B_{i+1}=B_i+\frac{(y_i-B_i s_i)c_i^\top+c_i(y_i-B_i s_i)^\top}{c_i^\top s_i}-\frac{c_i^\top(y_i-B_i s_i)c_i c_i^\top}{(c_i^\top s_i)^2},\tag{28.11}$$
+> $$
+> B_{i+1}=B_i+\frac{(y_i-B_i s_i)c_i^\top+c_i(y_i-B_i s_i)^\top}{c_i^\top s_i}-\frac{c_i^\top(y_i-B_i s_i)c_i c_i^\top}{(c_i^\top s_i)^2},\tag{28.11}
+> $$
 > a rank-2 update parameterised by $c_i\in\mathbb{R}^N$. Every non-zero $c_i$ yields a $B_{i+1}$ satisfying the secant equation. Members (Table 28.1):
 >
 > | Name | $c_i$ | Reference |
@@ -90,7 +104,9 @@ The rank-2 form (28.11) is the update already seen in the linear-algebra chapter
 ### BFGS/Dennis family as Bayesian inference on the Hessian
 > [!theorem] Corollary 28.2 — Dennis family as a matrix-Gaussian posterior mean
 > Let $W_i\in\mathbb{R}^{N\times N}$ be spd with $W_i s_i=c_i$. Then the Dennis-family estimate (28.11) equals the **posterior mean on $B$** under the matrix-variate Gaussian prior
-> $$p(B)=\mathcal{N}(B;B_i,W_i\otimes W_i)$$
+> $$
+> p(B)=\mathcal{N}(B;B_i,W_i\otimes W_i)
+> $$
 > and the single Dirac observation likelihood $p(y_i\mid B,s_i)=\delta(y_i-Bs_i)$ (using the posterior form from Eq. 19.11). Thus a *single* quasi-Newton step admits a direct probabilistic interpretation as inference on the Hessian.
 ^thm-cor282
 

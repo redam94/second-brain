@@ -38,7 +38,8 @@ The PDF text of the appendix is two-column and garbled in places; the justificat
 
 Variables: $X$ treatment, $Y$ outcome, $Z$ an S-admissible set, $W$ a set that separates $X$ from $Z$. Selection node $S$.
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 P^*(y\mid do(x)) &= P(y\mid do(x),s)\\
 &=\sum_z P(y\mid do(x),s,z)\,P(z\mid do(x),s)\\
 &=\sum_z P(y\mid do(x),z)\,P(z\mid do(x),s)
@@ -49,10 +50,13 @@ P^*(y\mid do(x)) &= P(y\mid do(x),s)\\
 &=\sum_z P(y\mid do(x),z)\sum_w P(z\mid w,s)\,P(w\mid do(x))
 &&\text{(Thm 3 condition 2: empty set S-admissible for }X\to W)\\
 &=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\,P(w\mid do(x)).
-\end{aligned}$$
+\end{aligned}
+$$
 
 > [!theorem] Resulting formula (5.9)
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P(w\mid do(x))\,P^*(z\mid w)$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P(w\mid do(x))\,P^*(z\mid w)
+> $$
 > Estimable pieces: $P(y\mid do(x),z)$ and $P(w\mid do(x))$ from the experiment on $\Pi$; $P^*(z\mid w)$ from observations on $\Pi^*$.
 ^thm-formula-5-9
 
@@ -60,7 +64,8 @@ P^*(y\mid do(x)) &= P(y\mid do(x),s)\\
 
 Reading from the final formula: $Z$ is S-admissible, $W$ separates $X$ from $Z$, and $T$ is a set that is S'-affected and S-admissible for the effect on $W$.
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 P^*(y\mid do(x)) &= P(y\mid do(x),s,s')\\
 &=\sum_z P(y\mid do(x),s,s',z)\,P(z\mid do(x),s,s')\\
 &=\sum_z P(y\mid do(x),z)\,P(z\mid do(x),s,s')
@@ -74,10 +79,13 @@ P^*(y\mid do(x)) &= P(y\mid do(x),s,s')\\
 &=\sum_z P(y\mid do(x),z)\sum_w P(z\mid s,s',w)\sum_t P(w\mid do(x),t)\,P(t\mid s,s')
 &&\text{(Thm 3 cond. 1 / Rule 3, }(X\perp T\mid S,S')\text{)}\\
 &=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\sum_t P(w\mid do(x),t)\,P^*(t).
-\end{aligned}$$
+\end{aligned}
+$$
 
 > [!theorem] Resulting formula (5.10)
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\sum_t P(w\mid do(x),t)\,P^*(t)$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\sum_t P(w\mid do(x),t)\,P^*(t)
+> $$
 > Measurement plan stated by the authors: variables $U$ and $V$ (present in Fig. 7) need not be measured; $W$-specific causal effects need not be estimated in the experiment; only $P^*(z\mid w)$ and $P^*(t)$ are needed from the target.
 ^thm-formula-5-10
 

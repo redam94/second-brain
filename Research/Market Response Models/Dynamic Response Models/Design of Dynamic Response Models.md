@@ -8,13 +8,14 @@ tags:
   - topic/market-response
   - topic/dynamic-models
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-06-29
 folder: "Market Response Models/Dynamic Response Models"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 4"
 chapter: "4"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 4, pp. 139-181"
 depends_on:
   - "[[Design of Static Response Models]]"
@@ -45,7 +46,9 @@ Adding dynamics means asking:
 
 Any linear dynamic model can be expressed as an ADL (Autoregressive Distributed Lag):
 
-$$Q_t = \alpha + \sum_{i=1}^r \gamma_i Q_{t-i} + \sum_{k=0}^s \beta_k X_{t-k} + w_t$$
+$$
+Q_t = \alpha + \sum_{i=1}^r \gamma_i Q_{t-i} + \sum_{k=0}^s \beta_k X_{t-k} + w_t
+$$
 
 Key design choices:
 - **$r$ (AR order)**: test using AIC, BIC, or Ljung-Box test on residuals

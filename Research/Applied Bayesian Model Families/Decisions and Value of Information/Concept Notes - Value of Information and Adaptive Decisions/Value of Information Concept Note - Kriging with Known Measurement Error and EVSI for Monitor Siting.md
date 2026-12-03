@@ -14,7 +14,7 @@ depends_on:
   - "[[Krause 2008 - GP Model and Posterior Variance]]"
   - "[[Value of Information Concept Note - EVPI, EVPPI and EVSI]]"
 used_by:
-  - "[[Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
+  - "[[Research/Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
 aliases:
   - Monitor siting with EVSI
   - Kriging with known measurement error
@@ -37,7 +37,9 @@ E89 (**Where should the next air monitors go?**) uses EPA AirData daily PM2.5 (4
 
 > [!theorem] EVSI of one new reading for a threshold decision
 > Let a decision depend on whether a county mean $\mu_c$ exceeds a threshold $\tau_0$ (for example, issue an advisory), with net benefit $\propto(\mu_c-\tau_0)$ for acting. Before a reading, $\mu_c\sim N(m,s_0^2)$ (the GP marginal). A reading with known error $\sigma^2$ at a site correlated with $\mu_c$ yields a posterior with variance $s_1^2<s_0^2$ and a preposterior posterior mean $\sim N(m,s_0^2-s_1^2)$. By the closed form of [[Value of Information Concept Note - EVPI, EVPPI and EVSI]],
-> $$\text{EVSI}_c=w_c\big[\tau\varphi((m-\tau_0)/\tau)+(m-\tau_0)\Phi((m-\tau_0)/\tau)-\max(m-\tau_0,0)\big],\quad\tau^2=s_0^2-s_1^2,$$
+> $$
+> \text{EVSI}_c=w_c\big[\tau\varphi((m-\tau_0)/\tau)+(m-\tau_0)\Phi((m-\tau_0)/\tau)-\max(m-\tau_0,0)\big],\quad\tau^2=s_0^2-s_1^2,
+> $$
 > with $w_c$ the stakes (for example population). EVSI is largest where the prior mean sits near the threshold and the site shrinks variance most.
 ^thm-evsi-site
 

@@ -51,7 +51,9 @@ TBR is explicitly framed as a simplified, closed-form cousin of Brodersen et al.
 
 > [!definition] TBR regression model (Kerman, Wang & Vaver 2017, Eq. 1)
 > Let $y_t$ and $x_t$ be the aggregated treatment- and control-group response time series, respectively. During the pretest period,
-> $$y_t = \alpha + \beta x_t + \epsilon_t, \qquad t \text{ in pretest period}$$
+> $$
+> y_t = \alpha + \beta x_t + \epsilon_t, \qquad t \text{ in pretest period}
+> $$
 > where $\epsilon_t$ are independent Normal errors with standard deviation $\sigma$. The control series is assumed to be a **sufficient predictor** for the treatment series' behavior across the pretest, intervention, and cooldown periods — i.e., the relationship $(\alpha,\beta,\sigma)$ is assumed **stable** absent the ad intervention (equivalently, the residuals are stationary in the absence of the experiment-related marketing change). See [[TBR Design Sensitivity and the Stationarity Assumption]] for the full statement, robustness checks, and what happens when this fails.
 ^def-tbr-model
 
@@ -61,21 +63,29 @@ The model is fit on pretest data using a **noninformative prior** on $(\alpha,\b
 
 > [!definition] Counterfactual and pointwise causal effect (Eqs. following §3.2)
 > For each time $t$ in the test period, the **potential outcome** (counterfactual) is
-> $$y_t^* = \alpha + \beta x_t + \epsilon_t^*, \qquad t \text{ in test period}$$
+> $$
+> y_t^* = \alpha + \beta x_t + \epsilon_t^*, \qquad t \text{ in test period}
+> $$
 > Its posterior predictive distribution (again a shifted/scaled $t$-distribution) folds in *both* the estimation uncertainty in $(\alpha,\beta,\sigma)$ and the prediction uncertainty of a new, unobserved error $\epsilon_t^*$. The **pointwise causal effect** is
-> $$\phi_t = y_t - y_t^*, \qquad t \text{ in test period}$$
+> $$
+> \phi_t = y_t - y_t^*, \qquad t \text{ in test period}
+> $$
 > Since $y_t^*$ has a posterior distribution and $y_t$ is fixed and observed, $\phi_t$ inherits a posterior distribution too.
 ^def-tbr-counterfactual
 
 > [!definition] Cumulative causal effect $\Delta(t)$ (Eq. following §3.2)
-> $$\Delta(t) = \sum_{t'=1}^{t} \phi_{t'}$$
+> $$
+> \Delta(t) = \sum_{t'=1}^{t} \phi_{t'}
+> $$
 > summed from the first day of the intervention period. $\Delta(t)$'s posterior is again a shifted/scaled $t$-distribution — its exact scale is derived without simulation in the Appendix (below).
 ^def-tbr-cumulative-effect
 
 ### Incremental ROAS (iROAS)
 
 > [!definition] iROAS (Kerman, Wang & Vaver 2017, §3.4)
-> $$\mathrm{iROAS}(t) = \Delta_{\text{resp}}(t) / \Delta_{\text{cost}}(t)$$
+> $$
+> \mathrm{iROAS}(t) = \Delta_{\text{resp}}(t) / \Delta_{\text{cost}}(t)
+> $$
 > the ratio of the cumulative causal effect on the response metric to the cumulative causal effect on marketing cost, at time $t$ in the test period. Both $\Delta_{\text{resp}}$ and $\Delta_{\text{cost}}$ are estimated via TBR Causal Effect Analysis (fit separately, once on the response metric and once on the cost/spend metric); the ratio's posterior is estimated by simulating $N$ (e.g. 10,000) draws from each of the two $t$-distributions and dividing. Point estimates throughout are taken as **posterior medians**.
 ^def-iroas
 
@@ -84,7 +94,9 @@ As a special case, if the cost metric is exactly zero during the pretest period 
 ### Appendix: closed-form posterior scale
 
 The Appendix (§9.1–9.2) derives $\mathrm{Var}(\Delta(T)\mid\sigma)$ in closed form,
-$$\mathrm{Var}(\Delta(T)\mid\sigma) = T^2\mathrm{Var}(\alpha) + \mathrm{Var}(\beta)\Big(\sum_t x_t\Big)^2 + 2T\,\mathrm{Cov}(\alpha,\beta)\Big(\sum_t x_t\Big) + T\sigma^2,$$
+$$
+\mathrm{Var}(\Delta(T)\mid\sigma) = T^2\mathrm{Var}(\alpha) + \mathrm{Var}(\beta)\Big(\sum_t x_t\Big)^2 + 2T\,\mathrm{Cov}(\alpha,\beta)\Big(\sum_t x_t\Big) + T\sigma^2,
+$$
 which, after integrating over $\sigma$, gives the $t$-distribution scale $Ts\left(v_\alpha + 2\bar x_T v_{\alpha,\beta} + v_\beta \bar x_T^2 + 1/T\right)^{1/2}$ (with $s$ the classical residual-SD point estimate and $v_\alpha, v_\beta, v_{\alpha,\beta}$ entries of the unscaled covariance matrix $V$). Dividing by the cumulative cost $\bar c T$ gives the mean and scale of $\mathrm{iROAS}(T)$'s posterior directly — this closed form is what [[TBR Design Sensitivity and the Stationarity Assumption]] uses to derive how each design choice (pretest length, test length, spend intensity, geo volume) moves the precision of iROAS.
 
 ### Why TBR degrades gracefully to very few geos

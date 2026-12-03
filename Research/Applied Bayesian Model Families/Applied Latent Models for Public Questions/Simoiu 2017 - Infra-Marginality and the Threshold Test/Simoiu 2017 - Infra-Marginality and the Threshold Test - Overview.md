@@ -56,4 +56,4 @@ aliases:
 > Any "who gets targeted" audit (lookalike audiences, credit or offer allocation, holdout selection) faces the same ambiguity: compare response rates among the treated and you confound a threshold with a risk distribution. The threshold-test logic suggests modelling the allocation rule explicitly. This is an analogy; the paper studies policing only.
 
 ## See Also
-[[Simoiu 2017 - Infra-Marginality and the Threshold Test/_Index]]
+[[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Simoiu 2017 - Infra-Marginality and the Threshold Test/_Index]]

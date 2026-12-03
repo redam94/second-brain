@@ -43,7 +43,9 @@ aliases:
 > **30 dogs**, each placed in a cage where "**it would be shocked if it did not jump out in time, a few
 > seconds after a light goes on.** After 25 tries, all of the dogs learned to jump and avoid the shock."
 >
-> $$\Pr(\text{shock}) = a^{(\#\text{ previous shocks})}\, b^{(\#\text{ previous avoidances})}$$
+> $$
+> \Pr(\text{shock}) = a^{(\#\text{ previous shocks})}\, b^{(\#\text{ previous avoidances})}
+> $$
 >
 > **Why this functional form is well designed:** "**the probability of being shocked starts at 1, which is
 > appropriate, as there is no reason the dogs should know at the start that the light would precede a shock,

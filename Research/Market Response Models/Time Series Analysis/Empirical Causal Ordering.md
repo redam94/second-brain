@@ -9,12 +9,13 @@ tags:
   - topic/causal-inference
   - topic/time-series
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 source: "Hanssens, Parsons & Schultz (2001) Ch. 7"
 chapter: "7"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 7, Sec. 7.3, pp. 309-314"
 depends_on:
   - "[[Multivariate Persistence and Cointegration]]"
@@ -32,11 +33,15 @@ used_by: []
 > [!definition] Granger Causality
 > Variable $X$ **Granger-causes** $Y$ if past values of $X$ contain information about $Y$ beyond what is already contained in past values of $Y$ itself:
 >
-> $$E[Y_{t+1} | Y_t, Y_{t-1}, \ldots, X_t, X_{t-1}, \ldots] \neq E[Y_{t+1} | Y_t, Y_{t-1}, \ldots]$$
+> $$
+> E[Y_{t+1} | Y_t, Y_{t-1}, \ldots, X_t, X_{t-1}, \ldots] \neq E[Y_{t+1} | Y_t, Y_{t-1}, \ldots]
+> $$
 >
 > **Test**: In a bivariate VAR, test whether the block of lagged $X$ coefficients in the $Y$ equation is jointly zero:
 >
-> $$Y_t = \sum_{i=1}^I a_i Y_{t-i} + \sum_{i=1}^I b_i X_{t-i} + w_{Y,t}$$
+> $$
+> Y_t = \sum_{i=1}^I a_i Y_{t-i} + \sum_{i=1}^I b_i X_{t-i} + w_{Y,t}
+> $$
 >
 > $H_0: b_1 = \cdots = b_I = 0$ (X does not Granger-cause Y). Test via F-test or likelihood ratio.
 >
@@ -52,7 +57,9 @@ Two tools for understanding system dynamics in estimated VAR:
 > [!definition] Impulse Response Function
 > The IRF traces the dynamic response of variable $Y$ to a one-time shock (innovation) in variable $X$:
 >
-> $$\text{IRF}(k) = \frac{\partial Y_{t+k}}{\partial w_{X,t}}$$
+> $$
+> \text{IRF}(k) = \frac{\partial Y_{t+k}}{\partial w_{X,t}}
+> $$
 >
 > For stationary systems: IRF → 0 as $k \to \infty$ (temporary effect)
 > For I(1) systems: IRF → non-zero constant as $k \to \infty$ (multivariate persistence)
@@ -64,7 +71,9 @@ Two tools for understanding system dynamics in estimated VAR:
 
 The **forecast error variance decomposition** (FEVD) decomposes the $h$-period-ahead forecast error variance of $Y$ into shares attributable to shocks in each variable:
 
-$$\text{FEVD}_{Y|X}(h) = \frac{\sum_{k=0}^{h-1} (\alpha^k_{YX})^2}{\sum_{j} \sum_{k=0}^{h-1} (\alpha^k_{Yj})^2}$$
+$$
+\text{FEVD}_{Y|X}(h) = \frac{\sum_{k=0}^{h-1} (\alpha^k_{YX})^2}{\sum_{j} \sum_{k=0}^{h-1} (\alpha^k_{Yj})^2}
+$$
 
 At short horizons: $Y$'s own shocks dominate. At long horizons: $X$ may explain a larger share if Granger causality is strong.
 

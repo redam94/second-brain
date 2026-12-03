@@ -37,9 +37,15 @@ The construction separates dependence from marginals (per Sklar). One specifies 
 
 > [!definition] Simple (equidependence) factor copula
 > Based on $N+1$ latent variables, for $i = 1, 2, \dots, N$:
-> $$ X_i = Z + \varepsilon_i $$
-> $$ Z \sim F_z(\boldsymbol{\theta}), \quad \varepsilon_i \sim \text{iid } F_\varepsilon(\boldsymbol{\theta}), \quad Z \perp\!\!\!\perp \varepsilon_i \;\forall i $$
-> $$ [X_1, \dots, X_N]' \equiv \mathbf{X} \sim \mathbf{F}_x = \mathbf{C}(G_1(\boldsymbol{\theta}), \dots, G_N(\boldsymbol{\theta}); \boldsymbol{\theta}) $$
+> $$
+> X_i = Z + \varepsilon_i
+> $$
+> $$
+> Z \sim F_z(\boldsymbol{\theta}), \quad \varepsilon_i \sim \text{iid } F_\varepsilon(\boldsymbol{\theta}), \quad Z \perp\!\!\!\perp \varepsilon_i \;\forall i
+> $$
+> $$
+> [X_1, \dots, X_N]' \equiv \mathbf{X} \sim \mathbf{F}_x = \mathbf{C}(G_1(\boldsymbol{\theta}), \dots, G_N(\boldsymbol{\theta}); \boldsymbol{\theta})
+> $$
 > where $Z$ is the **common factor**, $\varepsilon_i$ the **idiosyncratic shocks**, $G_i$ the marginals of the latent $X_i$, and $\boldsymbol{\theta}$ the copula parameters. The copula $\mathbf{C}(\boldsymbol{\theta})$ of $\mathbf{X}$ is the model for the copula of $\mathbf{Y}$. Crucially the latent marginals $G_i$ are **discarded**: $F_i \neq G_i$ in general; only the copula of $\mathbf{X}$ is retained, and observable marginals $F_i$ are specified/estimated separately.
 ^def-simple
 
@@ -49,8 +55,12 @@ The construction separates dependence from marginals (per Sklar). One specifies 
 
 > [!definition] Single-factor with flexible weights (heterogeneous dependence)
 > Allow the loading on the common factor to differ across variables:
-> $$ X_i = \beta_i Z + \varepsilon_i, \quad i = 1, 2, \dots, N $$
-> $$ Z \sim F_z, \quad \varepsilon_i \sim \text{iid } F_\varepsilon, \quad Z \perp\!\!\!\perp \varepsilon_i \;\forall i $$
+> $$
+> X_i = \beta_i Z + \varepsilon_i, \quad i = 1, 2, \dots, N
+> $$
+> $$
+> Z \sim F_z, \quad \varepsilon_i \sim \text{iid } F_\varepsilon, \quad Z \perp\!\!\!\perp \varepsilon_i \;\forall i
+> $$
 > with $F_z, F_\varepsilon$ unchanged. The implied copula is **no longer equidependent**: pairs can have stronger or weaker dependence than others. This introduces $N-1$ additional parameters (the $\beta_i$), trading flexibility for a harder estimation problem. An intermediate **block-equidependence** model assigns common loadings to ex-ante groups (e.g. by industry) — see [[Multi-Factor and Block Dependence Structures]].
 ^def-flexible
 
@@ -90,4 +100,4 @@ The construction separates dependence from marginals (per Sklar). One specifies 
 - [[Factor Copula Application - S&P 100 and Systemic Risk]] — empirical application of this construction to 100 equity return series.
 - [[SMM Copula Asymptotic Theory]] — asymptotic inference for the SMM estimator used when the copula density is unavailable.
 - [[Copula Estimation]] — Bayesian Gaussian copula for the bivariate case; the factor construction generalises this to high dimensions.
-- [[Econometrics/_Index|Econometrics]]
+- [[Research/Econometrics/_Index|Econometrics]]

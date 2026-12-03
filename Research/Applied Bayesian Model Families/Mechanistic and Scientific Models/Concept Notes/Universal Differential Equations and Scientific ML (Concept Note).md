@@ -35,7 +35,9 @@ Rackauckas et al. (2020, arXiv:2001.04385) define UDEs as differential equations
 ## Main Content
 
 > [!definition] Universal differential equation (UDE)
-> $$\frac{du}{dt}=f\big(u,t;\ \theta,\ \text{NN}_w\big),\qquad \text{e.g. }\ \dot x=\alpha x-\text{NN}_{w,1}(x,y),\ \ \dot y=-\delta y+\text{NN}_{w,2}(x,y),$$
+> $$
+> \frac{du}{dt}=f\big(u,t;\ \theta,\ \text{NN}_w\big),\qquad \text{e.g. }\ \dot x=\alpha x-\text{NN}_{w,1}(x,y),\ \ \dot y=-\delta y+\text{NN}_{w,2}(x,y),
+> $$
 > where $\theta$ are mechanistic parameters and $\text{NN}_w$ is a neural network with weights $w$ standing in for the unknown interaction (the Lotka-Volterra predation term $\beta xy$).
 ^def-ude
 

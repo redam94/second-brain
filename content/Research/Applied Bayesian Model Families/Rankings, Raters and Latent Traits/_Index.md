@@ -6,7 +6,6 @@ tags:
   - topic/latent-traits
 parent: "[[../_Index|Applied Bayesian Model Families]]"
 date_updated: 2026-11-08
-doc_type: index
 concept_count: 35
 ---
 

@@ -35,7 +35,9 @@ Backpropagating through each solver step is possible but stores the whole forwar
 
 Setting: a loss of the terminal state of an initial value problem
 
-$$L\big(z(t_1)\big)=L\Big(z(t_0)+\int_{t_0}^{t_1} f(z(t),t,\theta)\,dt\Big)=L\big(\text{ODESolve}(z(t_0),f,t_0,t_1,\theta)\big).\tag{3}$$
+$$
+L\big(z(t_1)\big)=L\Big(z(t_0)+\int_{t_0}^{t_1} f(z(t),t,\theta)\,dt\Big)=L\big(\text{ODESolve}(z(t_0),f,t_0,t_1,\theta)\big).\tag{3}
+$$
 
 > [!definition] Adjoint state
 > $a(t)\equiv \partial L/\partial z(t)$ (the instantaneous analogue of the backpropagated gradient at a hidden layer).
@@ -43,12 +45,16 @@ $$L\big(z(t_1)\big)=L\Big(z(t_0)+\int_{t_0}^{t_1} f(z(t),t,\theta)\,dt\Big)=L\bi
 
 > [!theorem] Adjoint ODE and parameter gradient (eqs. 4-5)
 > Let $z$ solve $dz/dt=f(z(t),t,\theta)$. Then
-> $$\frac{da(t)}{dt}=-a(t)^{\!\top}\frac{\partial f(z(t),t,\theta)}{\partial z},\qquad \frac{dL}{d\theta}=-\int_{t_1}^{t_0}a(t)^{\!\top}\frac{\partial f(z(t),t,\theta)}{\partial\theta}\,dt.$$
+> $$
+> \frac{da(t)}{dt}=-a(t)^{\!\top}\frac{\partial f(z(t),t,\theta)}{\partial z},\qquad \frac{dL}{d\theta}=-\int_{t_1}^{t_0}a(t)^{\!\top}\frac{\partial f(z(t),t,\theta)}{\partial\theta}\,dt.
+> $$
 > Starting from $a(t_1)=\partial L/\partial z(t_1)$ and solving backward to $t_0$ gives $\partial L/\partial z(t_0)$.
 ^thm-adjoint
 
 *Proof sketch (Appendix B.1).* Over a short time step $\varepsilon$, $z(t+\varepsilon)=T_\varepsilon(z(t))=z(t)+\varepsilon f(z(t),t,\theta)+O(\varepsilon^2)$. The chain rule (as in layer-wise backprop) gives $a(t)=a(t+\varepsilon)\,\partial T_\varepsilon/\partial z(t)=a(t+\varepsilon)\big(I+\varepsilon\,\partial f/\partial z\big)+O(\varepsilon^2)$. Hence
-$$\frac{da}{dt}=\lim_{\varepsilon\to0^+}\frac{a(t+\varepsilon)-a(t)}{\varepsilon}=-a(t)\frac{\partial f}{\partial z}.$$
+$$
+\frac{da}{dt}=\lim_{\varepsilon\to0^+}\frac{a(t+\varepsilon)-a(t)}{\varepsilon}=-a(t)\frac{\partial f}{\partial z}.
+$$
 
 *Parameters and times (B.2).* Treat $\theta$ and $t$ as extra states with $\dot\theta=0$, $\dot t=1$, giving an augmented state $[z,\theta,t]$ whose Jacobian has zero rows for $\theta,t$. Applying the adjoint equation to the augmented system gives $a_\theta(t_0)=dL/d\theta=-\int_{t_1}^{t_0}a^\top\,\partial f/\partial\theta\,dt$ with $a_\theta(t_1)=0$, and similarly $dL/dt_0$, $dL/dt_1$ (eq. 52 and Algorithm 2 in Appendix C: $dL/dt_1=a(t_1)^\top f(z(t_1),t_1,\theta)$, and $dL/dt_0=a_t(t_0)=a_t(t_1)-\int_{t_1}^{t_0}a^\top\,\partial f/\partial t\,dt$ with initialization $a_t(t_1)=-dL/dt_1$).
 

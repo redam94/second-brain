@@ -43,9 +43,13 @@ A key warning from Ch. 14 (Key Points): despite the name "linear" algebra, **mat
 
 > [!definition] The spd linear problem
 > Given a **symmetric positive-definite** matrix $A\in\mathbb{R}^{N\times N}$ (so $A=A^\top$ and $v^\top A v>0$ for all $v\neq 0$) and a right-hand side $b\in\mathbb{R}^N$, find $x\in\mathbb{R}^N$ solving
-> $$Ax=b, \qquad A\ \text{spd},\ x,b\in\mathbb{R}^N. \tag{16.1}$$
+> $$
+> Ax=b, \qquad A\ \text{spd},\ x,b\in\mathbb{R}^N. \tag{16.1}
+> $$
 > Because $A$ is spd it is invertible; its inverse is given a dedicated symbol
-> $$A^{-1}=:H,$$
+> $$
+> A^{-1}=:H,
+> $$
 > ("$H$" is historic convention for inverse Hessians). Solving for general $b$ means finding $H$; solving for one specific $b$ means finding the single vector $x=Hb$.
 
 ^def-problem
@@ -54,9 +58,13 @@ Symbols: $N$ = dimension; $A$ = system matrix (spd); $b$ = right-hand side; $x$ 
 
 > [!definition] Least-squares / quadratic form
 > Equation (16.1) is equivalent to the unconstrained minimisation of the convex quadratic
-> $$f(x)=\tfrac12 x^\top A x - x^\top b, \tag{16.2}$$
+> $$
+> f(x)=\tfrac12 x^\top A x - x^\top b, \tag{16.2}
+> $$
 > whose unique minimiser is $x=A^{-1}b$. Its gradient is the **residual**
-> $$r(x):=\nabla f(x)=Ax-b, \tag{16.3}$$
+> $$
+> r(x):=\nabla f(x)=Ax-b, \tag{16.3}
+> $$
 > and its Hessian is the constant matrix $\nabla\nabla^\top f(x)=A$. The problem is solved iff $r(x)=0$. The terms "residual" and "gradient" are used interchangeably.
 
 ^def-quadratic
@@ -87,12 +95,16 @@ The "pedestrian" solution is **Gaussian elimination** (LU decomposition, $\mathc
 ### Evaluation strategies: matrix-vector products as observations
 
 A probabilistic linear solver mimicking CG's *structure* proceeds by collecting observations of matrix-vector products $z_i=Ad_i$ for smartly chosen vectors $d_i$ (called **search directions** or **projections**). Collecting the $d_1,\dots,d_i$ as columns of $D_i$ and the $z_1,\dots,z_i$ as columns of $Z_i$, the whole observation set after $M$ steps is
-$$Z_i=AD_i,\qquad Z_i,D_i\in\mathbb{R}^{N\times M}.$$
+$$
+Z_i=AD_i,\qquad Z_i,D_i\in\mathbb{R}^{N\times M}.
+$$
 After each step the solver holds a posterior $p(A\mid D_i,Z_i)$, used both to form an estimate $x_i$ and to choose the next action $d_{i+1}$.
 
 > [!definition] Consistency of the estimator
 > The minimal assumption on the (as-yet-abstract) inference scheme is that it is **consistent** with the observations: it puts zero measure on all matrices $\tilde A$ with $\tilde A D_i\neq Z_i$. Consequently, any reasonable point estimators $A_i$ (for $A$) and $H_i$ (for $H=A^{-1}$) must satisfy
-> $$A_i D_i=Z_i\qquad\text{and}\qquad H_i Z_i=D_i.$$
+> $$
+> A_i D_i=Z_i\qquad\text{and}\qquad H_i Z_i=D_i.
+> $$
 
 ^def-consistency
 
@@ -105,16 +117,24 @@ The crucial policy question: **how should the solver choose the next action $d_{
 ### Building the iterative skeleton
 
 For any estimate $\tilde x$, the update $\tilde x\leftarrow\tilde x-Hr(\tilde x)=\tilde x-H(A\tilde x-b)=Hb=x$ solves the problem *exactly* if $H$ is known. Since the solver only has an estimate $H_i$, this suggests the **estimation update rule**
-$$x_{i+1}:=x_i-H_i\,r(x_i), \tag{17.1}$$
+$$
+x_{i+1}:=x_i-H_i\,r(x_i), \tag{17.1}
+$$
 with inference on $H$ left abstract. The **action rule** chooses the next projection. A natural choice couples the two:
-$$d_{i+1}:=x_{i+1}-x_i=-H_i r(x_i),\qquad z_{i+1}=Ad_{i+1}. \tag{17.2}$$
+$$
+d_{i+1}:=x_{i+1}-x_i=-H_i r(x_i),\qquad z_{i+1}=Ad_{i+1}. \tag{17.2}
+$$
 This lets the residual be updated in $\mathcal{O}(N)$ time without a second matrix-vector product:
-$$r(x_{i+1})=A(x_{i+1}-x_i)+r(x_i)=z_{i+1}+r(x_i).$$
+$$
+r(x_{i+1})=A(x_{i+1}-x_i)+r(x_i)=z_{i+1}+r(x_i).
+$$
 Intuition (Fig. 17.1): the residual is the gradient of $f$, i.e. the direction of maximal improvement — so following it (mapped through $H_i$) is sensible, provided $H_i$ does not destroy that property.
 
 > [!definition] Optimal step size (symmetric $A$)
 > Parametrising $x_i=x_{i-1}+\alpha_i d_i$, the derivative of $f$ in $\alpha_i$ is $\alpha_i d_i^\top A d_i + d_i^\top r_{i-1}$, which vanishes at
-> $$\alpha_i=-\frac{d_i^\top A d_i}{d_i^\top r_{i-1}}=-\frac{d_i^\top r_{i-1}}{d_i^\top z_i}. \tag{17.3}$$
+> $$
+> \alpha_i=-\frac{d_i^\top A d_i}{d_i^\top r_{i-1}}=-\frac{d_i^\top r_{i-1}}{d_i^\top z_i}. \tag{17.3}
+> $$
 > At this $\alpha_i$ the new gradient is orthogonal to $d_i$: $d_i^\top\nabla f(x_{i-1}+\alpha_i d_i)=0$. This costs one extra $\mathcal{O}(N)$ division using the already-computed $z_i=Ad_i$.
 
 ^def-alpha

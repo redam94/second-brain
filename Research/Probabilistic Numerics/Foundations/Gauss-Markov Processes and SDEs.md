@@ -43,10 +43,16 @@ For a deterministic state $x(t)\in\mathbb{R}^N$, the linear time-invariant ODE $
 ### The linear SDE and the Itô integral
 > [!definition] Linear (time-invariant) SDE (Def. 5.4)
 > Consider curves $x:t\mapsto x(t)\in\mathbb{R}^N$ for $t>t_0$, with matrices $F\in\mathbb{R}^{N\times N}$ and vector $L\in\mathbb{R}^N$. The linear time-invariant SDE
-> $$ \mathrm{d}x(t) = F\,x(t)\,\mathrm{d}t + L\,\mathrm{d}\omega_t, $$
+> $$
+> \mathrm{d}x(t) = F\,x(t)\,\mathrm{d}t + L\,\mathrm{d}\omega_t,
+> $$
 > together with initial value $x(t_0)=x_0$, describes the local behaviour of a unique Gaussian process with
-> $$ \mathbb{E}(x(t))=e^{F(t-t_0)}x_0, \tag{5.18} $$
-> $$ \operatorname{cov}(x(t),x(t'))=\int_{t_0}^{\min(t,t')}e^{F(t-\tau)}\,LL^\top\,e^{F^\top(t'-\tau)}\,\mathrm{d}\tau =: k(t,t'). \tag{5.19} $$
+> $$
+> \mathbb{E}(x(t))=e^{F(t-t_0)}x_0, \tag{5.18}
+> $$
+> $$
+> \operatorname{cov}(x(t),x(t'))=\int_{t_0}^{\min(t,t')}e^{F(t-\tau)}\,LL^\top\,e^{F^\top(t'-\tau)}\,\mathrm{d}\tau =: k(t,t'). \tag{5.19}
+> $$
 > This GP is *the* solution of the SDE.
 ^def-linear-sde
 
@@ -58,34 +64,49 @@ Here $\mathrm{d}\omega_t$ denotes an **Itô integral** increment. Rigorously, SD
 
 ### Discretisation: state-space recurrence
 On grid steps $h_i:=t_{i+1}-t_i$, the SDE induces the discrete-time stochastic recurrence
-$$ p(x_{t_{i+1}}\mid x_{t_i})=\mathcal{N}(x_{t_{i+1}};\,A_{t_i}x_{t_i},\,Q_{t_i}), $$
-$$ A_{t_i}:=\exp(F(t_{i+1}-t_i)),\qquad Q_{t_i}:=\int_0^{t_{i+1}-t_i}e^{F\tau}\,LL^\top\,e^{F^\top\tau}\,\mathrm{d}\tau. \tag{5.20-5.21}
+$$
+p(x_{t_{i+1}}\mid x_{t_i})=\mathcal{N}(x_{t_{i+1}};\,A_{t_i}x_{t_i},\,Q_{t_i}),
+$$
+$$
+A_{t_i}:=\exp(F(t_{i+1}-t_i)),\qquad Q_{t_i}:=\int_0^{t_{i+1}-t_i}e^{F\tau}\,LL^\top\,e^{F^\top\tau}\,\mathrm{d}\tau. \tag{5.20-5.21}
 $$
 $A(h)$ is the **transition/discretisation matrix**, $Q(h)$ the **process-noise covariance** — exactly the ingredients of a linear-Gaussian [[Bayesian Filtering and Smoothing|state-space model]].
 
 ### The Integrated Wiener Process (IWP) and polynomial splines
 > [!definition] $q$-times integrated Wiener process
 > Take $F\in\mathbb{R}^{(q+1)\times(q+1)}$ and $L\in\mathbb{R}^{q+1}$ as
-> $$ F=\begin{bmatrix}0&1&0&\cdots&0\\0&0&1&\cdots&0\\ \vdots&&\ddots&\ddots&\vdots\\0&0&\cdots&0&1\\0&0&\cdots&0&0\end{bmatrix},\qquad L=\begin{bmatrix}0\\0\\\vdots\\0\\\theta\end{bmatrix}. \tag{5.22} $$
+> $$
+> F=\begin{bmatrix}0&1&0&\cdots&0\\0&0&1&\cdots&0\\ \vdots&&\ddots&\ddots&\vdots\\0&0&\cdots&0&1\\0&0&\cdots&0&0\end{bmatrix},\qquad L=\begin{bmatrix}0\\0\\\vdots\\0\\\theta\end{bmatrix}. \tag{5.22}
+> $$
 > This makes each state component the derivative of the previous, so the state stacks a function and its derivatives:
-> $$ x(t)=\big[f(t)\ \ f'(t)\ \ f''(t)\ \cdots\ f^{(q)}(t)\big]. \tag{5.23} $$
+> $$
+> x(t)=\big[f(t)\ \ f'(t)\ \ f''(t)\ \cdots\ f^{(q)}(t)\big]. \tag{5.23}
+> $$
 > The bottom component is driven by white noise; integrating it $q$ times yields $f$. The scale $\theta$ (in $L$) is the output-scale hyperparameter (see [[Hierarchical Inference in Gaussian Models]]).
 ^def-iwp
 
 For the IWP the discrete matrices are **polynomials in the step $h$** (SPD $Q$, upper-triangular $A$), with elements ($1\le i,j\le q+1$)
-$$ [A(h)]_{ij}=\mathbb{I}(j\ge i)\,\frac{h^{\,j-i}}{(j-i)!},\qquad [A^{-1}(h)]_{ij}=\mathbb{I}(j\ge i)\,\frac{(-h)^{\,j-i}}{(j-i)!}, \tag{5.24-5.25} $$
-$$ [Q(h)]_{ij}=\theta^2\,\frac{h^{\,2q+3-i-j}}{(2q+3-i-j)\,(q+1-i)!\,(q+1-j)!}. \tag{5.26} $$
+$$
+[A(h)]_{ij}=\mathbb{I}(j\ge i)\,\frac{h^{\,j-i}}{(j-i)!},\qquad [A^{-1}(h)]_{ij}=\mathbb{I}(j\ge i)\,\frac{(-h)^{\,j-i}}{(j-i)!}, \tag{5.24-5.25}
+$$
+$$
+[Q(h)]_{ij}=\theta^2\,\frac{h^{\,2q+3-i-j}}{(2q+3-i-j)\,(q+1-i)!\,(q+1-j)!}. \tag{5.26}
+$$
 For $q=1$ (once-integrated Wiener) the kernel is $\operatorname{cov}(f(a),f(b))=\theta^2\big(\tfrac13\min^3(a,b)+|a-b|\tfrac12\min^2(a,b)\big)$ (Eq. 5.27), whose noise-free GP posterior mean is the **cubic spline**. Generally, posterior interpolants of the $q$-times IWP are $2q+1$-order splines.
 
 ### The Matérn / Ornstein–Uhlenbeck family
 > [!definition] Ornstein–Uhlenbeck (OU) process
 > The univariate SDE with negative $F=-1/\lambda$ and $L=2\theta/\sqrt\lambda$,
-> $$ \mathrm{d}x=-\tfrac{x}{\lambda}\,\mathrm{d}t+\tfrac{2\theta}{\sqrt\lambda}\,\mathrm{d}\omega_t, $$
+> $$
+> \mathrm{d}x=-\tfrac{x}{\lambda}\,\mathrm{d}t+\tfrac{2\theta}{\sqrt\lambda}\,\mathrm{d}\omega_t,
+> $$
 > has (from Eqs. 5.18–5.19) $\mathbb{E}(x(t))=x_0e^{-(t-t_0)/\lambda}$ and, in the stationary limit $t_0\to-\infty$, vanishing mean and covariance $k(t,t')=\theta^2 e^{-|t-t'|/\lambda}$. It models a particle in a harmonic potential (velocity/mean-reversion). $\lambda$ is a length-scale, $\theta$ an output-scale.
 ^def-ou
 
 General integrals of OU processes give the **Matérn** covariance family. For $\nu=q+\tfrac12$ (integer $q$), with $r=|t-t'|$ and $\xi=\sqrt{2\nu}/\lambda$, the Matérn process is the solution of the multivariate state-space SDE $\mathrm{d}z(t)=Fz(t)\,\mathrm{d}t+L\,\mathrm{d}\omega_t$, $z\in\mathbb{R}^{q+1}$, with **companion-matrix** $F$ (bottom row $-a_0,\dots,-a_q$ from the polynomial $(\xi+i\omega)^{-(q+1)}$) and $L=[0,\dots,0,\theta]^\top$ (Eq. 5.28). The most popular kernels are
-$$ k_{1/2}(r)=\theta^2 e^{-r/\lambda},\quad k_{3/2}(r)=\theta^2\big(1+\tfrac{\sqrt3 r}{\lambda}\big)e^{-\sqrt3 r/\lambda},\quad k_{5/2}(r)=\theta^2\big(1+\tfrac{\sqrt5 r}{\lambda}+\tfrac{5r^2}{3\lambda^2}\big)e^{-\sqrt5 r/\lambda}. $$
+$$
+k_{1/2}(r)=\theta^2 e^{-r/\lambda},\quad k_{3/2}(r)=\theta^2\big(1+\tfrac{\sqrt3 r}{\lambda}\big)e^{-\sqrt3 r/\lambda},\quad k_{5/2}(r)=\theta^2\big(1+\tfrac{\sqrt5 r}{\lambda}+\tfrac{5r^2}{3\lambda^2}\big)e^{-\sqrt5 r/\lambda}.
+$$
 The Matérn RKHS is norm-equivalent to the Sobolev space $H^{q+1}(\mathbb{R})$ — controlling sample smoothness.
 
 ### Steady state (Riccati)

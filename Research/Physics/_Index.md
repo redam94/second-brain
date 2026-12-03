@@ -14,14 +14,14 @@ concept_count: 14
 > [!abstract] Routing Summary
 > This folder covers theoretical physics, from the foundations of quantum mechanics to quantum field theory and gauge theories. Contains 14 notes across 2 sub-topics. On 2026-09-18 the parallel `Theoretical Physics/` folder (a second ingest of the same three sources) was merged into this one: duplicate overviews were combined and the remaining notes moved into the sub-topics below.
 > - Need quantum mechanics (overview, formalism, phenomena, wave functions, uncertainty, entanglement)? → [[Foundations/_Index|Foundations]]
-> - Need quantum field theory, QED, renormalization, gauge theory, or the Standard Model? → [[Quantum Field Theory/_Index|Quantum Field Theory]]
+> - Need quantum field theory, QED, renormalization, gauge theory, or the Standard Model? → [[Research/Physics/Quantum Field Theory/_Index|Quantum Field Theory]]
 
 ## Sub-topics
 
 | Sub-topic | Notes | Domain |
 |-----------|-------|--------|
 | [[Foundations/_Index\|Foundations]] | 7 | QM overview, mathematical formalism, key phenomena, wave functions, Schrödinger equation, uncertainty principle, entanglement |
-| [[Quantum Field Theory/_Index\|Quantum Field Theory]] | 7 | QFT overview, canonical quantization, QED, renormalization, gauge theory, Yang–Mills, Standard Model |
+| [[Research/Physics/Quantum Field Theory/_Index\|Quantum Field Theory]] | 7 | QFT overview, canonical quantization, QED, renormalization, gauge theory, Yang–Mills, Standard Model |
 
 ## Concept Map
 
@@ -50,6 +50,6 @@ concept_count: 14
 
 ## See Also
 
-- [[Bayesian Statistics/_Index|Bayesian Statistics]] — Probabilistic reasoning (conceptual bridge)
-- [[Category Theory/_Index|Category Theory]] — the mathematical language behind fiber bundles and symmetry
+- [[Research/Bayesian Statistics/_Index|Bayesian Statistics]] — Probabilistic reasoning (conceptual bridge)
+- [[Research/Category Theory/_Index|Category Theory]] — the mathematical language behind fiber bundles and symmetry
 - [[Research/_Index|Research]] — Parent index

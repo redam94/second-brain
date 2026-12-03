@@ -30,7 +30,9 @@ aliases:
 
 Baron & Kenny (1986) model, with optional pre-treatment covariates added to each equation:
 
-$$Y_i=\alpha_1+\beta_1T_i+\varepsilon_{i1}\quad(11),\qquad M_i=\alpha_2+\beta_2T_i+\varepsilon_{i2}\quad(12),\qquad Y_i=\alpha_3+\beta_3T_i+\gamma M_i+\varepsilon_{i3}\quad(13).$$
+$$
+Y_i=\alpha_1+\beta_1T_i+\varepsilon_{i1}\quad(11),\qquad M_i=\alpha_2+\beta_2T_i+\varepsilon_{i2}\quad(12),\qquad Y_i=\alpha_3+\beta_3T_i+\gamma M_i+\varepsilon_{i3}\quad(13).
+$$
 
 Substituting (12) into (13): $Y_i=(\alpha_3+\alpha_2\gamma)+(\beta_3+\beta_2\gamma)T_i+(\gamma\varepsilon_{i2}+\varepsilon_{i3})$ (14). So (11) is redundant, with $\alpha_1=\alpha_3+\alpha_2\gamma$ and $\beta_1=\beta_3+\beta_2\gamma$. Testing $\beta_1=0$ is unnecessary: the ACME can be nonzero while the total effect is zero (indirect offsets direct).
 
@@ -47,14 +49,18 @@ Substituting (12) into (13): $Y_i=(\alpha_3+\alpha_2\gamma)+(\beta_3+\beta_2\gam
 ^asm-no-interaction
 
 **With interaction.** Extend (13) to $Y_i=\alpha_3+\beta_3T_i+\gamma M_i+\kappa T_iM_i+\varepsilon_{i3}$ (15). Under Assumption 1:
-$$\bar\delta(t)=\beta_2(\gamma+t\kappa),\quad\bar\zeta(t)=\beta_3+\kappa(\alpha_2+\beta_2t),\quad\bar\tau=\beta_2\gamma+\beta_3+\kappa(\alpha_2+\beta_2).$$
+$$
+\bar\delta(t)=\beta_2(\gamma+t\kappa),\quad\bar\zeta(t)=\beta_3+\kappa(\alpha_2+\beta_2t),\quad\bar\tau=\beta_2\gamma+\beta_3+\kappa(\alpha_2+\beta_2).
+$$
 Kraemer et al.'s proposal (establish mediation by testing $\gamma=0$ or $\kappa=0$) is "neither necessary nor sufficient" for $\bar\delta(t)=0$.
 
 ### Estimation
 **Parametric.** Fit (12) and (13) separately; $\hat\delta(t)=\hat\beta_2\hat\gamma$. Standard errors: Delta/Sobel $\text{Var}(\hat\delta)\approx\beta_2^2\text{Var}(\hat\gamma)+\gamma^2\text{Var}(\hat\beta_2)$; Goodman (1960) exact adds $\text{Var}(\hat\gamma)\text{Var}(\hat\beta_2)$. With interaction: $\text{Var}(\hat\delta(t))\approx(\gamma+t\kappa)^2\text{Var}(\hat\beta_2)+\beta_2^2\{\text{Var}(\hat\gamma)+t\,\text{Var}(\hat\kappa)+2t\,\text{Cov}(\hat\gamma,\hat\kappa)\}$ (the printed formula uses $t$ for $t^2$, equal since $t\in\{0,1\}$).
 
 **Nonparametric, discrete $M$ (Eq. 18).** With $J$ mediator values, $n_t=\sum_i1\{T_i=t\}$:
-$$\hat\delta(t)=\sum_{m=0}^{J-1}\left\{\frac{\sum_iY_i1\{T_i=t,M_i=m\}}{\sum_i1\{T_i=t,M_i=m\}}\right\}\left\{\frac1{n_1}\sum_i1\{T_i=1,M_i=m\}-\frac1{n_0}\sum_i1\{T_i=0,M_i=m\}\right\}.$$
+$$
+\hat\delta(t)=\sum_{m=0}^{J-1}\left\{\frac{\sum_iY_i1\{T_i=t,M_i=m\}}{\sum_i1\{T_i=t,M_i=m\}}\right\}\left\{\frac1{n_1}\sum_i1\{T_i=1,M_i=m\}-\frac1{n_0}\sum_i1\{T_i=0,M_i=m\}\right\}.
+$$
 
 > [!theorem] Theorem 3 (asymptotic variance, given realised $T$)
 > Under Assumption 1, with $\nu_{tm}=\Pr(M=m|T=t)$ and $\mu_{tm}=E(Y|M=m,T=t)$, the variance of the estimator in Eq. 18 is asymptotically approximated (Delta method) by a sum of three kinds of terms: (i) the conditional outcome variance $\text{Var}(Y|M=m,T=t)$ scaled by $\nu_{1-t,m}/(n_t\,\nu_{tm})$-type factors; (ii) the sampling variability of the estimated mediator probabilities in both arms, which carries the factors $\nu_{1-t,m}(1-\nu_{1-t,m})\mu_{tm}^2$ and the cross terms $-2\sum_{m<m'}\nu_{1-t,m}\nu_{1-t,m'}\mu_{tm}\mu_{tm'}$, divided by $n_{1-t}$; and (iii) a $\text{Var}(Y|T=t)/n_t$ term. Population quantities are replaced by sample analogues and strata are aggregated by sample size.

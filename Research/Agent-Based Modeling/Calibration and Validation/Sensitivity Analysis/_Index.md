@@ -3,7 +3,7 @@ title: "Index: Sensitivity Analysis"
 tags:
   - type/index
   - source/ingested
-parent: "[[Agent-Based Modeling/Calibration and Validation/_Index|Calibration and Validation]]"
+parent: "[[Research/Agent-Based Modeling/Calibration and Validation/_Index|Calibration and Validation]]"
 date_updated: 2026-06-28
 concept_count: 5
 ---

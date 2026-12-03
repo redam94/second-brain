@@ -49,7 +49,9 @@ Sec. 4 (inference) and Sec. 5 (testing: uniformity 5.1, symmetry 5.2, location/c
 
 > [!theorem] Sobolev statistics (Eq. 15)
 > For a sample $\mathbf X_1,\dots,\mathbf X_n$ on $S^d$,
-> $$S_n(\{v_k^2\})=\frac1n\sum_{i,j=1}^n\sum_{k=1}^\infty v_k^2h_k(\mathbf X_i,\mathbf X_j),$$
+> $$
+> S_n(\{v_k^2\})=\frac1n\sum_{i,j=1}^n\sum_{k=1}^\infty v_k^2h_k(\mathbf X_i,\mathbf X_j),
+> $$
 > with $h_k(\mathbf u,\mathbf v)=2\cos(k\cos^{-1}(\mathbf u^\top\mathbf v))$ for $d=1$ and $h_k=(1+\tfrac{2k}{d-1})C_k^{(d-1)/2}(\mathbf u^\top\mathbf v)$ for $d>1$ ($C_k$ Gegenbauer polynomials). The weights $\{v_k^2\}$ must decay fast enough for convergence. Choosing $v_k=\delta_{kj}$ gives **Rayleigh** ($j=1$; Rayleigh 1919) and **Bingham** ($j=2$; Bingham 1974) tests, modified by Jupp (2001) for faster convergence.
 ^thm-sobolev
 

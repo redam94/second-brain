@@ -4,7 +4,7 @@ tags:
   - type/index
   - source/ingested
   - topic/causal-inference
-parent: "[[Causal Discovery/_Index|Causal Discovery]]"
+parent: "[[Research/Causal Discovery/_Index|Causal Discovery]]"
 date_updated: 2026-06-28
 concept_count: 5
 ---

@@ -65,4 +65,4 @@ For the HOP precision bound: with $p=0.66$ and 25 frames the standard deviation 
 - Static alternative evaluated later: [[Kay 2016 - Quantile Dotplot Construction]].
 
 ## See Also
-- [[Hullman 2015 - Hypothetical Outcome Plots/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Hullman 2015 - Hypothetical Outcome Plots/_Index|Index for this source]]

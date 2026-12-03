@@ -7,7 +7,7 @@ tags:
   - topic/variational-inference
 date_ingested: 2026-09-18
 folder: "Bayesian Statistics/Computation/Variational Inference"
-parent: "[[Bayesian Statistics/Computation/_Index|Computation]]"
+parent: "[[Research/Bayesian Statistics/Computation/_Index|Computation]]"
 ---
 
 # Variational Inference - Index

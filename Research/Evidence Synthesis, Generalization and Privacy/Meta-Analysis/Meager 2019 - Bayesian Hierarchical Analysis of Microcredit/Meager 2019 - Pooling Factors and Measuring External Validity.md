@@ -45,20 +45,26 @@ A drawback: it is unclear what counts as a large or small $\sigma_\tau^2$, so in
 
 > [!definition] Equation (6) - Conventional pooling factor
 > For each site $k$ (Gelman and Hill 2007, p. 477):
-> $$\omega(\tau_k)=\frac{\widehat{se}_k^{\,2}}{\tilde\sigma_\tau^2+\widehat{se}_k^{\,2}}.$$
+> $$
+> \omega(\tau_k)=\frac{\widehat{se}_k^{\,2}}{\tilde\sigma_\tau^2+\widehat{se}_k^{\,2}}.
+> $$
 > It decomposes the potential variation in the estimate for site $k$ into genuine underlying uncertainty $\tilde\sigma_\tau^2$ and sampling error $\widehat{se}_k^2$. $\omega(\tau_k)>0.5$ means $\tilde\sigma_\tau^2$ is smaller than the sampling variation: substantial pooling and a "small" $\tilde\sigma_\tau^2$; then $\tau$ is a better signal of $\tau_k$ than $\hat\tau_k$ is, and a policymaker should update beliefs about the general effect from any one RCT. Concern: it conditions on sampling variation (so sample size influences it), which may be uncomfortable for frequentists.
 
 ^def-omega
 
 > [!definition] Equation (7) - Brute-force (proximity) pooling factor
-> $$\breve\omega_b(\tau_k)\equiv\big\{\omega:\;\tilde\tau_k=\omega\,\tilde\tau+(1-\omega)\,\hat\tau_k\big\},$$
+> $$
+> \breve\omega_b(\tau_k)\equiv\big\{\omega:\;\tilde\tau_k=\omega\,\tilde\tau+(1-\omega)\,\hat\tau_k\big\},
+> $$
 > the weight that places the posterior mean $\tilde\tau_k$ of site $k$'s effect between the posterior mean $\tilde\tau$ of the general effect and the no-pooling estimate $\hat\tau_k$. In the Rubin model it equals $\omega(\tau_k)$; in richer models that pool several parameters (e.g. model 2) it differs. It is constrained to $[0,1]$ (rare excursions arise from shrinkage on other parameters).
 
 ^def-omega-brute
 
 > [!definition] Equation (8) - Generalised pooling factor (Gelman and Pardoe 2006)
 > Let $E_{\text{post}}[\cdot]$ be expectation under the full posterior and $\epsilon_k=\tau_k-\tau$. Then
-> $$\lambda_\tau\equiv1-\frac{\dfrac{1}{K-1}\displaystyle\sum_{k=1}^K\big(E_{\text{post}}[\epsilon_k]-\overline{E_{\text{post}}[\epsilon]}\big)^2}{E_{\text{post}}\!\left[\dfrac1{K-1}\displaystyle\sum_{k=1}^K\big(\epsilon_k-\bar\epsilon\big)^2\right]}.$$
+> $$
+> \lambda_\tau\equiv1-\frac{\dfrac{1}{K-1}\displaystyle\sum_{k=1}^K\big(E_{\text{post}}[\epsilon_k]-\overline{E_{\text{post}}[\epsilon]}\big)^2}{E_{\text{post}}\!\left[\dfrac1{K-1}\displaystyle\sum_{k=1}^K\big(\epsilon_k-\bar\epsilon\big)^2\right]}.
+> $$
 > The denominator is the posterior average variance of the errors; the numerator is the variance of the posterior *average* error across sites. A relatively large numerator means little pooling (the error variance is mostly across site-specific blocks); a small numerator means substantial pooling. Gelman and Pardoe suggest $\lambda_\tau>0.5$ indicates more general ("population-level") than site-specific information.
 
 ^def-lambda

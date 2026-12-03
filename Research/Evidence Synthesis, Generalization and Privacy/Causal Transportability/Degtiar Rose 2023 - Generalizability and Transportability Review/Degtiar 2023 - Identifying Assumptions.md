@@ -37,38 +37,54 @@ aliases:
 ### 3.1 Internal validity
 
 > [!definition] A1. Conditional treatment exchangeability
-> $$Y^a\perp A\mid X,\;S=1\quad\forall a\in\mathcal A$$
+> $$
+> Y^a\perp A\mid X,\;S=1\quad\forall a\in\mathcal A
+> $$
 > No unmeasured confounding of the treatment-outcome relationship in the study. Satisfied by perfectly randomized trials (no loss to follow-up, informative missingness or censoring) and by observational studies with all confounders measured. Sufficient but not always necessary: for the PATE it can be replaced by the weaker **mean conditional exchangeability of the treatment effect**,
-> $$E(Y^1-Y^0\mid X,A,S=1)=E(Y^1-Y^0\mid X,S=1)$$
+> $$
+> E(Y^1-Y^0\mid X,A,S=1)=E(Y^1-Y^0\mid X,S=1)
+> $$
 > (Kern et al. 2016; Dahabreh et al. 2019a).
 ^def-a1-exchangeability
 
 > [!definition] A2. Positivity of treatment assignment
-> $$P(X=x\mid S=1)>0\Rightarrow P(A=a\mid X=x,S=1)>0\ \text{w.p.1 for all }a\in\mathcal A.$$
+> $$
+> P(X=x\mid S=1)>0\Rightarrow P(A=a\mid X=x,S=1)>0\ \text{w.p.1 for all }a\in\mathcal A.
+> $$
 > Each study subject has a positive probability of each treatment version. With A1 this is called **strongly ignorable treatment assignment** (Varadhan, Henderson and Weiss 2016).
 ^def-a2-positivity
 
 > [!definition] A3. SUTVA (stable unit treatment value)
-> $$A=a\Rightarrow Y=Y^a.$$
+> $$
+> A=a\Rightarrow Y=Y^a.
+> $$
 > No interference between subjects and treatment-version irrelevance (consistency / well-defined interventions), in study and target populations (Dahabreh et al. 2017; Kallus, Puli and Shalit 2018).
 ^def-a3-sutva
 
 ### 3.2 External validity
 
 > [!definition] B1. Conditional exchangeability for study selection ("generalizability assumption")
-> $$Y^a\perp S\mid X\quad\forall a\in\mathcal A.$$
+> $$
+> Y^a\perp S\mid X\quad\forall a\in\mathcal A.
+> $$
 > Also called exchangeability over selection. Outcomes among individuals with the same treatment and covariate values in study and target are the same (Stuart et al. 2011). **All effect modifiers that differ between study and target must therefore be measured.** Satisfied by a random sample from the target, or a non-probability sample in which all effect modifiers are measured. For the PATE it can be weakened to **mean conditional exchangeability of selection**:
-> $$E(Y^1-Y^0\mid X,S=1)=E(Y^1-Y^0\mid X)$$
+> $$
+> E(Y^1-Y^0\mid X,S=1)=E(Y^1-Y^0\mid X)
+> $$
 > (Kern et al. 2016; Dahabreh et al. 2019a).
 ^def-b1-selection-exchangeability
 
 > [!definition] B2. Positivity of selection
-> $$P(X=x)>0\Rightarrow P(S=1\mid X=x)>0\ \text{w.p.1}.$$
+> $$
+> P(X=x)>0\Rightarrow P(S=1\mid X=x)>0\ \text{w.p.1}.
+> $$
 > Common support for study selection: in every stratum of effect modifiers there is positive probability of being in the study sample (Dahabreh et al. 2017). Can be replaced by smoothing assumptions under a parametric model, e.g. sufficient overlap of the selection-propensity distributions (Westreich et al. 2017; Tipton et al. 2017). All target members are represented by individuals in the study. B1 + B2 together are **strongly ignorable sample selection** given observed covariates (Chan 2017).
 ^def-b2-selection-positivity
 
 > [!definition] B3. SUTVA for study selection
-> $$S=s\ (\text{and }A=a)\Rightarrow Y=Y^a.$$
+> $$
+> S=s\ (\text{and }A=a)\Rightarrow Y=Y^a.
+> $$
 > No interference between selected and non-selected subjects and treatment-version irrelevance between study and target (Tipton 2013b; Tipton et al. 2017). Requires: no difference in how outcomes are measured or the intervention applied; a common data-generating function for outcomes across study and target (being in the study does not change effects); potential outcomes not a function of the proportion selected. Treatment-version irrelevance can be replaced, for the PATE, by equal *distributions* of treatment versions in study and target (Lesko et al. 2017).
 ^def-b3-sutva-selection
 

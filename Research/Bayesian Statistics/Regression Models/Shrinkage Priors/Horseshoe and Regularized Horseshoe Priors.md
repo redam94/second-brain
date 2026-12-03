@@ -54,22 +54,30 @@ The model is the standard linear Gaussian regression with a horseshoe prior on t
 
 > [!definition] Horseshoe prior for linear regression
 > For $y_i = \boldsymbol\beta^\mathsf{T}\mathbf{x}_i + \varepsilon_i$, $\varepsilon_i \sim \mathrm{N}(0,\sigma^2)$, the horseshoe prior is the global-local scale mixture
-> $$\beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \mathrm{C}^{+}(0,1), \quad j=1,\dots,D,$$
+> $$
+> \beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \mathrm{C}^{+}(0,1), \quad j=1,\dots,D,
+> $$
 > where $\tau$ is the **global** scale (pulls all coefficients toward 0) and the half-Cauchy **local** scales $\lambda_j$ have heavy tails that let some $\beta_j$ escape the shrinkage. An intercept $\beta_0$ gets a relatively flat prior (no reason to shrink it). ^hs-def
 
 > [!theorem] Shrinkage factor
 > Assuming uncorrelated predictors with $\mathrm{Var}(x_j)=s_j^2$ (so $\mathbf{X}^\mathsf{T}\mathbf{X}\approx n\,\mathrm{diag}(s_1^2,\dots,s_D^2)$), the posterior mean satisfies $\bar\beta_j = (1-\kappa_j)\hat\beta_j$ where $\hat\beta_j$ is the MLE and
-> $$\kappa_j = \frac{1}{1 + n\sigma^{-2}\tau^2 s_j^2 \lambda_j^2}$$
+> $$
+> \kappa_j = \frac{1}{1 + n\sigma^{-2}\tau^2 s_j^2 \lambda_j^2}
+> $$
 > is the **shrinkage factor**: $\kappa_j=1$ is complete shrinkage to zero, $\kappa_j=0$ is no shrinkage. As $\tau\to 0$, $\bar{\boldsymbol\beta}\to 0$; as $\tau\to\infty$, $\bar{\boldsymbol\beta}\to\hat{\boldsymbol\beta}$. ^shrinkage-factor
 
 > [!definition] Regularized (Finnish) horseshoe
 > Replace the local scale by a slab-truncated version:
-> $$\beta_j \mid \lambda_j, \tau, c \sim \mathrm{N}\!\left(0,\ \tau^2\tilde\lambda_j^2\right), \qquad \tilde\lambda_j^2 = \frac{c^2\lambda_j^2}{c^2 + \tau^2\lambda_j^2}, \qquad \lambda_j \sim \mathrm{C}^{+}(0,1).$$
+> $$
+> \beta_j \mid \lambda_j, \tau, c \sim \mathrm{N}\!\left(0,\ \tau^2\tilde\lambda_j^2\right), \qquad \tilde\lambda_j^2 = \frac{c^2\lambda_j^2}{c^2 + \tau^2\lambda_j^2}, \qquad \lambda_j \sim \mathrm{C}^{+}(0,1).
+> $$
 > When $\tau^2\lambda_j^2 \ll c^2$ (small coefficient) $\tilde\lambda_j^2\to\lambda_j^2$ and we recover the original horseshoe; when $\tau^2\lambda_j^2 \gg c^2$ (large coefficient) $\tilde\lambda_j^2\to c^2/\tau^2$ so the prior approaches $\mathrm{N}(0,c^2)$ — a Gaussian slab of width $c$ that "soft-truncates" the heavy Cauchy tails. Letting $c\to\infty$ recovers the unregularized horseshoe. ^reg-hs-def
 
 > [!theorem] Prior guess for the global scale
 > If $p_0$ is the prior guess for the number of relevant predictors out of $D$, set the global scale so that the prior mean of $m_\text{eff}$ equals $p_0$:
-> $$\tau_0 = \frac{p_0}{D - p_0}\,\frac{\sigma}{\sqrt{n}}.$$
+> $$
+> \tau_0 = \frac{p_0}{D - p_0}\,\frac{\sigma}{\sqrt{n}}.
+> $$
 > $\tau$ must scale as $\sigma/\sqrt{n}$ to keep prior beliefs about $m_\text{eff}$ consistent — which is exactly why the default $\tau\sim\mathrm{C}^{+}(0,1)$ is a dubious choice (it ignores $\sigma$ and $n$ and puts far too much mass on large $\tau$). ^tau0
 
 The paper also shows the regularized horseshoe is the **continuous counterpart of the spike-and-slab prior with a finite slab width**, whereas the original horseshoe corresponds to spike-and-slab with an infinitely wide slab. See [[Spike-and-Slab Prior for Covariate Selection]].

@@ -35,7 +35,9 @@ This is the 'nonlinear ODE inside the likelihood' case: the posterior is explore
 
 > [!definition] Friberg-Karlsson PK/PD model (eq. 4)
 > $\text{MTT}=(3+1)/k_{tr}$ is the mean transit time through three transit compartments. With $\hat c=y_{cent}/V_{cent}$ from the PK model,
-> $$\begin{aligned}\dot y_{prol}&=k_{prol}\,y_{prol}\,(1-E_{drug})\Big(\tfrac{\text{Circ}_0}{y_{circ}}\Big)^{\gamma}-k_{tr}y_{prol},\\ \dot y_{trans1}&=k_{tr}y_{prol}-k_{tr}y_{trans1},\quad \dot y_{trans2}=k_{tr}y_{trans1}-k_{tr}y_{trans2},\\ \dot y_{trans3}&=k_{tr}y_{trans2}-k_{tr}y_{trans3},\quad \dot y_{circ}=k_{tr}y_{trans3}-k_{tr}y_{circ},\end{aligned}$$
+> $$
+> \begin{aligned}\dot y_{prol}&=k_{prol}\,y_{prol}\,(1-E_{drug})\Big(\tfrac{\text{Circ}_0}{y_{circ}}\Big)^{\gamma}-k_{tr}y_{prol},\\ \dot y_{trans1}&=k_{tr}y_{prol}-k_{tr}y_{trans1},\quad \dot y_{trans2}=k_{tr}y_{trans1}-k_{tr}y_{trans2},\\ \dot y_{trans3}&=k_{tr}y_{trans2}-k_{tr}y_{trans3},\quad \dot y_{circ}=k_{tr}y_{trans3}-k_{tr}y_{circ},\end{aligned}
+> $$
 > $E_{drug}=\min(\alpha\hat c,1)$, and the absolute neutrophil count likelihood is $\text{ANC}\sim\text{logNormal}(\log y_{circ},\sigma_{ANC})$. The delayed negative feedback holds ANC at baseline $\text{Circ}_0$; the drug reduces proliferation. The cap at 1 prevents the feedback loop from flipping sign if $\hat c$ is huge during warmup, improving numerical stability. (In the Stan code the states are stored as differences from $\text{Circ}_0$ and $y_{circ}$ is bounded below by machine precision.)
 ^def-friberg-karlsson
 

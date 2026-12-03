@@ -36,12 +36,16 @@ For a fixed $\tau$, the implied sparsity depends on the dimension $D$, the noise
 ## Main Content
 
 > [!definition] Effective number of nonzero coefficients
-> $$m_\text{eff} = \sum_{j=1}^{D}(1 - \kappa_j).$$
+> $$
+> m_\text{eff} = \sum_{j=1}^{D}(1 - \kappa_j).
+> $$
 > When the $\kappa_j$ are near 0 or 1 (as for the horseshoe), $m_\text{eff}$ counts how many coefficients are active/unshrunk — an interpretable measure of effective model size. ^meff-def
 
 > [!theorem] Prior mean and variance of $m_\text{eff}$
 > Using $\mathrm{E}(\kappa_j\mid\tau,\sigma)=\frac{1}{1+a_j}$ and $\mathrm{Var}(\kappa_j\mid\tau,\sigma)=\frac{a_j}{2(1+a_j)^2}$ with $a_j=\tau\sigma^{-1}\sqrt n\,s_j$:
-> $$\mathrm{E}(m_\text{eff}\mid\tau,\sigma) = \sum_{j=1}^{D}\frac{a_j}{1+a_j}, \qquad \mathrm{Var}(m_\text{eff}\mid\tau,\sigma) = \sum_{j=1}^{D}\frac{a_j}{2(1+a_j)^2}.$$
+> $$
+> \mathrm{E}(m_\text{eff}\mid\tau,\sigma) = \sum_{j=1}^{D}\frac{a_j}{1+a_j}, \qquad \mathrm{Var}(m_\text{eff}\mid\tau,\sigma) = \sum_{j=1}^{D}\frac{a_j}{2(1+a_j)^2}.
+> $$
 > For standardized predictors ($s_j^2=1$) these simplify to
 > $$
 > \mathrm{E}(m_\text{eff}\mid\tau,\sigma) = \frac{\tau\sigma^{-1}\sqrt n}{1+\tau\sigma^{-1}\sqrt n}\,D, \qquad \mathrm{Var}(m_\text{eff}\mid\tau,\sigma) = \frac{\tau\sigma^{-1}\sqrt n}{2(1+\tau\sigma^{-1}\sqrt n)^2}\,D.
@@ -51,7 +55,9 @@ For a fixed $\tau$, the implied sparsity depends on the dimension $D$, the noise
 
 > [!theorem] Prior-guess formula for the global scale
 > Solving $\mathrm{E}(m_\text{eff}\mid\tau,\sigma)=p_0$ for standardized predictors gives the scale that places most prior mass for $m_\text{eff}$ near a prior guess $p_0$:
-> $$\tau_0 = \frac{p_0}{D - p_0}\,\frac{\sigma}{\sqrt n}.$$
+> $$
+> \tau_0 = \frac{p_0}{D - p_0}\,\frac{\sigma}{\sqrt n}.
+> $$
 > Either fix $\tau=\tau_0$ or, better, use it as the scale of a weakly-informative half-normal/half-Cauchy hyperprior, e.g. $\tau\sim\mathrm{C}^{+}(0,\tau_0^2)$. Two structural facts: (i) $\tau$ **must scale as $\sigma/\sqrt n$** to keep $m_\text{eff}$ beliefs invariant to $\sigma$ and $n$; (ii) $\tau_0$ is typically far from 1 or $\sigma$, the scales used by the defaults $\tau\sim\mathrm{C}^{+}(0,1)$ and $\tau\mid\sigma\sim\mathrm{C}^{+}(0,\sigma^2)$. ^tau0
 
 > [!theorem] Connection to the oracle result

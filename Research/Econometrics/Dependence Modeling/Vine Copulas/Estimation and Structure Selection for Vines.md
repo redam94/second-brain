@@ -32,7 +32,9 @@ aliases:
 ## Overview
 
 The flexibility of vines comes at the cost of a combinatorial structure space and a parameter count that grows quadratically with dimension. The number of distinct R-vines on $d$ variables is
-$$ 2^{\binom{d-2}{2}-1}\,d!, $$
+$$
+2^{\binom{d-2}{2}-1}\,d!,
+$$
 so globally optimal structure search is infeasible beyond small $d$. The practical strategy exploits the fact that **lower trees are estimated more precisely**, so the structure is built **bottom-up to capture the strongest dependencies first**.
 
 ## Main Content
@@ -56,7 +58,9 @@ so globally optimal structure search is infeasible beyond small $d$. The practic
 > To curb the parameter explosion, replace as many pair-copulae as possible by the **independence copula** (a set of conditional independencies):
 > - **Pruning** — test *individual* copulae for independence and set them to independence (e.g. a Kendall's-$\tau$ test, valid as an independence test only for Gaussian copulae, or the Cramér-von Mises test of Hobæk Haff & Segers).
 > - **Truncation at level $K$** — replace **all** pair-copulae in trees above level $K$ by independence copulae. The density of an R-vine truncated at level $K$ is
-> $$ c_{\mathrm{tRV}(K)}(\mathbf{u})=\prod_{j=d-1}^{1}\;\prod_{i=d}^{\max\{j+1,\,d-K+1\}} c_{m_{j,j},m_{i,j}\mid m_{i+1,j},\dots,m_{d,j}},\qquad \mathbf{u}=(u_1,\dots,u_d)\in[0,1]^d. $$
+> $$
+> c_{\mathrm{tRV}(K)}(\mathbf{u})=\prod_{j=d-1}^{1}\;\prod_{i=d}^{\max\{j+1,\,d-K+1\}} c_{m_{j,j},m_{i,j}\mid m_{i+1,j},\dots,m_{d,j}},\qquad \mathbf{u}=(u_1,\dots,u_d)\in[0,1]^d.
+> $$
 > At $K=1$ the truncated R-vine is a **Markov tree** modeling only unconditional relationships. Truncation is justified because Dißmann's bottom-up build puts the strongest dependence in the first trees; upper-level estimates are uncertain (repeated transformations) and barely affect lower-order dependencies. The **optimal level** is found by, e.g., Brechmann et al. (2012): start at $K=1$, increase $K$ by one, and stop (level $K_0$) when the gain from an extra tree is negligible by **Vuong's likelihood-ratio test**. ^truncation
 
 > [!definition] Model validation (goodness-of-fit)
@@ -83,4 +87,4 @@ so globally optimal structure search is infeasible beyond small $d$. The practic
 
 - [[SMM Estimation of Factor Copulas]] — contrast: simulated method of moments for the factor-copula architecture (no closed-form likelihood) vs. sequential MLE for vines.
 - [[Factor Analysis and PPCA]] — latent-structure alternative to greedy tree selection.
-- [[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]
+- [[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]

@@ -74,4 +74,4 @@ with pm.Model():
 [[Social Network Models]] (basic network models); [[Hoff 2002 - Monks Florentine Families and Classroom Examples]] (SBM vs latent space log-likelihoods); marketing: roles = customer segments in referral graphs.
 
 ## See Also
-[[Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Hoff 2002 - Latent Space Approaches to Social Network Analysis/_Index|Hoff 2002 - Latent Space Approaches to Social Network Analysis]]

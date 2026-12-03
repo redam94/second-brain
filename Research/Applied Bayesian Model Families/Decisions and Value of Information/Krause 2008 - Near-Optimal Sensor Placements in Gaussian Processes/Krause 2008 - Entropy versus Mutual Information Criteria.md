@@ -42,7 +42,9 @@ Setting: locations $V=S\cup U$, where $S$ are admissible sensor sites and $U$ ar
 *Boundary problem (Fig. 4).* The highest-entropy set is the set of sensors "most uncertain about each other", typically as far apart as possible, i.e. along the border (Ramakrishnan et al., 2005). A border sensor "wastes" information because it predicts only on one side.
 
 > [!definition] Mutual-information criterion (Caselton and Zidek, 1984)
-> $$A^*=\arg\max_{A\subseteq S,\ |A|=k}\Big[H(X_{V\setminus A})-H(X_{V\setminus A}\mid X_A)\Big]=\arg\max_{A\subseteq S,|A|=k}I(X_A;X_{V\setminus A}),\quad MI(A)=I(X_A;X_{V\setminus A}).$$
+> $$
+> A^*=\arg\max_{A\subseteq S,\ |A|=k}\Big[H(X_{V\setminus A})-H(X_{V\setminus A}\mid X_A)\Big]=\arg\max_{A\subseteq S,|A|=k}I(X_A;X_{V\setminus A}),\quad MI(A)=I(X_A;X_{V\setminus A}).
+> $$
 > It "directly measures the effect of sensor placements on the posterior uncertainty of the GP". Caselton et al. (1992) and Zidek et al. (2000) argued against it when $H(X_A)$ is a large share of $H(X_V)$ and because computing it needs an accurate $P(X_V)$; the authors respond that nonstationary models are now estimable and show empirically that MI beats entropy.
 ^def-mi-criterion
 

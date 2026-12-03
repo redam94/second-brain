@@ -45,26 +45,38 @@ The theorem formalises the heuristic of [[Bergmeir 2018 - Lag-Embedded K-Fold CV
 Let $y_1,\dots,y_n$ be observations from a stationary process where each $y_t$ has distribution $P$ on $\mathbb R$.
 
 > [!definition] Nonlinear regression form of the AR($p$) model (§3, eq. (3), p. 4)
-> $$y_t=g(\mathbf x_t,\theta)+\varepsilon_t,\qquad \mathbf x_t=(y_{t-1},y_{t-2},\dots,y_{t-p})',$$
+> $$
+> y_t=g(\mathbf x_t,\theta)+\varepsilon_t,\qquad \mathbf x_t=(y_{t-1},y_{t-2},\dots,y_{t-p})',
+> $$
 > where $g(\cdot)$ is continuous and differentiable in $\theta$ for all $\mathbf x_t$, and $\varepsilon_t$ is a regression error.
 >
 > **Estimator.** $\hat\theta=\arg\min_{\theta\in\Theta}Q(\theta)$ with
-> $$Q(\theta)=\sum_{t=p+1}^{n}\bigl(y_t-g(\mathbf x_t,\theta)\bigr)^2 .$$
+> $$
+> Q(\theta)=\sum_{t=p+1}^{n}\bigl(y_t-g(\mathbf x_t,\theta)\bigr)^2 .
+> $$
 ^def-nls-ar
 
 > [!definition] Prediction error PE (§3, p. 5)
 > Let $\{\tilde y_t\}_{t=1}^m$ be another process with the same distribution as the sample $\{y_t\}_{t=1}^n$, for example the future, with $\tilde{\mathbf x}_t=(\tilde y_{t-1},\dots,\tilde y_{t-p})$. Then
-> $$\mathrm{PE}=E\{\tilde y-g(\tilde{\mathbf x},\hat\theta)\}^2,$$
+> $$
+> \mathrm{PE}=E\{\tilde y-g(\tilde{\mathbf x},\hat\theta)\}^2,
+> $$
 > where $\hat\theta$ solves the estimating equations
-> $$q(\hat\theta)=\sum_{t=p+1}^{n}\frac{\partial}{\partial\theta}g(\tilde{\mathbf x}_t,\hat\theta)\bigl(\tilde y_t-g(\tilde{\mathbf x}_t,\hat\theta)\bigr)=\sum_{t=p+1}^{n}\frac{\partial}{\partial\theta}g(\tilde{\mathbf x}_t,\hat\theta)\,\tilde\varepsilon_t(\hat\theta)=0,$$
+> $$
+> q(\hat\theta)=\sum_{t=p+1}^{n}\frac{\partial}{\partial\theta}g(\tilde{\mathbf x}_t,\hat\theta)\bigl(\tilde y_t-g(\tilde{\mathbf x}_t,\hat\theta)\bigr)=\sum_{t=p+1}^{n}\frac{\partial}{\partial\theta}g(\tilde{\mathbf x}_t,\hat\theta)\,\tilde\varepsilon_t(\hat\theta)=0,
+> $$
 > with $\tilde\varepsilon_t(\theta)=\tilde y_t-g(\tilde{\mathbf x}_t,\theta)$. By construction $\tilde\varepsilon_t$ has the same distribution as $\varepsilon_t$.
 ^def-pe
 
 > [!definition] Leave-one-out CV estimator $\widehat{\mathrm{PE}}$ (§3, p. 5)
 > The training sample is $\{(\mathbf x_j,y_j):j=p+1,\dots,n,\ j\neq t\}$ and the test sample is $\{(\mathbf x_t,y_t)\}$. The **entire row** of matrix (2) for $t$ is left out. Then
-> $$\widehat{\mathrm{PE}}=\frac{1}{n-p}\sum_{t=p+1}^{n}\{y_t-g(\mathbf x_t,\hat\theta_{-t})\}^2,$$
+> $$
+> \widehat{\mathrm{PE}}=\frac{1}{n-p}\sum_{t=p+1}^{n}\{y_t-g(\mathbf x_t,\hat\theta_{-t})\}^2,
+> $$
 > where $\hat\theta_{-t}$ solves
-> $$q(\hat\theta_{-t})=\sum_{\substack{j=p+1\\ j\neq t}}^{n}\frac{\partial}{\partial\theta}g(\mathbf x_j,\hat\theta_{-t})\bigl(y_j-g(\mathbf x_j,\hat\theta_{-t})\bigr)=\sum_{\substack{j=p+1\\ j\neq t}}^{n}\frac{\partial}{\partial\theta}g(\mathbf x_j,\hat\theta_{-t})\,\varepsilon_j(\hat\theta_{-t})=0,$$
+> $$
+> q(\hat\theta_{-t})=\sum_{\substack{j=p+1\\ j\neq t}}^{n}\frac{\partial}{\partial\theta}g(\mathbf x_j,\hat\theta_{-t})\bigl(y_j-g(\mathbf x_j,\hat\theta_{-t})\bigr)=\sum_{\substack{j=p+1\\ j\neq t}}^{n}\frac{\partial}{\partial\theta}g(\mathbf x_j,\hat\theta_{-t})\,\varepsilon_j(\hat\theta_{-t})=0,
+> $$
 > obtained by differentiating $Q_{-t}(\theta)=\sum_{j=p+1,\,j\neq t}^{n}(y_j-g(\mathbf x_j,\theta))^2$.
 >
 > **Goal:** $\widehat{\mathrm{PE}}$ should approximate PE closely.
@@ -106,7 +118,9 @@ Let $y_1,\dots,y_n$ be observations from a stationary process where each $y_t$ h
 
 > [!theorem] Theorem 1 (§3, eq. (4), p. 6)
 > Suppose that Assumptions A1-A3 hold. Then
-> $$\widehat{\mathrm{PE}}\xrightarrow{\;p\;}\mathrm{PE}.$$
+> $$
+> \widehat{\mathrm{PE}}\xrightarrow{\;p\;}\mathrm{PE}.
+> $$
 > The same conclusion holds for K-fold CV over rows of the embedded matrix (the paper treats the extension as straightforward, p. 4).
 >
 > **Proof sketch** (full version in [[Bergmeir 2018 - Proof of Theorem 1 and Lemma 1]]):

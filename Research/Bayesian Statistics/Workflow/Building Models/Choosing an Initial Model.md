@@ -89,7 +89,9 @@ aliases:
 this implicitly corresponds to alternative scenarios *with the predictors $x$ unchanged*. To simulate
 new $x$ you need a generative model $p(x)$, which can itself have parameters, giving the full model
 
-$$p(y|x,\theta)\, p(\theta)\, p(x|\phi)\, p(\phi)$$
+$$
+p(y|x,\theta)\, p(\theta)\, p(x|\phi)\, p(\phi)
+$$
 
 (assuming distinct parameters for $y|x$ and $x$ — an assumption that could also be relaxed).
 
@@ -172,7 +174,9 @@ starting points to choose from."
 > (approximately 69°03'N, 20°50'E) — 62 annual values ranging roughly 7-11°C.
 >
 > **The starting model:** linear regression
-> $$y_i \sim \text{normal}(\mu_i, \sigma), \qquad \mu_i = \alpha + \beta x_i \tag{5.1, 5.2}$$
+> $$
+> y_i \sim \text{normal}(\mu_i, \sigma), \qquad \mu_i = \alpha + \beta x_i \tag{5.1, 5.2}
+> $$
 > where $y_i$ is the summer temperature in one year, $x_i$ the year, $\alpha$ the intercept, $\beta$
 > the slope, and $\sigma$ the scale of unexplained variation.
 >

@@ -35,7 +35,9 @@ CG (Algorithm 16.1) is an efficient, purely deterministic algorithm. The claim i
 
 The logical chain (see [[Classic Linear Solvers - A Review]] for the classical half, [[Probabilistic Linear Solvers - Algorithmic Scaffold]] for the Gaussian half):
 
-$$\text{symmetric }H_i \xRightarrow{\text{Thm 18.2}} \text{conjugate directions} \xRightarrow[\text{+ Krylov (18.3)}]{\text{Thm 18.4}} \text{CG (Cor 18.5, 19.16)}.$$
+$$
+\text{symmetric }H_i \xRightarrow{\text{Thm 18.2}} \text{conjugate directions} \xRightarrow[\text{+ Krylov (18.3)}]{\text{Thm 18.4}} \text{CG (Cor 18.5, 19.16)}.
+$$
 
 ## Main Content
 
@@ -45,7 +47,9 @@ CG is the conjugate-direction method that is also a Krylov subspace method.
 
 > [!theorem] Theorem 18.4 (conditions making the skeleton = CG directions)
 > If $A$ is spd, $H_i$ is symmetric for all $i\ge0$, the Krylov assumption (18.3) holds, and Algorithm 17.2 has not terminated before step $k<N$, then residuals are mutually orthogonal ($r_i\perp r_j$, $0\le i\neq j\le k$) and there exist $\gamma_i\in\mathbb{R}\setminus0$ with
-> $$d_i=-H_{i-1}r_{i-1}=\gamma_i\Big(-r_{i-1}+\tfrac{\beta_i}{\gamma_{i-1}}d_{i-1}\Big),\qquad \beta_i=\frac{r_{i-1}^\top r_{i-1}}{r_{i-2}^\top r_{i-2}}. \tag{18.5}$$
+> $$
+> d_i=-H_{i-1}r_{i-1}=\gamma_i\Big(-r_{i-1}+\tfrac{\beta_i}{\gamma_{i-1}}d_{i-1}\Big),\qquad \beta_i=\frac{r_{i-1}^\top r_{i-1}}{r_{i-2}^\top r_{i-2}}. \tag{18.5}
+> $$
 > Hence $d_i^{\mathrm{CG}}=\gamma_i d_i^{\text{Prob}}$: identical up to a scalar.
 
 ^thm-184
@@ -75,10 +79,16 @@ Inspecting the posterior-mean image of $H_i$ (right column of Table 19.1), $H_{i
 
 > [!theorem] Proof of Theorem 18.2 (symmetric $H_i$ ⇒ conjugate directions)
 > By induction. **Base ($i=2$):** with $\alpha_1=-d_1^\top r_0/d_1^\top Ad_1$, using symmetry of $H_1$ in the third-to-last equality,
-> $$d_1^\top A d_2=-d_1^\top A(H_1 r_1)=-d_1^\top A(H_1(y_1+r_0))=-\alpha_1 d_1^\top Ad_1-d_1^\top AH_1 r_0=d_1^\top r_0-d_1^\top r_0=0.$$
+> $$
+> d_1^\top A d_2=-d_1^\top A(H_1 r_1)=-d_1^\top A(H_1(y_1+r_0))=-\alpha_1 d_1^\top Ad_1-d_1^\top AH_1 r_0=d_1^\top r_0-d_1^\top r_0=0.
+> $$
 > **Inductive step:** assume $\{d_0,\dots,d_{i-1}\}$ pairwise $A$-conjugate. For $k<i$, applying the assumption *twice*,
-> $$d_k^\top Ad_i=-d_k^\top A H_i r_i=-d_k^\top A H_i\Big(\textstyle\sum_{j\le i}y_j+r_0\Big)=-d_k^\top A\Big(\sum_{j\le i}s_j+H_i r_0\Big)$$
-> $$=-\alpha_k d_k^\top Ad_k-d_k^\top A(H_i r_0)=d_k^\top r_{k-1}-d_k^\top r_0=d_k^\top\Big(\sum_{j<k}y_j+r_0\Big)-d_k^\top r_0=0.\ \square$$
+> $$
+> d_k^\top Ad_i=-d_k^\top A H_i r_i=-d_k^\top A H_i\Big(\textstyle\sum_{j\le i}y_j+r_0\Big)=-d_k^\top A\Big(\sum_{j\le i}s_j+H_i r_0\Big)
+> $$
+> $$
+> =-\alpha_k d_k^\top Ad_k-d_k^\top A(H_i r_0)=d_k^\top r_{k-1}-d_k^\top r_0=d_k^\top\Big(\sum_{j<k}y_j+r_0\Big)-d_k^\top r_0=0.\ \square
+> $$
 
 ^proof-182
 

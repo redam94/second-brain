@@ -8,12 +8,13 @@ tags:
   - topic/market-response
   - topic/model-design
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-04-11
 source: "Hanssens, Parsons & Schultz (2001) Ch. 3"
 chapter: "3"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 3, pp. 89-137"
 depends_on:
   - "[[Functional Forms in Marketing]]"

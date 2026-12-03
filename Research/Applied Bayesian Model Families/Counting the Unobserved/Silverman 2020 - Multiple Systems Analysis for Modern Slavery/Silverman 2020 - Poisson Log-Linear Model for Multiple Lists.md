@@ -33,7 +33,9 @@ With $K$ lists, for each subset $A\subseteq\{1,\dots,K\}$ let $N_A$ be the numbe
 
 > [!definition] Poisson log-linear MSE model (Eq. 1)
 > $N_A\overset{ind}{\sim}\text{Poisson}(\lambda_A)$ with
-> $$\log\lambda_A=\mu+\sum_{i\in A}\alpha_i+\sum_{\substack{i,j\in A\\ i<j}}\beta_{ij}.$$
+> $$
+> \log\lambda_A=\mu+\sum_{i\in A}\alpha_i+\sum_{\substack{i,j\in A\\ i<j}}\beta_{ij}.
+> $$
 > $\mu$ intercept, $\alpha_i$ main effect of list $i$ (its size), $\beta_{ij}$ pairwise interaction ($\exp\beta_{ij}$: how many times more or less likely a case is to be on both $i$ and $j$ than under independence). With $K=6$: 6 main effects and 15 interactions = 22 parameters fitted to 63 observable cells. Higher-order interactions are omitted.
 ^def-ms-loglinear
 

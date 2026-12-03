@@ -70,5 +70,5 @@ See the verified numbers for the paper's setup in [[Vickers 2019 - Five-Step Int
 - Links: [[Decision Analysis]], [[From Inference to Decision]]. DCA is decision analysis with one parameter (the threshold range); EVPI/EVPPI add parameter uncertainty ([[Heath 2015 - Review of Expected Value of Information Methods - Overview]]).
 
 ## See Also
-- [[Vickers 2019 - Step-by-Step Guide to Decision Curve Analysis/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Vickers 2019 - Step-by-Step Guide to Decision Curve Analysis/_Index|Index for this source]]
 - [[Value of Information Concept Note - EVPI, EVPPI and EVSI]]

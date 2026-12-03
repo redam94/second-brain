@@ -45,7 +45,9 @@ aliases:
 ## Overview
 
 > [!definition] The posterior predictive distribution (Ch. 8.2, p. 142)
-> $$y_1^{\text{rep}}, \dots, y_n^{\text{rep}} \sim p(y^{\text{rep}} \mid y) = \int p(y^{\text{rep}} \mid \theta)\, p(\theta \mid y)\, d\theta$$
+> $$
+> y_1^{\text{rep}}, \dots, y_n^{\text{rep}} \sim p(y^{\text{rep}} \mid y) = \int p(y^{\text{rep}} \mid \theta)\, p(\theta \mid y)\, d\theta
+> $$
 > "Typically the size of the replicate dataset is the same as the original dataset."
 >
 > **The distinction from prior predictive checking:** "**Prior predictive checking is a way to understand
@@ -55,13 +57,19 @@ aliases:
 >
 > **The joint distribution to keep in mind:** "$y$ and hypothetical replicated data $y^{\text{rep}}$ [are]
 > **two distinct quantities existing within a joint distribution**,"
-> $$p(y, y^{\text{rep}}, \theta) = p(\theta)\,p(y|\theta)\,p(y^{\text{rep}}|\theta)$$
+> $$
+> p(y, y^{\text{rep}}, \theta) = p(\theta)\,p(y|\theta)\,p(y^{\text{rep}}|\theta)
+> $$
 ^def-ppc
 
 > [!important] Why the book has largely abandoned $p$-values
 > "Traditionally, tests have been summarized by $p$-values: tail-area probabilities
-> $$\Pr(T(y^{\text{rep}}) \ge T(y)) = \int \Pr(T(y^{\text{rep}}) \ge T(y)|\theta)\, p(\theta)\, d\theta \quad\text{(prior predictive)}$$
-> $$\Pr(T(y^{\text{rep}}) \ge T(y)|y) = \int \Pr(T(y^{\text{rep}}) \ge T(y)|\theta)\, p(\theta|y)\, d\theta \quad\text{(posterior predictive)}$$
+> $$
+> \Pr(T(y^{\text{rep}}) \ge T(y)) = \int \Pr(T(y^{\text{rep}}) \ge T(y)|\theta)\, p(\theta)\, d\theta \quad\text{(prior predictive)}
+> $$
+> $$
+> \Pr(T(y^{\text{rep}}) \ge T(y)|y) = \int \Pr(T(y^{\text{rep}}) \ge T(y)|\theta)\, p(\theta|y)\, d\theta \quad\text{(posterior predictive)}
+> $$
 > where $T(y)$ is a **test statistic** or **test summary**.
 >
 > **"But in our current practice we rarely use $p$-values; we make much more use of graphical predictive
@@ -123,7 +131,9 @@ aliases:
 > interval is arbitrary, however.** Instead of examining just one or a few intervals, we can examine the
 > calibration of the predictive distributions by looking at the **pointwise cumulative predictive
 > densities**:
-> $$\text{PIT}_i = \int_{-\infty}^{y_i} p(\tilde{y}_i \mid x, y)\, d\tilde{y}_i$$
+> $$
+> \text{PIT}_i = \int_{-\infty}^{y_i} p(\tilde{y}_i \mid x, y)\, d\tilde{y}_i
+> $$
 >
 > **If the pointwise predictive distributions are well calibrated, the PIT distribution will be close to
 > $\text{uniform}(0,1)$.**"
@@ -198,7 +208,9 @@ aliases:
 > [!definition] The building / room / urn analogy (Ch. 8.2, p. 145)
 > For a hierarchical model with modeled data $y$, local parameters $\alpha$, hyperparameters $\phi$, and
 > unmodeled data $x$:
-> $$p(\alpha, \phi \mid x, y) \propto p(\phi|x)\, p(\alpha|\phi,x)\, p(y|\alpha,\phi,x)$$
+> $$
+> p(\alpha, \phi \mid x, y) \propto p(\phi|x)\, p(\alpha|\phi,x)\, p(y|\alpha,\phi,x)
+> $$
 >
 > - **$\alpha$** corresponds to an **urn** from which data $y$ are drawn;
 > - **$\phi$** is a **room** full of urns, one for each value of $\alpha$;

@@ -55,14 +55,20 @@ Assigning a posterior distribution to a numerical task need not cost significant
 ### Monte Carlo as probabilistic inference
 
 Even Monte Carlo — the archetypal *stochastic* method — is a probabilistic method under an extreme prior. Assume the integrand is "white noise" with unknown constant mean:
-$$ f(x)\sim\mathcal{GP}(m,k(x,x')),\quad k(x,x')=\theta^2\mathbb 1(x=x'),\ p(m)=\mathcal N(m;0,c^{-1}). $$
+$$
+f(x)\sim\mathcal{GP}(m,k(x,x')),\quad k(x,x')=\theta^2\mathbb 1(x=x'),\ p(m)=\mathcal N(m;0,c^{-1}).
+$$
 Marginalising $m$ gives $p(f\mid c)=\mathcal{GP}(0,\ k(x,x')+c^{-1})$. Conditioning on evaluations and taking the improper limit $c\to0$ ("total ignorance" about $m$):
 
 > [!theorem] Theorem 12.1 (Monte Carlo is MAP under a white-noise prior)
 > The Monte Carlo estimate is the limit as $c\to0$ of the MAP estimate under the prior
-> $$ p(f)=\mathcal{GP}\big(0,\ \theta^2\mathbb 1(x=x')+c^{-1}\big),\qquad \theta\in\mathbb R_+. $$
+> $$
+> p(f)=\mathcal{GP}\big(0,\ \theta^2\mathbb 1(x=x')+c^{-1}\big),\qquad \theta\in\mathbb R_+.
+> $$
 > The posterior mean and variance of $F=\int_a^b f\,\mathrm dx$ become
-> $$ \mathbb E_{\mid X,Y}(F)=\frac{b-a}{N}\sum_{i=1}^N y_i,\qquad \operatorname{var}_{\mid X,Y}(F)=\frac{\theta^2(b-a)^2}{N}, $$
+> $$
+> \mathbb E_{\mid X,Y}(F)=\frac{b-a}{N}\sum_{i=1}^N y_i,\qquad \operatorname{var}_{\mid X,Y}(F)=\frac{\theta^2(b-a)^2}{N},
+> $$
 > matching the Monte Carlo estimator and its $\mathcal O(N^{-1})$-variance ($\mathcal O(N^{-1/2})$ std) rate. Under this prior **any** non-overlapping design $X$ gives the *same* posterior variance on $F$.
 > ^thm-mc-as-inference
 

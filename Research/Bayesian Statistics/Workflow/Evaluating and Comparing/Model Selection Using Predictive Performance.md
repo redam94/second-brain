@@ -60,11 +60,15 @@ aliases:
 
 > [!definition] LOO-CV predictive density and elpd (Eq. 9.1-9.2, Ch. 9.4, p. 163)
 > For observation $y_i$ under model $M_k$ with parameters $\theta_k$:
-> $$p_{M_k}(y_i \mid y_{-i}) = \int p_{M_k}(y_i \mid \theta_k)\, p_{M_k}(\theta_k \mid y_{-i})\, d\theta_k \tag{9.1}$$
+> $$
+> p_{M_k}(y_i \mid y_{-i}) = \int p_{M_k}(y_i \mid \theta_k)\, p_{M_k}(\theta_k \mid y_{-i})\, d\theta_k \tag{9.1}
+> $$
 > where $y_{-i}$ denotes all observations except $y_i$ (conditioning on predictors $x$ suppressed).
 >
 > Using $y_i$ as a proxy for future data from the same distribution:
-> $$\widehat{\text{elpd}}_{\text{LOO}}(M_k \mid y) = \sum_{i=1}^n \log p_{M_k}(y_i \mid y_{-i}) \tag{9.2}$$
+> $$
+> \widehat{\text{elpd}}_{\text{LOO}}(M_k \mid y) = \sum_{i=1}^n \log p_{M_k}(y_i \mid y_{-i}) \tag{9.2}
+> $$
 >
 > **Why cross validation at all:** "**Ideally we would compare the predictive distribution from the model
 > to future data. When that is not yet available, we can use cross validation, which uses existing data as
@@ -73,14 +77,20 @@ aliases:
 ^def-elpd
 
 > [!definition] Comparing two models, with uncertainty (Eq. 9.3-9.5)
-> $$\widehat{\text{elpd}}_{\text{LOO}}(M_a, M_b \mid y) = \sum_{i=1}^n \log p_{M_a}(y_i|y_{-i}) - \sum_{i=1}^n \log p_{M_b}(y_i|y_{-i}) \tag{9.3}$$
+> $$
+> \widehat{\text{elpd}}_{\text{LOO}}(M_a, M_b \mid y) = \sum_{i=1}^n \log p_{M_a}(y_i|y_{-i}) - \sum_{i=1}^n \log p_{M_b}(y_i|y_{-i}) \tag{9.3}
+> $$
 >
 > "and associated uncertainty due to **having only $n$ proxy observations.** If we model the future data
 > distribution with a **flat Dirichlet process**, for which the mean and variance of the posterior are
 > available analytically, then we can use the following normal approximation" (Sivula et al. 2025):
-> $$p\big(\text{elpd}(M_a, M_b|y)\big) = \text{normal}\!\left(\widehat{\text{elpd}}_{\text{LOO}}(M_a,M_b|y),\ \widehat{\text{SE}}_{\text{LOO}}(M_a,M_b|y)\right) \tag{9.4}$$
+> $$
+> p\big(\text{elpd}(M_a, M_b|y)\big) = \text{normal}\!\left(\widehat{\text{elpd}}_{\text{LOO}}(M_a,M_b|y),\ \widehat{\text{SE}}_{\text{LOO}}(M_a,M_b|y)\right) \tag{9.4}
+> $$
 > where the standard error is the **sample standard error of the pointwise differences**:
-> $$\widehat{\text{SE}}_{\text{LOO}}(M_a,M_b|y) = \sqrt{\frac{n}{n-1}\sum_{i=1}^n \left(\widehat{\text{elpd}}_{\text{LOO},i}(M_a,M_b|y) - \frac{1}{n}\sum_{j=1}^n \widehat{\text{elpd}}_{\text{LOO},j}(M_a,M_b|y)\right)^2} \tag{9.5}$$
+> $$
+> \widehat{\text{SE}}_{\text{LOO}}(M_a,M_b|y) = \sqrt{\frac{n}{n-1}\sum_{i=1}^n \left(\widehat{\text{elpd}}_{\text{LOO},i}(M_a,M_b|y) - \frac{1}{n}\sum_{j=1}^n \widehat{\text{elpd}}_{\text{LOO},j}(M_a,M_b|y)\right)^2} \tag{9.5}
+> $$
 >
 > "**When this normal approximation is well calibrated, it can be used to compute the probability that one
 > model is better than the other in average predictive performance.**"
@@ -115,8 +125,12 @@ package using **fast PSIS-LOO** (Vehtari, Gelman, and Gabry 2017).
 >
 > **The models** (`rstanarm`, $\text{normal}(0,1)$ priors on coefficients, $\text{exponential}(1)$ on the
 > residual scale):
-> $$M_1: \text{kcal} \sim \text{normal}(\alpha,\sigma) \qquad M_2: \ +\ \beta_1\cdot\text{neocortex}$$
-> $$M_3: \ +\ \beta_2 \cdot \log(\text{mass}) \qquad M_4: \ +\ \beta_1\cdot\text{neocortex} + \beta_2\cdot\log(\text{mass})$$
+> $$
+> M_1: \text{kcal} \sim \text{normal}(\alpha,\sigma) \qquad M_2: \ +\ \beta_1\cdot\text{neocortex}
+> $$
+> $$
+> M_3: \ +\ \beta_2 \cdot \log(\text{mass}) \qquad M_4: \ +\ \beta_1\cdot\text{neocortex} + \beta_2\cdot\log(\text{mass})
+> $$
 >
 > | Model | $\widehat{\text{elpd}}_{\text{LOO}}(M_k, M_1)$ | $\widehat{\text{SE}}_{\text{LOO}}$ | $p(\text{elpd} > 0)$ |
 > |---|---|---|---|
@@ -167,8 +181,12 @@ package using **fast PSIS-LOO** (Vehtari, Gelman, and Gabry 2017).
 >
 > **The models** (`brms`, default priors — uniform on the `Days` coefficient; half-normal on varying-effect
 > scales; LKJ on the correlation):
-> $$M_1:\ \text{Reaction} \sim \text{Days} \qquad M_2:\ \text{Reaction} \sim \text{Days} + (1 \mid \text{Subject})$$
-> $$M_3:\ \text{Reaction} \sim \text{Days} + (\text{Days} \mid \text{Subject})$$
+> $$
+> M_1:\ \text{Reaction} \sim \text{Days} \qquad M_2:\ \text{Reaction} \sim \text{Days} + (1 \mid \text{Subject})
+> $$
+> $$
+> M_3:\ \text{Reaction} \sim \text{Days} + (\text{Days} \mid \text{Subject})
+> $$
 >
 > **The rationale for comparing anyway:** "**Based on the study design, $M_3$ is the appropriate model for
 > the analysis. But even when we know the target model by design, comparing models is useful for assessing

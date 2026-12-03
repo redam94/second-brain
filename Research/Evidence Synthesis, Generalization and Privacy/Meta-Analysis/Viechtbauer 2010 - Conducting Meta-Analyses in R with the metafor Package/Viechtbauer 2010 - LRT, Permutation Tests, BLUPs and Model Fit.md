@@ -62,7 +62,9 @@ Section 3.5 closes with three inferential tools and a model-comparison tool. All
 
 > [!definition] Best linear unbiased predictions of the true effects (`blup()`)
 > For the random-effects model the BLUP of $\theta_i$ is
-> $$\tilde\theta_i=\hat\mu+\frac{\hat\tau^2}{\hat\tau^2+v_i}(y_i-\hat\mu)=\lambda_iy_i+(1-\lambda_i)\hat\mu,\qquad\lambda_i=\frac{\hat\tau^2}{\hat\tau^2+v_i}.$$
+> $$
+> \tilde\theta_i=\hat\mu+\frac{\hat\tau^2}{\hat\tau^2+v_i}(y_i-\hat\mu)=\lambda_iy_i+(1-\lambda_i)\hat\mu,\qquad\lambda_i=\frac{\hat\tau^2}{\hat\tau^2+v_i}.
+> $$
 > (For mixed models $\hat\mu$ is replaced by the fitted value $x_i^\top\hat\beta$.) Since $\hat\tau^2$ is estimated these are empirical BLUPs, unbiased and asymptotically BLUP (Kackar and Harville 1981). Bayesian reading: posterior means (and modes) of $\theta_i$ under vague priors on the coefficients, with $\tau^2$ fixed.
 ^def-blup
 

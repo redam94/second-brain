@@ -3,7 +3,7 @@ title: "Index: Computational Workflow"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 16
 ---
@@ -68,8 +68,8 @@ concept_count: 16
 - [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf]] — Chapters 11–13, 15, pp. 193–260
 
 ## See Also
-- [[Simulation-Based Calibration/_Index|Simulation-Based Calibration]] — validating that the computation is correct, not just converged
-- [[Evaluating and Comparing/_Index|Evaluating and Comparing]] — checking the model rather than the computation
+- [[Research/Bayesian Statistics/Workflow/Simulation-Based Calibration/_Index|Simulation-Based Calibration]] — validating that the computation is correct, not just converged
+- [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]] — checking the model rather than the computation
 - [[Sampling Problems with Latent Variables - No Vehicles in the Park]] — the aliasing and parameterization case study
 - [[Challenge of Multimodality - Differential Equation for Planetary Motion]] — the multimodality and Pathfinder case study
 - [[Debugging a Model - World Cup Football]] — a debugging session end to end

@@ -36,7 +36,9 @@ Unit-level models use $(Y_{dj},x_{dj})$ for each sampled person $j$ in area $d$;
 
 > [!theorem] EBLUP of an area mean (Royall 1970)
 > With $\gamma_d=\sigma_u^2/(\sigma_u^2+\sigma_e^2/n_d)$, $\tilde u_d=\gamma_d(\bar y_{ds}-\bar x_{ds}^\top\tilde\beta)$ and sampling fraction $f_d=n_d/N_d$,
-> $$\hat{\bar Y}_d^{\text{EBLUP}}=f_d\bar y_{ds}+(\bar X_d-f_d\bar x_{ds})^\top\hat\beta+(1-f_d)\hat u_d.$$
+> $$
+> \hat{\bar Y}_d^{\text{EBLUP}}=f_d\bar y_{ds}+(\bar X_d-f_d\bar x_{ds})^\top\hat\beta+(1-f_d)\hat u_d.
+> $$
 > Needs true covariate means $\bar X_d$ and sizes $N_d$. MSE by the González-Manteiga et al. (2008) parametric bootstrap. Works for areas with zero sample size using the synthetic part. ^thm-bhf-eblup
 
 > [!theorem] Empirical best (EB) estimator for nonlinear $\delta_d=h(y_d)$

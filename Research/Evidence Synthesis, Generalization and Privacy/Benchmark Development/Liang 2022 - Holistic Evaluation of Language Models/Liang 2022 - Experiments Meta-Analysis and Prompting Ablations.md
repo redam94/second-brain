@@ -48,7 +48,9 @@ The 30 models x 16 scenarios x 7 metrics grid is large enough to ask cross-cutti
 
 > [!definition] Head-to-head win rate
 > For a metric (for example accuracy), the win rate of model $m$ is the fraction of head-to-head comparisons against all other models, across all scenarios, in which $m$ is better on that metric:
-> $$W_m=\frac{1}{S\,(M-1)}\sum_{s=1}^{S}\sum_{m'\ne m}\mathbb{I}\big[\text{metric}_s(m)\ \text{better than}\ \text{metric}_s(m')\big],$$
+> $$
+> W_m=\frac{1}{S\,(M-1)}\sum_{s=1}^{S}\sum_{m'\ne m}\mathbb{I}\big[\text{metric}_s(m)\ \text{better than}\ \text{metric}_s(m')\big],
+> $$
 > with $S$ scenarios and $M$ models (this formalizes the Fig. 26 caption: 1.0 if a model is highest for every scenario; 0.5 means a coin flip against a random scenario and a random second model). Efficiency is excluded from head-to-head comparisons, as it must be read together with accuracy. ^def-win-rate
 
 - text-davinci-002 is clearly most accurate, winning more than 90% of head-to-head accuracy comparisons; TNLG v2 (530B) second; Anthropic-LM v4-s3 (52B) third. Since the first and third share instruction tuning but differ more than 10x in size from TNLG v2, instruction-tuning and human feedback look efficient.

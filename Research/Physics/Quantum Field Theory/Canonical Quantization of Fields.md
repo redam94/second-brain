@@ -38,21 +38,27 @@ Just as quantum mechanics promotes classical position $x$ to an operator $\hat{x
 
 > [!definition] Scalar Field Lagrangian
 > For a real scalar field $\phi(\mathbf{x},t)$ of mass $m$, the Lagrangian density is:
-> $$\mathcal{L} = \frac{1}{2}\dot{\phi}^2 - \frac{1}{2}(\nabla\phi)^2 - \frac{1}{2}m^2\phi^2$$
+> $$
+> \mathcal{L} = \frac{1}{2}\dot{\phi}^2 - \frac{1}{2}(\nabla\phi)^2 - \frac{1}{2}m^2\phi^2
+> $$
 > where $\dot{\phi} = \partial\phi/\partial t$ and $\nabla$ is the spatial gradient.
 ^def-scalar-lagrangian
 
 Applying the Euler–Lagrange equation yields the **Klein–Gordon equation**:
 
 > [!theorem] Klein–Gordon Equation
-> $$\left(\frac{\partial^2}{\partial t^2} - \nabla^2 + m^2\right)\phi = 0$$
+> $$
+> \left(\frac{\partial^2}{\partial t^2} - \nabla^2 + m^2\right)\phi = 0
+> $$
 > This is the relativistic wave equation for a spin-0 particle of mass $m$.
 ^thm-klein-gordon
 
 ### Mode Expansion
 
 The Klein–Gordon equation is a wave equation; its general solution is a superposition of normal modes via Fourier transform:
-$$\phi(\mathbf{x},t) = \int\frac{d^3p}{(2\pi)^3}\frac{1}{\sqrt{2\omega_\mathbf{p}}}\left(a_\mathbf{p}\,e^{-i\omega_\mathbf{p}t + i\mathbf{p}\cdot\mathbf{x}} + a_\mathbf{p}^*\,e^{i\omega_\mathbf{p}t - i\mathbf{p}\cdot\mathbf{x}}\right)$$
+$$
+\phi(\mathbf{x},t) = \int\frac{d^3p}{(2\pi)^3}\frac{1}{\sqrt{2\omega_\mathbf{p}}}\left(a_\mathbf{p}\,e^{-i\omega_\mathbf{p}t + i\mathbf{p}\cdot\mathbf{x}} + a_\mathbf{p}^*\,e^{i\omega_\mathbf{p}t - i\mathbf{p}\cdot\mathbf{x}}\right)
+$$
 where $\omega_\mathbf{p} = \sqrt{|\mathbf{p}|^2 + m^2}$ is the dispersion relation. Each mode at momentum $\mathbf{p}$ behaves as a harmonic oscillator with frequency $\omega_\mathbf{p}$.
 
 ## Quantization Procedure
@@ -62,22 +68,30 @@ where $\omega_\mathbf{p} = \sqrt{|\mathbf{p}|^2 + m^2}$ is the dispersion relati
 For the classical harmonic oscillator, $x(t) = \frac{1}{\sqrt{2\omega}}ae^{-i\omega t} + \text{c.c.}$
 
 Quantization promotes $x \to \hat{x}$ and $a, a^* \to \hat{a}, \hat{a}^\dagger$ (annihilation and creation operators):
-$$\hat{x}(t) = \frac{1}{\sqrt{2\omega}}\hat{a}\,e^{-i\omega t} + \frac{1}{\sqrt{2\omega}}\hat{a}^\dagger e^{i\omega t}$$
+$$
+\hat{x}(t) = \frac{1}{\sqrt{2\omega}}\hat{a}\,e^{-i\omega t} + \frac{1}{\sqrt{2\omega}}\hat{a}^\dagger e^{i\omega t}
+$$
 
 > [!definition] Ladder Operator Commutation Relation
-> $$[\hat{a}, \hat{a}^\dagger] = 1$$
+> $$
+> [\hat{a}, \hat{a}^\dagger] = 1
+> $$
 > This is the field-theoretic version of the canonical commutation relation $[\hat{X},\hat{P}]=i\hbar$.
 ^def-ladder-commutation
 
 The **Hamiltonian** of the quantum harmonic oscillator is:
-$$\hat{H} = \hbar\omega\,\hat{a}^\dagger\hat{a} + \frac{1}{2}\hbar\omega$$
+$$
+\hat{H} = \hbar\omega\,\hat{a}^\dagger\hat{a} + \frac{1}{2}\hbar\omega
+$$
 
 The $\frac{1}{2}\hbar\omega$ is the **zero-point energy** — the non-zero ground-state energy.
 
 ### Quantum Field as Operator
 
 The canonical quantization of the scalar field promotes $a_\mathbf{p} \to \hat{a}_\mathbf{p}$ and $a_\mathbf{p}^* \to \hat{a}_\mathbf{p}^\dagger$:
-$$[\hat{a}_\mathbf{p}, \hat{a}_{\mathbf{p}'}^\dagger] = (2\pi)^3\,\delta^{(3)}(\mathbf{p} - \mathbf{p}')$$
+$$
+[\hat{a}_\mathbf{p}, \hat{a}_{\mathbf{p}'}^\dagger] = (2\pi)^3\,\delta^{(3)}(\mathbf{p} - \mathbf{p}')
+$$
 
 These operators satisfy:
 - $\hat{a}_\mathbf{p}|0\rangle = 0$ — the vacuum state has no particles in mode $\mathbf{p}$
@@ -87,14 +101,18 @@ These operators satisfy:
 
 > [!definition] Fock Space
 > The Hilbert space of a quantum field is the **Fock space** $\mathcal{F}$, built from the vacuum $|0\rangle$ by acting with creation operators:
-> $$|n_{\mathbf{p}_1}, n_{\mathbf{p}_2}, \ldots\rangle \propto (\hat{a}_{\mathbf{p}_1}^\dagger)^{n_1}(\hat{a}_{\mathbf{p}_2}^\dagger)^{n_2}\cdots|0\rangle$$
+> $$
+> |n_{\mathbf{p}_1}, n_{\mathbf{p}_2}, \ldots\rangle \propto (\hat{a}_{\mathbf{p}_1}^\dagger)^{n_1}(\hat{a}_{\mathbf{p}_2}^\dagger)^{n_2}\cdots|0\rangle
+> $$
 > where $n_{\mathbf{p}_i}$ is the number of particles in mode $\mathbf{p}_i$. Particle number is not fixed — the Fock space simultaneously describes states with any number of particles.
 ^def-fock-space
 
 ### Vacuum State and Zero-Point Energy
 
 The vacuum $|0\rangle$ is the lowest-energy state. Its energy is:
-$$E_\text{vac} = \sum_\mathbf{p} \frac{1}{2}\hbar\omega_\mathbf{p}$$
+$$
+E_\text{vac} = \sum_\mathbf{p} \frac{1}{2}\hbar\omega_\mathbf{p}
+$$
 This is **infinite** (summing over all modes). In practice this infinite constant is subtracted (normal ordering). The *fluctuations* around the vacuum are physical and drive spontaneous emission, the Casimir effect, and Lamb shift.
 
 ## Summary: Classical → Quantum

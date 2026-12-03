@@ -60,4 +60,4 @@ The three detail notes follow the paper's order. The theory note derives the Wie
 - Counterpart for marketing: response-time and choice data from online experiments (click latency, form completion) can be modelled by an accumulation process; treat as an analogy, not a result of the paper.
 
 ## See Also
-[[Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index]]
+[[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index]]

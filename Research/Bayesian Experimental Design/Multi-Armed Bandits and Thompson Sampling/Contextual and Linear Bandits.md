@@ -39,7 +39,9 @@ The unifying move in all these extensions is the same: TS never needed $\mathcal
 ### Correlated linear-Gaussian rewards (Example 4.2)
 
 Extending the independent log-Gaussian edge-time model (Example 4.1, [[Bernoulli Bandit and Thompson Sampling Algorithm]]), suppose travel times share common shocks: $y_{t,e} = \zeta_{t,e}\,\eta_t\,\nu_{t,\ell(e)}\,\theta_e$, where $\eta_t$ is a day-wide factor and $\nu_{t,0},\nu_{t,1}$ are factors shared within each half of the graph. Taking logs, $\phi_e=\ln(\theta_e)$ is jointly **Gaussian** with mean $\mu$ and covariance $\Sigma\in\mathbb{R}^{N\times N}$, updated in closed form via
-$$(\mu,\Sigma) \leftarrow \Big((\Sigma^{-1}+\tilde C)^{-1}(\Sigma^{-1}\mu+\tilde C z_t),\ (\Sigma^{-1}+\tilde C)^{-1}\Big)$$
+$$
+(\mu,\Sigma) \leftarrow \Big((\Sigma^{-1}+\tilde C)^{-1}(\Sigma^{-1}\mu+\tilde C z_t),\ (\Sigma^{-1}+\tilde C)^{-1}\Big)
+$$
 for an edge-wise "information" contribution $\tilde C$ built from the observed edges' precision. TS samples $\hat\phi\sim N(\mu,\Sigma)$, exponentiates to get $\hat\theta_e=e^{\hat\phi_e}$, and solves the deterministic shortest-path problem as before.
 
 > [!example] Coherent vs. misspecified TS (Fig. 4.3)

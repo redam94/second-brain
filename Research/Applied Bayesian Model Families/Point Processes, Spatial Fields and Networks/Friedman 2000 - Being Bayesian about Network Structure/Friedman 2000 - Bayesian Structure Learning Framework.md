@@ -41,7 +41,9 @@ Standard approach: model selection (one high-scoring DAG). Fine when data are pl
 
 > [!theorem] Theorem 2.1 (decomposable marginal likelihood)
 > If $D$ is complete and the priors satisfy parameter independence and modularity, then
-> $$P(D\mid G)=\prod_i\text{score}(X_i,\text{Pa}_G(X_i)\mid D),\quad \text{score}(X_i,U\mid D)=\int\prod_mP(x_i[m]\mid u[m],\theta_{X_i|U})P(\theta_{X_i|U})\,d\theta_{X_i|U}.$$
+> $$
+> P(D\mid G)=\prod_i\text{score}(X_i,\text{Pa}_G(X_i)\mid D),\quad \text{score}(X_i,U\mid D)=\int\prod_mP(x_i[m]\mid u[m],\theta_{X_i|U})P(\theta_{X_i|U})\,d\theta_{X_i|U}.
+> $$
 > With structure modularity as well, $P(G\mid D)\propto\prod_ip(X_i,\text{Pa}_G(X_i))\,\text{score}(X_i,\text{Pa}_G(X_i)\mid D)$.
 
 ^thm-decomposable-score

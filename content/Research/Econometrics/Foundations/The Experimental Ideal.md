@@ -10,7 +10,7 @@ tags:
 source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 folder: "Econometrics/Foundations"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 2, pp. 9-17"
 depends_on:
   - "[[The Selection Problem]]"

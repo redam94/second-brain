@@ -50,7 +50,9 @@ aliases:
 > Let $D=D_0\cup\{a\}$; let $c$ and $c'$ be the count vectors on $D$ and $D_0$. Two properties: (1) *Monotonicity of counts*: $c_j\ge c'_j$ for all $j$; (2) *Lipschitz*: $1+c'_j\ge c_j$ for all $j$. Fix $i\in[m]$ and fix $r_{-i}$, a draw from $[\mathrm{Lap}(1/\varepsilon)]^{m-1}$ for all coordinates except $i$; argue for each $r_{-i}$ separately.
 >
 > *Upper bound.* Define $r^*=\min r_i$ such that $c_i+r_i>c_j+r_j$ for all $j\ne i$. On $D$, $i$ wins iff $r_i\ge r^*$. For every $j\ne i$: $c_i+r^*>c_j+r_j$ implies $(1+c'_i)+r^*\ge c_i+r^*>c_j+r_j\ge c'_j+r_j$, so $c'_i+(r^*+1)>c'_j+r_j$. Hence if $r_i\ge r^*+1$, $i$ wins on $D'$. Therefore
-> $$\Pr[i\mid D',r_{-i}]\ge\Pr[r_i\ge1+r^*]\ge e^{-\varepsilon}\Pr[r_i\ge r^*]=e^{-\varepsilon}\Pr[i\mid D,r_{-i}].$$
+> $$
+> \Pr[i\mid D',r_{-i}]\ge\Pr[r_i\ge1+r^*]\ge e^{-\varepsilon}\Pr[r_i\ge r^*]=e^{-\varepsilon}\Pr[i\mid D,r_{-i}].
+> $$
 >
 > *Lower bound.* Define $r^*=\min r_i$ such that $c'_i+r_i>c'_j+r_j$ for all $j\ne i$ (winning threshold on $D'$). Then $1+c'_i+r^*>1+c'_j+r_j$ gives $c_i+(r^*+1)\ge c'_i+(r^*+1)>(1+c'_j)+r_j\ge c_j+r_j$ so $i$ wins on $D$ if $r_i\ge r^*+1$, and $\Pr[i\mid D,r_{-i}]\ge e^{-\varepsilon}\Pr[i\mid D',r_{-i}]$. Multiply through by $e^{\varepsilon}$ in both directions and integrate over $r_{-i}$.
 
@@ -64,7 +66,9 @@ aliases:
 
 > [!definition] Definition 3.4 - Exponential mechanism (pp. 37-38)
 > Given a range $R$ and a utility function $u:\mathbb{N}^{|\mathcal{X}|}\times R\to\mathbb{R}$ mapping database/output pairs to scores, define the sensitivity of $u$ with respect to its database argument (it may be arbitrarily sensitive in $r$):
-> $$\Delta u\equiv\max_{r\in R}\ \max_{x,y:\|x-y\|_1\le1}|u(x,r)-u(y,r)|.$$
+> $$
+> \Delta u\equiv\max_{r\in R}\ \max_{x,y:\|x-y\|_1\le1}|u(x,r)-u(y,r)|.
+> $$
 > The exponential mechanism $\mathcal{M}_E(x,u,R)$ selects and outputs $r\in R$ with probability proportional to $\exp\!\big(\frac{\varepsilon u(x,r)}{2\Delta u}\big)$.
 ^def-exponential-mechanism
 
@@ -76,12 +80,16 @@ aliases:
 
 > [!proof]- Proof (pp. 38-39; finite $R$, not necessary)
 > For neighbours $x,y$ and $r\in R$:
-> $$\frac{\Pr[\mathcal{M}_E(x,u,R)=r]}{\Pr[\mathcal{M}_E(y,u,R)=r]}=\frac{\exp\!\big(\frac{\varepsilon u(x,r)}{2\Delta u}\big)}{\exp\!\big(\frac{\varepsilon u(y,r)}{2\Delta u}\big)}\cdot\frac{\sum_{r'}\exp\!\big(\frac{\varepsilon u(y,r')}{2\Delta u}\big)}{\sum_{r'}\exp\!\big(\frac{\varepsilon u(x,r')}{2\Delta u}\big)}=\exp\!\Big(\frac{\varepsilon(u(x,r)-u(y,r))}{2\Delta u}\Big)\cdot\frac{\sum_{r'}\exp(\frac{\varepsilon u(y,r')}{2\Delta u})}{\sum_{r'}\exp(\frac{\varepsilon u(x,r')}{2\Delta u})}\le\exp\!\Big(\frac\varepsilon2\Big)\exp\!\Big(\frac\varepsilon2\Big)\cdot1=e^{\varepsilon}.$$
+> $$
+> \frac{\Pr[\mathcal{M}_E(x,u,R)=r]}{\Pr[\mathcal{M}_E(y,u,R)=r]}=\frac{\exp\!\big(\frac{\varepsilon u(x,r)}{2\Delta u}\big)}{\exp\!\big(\frac{\varepsilon u(y,r)}{2\Delta u}\big)}\cdot\frac{\sum_{r'}\exp\!\big(\frac{\varepsilon u(y,r')}{2\Delta u}\big)}{\sum_{r'}\exp\!\big(\frac{\varepsilon u(x,r')}{2\Delta u}\big)}=\exp\!\Big(\frac{\varepsilon(u(x,r)-u(y,r))}{2\Delta u}\Big)\cdot\frac{\sum_{r'}\exp(\frac{\varepsilon u(y,r')}{2\Delta u})}{\sum_{r'}\exp(\frac{\varepsilon u(x,r')}{2\Delta u})}\le\exp\!\Big(\frac\varepsilon2\Big)\exp\!\Big(\frac\varepsilon2\Big)\cdot1=e^{\varepsilon}.
+> $$
 > The first factor is at most $e^{\varepsilon/2}$ since $|u(x,r)-u(y,r)|\le\Delta u$. In the sum ratio, each term $\exp(\varepsilon u(y,r')/2\Delta u)\le\exp(\varepsilon/2)\exp(\varepsilon u(x,r')/2\Delta u)$, giving the other $e^{\varepsilon/2}$. The ratio $\ge e^{-\varepsilon}$ follows by symmetry.
 
 > [!theorem] Theorem 3.11 - Utility of the exponential mechanism (pp. 39-40)
 > Fix a database $x$ and let $R_{\mathrm{OPT}}=\{r\in R:u(x,r)=\mathrm{OPT}_u(x)\}$ with $\mathrm{OPT}_u(x)=\max_{r\in R}u(x,r)$. Then
-> $$\Pr\!\left[u(\mathcal{M}_E(x,u,R))\le\mathrm{OPT}_u(x)-\frac{2\Delta u}{\varepsilon}\Big(\ln\frac{|R|}{|R_{\mathrm{OPT}}|}+t\Big)\right]\le e^{-t}.$$
+> $$
+> \Pr\!\left[u(\mathcal{M}_E(x,u,R))\le\mathrm{OPT}_u(x)-\frac{2\Delta u}{\varepsilon}\Big(\ln\frac{|R|}{|R_{\mathrm{OPT}}|}+t\Big)\right]\le e^{-t}.
+> $$
 ^thm-exponential-utility
 
 > [!proof]- Proof (p. 40)

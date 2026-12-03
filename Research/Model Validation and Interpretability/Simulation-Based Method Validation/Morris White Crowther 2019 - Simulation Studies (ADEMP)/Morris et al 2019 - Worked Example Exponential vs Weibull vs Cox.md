@@ -42,7 +42,9 @@ The example is deliberately simple "to be understood by all readers" (p.20). Sta
 
 > [!definition] Model: proportional hazards (Eq. 2, p.20)
 > For patient $i$, the hazard rate (event rate at time $t$ given survival to at least $t$) is
-> $$h_i(t)=h_0(t)\exp(X_i\theta)\tag{2}$$
+> $$
+> h_i(t)=h_0(t)\exp(X_i\theta)\tag{2}
+> $$
 > where $h_0(t)$ is the baseline hazard, $X_i$ a binary treatment indicator (0 = control, 1 = research arm) and $\theta$ the log hazard ratio. Exponential and Weibull models assume a form for $h_0(t)$; the Cox model does not.
 ^def-ph-model
 

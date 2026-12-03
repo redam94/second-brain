@@ -76,14 +76,26 @@ Two difficulties:
 
 > [!theorem] Result: Redundant players change everyone's attribution (§3.1.1, eq. 6-13, p.4)
 > **Setup.** Features $A,B$ and a redundant copy $C$ with $P(X_C=X_B)=1$; a model $f$ is trained on all three. Under the conditional value function
-> $$\mathbb E[f(X)\mid X_B,X_C]=\mathbb E[f(X)\mid X_B]=\mathbb E[f(X)\mid X_C] \tag{6-7}$$
-> $$\mathbb E[f(X)\mid X_A,X_B,X_C]=\mathbb E[f(X)\mid X_A,X_B]=\mathbb E[f(X)\mid X_A,X_C] \tag{8-9}$$
+> $$
+> \mathbb E[f(X)\mid X_B,X_C]=\mathbb E[f(X)\mid X_B]=\mathbb E[f(X)\mid X_C] \tag{6-7}
+> $$
+> $$
+> \mathbb E[f(X)\mid X_A,X_B,X_C]=\mathbb E[f(X)\mid X_A,X_B]=\mathbb E[f(X)\mid X_A,X_C] \tag{8-9}
+> $$
 > so $v_{f,x}(B)=v_{f,x}(C)=v_{f,x}(BC)$ and $v_{f,x}(AB)=v_{f,x}(AC)=v_{f,x}(ABC)$. For any instance $x$:
-> $$\phi_v(A)=\tfrac13\Delta_v(A,\emptyset)+\tfrac23\Delta_v(A,BC) \tag{10}$$
-> $$\phi_v(B)=\phi_v(C)=\tfrac13\Delta_v(B,\emptyset)+\tfrac16\Delta_v(B,A) \tag{11}$$
+> $$
+> \phi_v(A)=\tfrac13\Delta_v(A,\emptyset)+\tfrac23\Delta_v(A,BC) \tag{10}
+> $$
+> $$
+> \phi_v(B)=\phi_v(C)=\tfrac13\Delta_v(B,\emptyset)+\tfrac16\Delta_v(B,A) \tag{11}
+> $$
 > **Two-player version.** Define $f'(x_A,x_B)=f(x_A,x_B,x_B)$. Since $x_B=x_C$ on the data, $f'(x)=f(x)$: "It is effectively the same model for all in-distribution data points, so the games $v_{f,x}$ and $v_{f',x}$ are the same for all subsets of variables." Restricting the explanation to two players gives
-> $$\phi'_v(A)=\tfrac12\Delta_v(A,\emptyset)+\tfrac12\Delta_v(A,BC) \tag{12}$$
-> $$\phi'_v(B)=\tfrac12\Delta_v(B,\emptyset)+\tfrac12\Delta_v(B,A) \tag{13}$$
+> $$
+> \phi'_v(A)=\tfrac12\Delta_v(A,\emptyset)+\tfrac12\Delta_v(A,BC) \tag{12}
+> $$
+> $$
+> \phi'_v(B)=\tfrac12\Delta_v(B,\emptyset)+\tfrac12\Delta_v(B,A) \tag{13}
+> $$
 > (in eq. 12, $\Delta_v(A,BC)=\Delta_v(A,B)$ because $v(AB)=v(ABC)$ and $v(B)=v(BC)$).
 >
 > **Conclusion.** $\phi'_v(B)$ "is neither equal to $\phi_v(B)$, its assigned influence in the 3-variable setting, nor $\phi_v(B)+\phi_v(C)$, the 'total' influence of the two identical variables in the 3-variable setting. The relative apparent importances of A and B thus depend on whether C is considered to be a third feature, even though the two functions are effectively the same." (p.4)

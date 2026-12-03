@@ -14,7 +14,7 @@ folder: "Research Methodology"
 aliases:
   - "Activity bias"
   - "Lewis Rao Reiley"
-doc_type: concept
+doc_type: paper
 source_location: "ssrn-2080235.pdf pp. 1-30"
 depends_on:
   - "[[Conditional Independence Assumption]]"

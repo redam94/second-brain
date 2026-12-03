@@ -183,7 +183,9 @@ aliases:
 > **The worked example:** rescaling predictors by $z(v) = (v - \text{mean}(v))/\text{sd}(v)$.
 > "**Although this function seems simple, subtleties arise, starting with the `sd` function, which is
 > sometimes defined as**
-> $$\text{sd}(v) = \sqrt{\frac{\sum_{i=1}^n (v_i - \text{mean}(v))^2}{n}} \quad\text{and sometimes as}\quad \sqrt{\frac{\sum_{i=1}^n (v_i - \text{mean}(v))^2}{n-1}}$$
+> $$
+> \text{sd}(v) = \sqrt{\frac{\sum_{i=1}^n (v_i - \text{mean}(v))^2}{n}} \quad\text{and sometimes as}\quad \sqrt{\frac{\sum_{i=1}^n (v_i - \text{mean}(v))^2}{n-1}}
+> $$
 > **If this isn't sorted out at the level of the standardization function, it can produce mysterious biases
 > during inference. Simple tests that don't rely on the `sd()` function will sort this out during function
 > development.**

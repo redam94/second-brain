@@ -66,4 +66,4 @@ Unseen-species estimation transfers to "how many new items/customers/creatives w
 [[Teh 2010 - Dirichlet Process - Overview]], [[Teh 2010 - Extensions and Reference Map]], [[Nonparametric Models Overview]], [[Pareto-NBD Model]] (customer-base "unseen" counts, different mechanism).
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/De Blasi 2015 - Gibbs-Type Priors/_Index|De Blasi 2015 index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/De Blasi 2015 - Gibbs-Type Priors/_Index|De Blasi 2015 index]]

@@ -42,7 +42,9 @@ Heath, Manolopoulou and Baio (2015) cover EVPI and EVPPI computation ([[Heath 20
 
 > [!definition] EVSI
 > For a planned study producing data $D$ from $p(D\mid\theta)$,
-> $$\text{EVSI}=\mathbb{E}_D\Big[\max_t\ \mathbb{E}_{\theta\mid D}NB_t(\theta)\Big]-\max_t\ \mathbb{E}_\theta NB_t(\theta).$$
+> $$
+> \text{EVSI}=\mathbb{E}_D\Big[\max_t\ \mathbb{E}_{\theta\mid D}NB_t(\theta)\Big]-\max_t\ \mathbb{E}_\theta NB_t(\theta).
+> $$
 > The outer expectation is over the *preposterior* distribution of the data. Expected net benefit of sampling: $\text{ENBS}=\text{EVSI}-\text{cost}(D)$; run the study iff $\text{ENBS}>0$, and choose the sample size maximising it.
 ^def-evsi
 
@@ -52,7 +54,9 @@ Heath, Manolopoulou and Baio (2015) cover EVPI and EVPPI computation ([[Heath 20
 
 > [!theorem] Closed form: two options, normal prior, normal data
 > Let the incremental net benefit of option 1 over option 0 be $\mu\sim N(m,s_0^2)$ and data $\bar y\mid\mu\sim N(\mu,\sigma^2/n)$. The posterior variance is $s_1^2=(1/s_0^2+n/\sigma^2)^{-1}$ and the posterior mean $m'$ is, preposteriorly, $N(m,\tau^2)$ with $\tau^2=s_0^2-s_1^2$. Then
-> $$\text{EVSI}(n)=\tau\,\varphi(m/\tau)+m\,\Phi(m/\tau)-\max(m,0),\qquad \text{EVPI}=s_0\varphi(m/s_0)+m\Phi(m/s_0)-\max(m,0).$$
+> $$
+> \text{EVSI}(n)=\tau\,\varphi(m/\tau)+m\,\Phi(m/\tau)-\max(m,0),\qquad \text{EVPI}=s_0\varphi(m/s_0)+m\Phi(m/s_0)-\max(m,0).
+> $$
 ^thm-evsi-normal
 
 *Proof.* The decision after the study is option 1 iff $m'>0$, so the value is $\mathbb{E}[\max(m',0)]=\tau\varphi(m/\tau)+m\Phi(m/\tau)$ for $m'\sim N(m,\tau^2)$; subtract the no-study value $\max(m,0)$. EVPI is the limit $n\to\infty$ ($\tau\to s_0$).
@@ -88,7 +92,7 @@ PyMC-style sketch (untested) for non-conjugate EVSI: simulate $D^{(j)}\sim p(D\m
 
 ## See Also
 - [[Value of Information Concept Note - Pricing a Model with EVPI]]
-- [[Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]
 
 ## Sources
 - Raiffa and Schlaifer (1961), *Applied Statistical Decision Theory*. Ades, Lu and Claxton (2004), *Med Decis Making* 24:207-227. Strong, Oakley and Brennan (2014), *Med Decis Making* 34:311-326. Strong, Oakley, Brennan and Breeze (2015), EVSI by regression, *Med Decis Making* 35:570-583 (citation from memory; verify). Heath, Manolopoulou and Baio, EVSI by moment matching (arXiv:1611.01373). Closed form derived here.

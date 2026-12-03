@@ -48,7 +48,9 @@ Four experiments:
 
 > [!definition] NBNN query-class distance
 > For a query $Q$ with descriptors $\{d_i\}_{i=1}^M$ and a class $C$, the query-to-class distance is
-> $$D_C=\sum_{i=1}^{M}\lVert d_i-d_i^{C}\rVert^2,$$
+> $$
+> D_C=\sum_{i=1}^{M}\lVert d_i-d_i^{C}\rVert^2,
+> $$
 > where $d_i^{C}$ is the nearest neighbour of $d_i$ among all descriptors of images in class $C$. Classes are ordered by $D_C$, and the classification score of a category is the minimum rank of the target class and its subclasses (so hierarchical labels are handled). ^def-nbnn
 
 Figure 8 plots the average ROC over the 16 categories (and "elk", "killer-whale" panels): the ordering in AUC is NBNN $>$ NBNN-100 $>$ NN-voting + clean $>$ NN-voting + noisy (stated qualitatively: clean beats noisy; NBNN substantially better; NBNN-100 beats NN-voting with all data).
@@ -57,7 +59,9 @@ Figure 8 plots the average ROC over the 16 categories (and "elk", "killer-whale"
 
 > [!definition] Tree-max classifier
 > Let a classifier $f_s(x)$ be trained for each synset $s$ in the tree $T$. The independent classifier scores an image by $f_s(x)$ only. The **tree-max classifier** scores synset $s$ by
-> $$g_s(x)=\max_{s'\in \operatorname{subtree}(s)} f_{s'}(x),$$
+> $$
+> g_s(x)=\max_{s'\in \operatorname{subtree}(s)} f_{s'}(x),
+> $$
 > the maximum response over $s$ and all its descendants (child synsets such as "German shepherd", "English terrier" for "dog"). No extra training is needed; the method is agnostic to how the node classifiers are learned. ^def-tree-max
 
 **Protocol.** Mammal subtree; AdaBoost-based classifier (Collins et al.). For each synset, 90% of images are positives for training and 10% are held out for testing. A **common negative set** is formed by sampling 10 images from each synset; when training a synset's classifier, negatives from the same synset and its parent and child synsets are excluded. Evaluation by AUC at each **tree height** (the length of the longest path to a leaf; leaves have height 1) in Fig. 9.
@@ -67,7 +71,9 @@ Figure 8 plots the average ROC over the 16 categories (and "elk", "killer-whale"
 ### 4.3 Automatic object localization and diversity
 
 Using the non-parametric graphical model of Li, Wang and Fei-Fei (OPTIMOL), images are bags of words; the output is the probability of each patch belonging to the topics $z_i$ of a category. The likelihood of a patch $x$ given category $c$ is
-$$p(x\mid c)=\sum_i p(x\mid z_i,c)\,p(z_i\mid c),$$
+$$
+p(x\mid c)=\sum_i p(x\mid z_i,c)\,p(z_i\mid c),
+$$
 and one bounding box is placed around the region accumulating the highest likelihood.
 
 100 images in each of **22 categories** from the mammal and vehicle subtrees were hand-annotated with bounding boxes; Fig. 10 gives per-category precision and recall (pixel-area based: precision is the area of correctly segmented pixels over the area of detected pixels, recall the fraction of relevant pixel area detected). Precision is low because of extreme object variability and small objects with hardly any salient regions (the paper states this). k-means on grayscale $32\times32$ rescaled detected boxes (Fig. 12, "tusker" and "stealth aircraft") finds clusters that correspond to viewpoints and poses (side, front, profile; planes on the ground); average images use about 40 images. The average of all boxes is unrecognizable, demonstrating diversity.

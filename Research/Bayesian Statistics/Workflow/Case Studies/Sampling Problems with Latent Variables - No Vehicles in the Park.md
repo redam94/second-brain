@@ -49,7 +49,9 @@ Response completeness: about two-thirds of respondents answered all 27 questions
 
 ### The model
 
-$$\Pr(y_i = 1) = \text{logit}^{-1}\left(\alpha + X_i \beta + a_{j[i]} + b_{k[i]}\right)$$
+$$
+\Pr(y_i = 1) = \text{logit}^{-1}\left(\alpha + X_i \beta + a_{j[i]} + b_{k[i]}\right)
+$$
 
 - $i = 1, \ldots, 51{,}953$ indexes responses
 - $\alpha$ is the global intercept, $\beta$ the predictor coefficients
@@ -197,14 +199,22 @@ Interpreting the coefficient table:
 For a simple varying-intercept model `x + (1 | group)` with measurements $i$ and groups $j[i]$:
 
 > [!definition] Centered parameterization
-> $$y_i \sim \text{normal}(a_{j[i]} + X_i\beta,\ \sigma_y), \quad i = 1,\ldots,n$$
-> $$a_j \sim \text{normal}(\mu, \sigma_a), \quad j = 1,\ldots,J$$
+> $$
+> y_i \sim \text{normal}(a_{j[i]} + X_i\beta,\ \sigma_y), \quad i = 1,\ldots,n
+> $$
+> $$
+> a_j \sim \text{normal}(\mu, \sigma_a), \quad j = 1,\ldots,J
+> $$
 > Works fine when $\sigma_a$ is **well estimated** with a relatively narrow posterior. Runs into trouble when the posterior for $\sigma_a$ is wide and **the likelihood for each group is weak** (the funnel of Section 12.3).
 ^def-centered
 
 > [!definition] Non-centered parameterization
-> $$y_i \sim \text{normal}(\mu + \sigma_a \xi_{j[i]} + X_i\beta,\ \sigma_y), \quad i = 1,\ldots,n$$
-> $$\xi_j \sim \text{normal}(0,1), \quad j = 1,\ldots,J$$
+> $$
+> y_i \sim \text{normal}(\mu + \sigma_a \xi_{j[i]} + X_i\beta,\ \sigma_y), \quad i = 1,\ldots,n
+> $$
+> $$
+> \xi_j \sim \text{normal}(0,1), \quad j = 1,\ldots,J
+> $$
 > **Mathematically the same model**, parameterized in terms of $(\sigma_a, \xi)$ rather than $(\sigma_a, a = \mu + \sigma_a \xi)$. This fixes the funnel geometry — **but fails in the opposite scenario, when the likelihood for each group is strong.**
 ^def-noncentered
 

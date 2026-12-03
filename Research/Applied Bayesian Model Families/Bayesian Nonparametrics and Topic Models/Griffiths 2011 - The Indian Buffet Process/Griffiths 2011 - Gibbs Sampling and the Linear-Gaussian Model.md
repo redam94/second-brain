@@ -35,7 +35,9 @@ aliases:
 
 > [!theorem] Marginal likelihood (Eq. 21) and infinite limit (Eq. 26)
 > With $M=(Z^TZ+\frac{\sigma_X^2}{\sigma_A^2}I)^{-1}$,
-> $$p(X\mid Z,\sigma_X,\sigma_A)=\frac{\exp\{-\frac{1}{2\sigma_X^2}\text{tr}(X^T(I-ZMZ^T)X)\}}{(2\pi)^{ND/2}\sigma_X^{(N-K)D}\sigma_A^{KD}\,|Z^TZ+\frac{\sigma_X^2}{\sigma_A^2}I|^{D/2}}.$$
+> $$
+> p(X\mid Z,\sigma_X,\sigma_A)=\frac{\exp\{-\frac{1}{2\sigma_X^2}\text{tr}(X^T(I-ZMZ^T)X)\}}{(2\pi)^{ND/2}\sigma_X^{(N-K)D}\sigma_A^{KD}\,|Z^TZ+\frac{\sigma_X^2}{\sigma_A^2}I|^{D/2}}.
+> $$
 > For $Z=[Z_+\ Z_0]$ the $K_0$ empty columns drop out: the infinite-model likelihood equals the finite model on the $K_+$ used columns (Eq. 26).
 
 ^thm-lg-marginal

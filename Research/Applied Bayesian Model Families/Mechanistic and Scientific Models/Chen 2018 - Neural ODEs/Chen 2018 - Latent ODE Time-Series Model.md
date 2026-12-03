@@ -33,7 +33,9 @@ RNNs require binned, regularly spaced inputs; irregular sampling, missing data a
 ## Main Content
 
 > [!definition] Latent ODE generative model (eqs. 11-13)
-> $$z_{t_0}\sim p(z_{t_0}),\qquad z_{t_1},\dots,z_{t_N}=\text{ODESolve}(z_{t_0},f,\theta_f,t_0,\dots,t_N),\qquad x_{t_i}\sim p(x\mid z_{t_i},\theta_x).$$
+> $$
+> z_{t_0}\sim p(z_{t_0}),\qquad z_{t_1},\dots,z_{t_N}=\text{ODESolve}(z_{t_0},f,\theta_f,t_0,\dots,t_N),\qquad x_{t_i}\sim p(x\mid z_{t_i},\theta_x).
+> $$
 > $f$ is **time-invariant**: $\partial z/\partial t=f(z(t),\theta_f)$ parametrized by a neural net, so the latent trajectory is uniquely determined by $z(t_0)$ and can be extrapolated arbitrarily forwards or backwards in time.
 ^def-latent-ode
 
@@ -41,7 +43,9 @@ RNNs require binned, regularly spaced inputs; irregular sampling, missing data a
 
 > [!definition] Poisson-process likelihood on observation times
 > If the event (observation) rate depends on the latent state, $p(\text{event at } t\mid z(t))=\lambda(z(t))$, then for independent observation times in $[t_{\text{start}},t_{\text{end}}]$ the inhomogeneous Poisson process log-likelihood is
-> $$\log p(t_1,\dots,t_N\mid t_{\text{start}},t_{\text{end}})=\sum_{i=1}^N\log\lambda(z(t_i))-\int_{t_{\text{start}}}^{t_{\text{end}}}\lambda(z(t))\,dt,$$
+> $$
+> \log p(t_1,\dots,t_N\mid t_{\text{start}},t_{\text{end}})=\sum_{i=1}^N\log\lambda(z(t_i))-\int_{t_{\text{start}}}^{t_{\text{end}}}\lambda(z(t))\,dt,
+> $$
 > with $\lambda(\cdot)$ another neural net. The integral is evaluated in the same ODE call by augmenting the state with $\int\lambda$. This lets the *fact that a measurement was taken* inform the latent state (a patient is more likely to be tested if sick); it can be combined with a data likelihood.
 ^def-latent-ode-poisson
 

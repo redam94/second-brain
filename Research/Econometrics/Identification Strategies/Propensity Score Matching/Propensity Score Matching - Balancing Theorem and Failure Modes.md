@@ -40,7 +40,9 @@ used_by:
 
 When randomisation is impossible, causal identification under the **selection-on-observables** assumption requires that treatment assignment be *as-good-as-random* conditional on a set of measured pre-treatment covariates $X$:
 
-$$\{Y(0), Y(1)\} \perp T \mid X \quad \text{(ignorability)}$$
+$$
+\{Y(0), Y(1)\} \perp T \mid X \quad \text{(ignorability)}
+$$
 
 See [[Conditional Independence Assumption]] for the formal statement. The challenge is that $X$ may be high-dimensional, making direct adjustment — conditioning on all of $X$ simultaneously — difficult. Propensity score matching addresses this through dimensionality reduction.
 
@@ -50,9 +52,13 @@ The three frequentist strategies for exploiting ignorability — outcome modelli
 
 > [!definition] Definition: Propensity Score (Rosenbaum & Rubin 1983)
 > The **propensity score** is the conditional probability of receiving treatment given pre-treatment covariates:
-> $$e(X_i) = P(T_i = 1 \mid X_i)$$
+> $$
+> e(X_i) = P(T_i = 1 \mid X_i)
+> $$
 > In practice, $e(X)$ is unknown and must be estimated, typically via logistic regression:
-> $$\hat{e}(X) = \text{logit}^{-1}(X\hat{\beta})$$
+> $$
+> \hat{e}(X) = \text{logit}^{-1}(X\hat{\beta})
+> $$
 ^def-propensity-score
 
 Using the *estimated* propensity score has a counterintuitive property: Hirano, Imbens & Ridder (2003) show that the estimated $\hat{e}(X)$ achieves better finite-sample balance than the true $e(X)$, because the estimation step incorporates sample information.
@@ -61,7 +67,9 @@ Using the *estimated* propensity score has a counterintuitive property: Hirano, 
 
 > [!theorem] Theorem: Propensity Score Balancing (Rosenbaum & Rubin 1983, Theorem 1)
 > If treatment assignment is **strongly ignorable** given $X$:
-> $$\{Y(0), Y(1)\} \perp T \mid X \quad \text{and} \quad 0 < e(x) < 1 \ \forall x$$
+> $$
+> \{Y(0), Y(1)\} \perp T \mid X \quad \text{and} \quad 0 < e(x) < 1 \ \forall x
+> $$
 > then:
 > 1. **Identification holds given only $e(X)$**: $\{Y(0), Y(1)\} \perp T \mid e(X)$
 > 2. **The propensity score is a balancing score**: $T \perp X \mid e(X)$
@@ -73,7 +81,9 @@ Using the *estimated* propensity score has a counterintuitive property: Hirano, 
 
 **The identification consequence:** Under strong ignorability,
 
-$$\tau_{\text{ATT}} = E[Y(1) - Y(0) \mid T=1] = E\!\big[E[Y \mid T=1, e(X)] - E[Y \mid T=0, e(X)] \;\big|\; T=1\big]$$
+$$
+\tau_{\text{ATT}} = E[Y(1) - Y(0) \mid T=1] = E\!\big[E[Y \mid T=1, e(X)] - E[Y \mid T=0, e(X)] \;\big|\; T=1\big]
+$$
 
 so ATT is identified by comparing outcomes within propensity-score strata.
 
@@ -95,11 +105,15 @@ Propensity score matching requires two conditions:
 
 PSM most naturally estimates the **Average Treatment Effect on the Treated (ATT)**:
 
-$$\tau_{\text{ATT}} = E[Y(1) - Y(0) \mid T=1]$$
+$$
+\tau_{\text{ATT}} = E[Y(1) - Y(0) \mid T=1]
+$$
 
 because the control group is constructed to be the counterfactual for *treated* units. The ATE:
 
-$$\tau_{\text{ATE}} = E[Y(1) - Y(0)]$$
+$$
+\tau_{\text{ATE}} = E[Y(1) - Y(0)]
+$$
 
 requires that both treated and untreated units have matches — harder to satisfy when overlap is limited. For ATE, IPW is often preferred. See [[Frequentist Causal Estimation#^def-ipw]].
 

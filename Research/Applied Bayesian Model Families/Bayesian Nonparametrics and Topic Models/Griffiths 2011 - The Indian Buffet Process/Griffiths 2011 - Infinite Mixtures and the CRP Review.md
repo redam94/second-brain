@@ -29,7 +29,9 @@ aliases:
 **Latent class model.** Object $i$ has class $c_i\in\{1,\dots,K\}$ and properties $x_i\sim p(x\mid c_i)$. With $\theta\mid\alpha\sim\text{Dirichlet}(\tfrac\alpha K,\dots,\tfrac\alpha K)$ and $c_i\mid\theta\sim\text{Discrete}(\theta)$.
 
 > [!theorem] Finite prior on assignments (Eq. 3)
-> $$P(\mathbf c)=\frac{\prod_{k=1}^K\Gamma(m_k+\frac\alpha K)}{\Gamma(\frac\alpha K)^K}\cdot\frac{\Gamma(\alpha)}{\Gamma(N+\alpha)},\qquad m_k=\sum_i\delta(c_i=k).$$
+> $$
+> P(\mathbf c)=\frac{\prod_{k=1}^K\Gamma(m_k+\frac\alpha K)}{\Gamma(\frac\alpha K)^K}\cdot\frac{\Gamma(\alpha)}{\Gamma(N+\alpha)},\qquad m_k=\sum_i\delta(c_i=k).
+> $$
 > It is exchangeable but allows at most $K$ classes.
 
 ^thm-finite-class-prior
@@ -37,7 +39,9 @@ aliases:
 **Equivalence classes.** Because $p(X\mid\mathbf c)$ is invariant to relabelling, work with partitions $[\mathbf c]$ (e.g. $\{1,1,2\}\sim\{2,2,1\}$). With $K=K_0+K_+$ ($K_+$ used classes), the number of assignment vectors in the partition class is $K!/K_0!$.
 
 > [!theorem] Infinite limit gives the CRP partition law (Eq. 5)
-> $$\lim_{K\to\infty}P([\mathbf c])=\alpha^{K_+}\Big(\prod_{k=1}^{K_+}(m_k-1)!\Big)\frac{\Gamma(\alpha)}{\Gamma(N+\alpha)}.$$
+> $$
+> \lim_{K\to\infty}P([\mathbf c])=\alpha^{K_+}\Big(\prod_{k=1}^{K_+}(m_k-1)!\Big)\frac{\Gamma(\alpha)}{\Gamma(N+\alpha)}.
+> $$
 
 ^thm-crp-limit
 

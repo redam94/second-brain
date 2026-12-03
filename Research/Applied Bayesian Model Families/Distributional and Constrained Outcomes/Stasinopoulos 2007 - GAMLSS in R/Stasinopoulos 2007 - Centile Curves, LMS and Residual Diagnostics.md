@@ -37,13 +37,17 @@ GAMLSS was adopted by the WHO for the world standard child growth curves (WHO Mu
 
 > [!definition] Box-Cox Cole-Green (LMS) and BCT
 > *(Standard definitions; the paper lists the families in Table 1 and cites Cole and Green 1992, Rigby and Stasinopoulos 2004, 2006 for the formulas.)* If $Y>0$ with median $\mu$, scale $\sigma$ (approximately a coefficient of variation) and Box-Cox power $\nu$, the LMS/BCCG model states that
-> $$Z=\frac{(Y/\mu)^{\nu}-1}{\nu\sigma}\ (\nu\ne0),\qquad Z=\frac{\log(Y/\mu)}{\sigma}\ (\nu=0)$$
+> $$
+> Z=\frac{(Y/\mu)^{\nu}-1}{\nu\sigma}\ (\nu\ne0),\qquad Z=\frac{\log(Y/\mu)}{\sigma}\ (\nu=0)
+> $$
 > is (truncated) standard normal. BCT replaces the normal by a $t$ distribution with $\tau$ degrees of freedom, so $\tau$ controls kurtosis. In the LMS acronym, $L=\nu$ (Lambda), $M=\mu$ (Mu), $S=\sigma$ (Sigma).
 ^def-lms-bct
 
 > [!theorem] Centile curve (Eq. 11)
 > For a BCT$(\mu,\sigma,\nu,\tau)$ response, the $100\alpha$-th centile at covariate $x$ is approximately
-> $$y_\alpha(x)=\mu(x)\{1+\nu(x)\sigma(x)\,t_{\tau(x),\alpha}\}^{1/\nu(x)}$$
+> $$
+> y_\alpha(x)=\mu(x)\{1+\nu(x)\sigma(x)\,t_{\tau(x),\alpha}\}^{1/\nu(x)}
+> $$
 > where $t_{\tau,\alpha}$ is the $100\alpha$ centile of a standard $t$ distribution with $\tau$ degrees of freedom. The paper notes "Strictly the exact formula for $y_\alpha$ is given in Rigby and Stasinopoulos (2006, Appendix A)." The curve is traced by evaluating fitted $(\hat\mu,\hat\sigma,\hat\nu,\hat\tau)$ over a grid of $x$.
 ^thm-centile
 

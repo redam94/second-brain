@@ -78,4 +78,4 @@ Uncertainty note: use edge inclusion probabilities across draws rather than a si
 - Marketing measurement: conditional dependence among channels or KPIs after controlling for the rest; sparse precision matrices as priors for correlated channel effects (analogy).
 
 ## See Also
-[[Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Li 2019 - Graphical Horseshoe Estimator/_Index|Li 2019 - Graphical Horseshoe Estimator]]

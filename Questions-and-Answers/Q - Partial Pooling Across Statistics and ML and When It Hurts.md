@@ -66,7 +66,9 @@ The decisive feature is that $\tau$ is **informed by how much the groups actuall
 
 > [!theorem] Theorem: Z-score shrinkage factor ([[Partial Pooling as Multiple Comparisons Correction#^thm-zscore-shrinkage]])
 > For a comparison of two groups under the normal-normal model,
-> $$z_{\text{Bayes}} = \frac{\bar y_j-\bar y_k}{\sqrt2\,\sigma_{\bar y}}\cdot\frac{1}{\sqrt{1+\sigma_{\bar y}^2/\sigma_\theta^2}},$$
+> $$
+> z_{\text{Bayes}} = \frac{\bar y_j-\bar y_k}{\sqrt2\,\sigma_{\bar y}}\cdot\frac{1}{\sqrt{1+\sigma_{\bar y}^2/\sigma_\theta^2}},
+> $$
 > so the correction is strongest exactly when between-group variance is small relative to sampling variance. In the eight-schools simulation this cuts "at least one significant comparison" from 47% of replications to 5% and raises correct-sign claims from 63% to 89%.
 
 This is why [[Type S and Type M Errors]] recommends multilevel models: shrinkage repairs the point estimates that underpowered comparisons exaggerate, rather than only widening intervals.

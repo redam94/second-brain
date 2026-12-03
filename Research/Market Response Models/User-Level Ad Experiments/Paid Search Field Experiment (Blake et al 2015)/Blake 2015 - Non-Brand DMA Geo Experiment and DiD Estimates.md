@@ -74,8 +74,12 @@ The authors call the result "not a purely random sample, but ... an arbitrary sa
 ### Estimating equations
 
 > [!definition] Difference-in-differences and two-way fixed-effects specifications (eq. 1-2, p. 12)
-> $$\ln(\text{Sales}_{it})=\beta_1\,\text{AdsOn}_{it}+\beta_2\,\text{Post}_t+\beta_3\,\text{Group}_i+\varepsilon_{it}\qquad(1)$$
-> $$\ln(\text{Sales}_{it})=\beta_1\,\text{AdsOn}_{it}+\delta_t+\gamma_i+\varepsilon_{it}\qquad(2)$$
+> $$
+> \ln(\text{Sales}_{it})=\beta_1\,\text{AdsOn}_{it}+\beta_2\,\text{Post}_t+\beta_3\,\text{Group}_i+\varepsilon_{it}\qquad(1)
+> $$
+> $$
+> \ln(\text{Sales}_{it})=\beta_1\,\text{AdsOn}_{it}+\delta_t+\gamma_i+\varepsilon_{it}\qquad(2)
+> $$
 > - $i$ indexes DMA, $t$ indexes day.
 > - $\text{Post}_t=1$ while the test is running.
 > - $\text{Group}_i=1$ if DMA $i$ **kept search on**.
@@ -135,8 +139,12 @@ SEs clustered on DMA; * p<.1, ** p<.05, *** p<.01.
 
 > [!definition] Candidacy IV (eq. 7-8, Table 6, p. 29)
 > Collapse to one observation per DMA ($N=210$). Use the **purely random** candidacy indicator as an instrument for treatment:
-> $$\ln(\text{Sales}_i)=\beta_0+\beta_1\text{AdsOn}_i+\beta_2\ln(\text{PreSales})_i+\epsilon_i\qquad(7)$$
-> $$\text{AdsOn}_i=\alpha_0+\alpha_1\text{Candidate}_i+\mu_i\qquad(8)$$
+> $$
+> \ln(\text{Sales}_i)=\beta_0+\beta_1\text{AdsOn}_i+\beta_2\ln(\text{PreSales})_i+\epsilon_i\qquad(7)
+> $$
+> $$
+> \text{AdsOn}_i=\alpha_0+\alpha_1\text{Candidate}_i+\mu_i\qquad(8)
+> $$
 > Pre-period sales enter both stages to control for DMA size.
 ^def-candidacy-iv
 
@@ -154,8 +162,12 @@ SEs clustered on DMA; * p<.1, ** p<.05, *** p<.01.
 
 > [!definition] Candidacy IV, intensive-margin version (Table 6 col 2; equation not printed in the paper)
 > The paper writes out only eq. (7)-(8), the extensive-margin (AdsOn) version. Column 2 is described only as instrumenting "test period spending" with candidacy (table note in the Econometrica supplement, Table A.IV; the WP text says the IV estimates "the effect of treatment assignment and advertising spending on revenue", p. 29). Reconstructed from the column's regressors:
-> $$\ln(\text{Rev}^{test}_i)=b_0+b_1\ln(\text{Cost}^{test}_i)+b_2\ln(\text{Rev}^{pre}_i)+b_3\ln(\text{Cost}^{pre}_i)+e_i$$
-> $$\ln(\text{Cost}^{test}_i)=a_0+a_1\text{Candidate}_i+a_2\ln(\text{Rev}^{pre}_i)+a_3\ln(\text{Cost}^{pre}_i)+u_i$$
+> $$
+> \ln(\text{Rev}^{test}_i)=b_0+b_1\ln(\text{Cost}^{test}_i)+b_2\ln(\text{Rev}^{pre}_i)+b_3\ln(\text{Cost}^{pre}_i)+e_i
+> $$
+> $$
+> \ln(\text{Cost}^{test}_i)=a_0+a_1\text{Candidate}_i+a_2\ln(\text{Rev}^{pre}_i)+a_3\ln(\text{Cost}^{pre}_i)+u_i
+> $$
 > Here $i$ is a DMA ($N=210$), "test" and "pre" are totals over the experiment and pre-experiment windows, and Cost is paid search spend (the supplement relabels the rows "Spend"). The controls in the first stage are an assumption, based on the authors' statement that pre-period sales enter both stages in the col 1 version. $\hat b_1=0.000795$ (s.e. 0.00350) is an elasticity of revenue with respect to spend, to be compared with Table 3's IV elasticities 0.00401 / 0.00188. Note that col 1's outcome is labelled "Sales" and col 2's "Revenue". The paper treats these as proportional (fn. 5).
 ^def-candidacy-iv-intensive
 

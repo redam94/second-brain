@@ -28,14 +28,18 @@ aliases:
 **Latent feature models (Sec. 3).** Object $i$ has latent vector $f_i$; properties $x_i$ are generated from $p(X\mid F)$. With $F=Z\otimes V$ (Hadamard product), $Z$ is a binary $N\times K$ matrix with $z_{ik}=1$ iff object $i$ has feature $k$, and $V$ holds feature values (continuous as in sparse PCA, or discrete). Dense models (PCA, cooperative vector quantisation) set all of $Z$ to 1. The prior is $p(F)=P(Z)p(V)$; focus on $P(Z)$ because it fixes the effective dimensionality. Desiderata: objects exchangeable; tractable inference; method: finite model, then $K\to\infty$.
 
 > [!definition] Finite beta-Bernoulli feature model (Eq. 9)
-> $$\pi_k\mid\alpha\sim\text{Beta}(\tfrac\alpha K,1),\qquad z_{ik}\mid\pi_k\sim\text{Bernoulli}(\pi_k),\quad i\le N,\ k\le K,$$
+> $$
+> \pi_k\mid\alpha\sim\text{Beta}(\tfrac\alpha K,1),\qquad z_{ik}\mid\pi_k\sim\text{Bernoulli}(\pi_k),\quad i\le N,\ k\le K,
+> $$
 > independently across $i$ and $k$. The choice $r=\alpha/K,\ s=1$ gives $B(\alpha/K,1)=K/\alpha$ and is what makes the $K\to\infty$ limit work (relaxed to $s=\beta$ in the two-parameter IBP).
 
 ^def-finite-beta-bernoulli
 
 > [!theorem] Marginal of $Z$ (Eq. 10)
 > Integrating out $\pi$ by beta-binomial conjugacy,
-> $$P(Z)=\prod_{k=1}^K\frac{\frac\alpha K\,\Gamma(m_k+\frac\alpha K)\Gamma(N-m_k+1)}{\Gamma(N+1+\frac\alpha K)},\qquad m_k=\sum_iz_{ik}.$$
+> $$
+> P(Z)=\prod_{k=1}^K\frac{\frac\alpha K\,\Gamma(m_k+\frac\alpha K)\Gamma(N-m_k+1)}{\Gamma(N+1+\frac\alpha K)},\qquad m_k=\sum_iz_{ik}.
+> $$
 > It is exchangeable in rows (depends only on the column counts $m_k$).
 
 ^thm-finite-marginal-z

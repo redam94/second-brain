@@ -41,7 +41,9 @@ HMC introduces momentum $p$ with joint $\pi(p,q)=\pi(p\mid q)\pi(q)$, Hamiltonia
 
 > [!theorem] Step-size stability
 > Symplectic integrators introduce a length scale (step size $\epsilon$). A stable solution requires, for each eigenvalue $\lambda_i$ of $M_{ij}=(\Sigma^{-1})_{ik}\,\partial^2V/\partial q_k\partial q_j$,
-> $$\epsilon\sqrt{\lambda_i}<2.$$
+> $$
+> \epsilon\sqrt{\lambda_i}<2.
+> $$
 > So $\epsilon$ must match the curvature or the numerical trajectory diverges before exploring the distribution. Computational efficiency scales with the condition number of $M$ averaged over the target (footnote 3), which is why a global decorrelation that helps RWM/Gibbs also helps EHMC.
 ^thm-step-stability-bg
 
@@ -56,7 +58,9 @@ HMC introduces momentum $p$ with joint $\pi(p,q)=\pi(p\mid q)\pi(q)$, Hamiltonia
 
 > [!theorem] Density variation limit
 > $H=T+V$ is conserved along a trajectory, so any variation in potential energy is compensated by opposite variation in kinetic energy. In Euclidean HMC $T$ is a $\chi^2$-type variate whose expected variation is only half the dimension $d$, so
-> $$\Delta V=\Delta T\sim\frac d2.$$
+> $$
+> \Delta V=\Delta T\sim\frac d2.
+> $$
 > Hierarchical models have huge density variation across the funnel, so for all but the smallest hierarchy the trajectories cannot span the marginal variation, random-walk behaviour returns and efficiency plummets (Fig. 6, Fig. 7: with a unit metric, $v$ has chain mean $-0.02$ and standard deviation $3.94$ versus the true 3, mixing better than Gibbs/RWM but still poorly).
 ^thm-density-variation-limit
 

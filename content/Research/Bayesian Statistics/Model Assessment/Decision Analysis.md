@@ -13,7 +13,7 @@ aliases:
   - "Bayesian decision theory"
   - "Loss function"
   - "Utility"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.9:237-258"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

@@ -54,13 +54,17 @@ aliases:
 
 [[The ELBO and KL Divergence Minimization]] gives the template: for any $q$,
 
-$$\log p(x)=\mathrm{ELBO}(q)+\mathrm{KL}\big(q(z)\,\|\,p(z\mid x)\big),$$
+$$
+\log p(x)=\mathrm{ELBO}(q)+\mathrm{KL}\big(q(z)\,\|\,p(z\mid x)\big),
+$$
 
 so the ELBO is a lower bound on the evidence, tight iff $q$ is the posterior ([[The ELBO and KL Divergence Minimization#^thm-evidence-decomposition]]). That note already flags the Barber–Agakov estimator as "the same 'replace an intractable posterior by $q$ and get a bound' move, applied to mutual information instead of evidence."
 
 The EIG has three equivalent forms ([[Expected Information Gain#^thm-eig-forms]]):
 
-$$\mathrm{EIG}(\xi)=\mathbb E_{p(\theta,y\mid\xi)}\Big[\log\frac{p(\theta\mid y,\xi)}{p(\theta)}\Big]=\mathbb E_{p(\theta,y\mid\xi)}\Big[\log\frac{p(y\mid\theta,\xi)}{p(y\mid\xi)}\Big],$$
+$$
+\mathrm{EIG}(\xi)=\mathbb E_{p(\theta,y\mid\xi)}\Big[\log\frac{p(\theta\mid y,\xi)}{p(\theta)}\Big]=\mathbb E_{p(\theta,y\mid\xi)}\Big[\log\frac{p(y\mid\theta,\xi)}{p(y\mid\xi)}\Big],
+$$
 
 and it is *doubly* intractable: the posterior and the marginal are both unavailable, and both change with every $y$ ([[Nested Estimation and Nested Monte Carlo]]). Each estimator below substitutes a $q$ for one of them:
 

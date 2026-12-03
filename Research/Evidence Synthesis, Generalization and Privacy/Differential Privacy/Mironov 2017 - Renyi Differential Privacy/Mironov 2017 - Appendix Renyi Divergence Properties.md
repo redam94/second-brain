@@ -46,20 +46,28 @@ Renyi divergence is not a metric: it is not symmetric and does not satisfy the t
 
 > [!theorem] Proposition 10 (probability preservation; Langlois et al.)
 > Let $\alpha>1$ and let $P,Q$ be distributions over $\mathcal R$ with identical support. For any event $A\subset\mathcal R$,
-> $$P(A)\le\big(\exp[D_\alpha(P\Vert Q)]\cdot Q(A)\big)^{(\alpha-1)/\alpha}.$$
+> $$
+> P(A)\le\big(\exp[D_\alpha(P\Vert Q)]\cdot Q(A)\big)^{(\alpha-1)/\alpha}.
+> $$
 ^thm-prob-preservation
 
 *Proof.* Hölder: $\|fg\|_1\le\|f\|_p\|g\|_q$ for $1/p+1/q=1$. Take $p=\alpha$, $q=\alpha/(\alpha-1)$, $f=P/Q^{1/q}$, $g=Q^{1/q}$:
-$$\int_AP\le\Big(\int_AP^\alpha Q^{1-\alpha}\Big)^{1/\alpha}\Big(\int_AQ\Big)^{(\alpha-1)/\alpha}\le\exp[D_\alpha(P\Vert Q)]^{(\alpha-1)/\alpha}Q(A)^{(\alpha-1)/\alpha}.$$
+$$
+\int_AP\le\Big(\int_AP^\alpha Q^{1-\alpha}\Big)^{1/\alpha}\Big(\int_AQ\Big)^{(\alpha-1)/\alpha}\le\exp[D_\alpha(P\Vert Q)]^{(\alpha-1)/\alpha}Q(A)^{(\alpha-1)/\alpha}.
+$$
 The bound's dependence on $\alpha$ is often non-monotone: as $\alpha\to1$, $D_\alpha$ shrinks but the exponent $(\alpha-1)/\alpha\to0$, pushing the other way. Several proofs find the optimal or approximately optimal $\alpha$.
 
 > [!theorem] Proposition 11 (weak triangle inequality)
 > For distributions $P,Q,R$, $\alpha>1$ and any $p,q>1$ with $1/p+1/q=1$,
-> $$D_\alpha(P\Vert Q)\le\frac{\alpha-1/p}{\alpha-1}D_{p\alpha}(P\Vert R)+D_{q(\alpha-1/p)}(R\Vert Q).$$
+> $$
+> D_\alpha(P\Vert Q)\le\frac{\alpha-1/p}{\alpha-1}D_{p\alpha}(P\Vert R)+D_{q(\alpha-1/p)}(R\Vert Q).
+> $$
 ^thm-weak-triangle
 
 *Proof.* Write $e^{(\alpha-1)D_\alpha(P\Vert Q)}=\int P^\alpha Q^{1-\alpha}=\int\frac{P^\alpha}{R^{\alpha-1/p}}\cdot\frac{R^{\alpha-1/p}}{Q^{\alpha-1}}$ and apply Hölder with exponents $p,q$:
-$$\le\Big(\int P^{p\alpha}R^{1-p\alpha}\Big)^{1/p}\Big(\int R^{q\alpha-q/p}Q^{q-q\alpha}\Big)^{1/q}=\exp\big[(\alpha-\tfrac1p)D_{p\alpha}(P\Vert R)\big]\cdot\exp\big[(\alpha-1)D_{q\alpha-q/p}(R\Vert Q)\big].$$
+$$
+\le\Big(\int P^{p\alpha}R^{1-p\alpha}\Big)^{1/p}\Big(\int R^{q\alpha-q/p}Q^{q-q\alpha}\Big)^{1/q}=\exp\big[(\alpha-\tfrac1p)D_{p\alpha}(P\Vert R)\big]\cdot\exp\big[(\alpha-1)D_{q\alpha-q/p}(R\Vert Q)\big].
+$$
 (The exponent of $Q$ equals $1-(q\alpha-q/p)$ because $1/p+1/q=1$.) Take logs and divide by $\alpha-1$. The case $\alpha=1$ follows by continuity.
 
 > [!theorem] Corollary 4 (special cases for $P,Q,R$ with common support)

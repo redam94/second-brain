@@ -14,7 +14,7 @@ aliases:
   - "Multilevel models"
   - "Partial pooling"
   - "Eight schools"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.5, pp. 101-138"
 depends_on:
   - "[[Single-Parameter Models]]"

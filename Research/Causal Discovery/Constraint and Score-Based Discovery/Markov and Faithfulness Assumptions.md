@@ -39,7 +39,9 @@ A DGCM pairs a directed graph with a joint distribution. For an acyclic graph, t
 
 > [!definition] Local Markov condition
 > Every variable $X$ in a DAG is independent of its **non-descendants** conditional on its **parents** (the variables with edges directed into $X$):
-> $$ X \perp \text{NonDesc}(X) \mid \text{Pa}(X). $$
+> $$
+> X \perp \text{NonDesc}(X) \mid \text{Pa}(X).
+> $$
 > Intuitively, the direct causes (parents) "screen off" $X$ from all more remote causes. ^local-markov
 
 > [!definition] Causal Markov Assumption

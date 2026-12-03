@@ -16,13 +16,13 @@ concept_count: 6
 > - Need multiple factors, heterogeneous or industry-block dependence? -> [[Multi-Factor and Block Dependence Structures]]
 > - Need the estimation method (no closed-form likelihood, rank-based SMM)? -> [[SMM Estimation of Factor Copulas]]
 > - Need the empirical results, asymmetric dependence, or systemic risk? -> [[Factor Copula Application - S&P 100 and Systemic Risk]]
-> - Need vine / pair-copula constructions (C-vine, D-vine, R-vine, simplifying assumption, Dißmann)? -> [[Econometrics/Dependence Modeling/Vine Copulas/_Index|Vine Copulas]]
+> - Need vine / pair-copula constructions (C-vine, D-vine, R-vine, simplifying assumption, Dißmann)? -> [[Research/Econometrics/Dependence Modeling/Vine Copulas/_Index|Vine Copulas]]
 
 ## Sub-topics
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[Econometrics/Dependence Modeling/Vine Copulas/_Index\|Vine Copulas]] | 5 | Pair-copula constructions, C-vines / D-vines / regular vines, the simplifying assumption, sequential estimation & Dißmann's structure-selection algorithm — Aas (2016) |
+| [[Research/Econometrics/Dependence Modeling/Vine Copulas/_Index\|Vine Copulas]] | 5 | Pair-copula constructions, C-vines / D-vines / regular vines, the simplifying assumption, sequential estimation & Dißmann's structure-selection algorithm — Aas (2016) |
 
 ## Concept Map
 

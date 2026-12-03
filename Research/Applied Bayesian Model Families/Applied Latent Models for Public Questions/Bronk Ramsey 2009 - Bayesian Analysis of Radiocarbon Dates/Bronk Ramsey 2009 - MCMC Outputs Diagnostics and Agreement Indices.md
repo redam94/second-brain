@@ -39,7 +39,9 @@ The paper separates three problem areas: the model, the measurements, and the MC
 
 > [!definition] Agreement index (Eqs. 33-39)
 > Let $p_0(\mathbf t\mid\mathbf y)\propto p(\mathbf y\mid\mathbf t)$ be the posterior under the null prior and $p_1$ the posterior under the full model. Then $p_0(t_i\mid\mathbf y)=p(t_i\mid y_i)\propto p(y_i\mid t_i)$ while $p_1(t_i\mid\mathbf y)$ depends on all data. For each measurement
-> $$F_i=\frac{\int p(y_i\mid t_i)\,p_1(t_i\mid\mathbf y)\,dt_i}{\int p(y_i\mid t_i)\,p(t_i\mid y_i)\,dt_i},\qquad A_i=100\,F_i,$$
+> $$
+> F_i=\frac{\int p(y_i\mid t_i)\,p_1(t_i\mid\mathbf y)\,dt_i}{\int p(y_i\mid t_i)\,p(t_i\mid y_i)\,dt_i},\qquad A_i=100\,F_i,
+> $$
 > the ratio of mean likelihoods under the full and null models; reasonable minimum $A_i\approx60\%$ (about 1 in 20 may fall below). $F_i>1$ is allowed. Overall: $F_{\text{overall}}=\prod_iF_i$ (Eq. 36) ignores parameter correlation; the better $F_{\text{model}}=\dfrac{\int p(\mathbf y\mid\mathbf t)\,p_1(\mathbf t\mid\mathbf y)\,d\mathbf t}{\int p(\mathbf y\mid\mathbf t)\,p_0(\mathbf t\mid\mathbf y)\,d\mathbf t}$ (Eq. 37). Geometric-mean versions $A_{\text{overall}}=100F_{\text{overall}}^{1/n}$ and $A_{\text{model}}=100F_{\text{model}}^{1/n}$ (Eqs. 38-39); prefer $A_{\text{model}}$ (OxCal 4). These are not strict Bayes factors but are comparable across models.
 ^def-agreement-index
 

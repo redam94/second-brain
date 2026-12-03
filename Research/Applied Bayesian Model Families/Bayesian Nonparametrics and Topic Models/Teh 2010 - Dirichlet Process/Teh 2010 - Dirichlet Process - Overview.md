@@ -69,4 +69,4 @@ DP mixtures give a data-driven number of customer or market segments without ref
 - Next step on partitions beyond the DP: [[De Blasi 2015 - EPPF and Predictive Structure]].
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/Teh 2010 - Dirichlet Process/_Index|Teh 2010 index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Teh 2010 - Dirichlet Process/_Index|Teh 2010 index]]

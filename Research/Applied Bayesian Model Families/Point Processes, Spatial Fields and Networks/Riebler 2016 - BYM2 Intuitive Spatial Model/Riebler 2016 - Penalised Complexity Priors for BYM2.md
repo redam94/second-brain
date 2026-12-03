@@ -37,14 +37,18 @@ Four principles (Simpson et al.): (1) Occam's razor, (2) KLD measures complexity
 
 > [!theorem] PC prior for the precision $\tau_b$ (Sec. 4.1, App. C.1)
 > Base: large fixed precision $\tau_0\gg\tau_b$. The $(n-1)$-dimensional stochastic part gives $\text{KLD}(\tau_b)=\frac{n-1}2\big(\frac{\tau_0}{\tau_b}-1-\log\frac{\tau_0}{\tau_b}\big)\to\frac{n-1}{2}\frac{\tau_0}{\tau_b}$, so $d(\tau_b)\to\sqrt{(n-1)\tau_0/\tau_b}$. With $\theta=\lambda\sqrt{(n-1)\tau_0}$ held fixed as $\tau_0\to\infty$:
-> $$\pi(\tau_b)=\frac\theta2\,\tau_b^{-3/2}\exp\big(-\theta\tau_b^{-1/2}\big),\qquad \theta=-\frac{\ln\alpha}{U}\ \text{from }\Pr(\tau_b^{-1/2}>U)=\alpha.$$
+> $$
+> \pi(\tau_b)=\frac\theta2\,\tau_b^{-3/2}\exp\big(-\theta\tau_b^{-1/2}\big),\qquad \theta=-\frac{\ln\alpha}{U}\ \text{from }\Pr(\tau_b^{-1/2}>U)=\alpha.
+> $$
 > Interpretation: $\sigma=\tau_b^{-1/2}\sim\text{Exp}(\theta)$. Example: $\Pr(\sigma>1)=0.01$ is about "99% probability that residual relative risk is below 2". The paper's Fig. 2 uses $U=1,\alpha=0.01$ (so $\theta\approx4.605$).
 
 ^thm-pc-tau
 
 > [!theorem] PC prior for the mixing parameter $\phi$ (Sec. 4.2, App. C.2)
 > With $\Sigma_{base}=I$, $\Sigma_{flex}(\phi)=(1-\phi)I+\phi Q^{\star-}$:
-> $$\text{KLD}(\phi)=\tfrac12\big(\mathrm{tr}\,\Sigma_{flex}-n-\log|\Sigma_{flex}|\big)=\tfrac12\Big(\phi\,(\mathrm{tr}\,Q^{\star-}-n)-\sum_{i=1}^n\log(1-\phi+\phi\tilde\gamma_i)\Big),$$
+> $$
+> \text{KLD}(\phi)=\tfrac12\big(\mathrm{tr}\,\Sigma_{flex}-n-\log|\Sigma_{flex}|\big)=\tfrac12\Big(\phi\,(\mathrm{tr}\,Q^{\star-}-n)-\sum_{i=1}^n\log(1-\phi+\phi\tilde\gamma_i)\Big),
+> $$
 > $\tilde\gamma_i=1/\gamma_i$ for eigenvalues $\gamma_i>0$ of $Q^\star$ and $0$ for the zero eigenvalue. Put $d(\phi)=\sqrt{2\,\text{KLD}(\phi)}\sim\text{Exp}(\lambda)$ and transform to the logit scale; no closed form. Calibrate $\lambda$ by $\Pr(\phi<U)=\alpha$; INLA: `INLA:::inla.pc.bym.phi(Q, rankdef=1, u=0.5, alpha=2/3)`. Reasonable default: $\Pr(\phi<0.5)=2/3$ (conservative: unstructured part dominates).
 
 ^thm-pc-phi

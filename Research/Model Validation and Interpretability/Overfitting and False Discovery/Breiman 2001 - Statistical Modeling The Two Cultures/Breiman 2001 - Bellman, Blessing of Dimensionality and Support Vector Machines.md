@@ -79,7 +79,9 @@ Results quoted: ZIP-code data — separation with fourth-degree monomials, **tes
 
 > [!theorem] Vapnik's support-vector bound on generalization error (§10.3, p. 209; Vapnik 1995)
 > Separation can always be had by raising the dimension high enough, but a too-complex separating hyperplane generalises badly. For the optimal separating hyperplane trained on $N$ cases,
-> $$E(GE)\ \le\ \frac{E(\text{number of support vectors})}{N-1},$$
+> $$
+> E(GE)\ \le\ \frac{E(\text{number of support vectors})}{N-1},
+> $$
 > where $GE$ is the generalization (infinite-test-set) error and the expectation is over all training sets of size $N$ drawn from the same distribution as the original training set.
 >
 > **Reading.** The number of support vectors increases with feature-space dimension. If it becomes too large, the hyperplane will not generalise well. So the controlling quantity is the number of support vectors, not the raw dimension.

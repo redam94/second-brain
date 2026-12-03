@@ -47,7 +47,9 @@ After choosing covariates, the **distance** $D_{ij}$ between individuals $i$ and
 
 > [!definition] Caliper and Mahalanobis-within-caliper matching
 > A **caliper** $c$ forbids matches whose propensity scores differ by more than $c$ (typically 0.2-0.25 SD of the linear propensity score). **Mahalanobis matching within propensity-score calipers** combines both — match on Mahalanobis distance of "key covariates" $Z$ only among pairs inside the caliper:
-> $$ D_{ij} = \begin{cases} (Z_i - Z_j)' \Sigma^{-1} (Z_i - Z_j), & \text{if } |\text{logit}(e_i) - \text{logit}(e_j)| \le c, \\ \infty, & \text{if } |\text{logit}(e_i) - \text{logit}(e_j)| > c. \end{cases} $$
+> $$
+> D_{ij} = \begin{cases} (Z_i - Z_j)' \Sigma^{-1} (Z_i - Z_j), & \text{if } |\text{logit}(e_i) - \text{logit}(e_j)| \le c, \\ \infty, & \text{if } |\text{logit}(e_i) - \text{logit}(e_j)| > c. \end{cases}
+> $$
 > This yields samples well matched on the propensity score *and* particularly well matched on the key continuous covariates $Z$ (e.g., baseline test scores).
 
 ^def-caliper

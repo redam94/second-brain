@@ -34,7 +34,9 @@ If $\phi$ depends on the chain's own state, invariance of $p$ under $T(\cdot\mid
 
 > [!theorem] ECA invariance (eq. 3)
 > Let chain $k$ have state $\theta_k$ and the others $\theta_{\setminus k}$, and target the product $p(\theta_{1:K})=\prod_kp(\theta_k)$. If each update of $\theta_k$ uses a kernel $T(\theta'_k\mid\theta_k;\phi(\theta_{\setminus k}))$ that leaves $p(\theta_k)$ invariant for every fixed $\phi$, then
-> $$\int\Big(\prod_ip(\theta_i)\Big)T(\theta_k'\mid\theta_k;\phi(\theta_{\setminus k}))\,d\theta=\int p(\phi)\int p(\theta_k)T(\theta_k'\mid\theta_k;\phi)\,d\theta_kd\phi=p(\theta_k').$$
+> $$
+> \int\Big(\prod_ip(\theta_i)\Big)T(\theta_k'\mid\theta_k;\phi(\theta_{\setminus k}))\,d\theta=\int p(\phi)\int p(\theta_k)T(\theta_k'\mid\theta_k;\phi)\,d\theta_kd\phi=p(\theta_k').
+> $$
 > *Proof sketch.* $\phi(\theta_{\setminus k})$ is independent of $\theta_k$ under the product measure; condition on $\phi$, apply invariance for fixed $\phi$, then integrate out $\phi$.
 ^thm-eca-invariance
 

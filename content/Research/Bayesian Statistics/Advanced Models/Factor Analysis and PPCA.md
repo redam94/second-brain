@@ -17,7 +17,7 @@ aliases:
   - "Probabilistic PCA"
   - "Latent Factor Models"
 raw: "[[raw/Factor analysis]]"
-doc_type: concept
+doc_type: tutorial
 source_location: "raw/Factor analysis"
 depends_on:
   - "[[Bayesian Linear Regression]]"

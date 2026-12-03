@@ -88,7 +88,9 @@ Cure B's weakness is that it needs the family to be *enumerable*. [[Prediction v
 
 [[Multiple Comparisons - Bayesian Perspective]] reframes: "the real problem is not multiple testing but insufficient modeling of the relationships between parameters." A group-level distribution $\delta_j\sim\mathrm N(\mu,\sigma_\delta^2)$ shrinks every comparison's $z$-score by
 
-$$z_{\text{Bayes}}=z_{\text{classical}}\cdot\frac{1}{\sqrt{1+\sigma_{\bar y}^2/\sigma_\theta^2}}$$
+$$
+z_{\text{Bayes}}=z_{\text{classical}}\cdot\frac{1}{\sqrt{1+\sigma_{\bar y}^2/\sigma_\theta^2}}
+$$
 
 ([[Partial Pooling as Multiple Comparisons Correction#^thm-zscore-shrinkage]]), adaptively: in the eight-schools simulation classical analysis finds a significant comparison in 47% of replications with 63% correct sign, the multilevel model in 5% with 89%. The Bayesian-workflow version is the same move applied to models rather than groups: "when we might be selecting among a large set of possible models, we instead **embed these in a larger model**, **perform predictive model averaging**, or **use all of the models simultaneously**" — "rather than correcting inference for the selection, **avoid selecting**" ([[Model Selection and Overfitting]]). Regularizing priors ([[Overfitting and Information Criteria]]) belong here too.
 

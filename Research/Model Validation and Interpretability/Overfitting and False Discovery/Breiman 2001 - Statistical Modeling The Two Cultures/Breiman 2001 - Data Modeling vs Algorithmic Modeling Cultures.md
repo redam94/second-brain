@@ -44,7 +44,9 @@ This is the conceptual frame for the whole paper. Everything later — the criti
 
 Data are produced by nature acting on a vector of input (independent) variables $\mathbf x$ to give response variables $\mathbf y$:
 
-$$\mathbf y \;\longleftarrow\; [\text{nature}] \;\longleftarrow\; \mathbf x$$
+$$
+\mathbf y \;\longleftarrow\; [\text{nature}] \;\longleftarrow\; \mathbf x
+$$
 
 > [!definition] Two goals of data analysis (§1, p. 199)
 > - **Prediction**: predict the responses to future input variables.
@@ -53,7 +55,9 @@ $$\mathbf y \;\longleftarrow\; [\text{nature}] \;\longleftarrow\; \mathbf x$$
 
 > [!definition] The Data Modeling Culture (§1, p. 199)
 > The analysis "starts with assuming a stochastic data model for the inside of the black box." A common form: data are independent draws from
-> $$\text{response variables} = f(\text{predictor variables},\ \text{random noise},\ \text{parameters}).$$
+> $$
+> \text{response variables} = f(\text{predictor variables},\ \text{random noise},\ \text{parameters}).
+> $$
 > Parameters are estimated from the data and the fitted model is then used for information and/or prediction. The box is filled in with, for example, linear regression, logistic regression or the Cox model.
 > - **Model validation**: "Yes–no using goodness-of-fit tests and residual examination."
 > - **Estimated culture population**: "98% of all statisticians."

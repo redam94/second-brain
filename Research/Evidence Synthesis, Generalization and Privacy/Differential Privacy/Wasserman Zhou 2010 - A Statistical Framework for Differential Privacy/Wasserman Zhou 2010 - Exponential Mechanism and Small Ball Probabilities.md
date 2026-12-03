@@ -34,7 +34,9 @@ The paper establishes three facts about exponential mechanisms (p. 13): (1) choo
 ## Main Content
 
 The exponential mechanism (2) is used with $\xi(x,z)=\rho(\hat F_x,\hat F_z)$:
-$$g_x(z)=\exp\!\Big(-\frac{\alpha\rho(\hat F_x,\hat F_z)}{2\Delta_{n,k}}\Big),\quad h(z\mid x)=\frac{g_x(z)}{\int_{[0,1]^{rk}}g_x(s)\,ds},\quad\Delta\equiv\Delta_{n,k}=\sup_{\substack{x,y\in\mathcal{X}^n\\ \delta(x,y)=1}}\sup_{z\in\mathcal{X}^k}|\rho(\hat F_x,\hat F_z)-\rho(\hat F_y,\hat F_z)|.\tag{9}$$
+$$
+g_x(z)=\exp\!\Big(-\frac{\alpha\rho(\hat F_x,\hat F_z)}{2\Delta_{n,k}}\Big),\quad h(z\mid x)=\frac{g_x(z)}{\int_{[0,1]^{rk}}g_x(s)\,ds},\quad\Delta\equiv\Delta_{n,k}=\sup_{\substack{x,y\in\mathcal{X}^n\\ \delta(x,y)=1}}\sup_{z\in\mathcal{X}^k}|\rho(\hat F_x,\hat F_z)-\rho(\hat F_y,\hat F_z)|.\tag{9}
+$$
 
 > [!theorem] Lemma 5.1 (p. 14)
 > For the KS distance, $\Delta_{n,k}\le1/n$.
@@ -47,15 +49,21 @@ $$g_x(z)=\exp\!\Big(-\frac{\alpha\rho(\hat F_x,\hat F_z)}{2\Delta_{n,k}}\Big),\q
 
 > [!definition] Definition 5.2 - small ball probability (p. 14)
 > Let $F$ be the cdf of $P$ and $\hat G$ the empirical cdf of a sample of size $k$ from $P$. Then
-> $$R(k,\epsilon)=P^k\big(\rho(F,\hat G)\le\epsilon\big)$$
+> $$
+> R(k,\epsilon)=P^k\big(\rho(F,\hat G)\le\epsilon\big)
+> $$
 > is called the **small ball probability** associated with $\rho$.
 ^def-wz-small-ball
 
 > [!theorem] Theorem 5.3 - accuracy of the exponential mechanism (p. 14)
 > Assume $P$ has a bounded density $p$ and that there is $\epsilon_n\to0$ with
-> $$\mathbb{P}\Big(\rho(F,\hat F_X)>\frac{\epsilon_n}{16}\Big)=O\Big(\frac1{n^c}\Big)\tag{10}$$
+> $$
+> \mathbb{P}\Big(\rho(F,\hat F_X)>\frac{\epsilon_n}{16}\Big)=O\Big(\frac1{n^c}\Big)\tag{10}
+> $$
 > for some $c>1$. Further suppose $\rho$ satisfies the triangle inequality. Let $Z=(Z_1,\dots,Z_k)$ be drawn from $g_x(z)$ in (9). Then
-> $$\mathbb{P}\big(\rho(F,\hat F_Z)>\epsilon_n\big)\le\frac{(\sup_xp(x))^k\exp\!\big(-\frac{3\alpha\epsilon_n}{16\Delta}\big)}{R(k,\epsilon_n/2)}+O\Big(\frac1{n^c}\Big).\tag{11}$$
+> $$
+> \mathbb{P}\big(\rho(F,\hat F_Z)>\epsilon_n\big)\le\frac{(\sup_xp(x))^k\exp\!\big(-\frac{3\alpha\epsilon_n}{16\Delta}\big)}{R(k,\epsilon_n/2)}+O\Big(\frac1{n^c}\Big).\tag{11}
+> $$
 > If $k=k_n$ can be chosen so the right-hand side tends to $0$, the mechanism is consistent.
 ^thm-wz-exponential-accuracy
 
@@ -69,9 +77,13 @@ $$g_x(z)=\exp\!\Big(-\frac{\alpha\rho(\hat F_x,\hat F_z)}{2\Delta_{n,k}}\Big),\q
 
 > [!theorem] Theorem 5.4 (p. 15)
 > Suppose $P$ has a bounded density $p$ and let $B:=\log\sup_xp(x)>0$. Let $Z$ be drawn from $g_x(z)$ in (9) with $\rho$ the KS distance. By requiring
-> $$k_n\asymp\Big(\frac{3\alpha}{B}\Big)^{2/3}n^{2/3},$$
+> $$
+> k_n\asymp\Big(\frac{3\alpha}{B}\Big)^{2/3}n^{2/3},
+> $$
 > we have, for $\epsilon_n=2\big(\frac{B}{3\alpha}\big)^{1/3}n^{-1/3}$,
-> $$\rho(F,\hat F_Z)=O_P(\epsilon_n).\tag{12}$$
+> $$
+> \rho(F,\hat F_Z)=O_P(\epsilon_n).\tag{12}
+> $$
 ^thm-wz-exponential-ks
 
 So after sanitisation the rate is $n^{-1/3}$, slower than the non-private $n^{-1/2}$; "it is an open question whether this rate can be improved."

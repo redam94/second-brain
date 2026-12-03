@@ -34,25 +34,35 @@ aliases:
 
 > [!theorem] Lemma 4.3 - random subsets approximate the output distribution (pp. 42-43)
 > Let $Z:D\to\{0,1\}^*$ be a randomized map such that for all pairs $x,x'\in D$ and all outputs $z$: $\Pr[Z(x)=z]\le e^{\varepsilon}\Pr[Z(x')=z]$. Let $0<\alpha$. With probability at least $1-\alpha$ over $r\in_R\{0,1\}^d\setminus0^d$,
-> $$\mathrm{SD}\big(Z(D_r),Z(D)\big)\le O\!\left(\Big(\frac{\varepsilon^2}{\alpha\cdot2^d}\Big)^{1/3}\right).$$
+> $$
+> \mathrm{SD}\big(Z(D_r),Z(D)\big)\le O\!\left(\Big(\frac{\varepsilon^2}{\alpha\cdot2^d}\Big)^{1/3}\right).
+> $$
 > Similarly, with probability at least $1-\alpha$, $\mathrm{SD}(Z(\bar D_r),Z(D))\le O\big((\varepsilon^2/(\alpha2^d))^{1/3}\big)$.
 ^lem-random-subsets
 
 > [!theorem] Claim 4.4 - variance of the subset estimator (p. 44)
 > Let $\tilde\varepsilon=e^{\varepsilon}-1$ and $\hat p(z;r,b)=\Pr[Z(D_{r,b})=z]$. Then over uniform $r,b$,
-> $$\mathbb{E}[\hat p(z;r,b)]=p(z),\qquad\mathrm{Var}_{r,b}[\hat p(z;r,b)]\le\frac{2\tilde\varepsilon^2p(z)^2}{2^d}.$$
+> $$
+> \mathbb{E}[\hat p(z;r,b)]=p(z),\qquad\mathrm{Var}_{r,b}[\hat p(z;r,b)]\le\frac{2\tilde\varepsilon^2p(z)^2}{2^d}.
+> $$
 ^clm-variance-bound
 
 > [!proof]- Proof of Claim 4.4 (p. 44)
 > Let $p^*=\min_xp_x(z)$, $q_x=p_x(z)-p^*$, $\bar q=p(z)-p^*$. Variance of $\hat p$ equals that of $\hat p-p^*=\frac{2}{2^d}\sum_xq_x\chi'(x)$, where $\chi'(x)=1$ if $x\in D_{r,b}$ and $0$ otherwise; its mean is $\bar q=2^{-d}\sum_xq_x$. Then
-> $$\mathrm{Var}[\hat p]=\mathbb{E}\Big[\Big(\tfrac{1}{2^d}\sum_xq_x\big(2\chi'(x)-1\big)\Big)^2\Big].$$
+> $$
+> \mathrm{Var}[\hat p]=\mathbb{E}\Big[\Big(\tfrac{1}{2^d}\sum_xq_x\big(2\chi'(x)-1\big)\Big)^2\Big].
+> $$
 > Now $2\chi'(x)-1=(-1)^{r\odot x\oplus b}$ has expectation $0$, and for $x\ne y$ the expectation of $(2\chi'(x)-1)(2\chi'(y)-1)$ is exactly $1/2^d$ (it would be $0$ for unrestricted $r$; the restriction $r\ne0^d$ produces a small correlation of order $2^{-d}$). *Checking this step:* for $x\ne y$ and $w=x\oplus y\ne0$, $\sum_{r\in\{0,1\}^d}(-1)^{r\odot w}=0$, so removing the term $r=0^d$ gives $\mathbb{E}_{r\ne0}[(-1)^{r\odot w}]=-1/(2^d-1)$. The sign is negative rather than the printed $+1/2^d$ (numerically confirmed for $d=10$). Since all $q_x\ge0$ a negative cross term only *lowers* the variance, so the bound below holds either way. Expanding the square:
-> $$\mathrm{Var}[\hat p]=\frac{1}{2^{2d}}\sum_xq_x^2+\frac{1}{2^{3d}}\sum_{x\ne y}q_xq_y=\frac{1-2^{-d}}{2^{2d}}\sum_xq_x^2+\frac1{2^d}\Big(\frac1{2^d}\sum_xq_x\Big)^2\le\frac1{2^d}\Big(\max_xq_x^2+\bar q^2\Big).$$
+> $$
+> \mathrm{Var}[\hat p]=\frac{1}{2^{2d}}\sum_xq_x^2+\frac{1}{2^{3d}}\sum_{x\ne y}q_xq_y=\frac{1-2^{-d}}{2^{2d}}\sum_xq_x^2+\frac1{2^d}\Big(\frac1{2^d}\sum_xq_x\Big)^2\le\frac1{2^d}\Big(\max_xq_x^2+\bar q^2\Big).
+> $$
 > By the indistinguishability condition $\max_xq_x$ and $\bar q$ are both at most $(e^{\varepsilon}-1)p^*\le\tilde\varepsilon\,p(z)$. Plugging in gives the claim.
 
 > [!proof]- Proof of Lemma 4.3 (pp. 44)
 > Call $z$ **$\delta$-good** for $(r,b)$ if $|\hat p(z)-p(z)|\le\delta p(z)$. By Chebyshev and Claim 4.4, for all $z$,
-> $$\Pr_{r,b}[z\text{ not }\delta\text{-good}]\le\frac{\mathrm{Var}[\hat p(z)]}{\delta^2p(z)^2}\le\frac{2\tilde\varepsilon^2}{\delta^22^d}.$$
+> $$
+> \Pr_{r,b}[z\text{ not }\delta\text{-good}]\le\frac{\mathrm{Var}[\hat p(z)]}{\delta^2p(z)^2}\le\frac{2\tilde\varepsilon^2}{\delta^22^d}.
+> $$
 > Draw $z$ from $p(\cdot)$. The expected fraction of non-good $z$ (weighted by $p$) is at most $2\tilde\varepsilon^2/(\delta^22^d)$, so by Markov, with probability at least $1-\alpha$ over $(r,b)$, at most a fraction $\gamma=\frac{2\tilde\varepsilon^2}{\alpha\delta^22^d}$ of the mass is not $\delta$-good. If a $1-\gamma$ fraction of $z$ is $\delta$-good, the statistical difference between $\hat p$ and $p$ is at most $2(\gamma+\delta)$. Balancing $\gamma\approx\delta$ gives $\delta\approx\big(\frac{2\tilde\varepsilon^2}{\alpha2^d}\big)^{1/3}$ (the printed text writes the constant inside the cube root with $\alpha$ in the numerator, which appears to be a typesetting garble; the exponent $1/3$ and the $\varepsilon^{2/3}2^{-d/3}$ scaling are unaffected), total distance at most $4\delta$, and $\tilde\varepsilon<2\varepsilon$ for $\varepsilon\le1$ gives the stated $O\big((\varepsilon^2/(\alpha2^d))^{1/3}\big)$. The bit $b$ is irrelevant: $D_{r,1}=\bar D_r$ swaps the two halves, and $Z(D)$ is the midpoint of $Z(D_r)$ and $Z(\bar D_r)$, so $\mathrm{SD}(Z(D_r),Z(D))=\mathrm{SD}(Z(\bar D_r),Z(D))$. Hence the statement holds over pairs $(r,0)$.
 
 ### Proof of Theorem 4.1 (hybrid over $2n$ steps, pp. 42-43)

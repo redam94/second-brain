@@ -38,7 +38,9 @@ The converse question — *does every monad arise this way?* — is answered "ye
 
 > [!theorem] Every adjunction gives a monad (Lemma 5.1.3)
 > Any adjunction
-> $$\mathsf{C} \underset{U}{\overset{F}{\rightleftarrows}} \mathsf{D}, \qquad \eta\colon\mathrm{id}_\mathsf{C}\Rightarrow UF, \quad \epsilon\colon FU\Rightarrow\mathrm{id}_\mathsf{D}$$
+> $$
+> \mathsf{C} \underset{U}{\overset{F}{\rightleftarrows}} \mathsf{D}, \qquad \eta\colon\mathrm{id}_\mathsf{C}\Rightarrow UF, \quad \epsilon\colon FU\Rightarrow\mathrm{id}_\mathsf{D}
+> $$
 > gives rise to a **monad on the category $\mathsf{C}$** serving as the codomain of the right adjoint $U$, with
 > - the **endofunctor** $T := UF$,
 > - the **unit** $\eta\colon\mathrm{id}_\mathsf{C}\Rightarrow UF$ of the adjunction serving as the monad unit $\eta\colon\mathrm{id}_\mathsf{C}\Rightarrow T$, and
@@ -48,9 +50,13 @@ The converse question — *does every monad arise this way?* — is answered "ye
 
 > [!note] Proof idea
 > The two **unit-law triangles** for the monad,
-> $$UF \xrightarrow{\eta UF} UFUF \xleftarrow{UF\eta} UF, \qquad U\epsilon F \text{ down the middle, } \mathrm{id}_{UF} \text{ on the diagonals,}$$
+> $$
+> UF \xrightarrow{\eta UF} UFUF \xleftarrow{UF\eta} UF, \qquad U\epsilon F \text{ down the middle, } \mathrm{id}_{UF} \text{ on the diagonals,}
+> $$
 > commute **by the triangle identities of the adjunction** ($\epsilon F\cdot F\eta = \mathrm{id}_F$ and $U\epsilon\cdot\eta U = \mathrm{id}_U$, whiskered appropriately). The **associativity square**,
-> $$UFUFUF \xrightarrow{UFU\epsilon F} UFUF, \qquad U\epsilon FUF \big\downarrow \quad \big\downarrow U\epsilon F, \qquad UFUF \xrightarrow{U\epsilon F} UF,$$
+> $$
+> UFUFUF \xrightarrow{UFU\epsilon F} UFUF, \qquad U\epsilon FUF \big\downarrow \quad \big\downarrow U\epsilon F, \qquad UFUF \xrightarrow{U\epsilon F} UF,
+> $$
 > commutes **by naturality of the vertical natural transformation $U\epsilon\colon UFU\Rightarrow U$**. The two composites $U\epsilon F\cdot UFU\epsilon F$ and $U\epsilon F\cdot U\epsilon FUF$ together define the horizontal composite of $\epsilon$ with itself. ∎ ^proof-513
 
 ## Examples

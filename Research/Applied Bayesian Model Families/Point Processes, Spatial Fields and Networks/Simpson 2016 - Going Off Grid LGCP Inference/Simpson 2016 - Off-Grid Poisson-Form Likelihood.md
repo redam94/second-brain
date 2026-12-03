@@ -37,7 +37,9 @@ The key idea is to separate (i) the Gaussian field model and (ii) the likelihood
 
 > [!theorem] Poisson-form likelihood (eq. 3-4)
 > For a quadrature rule $\int_\Omega f\approx\sum_{i=1}^p\tilde\alpha_if(\tilde s_i)$,
-> $$\log\pi(y\mid z)\approx C-\tilde\alpha^\top\exp(A_1z)+\mathbf 1^\top A_2z,\quad [A_1]_{ij}=\phi_j(\tilde s_i),\ [A_2]_{ij}=\phi_j(s_i).$$
+> $$
+> \log\pi(y\mid z)\approx C-\tilde\alpha^\top\exp(A_1z)+\mathbf 1^\top A_2z,\quad [A_1]_{ij}=\phi_j(\tilde s_i),\ [A_2]_{ij}=\phi_j(s_i).
+> $$
 > Define $\log\eta=(z^\top A_1^\top,z^\top A_2^\top)^\top$, $\alpha=(\tilde\alpha^\top,0_N^\top)^\top$ and pseudo-observations $y=(0_p^\top,1_N^\top)^\top$. Then $\pi(y\mid z)\approx C\prod_{i=1}^{N+p}\eta_i^{y_i}e^{-\alpha_i\eta_i}$: $N+p$ conditionally independent Poisson variables with means $\alpha_i\eta_i$.
 
 ^thm-poisson-form-likelihood

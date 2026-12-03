@@ -8,7 +8,6 @@ tags:
   - topic/false-discovery
 parent: "[[../_Index|Model Validation and Interpretability]]"
 date_updated: 2026-10-13
-doc_type: index
 concept_count: 35
 ---
 

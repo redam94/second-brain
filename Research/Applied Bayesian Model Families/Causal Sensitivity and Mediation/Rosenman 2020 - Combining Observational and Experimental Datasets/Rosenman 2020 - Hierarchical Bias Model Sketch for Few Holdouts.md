@@ -36,23 +36,33 @@ aliases:
 
 ### Model
 For campaign $c$ with covariates $X_c$ (targeting breadth, reach, audience type, ...):
-$$\hat\tau_{o,c}\sim N(\tau_c+\xi_c,\ s_{o,c}^2),\qquad\xi_c\sim N(X_c^T\gamma,\ \tau_\xi^2),$$
-$$\hat\tau_{r,c}\sim N(\tau_c,\ s_{r,c}^2)\ \text{ for }c\in\mathcal H\ (\text{holdouts only}),\qquad\tau_c\sim N(\mu_\tau,\sigma_\tau^2).$$
+$$
+\hat\tau_{o,c}\sim N(\tau_c+\xi_c,\ s_{o,c}^2),\qquad\xi_c\sim N(X_c^T\gamma,\ \tau_\xi^2),
+$$
+$$
+\hat\tau_{r,c}\sim N(\tau_c,\ s_{r,c}^2)\ \text{ for }c\in\mathcal H\ (\text{holdouts only}),\qquad\tau_c\sim N(\mu_\tau,\sigma_\tau^2).
+$$
 The bias is assumed to be **additive** on the effect scale (the paper's $\hat\tau_{ok}=\tau_k+\xi_k+\text{noise}$); if the bias is multiplicative, work on the log scale or model $\hat\tau_o/\tau$.
 
 ### Marginal model (effects integrated out)
 For holdout campaigns, subtracting the two estimates removes $\tau_c$:
-$$\hat\tau_{o,c}-\hat\tau_{r,c}\sim N\!\left(X_c^T\gamma,\ s_{o,c}^2+s_{r,c}^2+\tau_\xi^2\right).$$
+$$
+\hat\tau_{o,c}-\hat\tau_{r,c}\sim N\!\left(X_c^T\gamma,\ s_{o,c}^2+s_{r,c}^2+\tau_\xi^2\right).
+$$
 This is identified from the holdouts alone and has no funnel in $\tau_c$: sample $(\gamma,\tau_\xi)$ in this marginal form, then recover $\tau_c$ and $\xi_c$ afterwards (the centred form with $\xi_c$ sampled directly has the usual funnel as $\tau_\xi\to0$; use a non-centred parameterisation $\xi_c=X_c^T\gamma+\tau_\xi z_c$ if sampling them jointly).
 
 > [!theorem] Posterior weight equals the paper's shrinkage weight (when $\gamma=0$)
 > Conditional on $\tau_\xi$ and with a flat prior on $\tau_c$, the posterior mean of $\tau_c$ for a holdout campaign is
-> $$\hat\tau_c=\frac{\hat\tau_{r,c}/s_{r,c}^2+\hat\tau_{o,c}/(s_{o,c}^2+\tau_\xi^2)}{1/s_{r,c}^2+1/(s_{o,c}^2+\tau_\xi^2)}=\hat\tau_{r,c}-\lambda_c(\hat\tau_{r,c}-\hat\tau_{o,c}),\quad\lambda_c=\frac{s_{r,c}^2}{s_{r,c}^2+s_{o,c}^2+\tau_\xi^2}.$$
+> $$
+> \hat\tau_c=\frac{\hat\tau_{r,c}/s_{r,c}^2+\hat\tau_{o,c}/(s_{o,c}^2+\tau_\xi^2)}{1/s_{r,c}^2+1/(s_{o,c}^2+\tau_\xi^2)}=\hat\tau_{r,c}-\lambda_c(\hat\tau_{r,c}-\hat\tau_{o,c}),\quad\lambda_c=\frac{s_{r,c}^2}{s_{r,c}^2+s_{o,c}^2+\tau_\xi^2}.
+> $$
 > Compare the oracle $\lambda_{opt}=\text{Tr}(\Sigma_rD)/\{\text{Tr}(\Sigma_rD)+\text{Tr}(\Sigma_oD)+\xi^TD^2\xi\}$: the bias second moment $\xi_k^2$ is replaced by the prior bias variance $\tau_\xi^2$, and $\tau_\xi$ is learned from the holdouts (empirical Bayes in $\kappa_1$ via the discrepancy $(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)$; fully Bayesian here). Weights are per-campaign, i.e. closer to variance-weighted $\kappa_2$ than to the common-factor $\kappa_1$.
 ^thm-posterior-weight
 
 For a campaign without a holdout, $\tau_c$ is predicted from the observational estimate and the posterior predictive of the bias:
-$$\tau_c\mid\hat\tau_{o,c},\text{data}\sim N\!\left(\hat\tau_{o,c}-X_c^T\hat\gamma,\ s_{o,c}^2+\tau_\xi^2+\text{Var}(X_c^T\gamma)\right)$$
+$$
+\tau_c\mid\hat\tau_{o,c},\text{data}\sim N\!\left(\hat\tau_{o,c}-X_c^T\hat\gamma,\ s_{o,c}^2+\tau_\xi^2+\text{Var}(X_c^T\gamma)\right)
+$$
 (plug-in sketch; the full posterior integrates over $(\gamma,\tau_\xi)$). Uncertainty is dominated by $\tau_\xi$ when $s_{o,c}$ is small - a few holdouts cannot tell much about $\tau_\xi$ (very weakly identified with $H$ small), so its prior matters (use a half-normal with scale set by plausible bias, and report prior sensitivity).
 
 ### PyMC 5 sketch (untested)

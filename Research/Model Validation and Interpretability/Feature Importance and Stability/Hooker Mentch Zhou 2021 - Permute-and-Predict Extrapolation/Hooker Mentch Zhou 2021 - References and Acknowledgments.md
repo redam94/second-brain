@@ -139,4 +139,4 @@ The reference list has 46 entries. Four involve the first author on functional A
 
 ## See Also
 - [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation - Overview]] — section map
-- [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]]
+- [[Research/Model Validation and Interpretability/Feature Importance and Stability/Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]]

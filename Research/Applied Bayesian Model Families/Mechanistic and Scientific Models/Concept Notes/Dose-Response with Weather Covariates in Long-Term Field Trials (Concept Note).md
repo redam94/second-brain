@@ -36,13 +36,17 @@ Two sources of variation need separating: *treatment* (dose) and *year* (weather
 
 > [!definition] Weather-modified saturating response (Mitscherlich form)
 > For plot $p$ in year $t$ with nitrogen dose $N_p$ (kg/ha) and weather summary $w_t$ (e.g., standardised spring rainfall),
-> $$y_{pt}\sim\text{Normal}\big(A_t\,[1-\exp(-c_t\,(N_p+b))],\ \sigma^2\big),\quad \log A_t=\alpha_0+\alpha_1w_t+u_t,\quad \log c_t=\gamma_0+\gamma_1w_t,$$
+> $$
+> y_{pt}\sim\text{Normal}\big(A_t\,[1-\exp(-c_t\,(N_p+b))],\ \sigma^2\big),\quad \log A_t=\alpha_0+\alpha_1w_t+u_t,\quad \log c_t=\gamma_0+\gamma_1w_t,
+> $$
 > with $A_t$ the yield plateau in year $t$, $c_t$ the response rate, $b$ the soil N supply (yield at $N=0$ is $A_t[1-e^{-c_tb}]$), $u_t\sim N(0,\tau^2)$ a residual year effect. Alternatives: linear-plateau, quadratic-plateau (kinked, with an unknown join point — hard to sample), or a Hill curve.
 ^def-weather-mitscherlich
 
 > [!theorem] Economic optimum dose
 > Profit per hectare is $\pi(N)=P\,y(N)-cN$ with grain price $P$ and N cost $c$ per kg. The first-order condition gives $y'(N^*)=c/P$ (the 'price ratio'). For the Mitscherlich curve,
-> $$N^*_t=\frac1{c_t}\log\!\Big(\frac{A_tc_tP}{c}\Big)-b,\quad\text{if positive; otherwise }N^*=0.$$
+> $$
+> N^*_t=\frac1{c_t}\log\!\Big(\frac{A_tc_tP}{c}\Big)-b,\quad\text{if positive; otherwise }N^*=0.
+> $$
 > Since $A_t$ and $c_t$ depend on weather, $N^*$ is a *posterior distribution* over years and prices; the decision to fix $N$ before knowing the weather maximises expected profit over the weather distribution, $N^{**}=\arg\max_N\mathbb E_{t,\theta}[\pi_t(N)]$.
 ^thm-economic-optimum
 

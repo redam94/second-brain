@@ -38,7 +38,9 @@ Stability selection is generic across structure estimators (see [[Stability Path
 ### Setup (§2.5, p. 9)
 
 Non-zero entries of $\Sigma^{-1}$ are edges, equivalently non-zero partial correlations (conditional dependence) between pairs of variables (Lauritzen 1996). $\ell_1$-penalised approaches are popular for computational efficiency (Meinshausen & Bühlmann 2006; Yuan & Lin 2007; Friedman et al. 2008; Banerjee & El Ghaoui 2008; Bickel & Levina 2008; Rothman et al. 2008). The estimator is the graphical Lasso, eq. (4) ([[Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso#^def-ss-glasso|definition]]), with
-$$\hat S^\lambda=\{(j,k):(\hat\Sigma^{-1})^\lambda_{jk}\ne0\}.$$
+$$
+\hat S^\lambda=\{(j,k):(\hat\Sigma^{-1})^\lambda_{jk}\ne0\}.
+$$
 
 > [!example] Example II - Graphical Lasso on riboflavin genes (§2.5, Fig. 2, pp. 9)
 > **Data.** 160 randomly selected genes from the riboflavin data of §2.2, without the response. $d=160$, so there are $\binom{160}{2}=12720$ possible edges.

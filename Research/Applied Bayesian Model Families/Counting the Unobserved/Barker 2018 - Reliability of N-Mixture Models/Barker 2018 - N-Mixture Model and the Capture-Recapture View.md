@@ -30,7 +30,9 @@ Strategies for abundance under imperfect detection: (i) capture-recapture with a
 
 > [!definition] N-mixture model
 > For sites $i=1,\dots,I$ and visits $j=1,\dots,J$,
-> $$n_{ij}\mid N_i\;\overset{iid}{\sim}\;\text{Binomial}(N_i,p),\qquad N_i\overset{iid}{\sim}\text{Poisson}(\nu)$$
+> $$
+> n_{ij}\mid N_i\;\overset{iid}{\sim}\;\text{Binomial}(N_i,p),\qquad N_i\overset{iid}{\sim}\text{Poisson}(\nu)
+> $$
 > (or negative binomial, zero-inflated Poisson). Assumptions: (a) a closed population of $N_i$ animals at site $i$ across visits; (b) no animal counted twice within a visit; (c) detection $p$ constant after covariate adjustment. With a single site and $J>1$, $n_j\sim\text{Binomial}(N,p)$ lets both $N$ and $p$ be estimated, but only through second-moment information (Carroll and Lombard 1985).
 ^def-nmixture-model
 
@@ -40,17 +42,23 @@ Limitations listed by the authors: (i) a defined closed population is a strong a
 
 ### Counts as incomplete capture-recapture data
 Let $\omega=(\omega_1,\dots,\omega_J)$ be a capture history and $x_\omega$ the number of individuals with history $\omega$ (so $x_{000}$ is unseen). With three occasions the unmarked counts are
-$$n_1=x_{111}+x_{101}+x_{110}+x_{100},\quad n_2=x_{111}+x_{110}+x_{011}+x_{010},\quad n_3=x_{111}+x_{101}+x_{011}+x_{001}.$$
+$$
+n_1=x_{111}+x_{101}+x_{110}+x_{100},\quad n_2=x_{111}+x_{110}+x_{011}+x_{010},\quad n_3=x_{111}+x_{101}+x_{011}+x_{001}.
+$$
 The $x_\omega$ are now latent (a **latent multinomial**; Link et al. 2010), and $(n_1,\dots,n_J)$ are not sufficient statistics for any model in the Otis series M0, ..., Mtbh, even assuming constant $p$.
 
 > [!theorem] Likelihood decomposition under model Mt (Eq. 1)
-> $$[\{x_\omega\}\mid N,\mathbf p]\;\propto\;\underbrace{\prod_{j=2}^{J}\binom{M_j}{m_j}\binom{N-M_j}{n_j-m_j}\Big/\binom{N}{n_j}}_{L_1=[\{m_j\}\mid\{n_j\},N]}\;\times\;\underbrace{\prod_{j=1}^{J}\binom{N}{n_j}p_j^{n_j}(1-p_j)^{N-n_j}}_{L_2=[\{n_j\}\mid N,\mathbf p]}$$
+> $$
+> [\{x_\omega\}\mid N,\mathbf p]\;\propto\;\underbrace{\prod_{j=2}^{J}\binom{M_j}{m_j}\binom{N-M_j}{n_j-m_j}\Big/\binom{N}{n_j}}_{L_1=[\{m_j\}\mid\{n_j\},N]}\;\times\;\underbrace{\prod_{j=1}^{J}\binom{N}{n_j}p_j^{n_j}(1-p_j)^{N-n_j}}_{L_2=[\{n_j\}\mid N,\mathbf p]}
+> $$
 > where $m_j$ is the number of marked animals caught in sample $j$ and $M_j$ the number of marked animals in the population just before sample $j$. $L_1$ extends the two-sample hypergeometric model conditional on the captures $\{n_j\}$ and can be treated as a **partial likelihood** that contains virtually all the information about $N$ (Schofield and Barker 2016).
 ^thm-nmixture-eq1
 
 > [!theorem] Decomposition under M0 (Eq. 2) and what N-mixtures keep
 > Setting $p_1=\dots=p_J=p$ and writing $t=\sum_j n_j$,
-> $$[\{x_\omega\}\mid N,p]\propto L_1\times\underbrace{\frac{\prod_j\binom{N}{n_j}}{\binom{JN}{t}}}_{L_2=[\{n_j\}\mid N,t]}\times\underbrace{\binom{JN}{t}p^{t}(1-p)^{JN-t}}_{L_3=[t\mid N,p]}.$$
+> $$
+> [\{x_\omega\}\mid N,p]\propto L_1\times\underbrace{\frac{\prod_j\binom{N}{n_j}}{\binom{JN}{t}}}_{L_2=[\{n_j\}\mid N,t]}\times\underbrace{\binom{JN}{t}p^{t}(1-p)^{JN-t}}_{L_3=[t\mid N,p]}.
+> $$
 > (i) $L_2$ carries some information about $N$ given $t$; this is what N-mixtures exploit. (ii) $L_2L_3$ is the likelihood for $n_j\mid N\overset{iid}{\sim}\text{Binomial}(N,p)$. Relative to $L_1$, the residual information in $L_2L_3$ is small (Fig. 1).
 ^thm-nmixture-eq2
 
@@ -62,7 +70,9 @@ With $m_j$ missing, summing out $L_1$ in Eq. 1 leaves $L_2$ only, $\prod_j\binom
 With $N_i\sim\text{Poisson}(\nu)$ and $\pi=\{\pi_\omega\}$ simple functions of the capture histories and $p$, the complete-data likelihood factorises into independent Poissons:
 
 > [!theorem] Complete-data likelihood (Eq. 5)
-> $$[\{x_{i\omega}\},\{N_i\}\mid p]=\prod_i\text{Multinomial}(\{x_{i\omega}\};N_i,\pi)\,\text{Poisson}(N_i;\nu)=\prod_i\prod_\omega\frac{e^{-\nu\pi_\omega}(\nu\pi_\omega)^{x_{i\omega}}}{x_{i\omega}!}.$$
+> $$
+> [\{x_{i\omega}\},\{N_i\}\mid p]=\prod_i\text{Multinomial}(\{x_{i\omega}\};N_i,\pi)\,\text{Poisson}(N_i;\nu)=\prod_i\prod_\omega\frac{e^{-\nu\pi_\omega}(\nu\pi_\omega)^{x_{i\omega}}}{x_{i\omega}!}.
+> $$
 > Summing out the latent quantities with $\{n_{ij}\}$ held fixed gives a **multivariate Poisson** marginal for $\{n_{ij}\}$ (Dennis et al. 2015), with marginal mean equal to marginal variance.
 ^thm-nmixture-eq5
 

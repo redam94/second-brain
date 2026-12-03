@@ -32,16 +32,24 @@ The CLTs of Section 3.2 need $\kappa_3<\infty$ and so exclude $f_{\varepsilon,\d
 ## Main Content
 
 > [!theorem] Decomposition of $f_{\varepsilon,\delta}$ (Eqs. 11-13)
-> $$f_{\varepsilon,\delta}=f_{\varepsilon,0}\otimes f_{0,\delta}.\tag{11}$$
-> $$f_{0,\delta_1}\otimes f_{0,\delta_2}=f_{0,\,1-(1-\delta_1)(1-\delta_2)},\tag{12}$$
+> $$
+> f_{\varepsilon,\delta}=f_{\varepsilon,0}\otimes f_{0,\delta}.\tag{11}
+> $$
+> $$
+> f_{0,\delta_1}\otimes f_{0,\delta_2}=f_{0,\,1-(1-\delta_1)(1-\delta_2)},\tag{12}
+> $$
 > so $f_{0,\delta_1}\otimes\cdots\otimes f_{0,\delta_n}=f_{0,1-(1-\delta_1)\cdots(1-\delta_n)}$. The function $f_{0,\delta}$ is the trade-off function of shifted uniforms: $f_{0,\delta}=T(U[0,1],U[\delta,1+\delta])$. In general tensoring with $f_{0,\delta}$ rescales the graph of $f$ toward the origin by $1-\delta$:
-> $$f\otimes f_{0,\delta}(\alpha)=\begin{cases}(1-\delta)\,f\!\big(\tfrac\alpha{1-\delta}\big),&0\le\alpha\le1-\delta,\\0,&1-\delta\le\alpha\le1.\end{cases}\tag{13}$$
+> $$
+> f\otimes f_{0,\delta}(\alpha)=\begin{cases}(1-\delta)\,f\!\big(\tfrac\alpha{1-\delta}\big),&0\le\alpha\le1-\delta,\\0,&1-\delta\le\alpha\le1.\end{cases}\tag{13}
+> $$
 > ($f\otimes f_{0,\delta}$ is symmetric if $f$ is; (11) and (12) follow from (13).)
 ^thm-fed-decomposition
 
 > [!theorem] Theorem 3.6 (CLT for $(\varepsilon,\delta)$-DP)
 > Let $(\varepsilon_{ni},\delta_{ni})$ be a triangular array with $\sum_i\varepsilon_{ni}^2\to\mu^2$, $\max_i\varepsilon_{ni}\to0$, $\sum_i\delta_{ni}\to\delta$, $\max_i\delta_{ni}\to0$ for constants $\mu,\delta\ge0$. Then uniformly on $[0,1]$,
-> $$f_{\varepsilon_{n1},\delta_{n1}}\otimes\cdots\otimes f_{\varepsilon_{nn},\delta_{nn}}\ \longrightarrow\ G_\mu\otimes f_{0,\,1-e^{-\delta}}.$$
+> $$
+> f_{\varepsilon_{n1},\delta_{n1}}\otimes\cdots\otimes f_{\varepsilon_{nn},\delta_{nn}}\ \longrightarrow\ G_\mu\otimes f_{0,\,1-e^{-\delta}}.
+> $$
 ^thm-clt-eps-delta
 
 Meaning: distinguishing neighbors from the composed output is at least as hard as distinguishing $\mathcal N(0,1)\times U[0,1]$ from $\mathcal N(\mu,1)\times U[1-e^{-\delta},2-e^{-\delta}]$ (for small $\delta$, $e^{-\delta}\approx1-\delta$ so the uniform shift is about $\delta$). This gives a global approximation of the tensor product in $O(n)$ time with a closed form, whereas Murtagh-Vadhan showed finding the smallest $\varepsilon$ with $f_{\varepsilon,\delta}\le f_{\varepsilon_1,\delta_1}\otimes\cdots\otimes f_{\varepsilon_n,\delta_n}$ is #P-hard for any $\delta$ (equivalently, evaluating the conjugate at any point), with an FPTAS in $O(n^3)$ for a single $\delta$.
@@ -50,7 +58,9 @@ Theorem 3.6 is silent on the error for moderate $n$. Theorem 3.4 gives a non-asy
 
 > [!theorem] Theorem 3.7 (beating Berry-Esseen)
 > Fix $\mu>0$ and set $\varepsilon=\mu/\sqrt n$. There is a constant $c>0$ depending only on $\mu$ such that for all $n\ge1$ and $c/n\le\alpha\le1-c/n$,
-> $$G_\mu\Big(\alpha+\frac cn\Big)-\frac cn\ \le\ f_{\varepsilon,0}^{\otimes n}(\alpha)\ \le\ G_\mu\Big(\alpha-\frac cn\Big)+\frac cn.$$
+> $$
+> G_\mu\Big(\alpha+\frac cn\Big)-\frac cn\ \le\ f_{\varepsilon,0}^{\otimes n}(\alpha)\ \le\ G_\mu\Big(\alpha-\frac cn\Big)+\frac cn.
+> $$
 ^thm-beating-be
 
 Simulations suggest $c\approx0.1$ for $\mu=1$: with $n=10$ the difference between $G_1$ and $f_{\varepsilon,0}^{\otimes10}$ is below 0.013 pointwise. Numerical evidence suggests the same $O(1/n)$ rate in the inhomogeneous case when the $\varepsilon_i$ are roughly the same size; a proof is open. It extends to $\delta\ne0$ through decomposition (11).

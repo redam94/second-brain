@@ -12,15 +12,15 @@ concept_count: 217
 
 > [!abstract] Routing Summary
 > This folder covers comprehensive Bayesian statistics from BDA3, Statistical Rethinking, the **2026 *Bayesian Workflow* textbook** (Gelman, Vehtari & McElreath), the 2020 Bayesian Workflow paper, simulation-based calibration (SBC), synthetic likelihood, and PyMC tutorials. Contains 201 notes across 8 sub-topics.
-> - Need inference basics (Bayes' theorem, conjugate priors, hierarchical)? -> [[Inference Fundamentals/_Index|Inference Fundamentals]]
-> - Need model evaluation (PPC, WAIC, LOO)? -> [[Model Assessment/_Index|Model Assessment]]
-> - Need MCMC, HMC, or variational inference? -> [[Computation/_Index|Computation]]
-> - Need **variational inference in depth** (ELBO, ADVI, VAEs, diagnostics) or **neural simulation-based inference** (NPE/NLE/NRE for simulators and ABMs)? -> [[Computation/Variational Inference/_Index|Variational Inference]], [[Computation/Neural Simulation-Based Inference/_Index|Neural Simulation-Based Inference]]
-> - Need regression, GLMs, or missing data? -> [[Regression Models/_Index|Regression Models]]
-> - Need GPs, mixtures, spatial, or causal BART? -> [[Advanced Models/_Index|Advanced Models]]
-> - Need Bayesian causal inference (potential outcomes, BART/BCF, IV, g-computation)? -> [[Causal Inference/_Index|Causal Inference]]
-> - Need the iterative modeling cycle, **the full 2026 *Bayesian Workflow* textbook (79 notes incl. 16 case studies)**, or simulation-based calibration (SBC)? -> [[Workflow/_Index|Bayesian Workflow]], starting at [[Bayesian Workflow Book - Overview]]
-> - Need **likelihood-free / simulation-based inference for chaotic dynamic models (synthetic likelihood)**? -> [[Synthetic Likelihood/_Index|Synthetic Likelihood]]
+> - Need inference basics (Bayes' theorem, conjugate priors, hierarchical)? -> [[Research/Bayesian Statistics/Inference Fundamentals/_Index|Inference Fundamentals]]
+> - Need model evaluation (PPC, WAIC, LOO)? -> [[Research/Bayesian Statistics/Model Assessment/_Index|Model Assessment]]
+> - Need MCMC, HMC, or variational inference? -> [[Research/Bayesian Statistics/Computation/_Index|Computation]]
+> - Need **variational inference in depth** (ELBO, ADVI, VAEs, diagnostics) or **neural simulation-based inference** (NPE/NLE/NRE for simulators and ABMs)? -> [[Research/Bayesian Statistics/Computation/Variational Inference/_Index|Variational Inference]], [[Research/Bayesian Statistics/Computation/Neural Simulation-Based Inference/_Index|Neural Simulation-Based Inference]]
+> - Need regression, GLMs, or missing data? -> [[Research/Bayesian Statistics/Regression Models/_Index|Regression Models]]
+> - Need GPs, mixtures, spatial, or causal BART? -> [[Research/Bayesian Statistics/Advanced Models/_Index|Advanced Models]]
+> - Need Bayesian causal inference (potential outcomes, BART/BCF, IV, g-computation)? -> [[Research/Bayesian Statistics/Causal Inference/_Index|Causal Inference]]
+> - Need the iterative modeling cycle, **the full 2026 *Bayesian Workflow* textbook (79 notes incl. 16 case studies)**, or simulation-based calibration (SBC)? -> [[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]], starting at [[Bayesian Workflow Book - Overview]]
+> - Need **likelihood-free / simulation-based inference for chaotic dynamic models (synthetic likelihood)**? -> [[Research/Bayesian Statistics/Synthetic Likelihood/_Index|Synthetic Likelihood]]
 
 ## Book Overviews
 
@@ -32,14 +32,14 @@ concept_count: 217
 
 | Sub-topic | Notes | Domain |
 |-----------|-------|--------|
-| [[Inference Fundamentals/_Index\|Inference Fundamentals]] | 8 | Bayes' theorem, conjugate models, hierarchical models (BDA3 Part I) |
-| [[Model Assessment/_Index\|Model Assessment]] | 5 | Posterior predictive checks, model comparison, decision analysis (BDA3 Part II) |
-| [[Computation/_Index\|Computation]] | 21 | MCMC, HMC, variational inference, Stan (BDA3 Part III); **Variational Inference** sub-topic (8 notes: ELBO, CAVI, BBVI, ADVI, VAEs, flows, PSIS/VSBC diagnostics) and **Neural Simulation-Based Inference** sub-topic (8 notes: NPE/NLE/NRE, flows, amortized vs sequential, benchmarking, ABM calibration) |
-| [[Regression Models/_Index\|Regression Models]] | 9 | Bayesian regression, multilevel models, GLMs, missing data (BDA3 Part IV) |
-| [[Advanced Models/_Index\|Advanced Models]] | 10 | GPs, mixtures, Dirichlet processes, spatial, copulas, BART, Bayesian IPW (BDA3 Part V + PyMC) |
-| [[Workflow/_Index\|Bayesian Workflow]] | 92 | **The 2026 *Bayesian Workflow* textbook in full** (79 notes: foundations, model building and priors, evaluation and comparison, computation and failure modes, SBC, 16 case studies, 2 appendices) + the 2020 paper it expands (7 notes) + simulation-based calibration theory (Talts et al. 2018, 6 notes) |
-| [[Causal Inference/_Index\|Causal Inference]] | 39 | Potential outcomes, BART/BCF outcome models, propensity score, IV, g-formula, metalearners, BSTS/CausalImpact, knowledge elicitation, and dynamic treatment regimes (Q-/A-learning) |
-| [[Synthetic Likelihood/_Index\|Synthetic Likelihood]] | 4 | Likelihood-free inference for noisy chaotic dynamic models: phase-insensitive summary statistics, the MVN synthetic likelihood, MCMC exploration, Nicholson's blowfly application (Wood 2010, *Nature*) |
+| [[Research/Bayesian Statistics/Inference Fundamentals/_Index\|Inference Fundamentals]] | 8 | Bayes' theorem, conjugate models, hierarchical models (BDA3 Part I) |
+| [[Research/Bayesian Statistics/Model Assessment/_Index\|Model Assessment]] | 5 | Posterior predictive checks, model comparison, decision analysis (BDA3 Part II) |
+| [[Research/Bayesian Statistics/Computation/_Index\|Computation]] | 21 | MCMC, HMC, variational inference, Stan (BDA3 Part III); **Variational Inference** sub-topic (8 notes: ELBO, CAVI, BBVI, ADVI, VAEs, flows, PSIS/VSBC diagnostics) and **Neural Simulation-Based Inference** sub-topic (8 notes: NPE/NLE/NRE, flows, amortized vs sequential, benchmarking, ABM calibration) |
+| [[Research/Bayesian Statistics/Regression Models/_Index\|Regression Models]] | 9 | Bayesian regression, multilevel models, GLMs, missing data (BDA3 Part IV) |
+| [[Research/Bayesian Statistics/Advanced Models/_Index\|Advanced Models]] | 10 | GPs, mixtures, Dirichlet processes, spatial, copulas, BART, Bayesian IPW (BDA3 Part V + PyMC) |
+| [[Research/Bayesian Statistics/Workflow/_Index\|Bayesian Workflow]] | 92 | **The 2026 *Bayesian Workflow* textbook in full** (79 notes: foundations, model building and priors, evaluation and comparison, computation and failure modes, SBC, 16 case studies, 2 appendices) + the 2020 paper it expands (7 notes) + simulation-based calibration theory (Talts et al. 2018, 6 notes) |
+| [[Research/Bayesian Statistics/Causal Inference/_Index\|Causal Inference]] | 39 | Potential outcomes, BART/BCF outcome models, propensity score, IV, g-formula, metalearners, BSTS/CausalImpact, knowledge elicitation, and dynamic treatment regimes (Q-/A-learning) |
+| [[Research/Bayesian Statistics/Synthetic Likelihood/_Index\|Synthetic Likelihood]] | 4 | Likelihood-free inference for noisy chaotic dynamic models: phase-insensitive summary statistics, the MVN synthetic likelihood, MCMC exploration, Nicholson's blowfly application (Wood 2010, *Nature*) |
 
 ## Sources
 
@@ -54,6 +54,6 @@ concept_count: 217
 
 ## See Also
 
-- [[Research Methodology/_Index|Research Methodology]] — Multiple comparisons, causal inference in advertising
-- [[Econometrics/_Index|Econometrics]] — Frequentist/econometric perspective on causal inference
+- [[Research/Research Methodology/_Index|Research Methodology]] — Multiple comparisons, causal inference in advertising
+- [[Research/Econometrics/_Index|Econometrics]] — Frequentist/econometric perspective on causal inference
 - [[Mostly Harmless Econometrics - Overview]] — Frequentist/econometric perspective on related topics

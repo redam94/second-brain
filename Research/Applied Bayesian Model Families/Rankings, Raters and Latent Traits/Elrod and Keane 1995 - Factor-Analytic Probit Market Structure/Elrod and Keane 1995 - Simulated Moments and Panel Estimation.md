@@ -32,7 +32,9 @@ Numerical integration is too slow beyond about 3-4 brands. Gibbs sampling with d
 
 > [!definition] Score and method-of-moments estimator (cross-section)
 > With $d_{ij}=1$ if household $i$ chose $j$ and $p_{ij}$ its choice probability, the score is $\partial L(\theta)/\partial\theta=\sum_i\sum_jd_{ij}\,\partial\ln p_{ij}/\partial\theta$ (A1). Since $\sum_jp_{ij}=1$, $\sum_j\partial p_{ij}/\partial\theta=0$ (A2), and subtracting gives
-> $$\sum_{i=1}^N\sum_{j=1}^Jw_{ij}(d_{ij}-p_{ij})\approx0,\quad w_{ij}=\frac{\partial p_{ij}/\partial\theta}{p_{ij}}\ (\text{A3-A4}).$$
+> $$
+> \sum_{i=1}^N\sum_{j=1}^Jw_{ij}(d_{ij}-p_{ij})\approx0,\quad w_{ij}=\frac{\partial p_{ij}/\partial\theta}{p_{ij}}\ (\text{A3-A4}).
+> $$
 > With optimal weights (A4) the MOM estimator is asymptotically equivalent to ML; with other weights it is consistent and asymptotically normal but inefficient.
 > ^def-mom-score
 

@@ -41,12 +41,16 @@ This note covers the paper's quantification of "the magnitude of the endogeneity
 ## Main Content
 
 > [!definition] Naive elasticity regression (eq. 3, p. 13)
-> $$\ln(\text{Sales}_{it})=\alpha_1\ln(\text{Spend}_{it})+\varepsilon_{it}\qquad(3)$$
+> $$
+> \ln(\text{Sales}_{it})=\alpha_1\ln(\text{Spend}_{it})+\varepsilon_{it}\qquad(3)
+> $$
 > estimated by OLS on the **pre-test** period (10,500 DMA-days), with and without DMA and date fixed effects. $\alpha_1=\partial\ln\text{Sales}/\partial\ln\text{Spend}$ is the spend elasticity. The authors note that industry practitioners use "some form of equation 3", sometimes with seasonality controls.
 ^def-naive
 
 > [!definition] First stage with experimental instruments (eq. 4, p. 14)
-> $$\ln(\text{Spend}_{it})=\tilde\alpha_1\,\text{AdsOn}_{it}+\tilde\alpha_2\,\text{Post}_t+\tilde\alpha_3\,\text{Group}_i+\epsilon_{it}\qquad(4)$$
+> $$
+> \ln(\text{Spend}_{it})=\tilde\alpha_1\,\text{AdsOn}_{it}+\tilde\alpha_2\,\text{Post}_t+\tilde\alpha_3\,\text{Group}_i+\epsilon_{it}\qquad(4)
+> $$
 > 2SLS with $\text{AdsOn}_{it}$ as the excluded instrument (the DiD interaction; $\text{Post}$ and $\text{Group}$, or the FE, are included controls) and eq. (3) as the second stage. Estimated on the full experimental panel (23,730 DMA-days).
 ^def-first-stage
 
@@ -76,7 +80,9 @@ This note covers the paper's quantification of "the magnitude of the endogeneity
 
 > [!theorem] Why OLS is biased upward here (interpretation of §1, §4.1)
 > Write $\ln\text{Sales}_{it}=\alpha_1\ln\text{Spend}_{it}+u_{it}$, where $u_{it}$ contains purchase intent $I_{it}$. Under click pricing, $\ln\text{Spend}_{it}=\pi\,\text{AdsOn}_{it}+\phi I_{it}+v_{it}$ with $\phi>0$ (people who intend to buy search and click). Then
-> $$\text{plim}\,\hat\alpha_1^{OLS}=\alpha_1+\frac{\text{Cov}(\ln\text{Spend},u)}{\text{Var}(\ln\text{Spend})}>\alpha_1 .$$
+> $$
+> \text{plim}\,\hat\alpha_1^{OLS}=\alpha_1+\frac{\text{Cov}(\ln\text{Spend},u)}{\text{Var}(\ln\text{Spend})}>\alpha_1 .
+> $$
 > DMA and date FE remove the parts of $I_{it}$ that are constant within DMA or common across DMAs on a given day (market size, seasonality), which takes 0.885 to 0.126. They cannot remove DMA-day variation in intent, which still drives clicks. $\text{AdsOn}$ is randomized (up to the stratification) and affects sales only through spend/ad presence, so the IV is consistent: $\text{plim}\,\hat\alpha_1^{IV}=\alpha_1$.
 ^thm-ols-bias
 

@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature: Otis et al. 1978; Seber 1982; 
 source_location: "n/a (synthesis; cross-checked against Barker 2018 Sec. 2, Aleshin-Guendel 2020 Sec. 1-2, Silverman 2020 Sec. 3)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Counting the Unobserved/Concept Notes - Counting the Unobserved (no raw source)"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Barker 2018 - N-Mixture Model and the Capture-Recapture View]]"
 used_by:

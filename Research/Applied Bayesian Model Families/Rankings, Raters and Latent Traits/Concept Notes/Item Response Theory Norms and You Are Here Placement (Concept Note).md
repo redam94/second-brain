@@ -35,7 +35,9 @@ Motivating dataset in E116: Wordbank CDI Words & Sentences (American English; Fr
 
 > [!definition] Marginal likelihood of a person with ability integrated out
 > For respondent $p$ with responses $y_{pi}$ and 2PL probabilities $\psi_{pi}=\text{logistic}(\alpha_i(\theta_p+\xi_i))$, with $\theta_p\sim N(\mu_{a(p)},\sigma_\theta^2)$ (location depending on age $a(p)$):
-> $$p(y_p\mid\xi,\alpha,\mu,\sigma_\theta)=\int\prod_i\psi_{pi}^{y_{pi}}(1-\psi_{pi})^{1-y_{pi}}\;N(\theta\mid\mu_{a(p)},\sigma_\theta^2)\,d\theta.$$
+> $$
+> p(y_p\mid\xi,\alpha,\mu,\sigma_\theta)=\int\prod_i\psi_{pi}^{y_{pi}}(1-\psi_{pi})^{1-y_{pi}}\;N(\theta\mid\mu_{a(p)},\sigma_\theta^2)\,d\theta.
+> $$
 > ^def-marginal-lik
 
 **Quadrature.** Approximate with Gauss-Hermite nodes $\theta_k=\mu+\sigma_\theta z_k$ with weights $w_k$. A fixed grid is cheap but loses accuracy for respondents far from the prior mean (extreme scores); *adaptive* Gauss-Hermite recentres and rescales nodes at each respondent's posterior mode and curvature, giving accurate integrals with fewer nodes. Items with all-correct or all-wrong patterns need care (the likelihood is monotone in $\theta$).

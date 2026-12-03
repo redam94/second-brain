@@ -16,7 +16,7 @@ depends_on:
   - "[[Hilbert Space Gaussian Processes]]"
   - "[[Multi-Armed Bandits and Thompson Sampling - Overview]]"
 used_by:
-  - "[[Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
+  - "[[Research/Applied Bayesian Model Families/Decisions and Value of Information/Concept Notes - Value of Information and Adaptive Decisions/_Index|Index for this source]]"
 aliases:
   - Adaptive survey on a noisy belief
   - Acting on a noisy belief

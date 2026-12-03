@@ -38,9 +38,13 @@ aliases:
 
 > [!theorem] Conditional independence and posterior (Eqs. 4-7)
 > Given $\mathbf b_i$ and $\theta$, longitudinal and event processes are independent and longitudinal measurements are mutually independent: $p(\mathbf y_i,T_i,\delta_i\mid\mathbf b_i,\theta)=p(\mathbf y_i\mid\mathbf b_i,\theta)\,p(T_i,\delta_i\mid\mathbf b_i,\theta)$ and $p(\mathbf y_i\mid\mathbf b_i,\theta)=\prod_lp(y_{il}\mid\mathbf b_i,\theta)$. Hence
-> $$p(\theta,\mathbf b)\propto\prod_{i=1}^n\Big\{\prod_{l=1}^{n_i}p(y_{il}\mid\mathbf b_i,\theta)\Big\}p(T_i,\delta_i\mid\mathbf b_i,\theta)\,p(\mathbf b_i\mid\theta)\,p(\theta),$$
+> $$
+> p(\theta,\mathbf b)\propto\prod_{i=1}^n\Big\{\prod_{l=1}^{n_i}p(y_{il}\mid\mathbf b_i,\theta)\Big\}p(T_i,\delta_i\mid\mathbf b_i,\theta)\,p(\mathbf b_i\mid\theta)\,p(\theta),
+> $$
 > with the exponential-family density $p(y_{il}\mid\mathbf b_i,\theta)=\exp\{[y_{il}\psi_{il}(\mathbf b_i)-c(\psi_{il}(\mathbf b_i))]/a(\varphi)-d(y_{il},\varphi)\}$ and the survival part
-> $$p(T_i,\delta_i\mid\mathbf b_i,\theta)=h_i(T_i\mid H_i(T_i))^{\delta_i}\exp\Big\{-\int_0^{T_i}h_i(s\mid H_i(s))\,ds\Big\},\qquad S_i(t)=\exp\Big\{-\int_0^th_0(s)\exp[\boldsymbol\gamma^\top\mathbf w_i(t)+f\{H_i(s),\boldsymbol\alpha\}]ds\Big\}\ \text{(Eq. 7)}.$$
+> $$
+> p(T_i,\delta_i\mid\mathbf b_i,\theta)=h_i(T_i\mid H_i(T_i))^{\delta_i}\exp\Big\{-\int_0^{T_i}h_i(s\mid H_i(s))\,ds\Big\},\qquad S_i(t)=\exp\Big\{-\int_0^th_0(s)\exp[\boldsymbol\gamma^\top\mathbf w_i(t)+f\{H_i(s),\boldsymbol\alpha\}]ds\Big\}\ \text{(Eq. 7)}.
+> $$
 > The integral requires numerical quadrature (Gauss-Kronrod, Gauss-Legendre).
 ^thm-posterior
 

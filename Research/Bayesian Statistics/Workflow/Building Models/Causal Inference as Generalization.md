@@ -92,8 +92,12 @@ aliases:
 >
 > **The analytic effects** (available here, but "in general, it is not always possible to estimate average
 > treatment effects using a simple formula, **but we can always do it using simulation**"):
-> $$E(y|x,z=1) - E(y|x,z=0) = b_3 + b_4 x$$
-> $$\text{SATE} = b_3 + b_4 \bar{x}, \qquad \text{PATE} = b_3 + b_4 \bar{\tilde{x}}$$
+> $$
+> E(y|x,z=1) - E(y|x,z=0) = b_3 + b_4 x
+> $$
+> $$
+> \text{SATE} = b_3 + b_4 \bar{x}, \qquad \text{PATE} = b_3 + b_4 \bar{\tilde{x}}
+> $$
 >
 > **Simulating the data** — $N = 200$, with $x$ uniform on $(0,10)$:
 > ```r

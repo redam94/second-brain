@@ -59,11 +59,15 @@ Each click event is characterized by five variables (Chapelle §3):
 | $E$ | elapsed time since the click |
 
 > [!definition] Core relations (Chapelle Eqs. 2–4)
-> $$Y = 0 \iff C = 0 \text{ or } E < D \qquad\qquad Y = 1 \implies C = 1$$
+> $$
+> Y = 0 \iff C = 0 \text{ or } E < D \qquad\qquad Y = 1 \implies C = 1
+> $$
 > i.e. "no conversion observed yet" means either the user will *never* convert, or the conversion just hasn't had time to happen. If a conversion **has** occurred, $C$ is trivially resolved to 1.
 >
 > The only independence assumption needed is that $(C,D)\perp E \mid X$:
-> $$\Pr(C, D \mid X, E) = \Pr(C, D\mid X)$$
+> $$
+> \Pr(C, D \mid X, E) = \Pr(C, D\mid X)
+> $$
 > (elapsed time only affects whether the conversion has been *observed* yet, not the underlying propensity/delay).
 ^def-dfm-variables
 
@@ -74,8 +78,12 @@ This is a direct generalization of [[Survival Analysis|classical right-censoring
 Two generalized linear models are fit jointly:
 
 > [!definition] Definition: Conversion classifier and delay model (Chapelle Eq. 5)
-> $$\Pr(C=1\mid X=x) = p(x) = \frac{1}{1+\exp(-\mathbf{w}_c\cdot x)} \qquad\text{(logistic regression)}$$
-> $$\Pr(D=d \mid X=x, C=1) = \lambda(x)\exp(-\lambda(x) d), \qquad \lambda(x) = \exp(\mathbf{w}_d\cdot x) \qquad\text{(exponential hazard)}$$
+> $$
+> \Pr(C=1\mid X=x) = p(x) = \frac{1}{1+\exp(-\mathbf{w}_c\cdot x)} \qquad\text{(logistic regression)}
+> $$
+> $$
+> \Pr(D=d \mid X=x, C=1) = \lambda(x)\exp(-\lambda(x) d), \qquad \lambda(x) = \exp(\mathbf{w}_d\cdot x) \qquad\text{(exponential hazard)}
+> $$
 > $\lambda(x)$ is the **hazard function** of survival analysis, feature-dependent via a log-linear parametrization that guarantees $\lambda(x) > 0$. Other delay distributions (Weibull, Gamma, Log-Normal) are possible, but exponential fits the empirical Criteo delay distributions well (Fig. 5, §6.2), aside from some short/long-delay mismatch consistent with a mixture of a short and a long timescale.
 ^def-dfm-joint-model
 
@@ -83,9 +91,13 @@ Two generalized linear models are fit jointly:
 
 > [!theorem] Theorem: Delayed-feedback likelihood (Chapelle Eqs. 6, 8–9)
 > **Observed conversion** ($y_i=1$, with observed delay $d_i$):
-> $$\Pr(Y=1, D=d_i\mid X=x_i, E=e_i) = \lambda(x_i)\exp(-\lambda(x_i)d_i)\, p(x_i)$$
+> $$
+> \Pr(Y=1, D=d_i\mid X=x_i, E=e_i) = \lambda(x_i)\exp(-\lambda(x_i)d_i)\, p(x_i)
+> $$
 > **No conversion observed yet** ($y_i=0$, elapsed time $e_i$) — obtained via the law of total probability over $C$, using $\Pr(D>E\mid C=1,X,E)=\int_{e_i}^\infty \lambda(x)e^{-\lambda(x)t}\,dt = \exp(-\lambda(x_i)e_i)$:
-> $$\Pr(Y=0\mid X=x_i, E=e_i) = \underbrace{1-p(x_i)}_{\text{never converts}} + \underbrace{p(x_i)\exp(-\lambda(x_i)e_i)}_{\text{will convert, but }D>e_i\text{ (censored)}}$$
+> $$
+> \Pr(Y=0\mid X=x_i, E=e_i) = \underbrace{1-p(x_i)}_{\text{never converts}} + \underbrace{p(x_i)\exp(-\lambda(x_i)e_i)}_{\text{will convert, but }D>e_i\text{ (censored)}}
+> $$
 > This single expression is the crux of the method: it is a **mixture** of "true negative" and "positive-but-censored," weighted by the classifier's own $p(x_i)$ and the delay survival function $\exp(-\lambda(x_i)e_i)$ evaluated at the elapsed time. It correctly discounts the "certainly a negative" interpretation as $e_i$ grows relative to the predicted mean delay $\lambda(x_i)^{-1}$.
 ^thm-dfm-likelihood
 

@@ -34,7 +34,9 @@ GLMs model $E(y)$ through a link and treat dispersion as constant or mean-tied. 
 
 > [!definition] GAMLSS model (Eq. 1)
 > Independent $y_i$ ($i=1,\dots,n$) have density $f(y_i\mid\boldsymbol\theta_i)$ with $\boldsymbol\theta_i=(\theta_{1i},\theta_{2i},\theta_{3i},\theta_{4i})=(\mu_i,\sigma_i,\nu_i,\tau_i)$. For $k=1,\dots,4$, with monotone known links $g_k(\cdot)$,
-> $$g_k(\boldsymbol\theta_k)=\boldsymbol\eta_k=\mathbf X_k\boldsymbol\beta_k+\sum_{j=1}^{J_k}\mathbf Z_{jk}\boldsymbol\gamma_{jk}$$
+> $$
+> g_k(\boldsymbol\theta_k)=\boldsymbol\eta_k=\mathbf X_k\boldsymbol\beta_k+\sum_{j=1}^{J_k}\mathbf Z_{jk}\boldsymbol\gamma_{jk}
+> $$
 > where $\mathbf X_k$ is a known $n\times J_k'$ design matrix, $\boldsymbol\beta_k$ the linear coefficients, $\mathbf Z_{jk}$ known $n\times q_{jk}$ design matrices, and $\boldsymbol\gamma_{jk}\sim N_{q_{jk}}(\mathbf 0,\mathbf G_{jk}^{-1})$ with $\mathbf G_{jk}=\mathbf G_{jk}(\boldsymbol\lambda_{jk})$ a (generalised-inverse) symmetric precision matrix depending on hyperparameters $\boldsymbol\lambda_{jk}$. If $\mathbf G_{jk}$ is singular, $\boldsymbol\gamma_{jk}$ has improper density $\propto\exp(-\tfrac12\boldsymbol\gamma_{jk}^\top\mathbf G_{jk}\boldsymbol\gamma_{jk})$.
 ^def-gamlss
 
@@ -49,7 +51,9 @@ The first two parameters are conventionally location ($\mu$) and scale ($\sigma$
 
 > [!definition] Penalized log-likelihood (Eq. 6)
 > For fixed hyperparameters $\lambda_{jk}$, the $\boldsymbol\beta_k,\boldsymbol\gamma_{jk}$ maximise
-> $$\ell_p=\ell-\tfrac12\sum_{k=1}^{p}\sum_{j=1}^{J_k}\lambda_{jk}\,\boldsymbol\gamma_{jk}^\top\mathbf G_{jk}\boldsymbol\gamma_{jk},\qquad \ell=\sum_{i=1}^n\log f(y_i\mid\boldsymbol\theta_i).$$
+> $$
+> \ell_p=\ell-\tfrac12\sum_{k=1}^{p}\sum_{j=1}^{J_k}\lambda_{jk}\,\boldsymbol\gamma_{jk}^\top\mathbf G_{jk}\boldsymbol\gamma_{jk},\qquad \ell=\sum_{i=1}^n\log f(y_i\mid\boldsymbol\theta_i).
+> $$
 > For parametric models $\ell_p=\ell$.
 ^def-penalized-likelihood
 

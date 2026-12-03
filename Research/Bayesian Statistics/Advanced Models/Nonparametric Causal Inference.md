@@ -13,7 +13,7 @@ aliases:
 date_ingested: 2026-04-09
 folder: "Bayesian Statistics/Advanced Models"
 source: "[[raw/Bayesian Non-parametric Causal Inference]]"
-doc_type: concept
+doc_type: tutorial
 source_location: "raw/Bayesian Non-parametric Causal Inference"
 depends_on:
   - "[[Nonparametric Models Overview]]"
@@ -71,9 +71,13 @@ X_ctrl  = X.copy(); X_ctrl["T"]  = 0
 
 ### Treatment Effect Estimation
 
-$$\widehat{\text{ATE}} = \frac{1}{n}\sum_{i=1}^n \left[\hat{Y}(X_i, T=1) - \hat{Y}(X_i, T=0)\right]$$
+$$
+\widehat{\text{ATE}} = \frac{1}{n}\sum_{i=1}^n \left[\hat{Y}(X_i, T=1) - \hat{Y}(X_i, T=0)\right]
+$$
 
-$$\widehat{\text{ATT}} = \frac{1}{\sum T_i}\sum_{i: T_i=1} \left[\hat{Y}(X_i, T=1) - \hat{Y}(X_i, T=0)\right]$$
+$$
+\widehat{\text{ATT}} = \frac{1}{\sum T_i}\sum_{i: T_i=1} \left[\hat{Y}(X_i, T=1) - \hat{Y}(X_i, T=0)\right]
+$$
 
 Because BART is Bayesian, these estimates come with full posterior distributions.
 

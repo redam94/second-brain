@@ -57,7 +57,9 @@ aliases:
 
 *Regression anatomy* says any multivariate coefficient is a bivariate one after partialling out the other regressors, $\beta_k=\operatorname{Cov}(Y_i,\tilde x_{ki})/V(\tilde x_{ki})$ ([[Regression and the CEF]]). The OVB formula says what happens to the treatment coefficient when a covariate $A$ is left out ([[Omitted Variables Bias]]):
 
-$$\rho^{s}=\rho^{l}+\gamma^{l}\,\delta_{As}$$
+$$
+\rho^{s}=\rho^{l}+\gamma^{l}\,\delta_{As}
+$$
 
 where $\gamma^l$ is the covariate's association with the outcome and $\delta_{As}$ the coefficient from regressing the covariate on treatment. The formula is *mechanical* — it holds for any pair of nested regressions.
 

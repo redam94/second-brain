@@ -34,7 +34,9 @@ In full generality a PCC can represent almost any continuous multivariate distri
 
 > [!definition] The simplifying assumption (simplified PCC)
 > For every edge with conditioned pair $\{j(e),k(e)\}$ and conditioning set $D(e)$, the pair-copula
-> $$ c_{j(e),k(e)\mid D(e)}\big(F(x_{j(e)}\mid \mathbf{x}_{D(e)}),\,F(x_{k(e)}\mid \mathbf{x}_{D(e)})\big) $$
+> $$
+> c_{j(e),k(e)\mid D(e)}\big(F(x_{j(e)}\mid \mathbf{x}_{D(e)}),\,F(x_{k(e)}\mid \mathbf{x}_{D(e)})\big)
+> $$
 > is assumed **independent of the conditioning value** $\mathbf{x}_{D(e)}$ except through its two arguments $F(x_{j(e)}\mid \mathbf{x}_{D(e)})$ and $F(x_{k(e)}\mid \mathbf{x}_{D(e)})$. Equivalently, the conditional copula's family and parameters do **not vary** with $\mathbf{x}_{D(e)}$. The resulting model is the **simplified PCC**. ^def
 
 > [!definition] Pros
@@ -60,4 +62,4 @@ In full generality a PCC can represent almost any continuous multivariate distri
 ## See Also
 
 - [[Vine Copulas - Overview]]
-- [[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]
+- [[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]

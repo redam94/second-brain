@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Simpson 2016 - LGCP Likelihood and the Lattice Approximation]]"
 used_by:
-  - "[[Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]]"
 aliases:
   - "Going off grid"
   - "Simpson Illian Lindgren Sorbye Rue 2016"
@@ -58,4 +58,4 @@ Worked in [[Simpson 2016 - Examples BCI Sampling Effort and Ocean]] and [[Simpso
 - Existing vault: [[Hilbert Space Gaussian Processes]] (the basis route used in PyMC E07/E86), [[Gaussian Process Regression]], [[Spatial Models - BYM]], [[Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes - Overview]] (contrast: history-dependent intensity).
 
 ## See Also
-[[Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Simpson 2016 - Going Off Grid LGCP Inference/_Index|Simpson 2016 - Going Off Grid LGCP Inference]]

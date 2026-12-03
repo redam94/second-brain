@@ -38,26 +38,36 @@ Procedure used for every estimator in the paper:
 
 > [!theorem] Theorem 1 (estimator risk; generalisation of Strawderman et al. 2003, Thm 3.1)
 > Let $Z\sim N(\theta,\Sigma)$ with $\Sigma=\text{diag}(\sigma_1^2,\dots,\sigma_K^2)$, $Y$ a random vector, $D=\frac1K\text{diag}(d_1,\dots,d_K)$, $L(\theta,v)=(v-\theta)^TD(v-\theta)$ and $\kappa(Z,Y)=Z+\Sigma g(Z,Y)$ with $g$ differentiable in $Z$ and $E\|g\|^2<\infty$. Then
-> $$R(\theta,\kappa)=\text{Tr}(\Sigma D)+E\left[\sum_k\sigma_k^4D_{kk}\left(g_k^2(Z,Y)+2\frac{\partial g_k(Z,Y)}{\partial Z_k}\right)\right],\qquad D_{kk}=d_k/K.$$
+> $$
+> R(\theta,\kappa)=\text{Tr}(\Sigma D)+E\left[\sum_k\sigma_k^4D_{kk}\left(g_k^2(Z,Y)+2\frac{\partial g_k(Z,Y)}{\partial Z_k}\right)\right],\qquad D_{kk}=d_k/K.
+> $$
 ^thm-risk
 
 *Proof.* Fix $Y=y$ and apply Theorem 3.1 of Strawderman et al. (2003) to $g^{(y)}(Z)=g(Z,y)$; then use the tower rule, $E[R(\theta,\kappa(Z,Y))]=E[E(R(\theta,\kappa(Z,y))|Y=y)]$. (In the paper the $1/K$ is displayed outside; it is absorbed into $D$ here.)
 
 Dropping the expectation gives the **generalised Stein unbiased risk estimate**
-$$\text{URE}(\theta,\kappa(Z,Y))=\text{Tr}(\Sigma D)+\sum_k\sigma_k^4D_{kk}\left(g_k^2+2\,\partial g_k/\partial Z_k\right).$$
+$$
+\text{URE}(\theta,\kappa(Z,Y))=\text{Tr}(\Sigma D)+\sum_k\sigma_k^4D_{kk}\left(g_k^2+2\,\partial g_k/\partial Z_k\right).
+$$
 
 ### The estimator $\kappa_1$ (common shrinkage, Sec. 4.2)
 Structure: $\kappa(\lambda,\hat\tau_r,\hat\tau_o)=\hat\tau_r-\lambda(\hat\tau_r-\hat\tau_o)$. For fixed $\lambda$ (Eq. 1):
-$$\text{URE}=\text{Tr}(\Sigma_rD)+\lambda^2(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)-2\lambda\text{Tr}(\Sigma_rD).$$
+$$
+\text{URE}=\text{Tr}(\Sigma_rD)+\lambda^2(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)-2\lambda\text{Tr}(\Sigma_rD).
+$$
 Strictly convex in $\lambda$ if $\hat\tau_r\neq\hat\tau_o$; minimiser
 
 > [!definition] $\kappa_1$ and $\kappa_{1+}$
-> $$\lambda_1^{URE}=\frac{\text{Tr}(\Sigma_rD)}{(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)},\qquad\kappa_1=\hat\tau_r-\lambda_1^{URE}(\hat\tau_r-\hat\tau_o),\qquad\kappa_{1+}=\hat\tau_o+\left(1-\lambda_1^{URE}\right)_+(\hat\tau_r-\hat\tau_o)$$
+> $$
+> \lambda_1^{URE}=\frac{\text{Tr}(\Sigma_rD)}{(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)},\qquad\kappa_1=\hat\tau_r-\lambda_1^{URE}(\hat\tau_r-\hat\tau_o),\qquad\kappa_{1+}=\hat\tau_o+\left(1-\lambda_1^{URE}\right)_+(\hat\tau_r-\hat\tau_o)
+> $$
 > (the positive part keeps the weight on $\hat\tau_r$ between 0 and 1, i.e. $\lambda\le1$: Baranchik 1964). $\kappa_1$ generalises Green & Strawderman (1991) to the heteroscedastic, weighted-loss case.
 ^def-kappa1
 
 **Oracle.** The weighted-MSE-optimal shrinkage factor is
-$$\lambda_{opt}=\frac{\text{Tr}(\Sigma_rD)}{\text{Tr}(\Sigma_rD)+\text{Tr}(\Sigma_oD)+\xi^TD^2\xi}.$$
+$$
+\lambda_{opt}=\frac{\text{Tr}(\Sigma_rD)}{\text{Tr}(\Sigma_rD)+\text{Tr}(\Sigma_oD)+\xi^TD^2\xi}.
+$$
 The denominator cannot be estimated because $\xi$ is unknown, but it equals $E[(\hat\tau_o-\hat\tau_r)^TD(\hat\tau_o-\hat\tau_r)]$, so $\kappa_1$ substitutes that "best guess". Interpretation: the weight moved from $\hat\tau_r$ toward $\hat\tau_o$ is the RCT variance share of total discrepancy.
 
 > [!theorem] Lemma 1 (testable dominance)
@@ -78,9 +88,13 @@ Remark: the condition forces $K\ge4$ at least (the paper says this is at least t
 
 ### Corrected version $\kappa_1^*$ (optional step 3)
 Because $\lambda_1^{URE}$ is estimated from the data, the risk of $\kappa_1$ is not the URE at fixed $\lambda$; one should shrink by less. Scale by $a$:
-$$\text{URE}(\kappa(a\lambda_1^{URE}))=\text{Tr}(\Sigma_rD)+\frac{(a^2-2a)\text{Tr}(\Sigma_rD)^2}{\Delta^TD\Delta}+\frac{4a\,\text{Tr}(\Sigma_rD)\,\Delta^TD^2\Sigma_r\Delta}{(\Delta^TD\Delta)^2},$$
+$$
+\text{URE}(\kappa(a\lambda_1^{URE}))=\text{Tr}(\Sigma_rD)+\frac{(a^2-2a)\text{Tr}(\Sigma_rD)^2}{\Delta^TD\Delta}+\frac{4a\,\text{Tr}(\Sigma_rD)\,\Delta^TD^2\Sigma_r\Delta}{(\Delta^TD\Delta)^2},
+$$
 minimised at
-$$a_1^*=1-\frac{2\Delta^TD^2\Sigma_r\Delta}{\Delta^TD\Delta}\cdot\frac1{\text{Tr}(\Sigma_rD)},\qquad\kappa_1^*=\hat\tau_r-a_1^*\frac{\text{Tr}(\Sigma_rD)}{\Delta^TD\Delta}(\hat\tau_r-\hat\tau_o).$$
+$$
+a_1^*=1-\frac{2\Delta^TD^2\Sigma_r\Delta}{\Delta^TD\Delta}\cdot\frac1{\text{Tr}(\Sigma_rD)},\qquad\kappa_1^*=\hat\tau_r-a_1^*\frac{\text{Tr}(\Sigma_rD)}{\Delta^TD\Delta}(\hat\tau_r-\hat\tau_o).
+$$
 Iterating would continue "ad infinitum"; the paper stops after one step.
 
 > [!theorem] Lemma 2 ($\kappa_1^*$ vs $\kappa_1$)

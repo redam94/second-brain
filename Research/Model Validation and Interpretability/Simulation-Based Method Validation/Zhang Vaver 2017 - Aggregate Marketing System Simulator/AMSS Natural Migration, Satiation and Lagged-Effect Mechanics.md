@@ -45,7 +45,9 @@ mechanism behind the paper's lagged-effects experiment
 ([[AMSS MMM Evaluation - Simple Scenario and Lagged-Effects Study]]).
 
 Sets used throughout (App. B, Eqs. 8-9; App. C.1):
-$$\mathcal A=\{s:s_1=\text{in-market}\},\quad \mathcal B=\{s:s_2=\text{unsatiated}\},\quad \mathcal D=\{s:s_4=\text{favorable}\},\quad \mathcal E=\{s:s_5=\text{loyal}\}.$$
+$$
+\mathcal A=\{s:s_1=\text{in-market}\},\quad \mathcal B=\{s:s_2=\text{unsatiated}\},\quad \mathcal D=\{s:s_4=\text{favorable}\},\quad \mathcal E=\{s:s_5=\text{loyal}\}.
+$$
 
 ## Main Content
 
@@ -66,11 +68,17 @@ $$\mathcal A=\{s:s_1=\text{in-market}\},\quad \mathcal B=\{s:s_2=\text{unsatiate
 > **Case 1, $r_{t,1}<\rho_t$ (entry).** The affected population is $a_{t,1,s}=n_{t,1,s}\mathbf 1_{\mathcal S\setminus\mathcal A}(s)$.
 > Entrants keep every dimension except market and, if unsatiated, activity. They land in activity state $j$ with a
 > modeler-specified probability $\gamma_j$, where $\sum_{j\in S_3}\gamma_j=1$. Satiated entrants must stay inactive. Define
-> $$h^{(1)}_j(s)=\begin{cases}(\text{in-market},s_2,j,s_4,s_5,s_6)^\top & s\in\mathcal B\\(\text{in-market},s_2,\text{inactive},s_4,s_5,s_6)^\top & \text{otherwise}\end{cases}\tag{10}$$
-> $$q^{(t,1)}_{s,s'}=\frac{1-\rho_t}{1-r_{t,1}}\mathbf 1_{\{s\}}(s')+\sum_{j\in S_3}\gamma_j\,\frac{\rho_t-r_{t,1}}{1-r_{t,1}}\,\mathbf 1_{\{h^{(1)}_j(s)\}}(s').$$
+> $$
+> h^{(1)}_j(s)=\begin{cases}(\text{in-market},s_2,j,s_4,s_5,s_6)^\top & s\in\mathcal B\\(\text{in-market},s_2,\text{inactive},s_4,s_5,s_6)^\top & \text{otherwise}\end{cases}\tag{10}
+> $$
+> $$
+> q^{(t,1)}_{s,s'}=\frac{1-\rho_t}{1-r_{t,1}}\mathbf 1_{\{s\}}(s')+\sum_{j\in S_3}\gamma_j\,\frac{\rho_t-r_{t,1}}{1-r_{t,1}}\,\mathbf 1_{\{h^{(1)}_j(s)\}}(s').
+> $$
 > **Case 2, $r_{t,1}>\rho_t$ (exit).** The affected population is $a_{t,1,s}=n_{t,1,s}\mathbf 1_{\mathcal A}(s)$. Leavers
 > also become inactive: $h^{(1)-1}_{s_3}(s)=(\text{out-of-market},s_2,\text{inactive},s_4,s_5,s_6)^\top$, and
-> $$q^{(t,1)}_{s,s'}=\frac{\rho_t}{r_{t,1}}\mathbf 1_{\{s\}}(s')+\frac{r_{t,1}-\rho_t}{r_{t,1}}\mathbf 1_{\{h^{(1)-1}_{s_3}(s)\}}(s').$$
+> $$
+> q^{(t,1)}_{s,s'}=\frac{\rho_t}{r_{t,1}}\mathbf 1_{\{s\}}(s')+\frac{r_{t,1}-\rho_t}{r_{t,1}}\mathbf 1_{\{h^{(1)-1}_{s_3}(s)\}}(s').
+> $$
 > Migrations are then drawn by Eq. 1 and applied by Eq. 2.
 ^def-amss-market-matrices
 
@@ -83,9 +91,13 @@ to competitor strength $\gamma_{t,s}$ in the sales event.
 > Purchasers become satiated in the sales event. At $k=2$ each satiated person de-satiates with probability $\lambda$
 > (the **de-satiation rate**). The affected population is $a_{t,2,s}=n_{t,2,s}\mathbf 1_{\mathcal S\setminus\mathcal B}(s)$.
 > In-market de-satiators also redraw their activity state from $\gamma_j$, the same distribution as in B.1. With
-> $$h^{(2)}_j(s)=\begin{cases}(s_1,\text{unsatiated},j,s_4,s_5,s_6)^\top & s\in\mathcal A\\(s_1,\text{unsatiated},\text{inactive},s_4,s_5,s_6)^\top&\text{otherwise}\end{cases}\tag{11}$$
+> $$
+> h^{(2)}_j(s)=\begin{cases}(s_1,\text{unsatiated},j,s_4,s_5,s_6)^\top & s\in\mathcal A\\(s_1,\text{unsatiated},\text{inactive},s_4,s_5,s_6)^\top&\text{otherwise}\end{cases}\tag{11}
+> $$
 > the transition probabilities are
-> $$q^{(t,2)}_{s,s'}=(1-\lambda)\mathbf 1_{\{s\}}(s')+\lambda\sum_{j\in S_3}\gamma_j\mathbf 1_{\{h^{(2)}_j(s)\}}(s').$$
+> $$
+> q^{(t,2)}_{s,s'}=(1-\lambda)\mathbf 1_{\{s\}}(s')+\lambda\sum_{j\in S_3}\gamma_j\mathbf 1_{\{h^{(2)}_j(s)\}}(s').
+> $$
 > A small $\lambda$ means slow recovery, as with durables and travel. A large $\lambda$ means fast recovery, as with
 > perishables. Satiation lets AMSS reproduce **post-promotion sales dips** (p.10).
 ^def-amss-desatiation
@@ -98,7 +110,9 @@ to competitor strength $\gamma_{t,s}$ in the sales event.
 > $\mathcal Q^{(3)}=(\varrho_{i,j})_{S_3\times S_3}$ with $\sum_j\varrho_{i,j}=1$ gives the probability of moving from
 > activity state $i$ to $j$. Migration changes **only** dimension $l$. With $h_j(s)=(s_1,s_2,j,s_4,s_5,s_6)^\top$
 > (Eq. 12),
-> $$q^{(t,3)}_{s,s'}=\bigl(1-\varrho_{s_3,s'_3}\bigr)\mathbf 1_{\{s\}}(s')+\varrho_{s_3,s'_3}\mathbf 1_{\{h_{s'_3}(s)\}}(s').$$
+> $$
+> q^{(t,3)}_{s,s'}=\bigl(1-\varrho_{s_3,s'_3}\bigr)\mathbf 1_{\{s\}}(s')+\varrho_{s_3,s'_3}\mathbf 1_{\{h_{s'_3}(s)\}}(s').
+> $$
 > Favorability, loyalty and availability work the same way. Only the eligible origin sets differ:
 > - **favorability**: only switchers and competitor-loyal consumers ($\mathcal S\setminus\mathcal E$). "Ad exposure won't
 >   change the favorability state of an individual who is 'loyal'" (p.34);
@@ -115,7 +129,9 @@ distribution) and the **strength of the pull** back towards it, which is the mix
 > Let $C=\mathcal A\cap\mathcal B$, split by activity into $C_1$ (inactive), $C_2$ (exploratory) and $C_3$ (purchase),
 > and let $n=(n_{t,3,C_1},n_{t,3,C_2},n_{t,3,C_3})^\top$. A natural-migration matrix brings **any** distribution back
 > to equilibrium $x$ in one step, so marketing-induced changes have **no lag**, iff it is row-identical:
-> $$\mathcal Q^{(3)\top}n=\|n\|\,x\ \ \forall n\iff\mathcal Q^{(3)}=(x,x,x)^\top .$$
+> $$
+> \mathcal Q^{(3)\top}n=\|n\|\,x\ \ \forall n\iff\mathcal Q^{(3)}=(x,x,x)^\top .
+> $$
 > Here $\|n\|$ is the total count (the $\ell_1$ norm). Example (Eq. 13): $Q_0$ with every row equal to $(0.50,0.30,0.20)$
 > gives $Q_0^\top n=\|n\|(0.50,0.30,0.20)^\top$.
 ^thm-amss-no-lag
@@ -126,9 +142,13 @@ states the equivalence without a proof; this argument fills it in.
 
 > [!theorem] Interpolated lag family (App. B.3.1, Eq. 14, p.35)
 > For $\alpha\in[0,1]$ let
-> $$Q_\alpha=(1-\alpha)Q_0+\alpha I_3.\tag{14}$$
+> $$
+> Q_\alpha=(1-\alpha)Q_0+\alpha I_3.\tag{14}
+> $$
 > Then for any segmentation $n$,
-> $$Q_\alpha^\top n=(1-\alpha)\|n\|x+\alpha n .$$
+> $$
+> Q_\alpha^\top n=(1-\alpha)\|n\|x+\alpha n .
+> $$
 > So $\alpha=0$ gives no lag, and $\alpha=1$ ($Q_1=I_3$) gives **permanent** effects, since $Q_1^\top n=n$: the
 > intervention's impact "propagates into all subsequent time intervals, until new marketing interventions change the
 > distribution once again" (p.35). For $\alpha\in(0,1)$, the deviation from equilibrium satisfies

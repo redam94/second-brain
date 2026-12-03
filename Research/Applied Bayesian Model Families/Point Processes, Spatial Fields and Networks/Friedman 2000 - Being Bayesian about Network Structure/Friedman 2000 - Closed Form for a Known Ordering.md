@@ -32,7 +32,9 @@ This is the core trick. Without an ordering, choosing $X_i$ as a parent of $X_j$
 
 > [!theorem] Marginal likelihood given an ordering (eq. 5-6)
 > Let $\mathcal U_{i,\prec}=\{U:U\prec X_i,|U|\le k\}$ (all members of $U$ precede $X_i$). Then
-> $$P(D\mid\prec)=\sum_{G\in\mathcal G_k}P(G\mid\prec)P(D\mid G)\ \propto\ \prod_{i=1}^n\ \sum_{U\in\mathcal U_{i,\prec}}p(X_i,U)\,\text{score}(X_i,U\mid D).$$
+> $$
+> P(D\mid\prec)=\sum_{G\in\mathcal G_k}P(G\mid\prec)P(D\mid G)\ \propto\ \prod_{i=1}^n\ \sum_{U\in\mathcal U_{i,\prec}}p(X_i,U)\,\text{score}(X_i,U\mid D).
+> $$
 > Number of allowed families per node is at most $\binom nk\le n^k$, so the cost is at most $n\cdot n^k=n^{k+1}$ score evaluations.
 
 ^thm-order-marginal-likelihood

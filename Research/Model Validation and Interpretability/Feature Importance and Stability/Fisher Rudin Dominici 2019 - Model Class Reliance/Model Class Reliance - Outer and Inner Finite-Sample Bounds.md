@@ -62,10 +62,16 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!theorem] Theorem 4: "Outer" MCR bounds (pp. 12-13, Eqs 4.2-4.3)
 > Given $\epsilon\ge 0$, let $f_{+,\epsilon}\in\arg\max_{\mathcal R(\epsilon)}MR(f)$ and $f_{-,\epsilon}\in\arg\min_{\mathcal R(\epsilon)}MR(f)$. If $f_{+,\epsilon}$ and $f_{-,\epsilon}$ satisfy **Assumptions 1, 2 and 3**, then
-> $$\mathbb P\Big(MCR_+(\epsilon)>\widehat{MCR}_+(\epsilon_{\text{out}})+\mathcal Q_{\text{out}}\Big)\le\delta,\qquad(4.2)$$
-> $$\mathbb P\Big(MCR_-(\epsilon)<\widehat{MCR}_-(\epsilon_{\text{out}})-\mathcal Q_{\text{out}}\Big)\le\delta,\qquad(4.3)$$
+> $$
+> \mathbb P\Big(MCR_+(\epsilon)>\widehat{MCR}_+(\epsilon_{\text{out}})+\mathcal Q_{\text{out}}\Big)\le\delta,\qquad(4.2)
+> $$
+> $$
+> \mathbb P\Big(MCR_-(\epsilon)<\widehat{MCR}_-(\epsilon_{\text{out}})-\mathcal Q_{\text{out}}\Big)\le\delta,\qquad(4.3)
+> $$
 > where
-> $$\epsilon_{\text{out}}:=\epsilon+2B_{\text{ref}}\sqrt{\frac{\log(3\delta^{-1})}{2n}},\qquad \mathcal Q_{\text{out}}:=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-B_{\text{ind}}\sqrt{\frac{\log(6\delta^{-1})}{n}}}{b_{\text{orig}}+B_{\text{ind}}\sqrt{\frac{\log(6\delta^{-1})}{2n}}}.$$
+> $$
+> \epsilon_{\text{out}}:=\epsilon+2B_{\text{ref}}\sqrt{\frac{\log(3\delta^{-1})}{2n}},\qquad \mathcal Q_{\text{out}}:=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-B_{\text{ind}}\sqrt{\frac{\log(6\delta^{-1})}{n}}}{b_{\text{orig}}+B_{\text{ind}}\sqrt{\frac{\log(6\delta^{-1})}{2n}}}.
+> $$
 > As $n\to\infty$, $\epsilon_{\text{out}}\to\epsilon$ and $\mathcal Q_{\text{out}}\to 0$.
 >
 > **Practical reading.** If $\widehat{MCR}_+(\epsilon)\approx\widehat{MCR}_+(\epsilon_{\text{out}})$, the empirical $\widehat{MCR}_+(\epsilon)$ is unlikely to substantially *underestimate* $MCR_+(\epsilon)$. Symmetrically, $\widehat{MCR}_-(\epsilon)$ is unlikely to substantially overestimate $MCR_-(\epsilon)$.
@@ -92,7 +98,9 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!theorem] Lemma 24: Transforming bounds on losses into bounds on ratios and differences (App B.2, pp. 49-51)
 > Let $X,Z,\mu_X,\mu_Z,k_X,k_Z\in\mathbb R$ satisfy $|Z-\mu_Z|\le k_Z$ and $|X-\mu_X|\le k_X$. Then $|(Z-X)-(\mu_Z-\mu_X)|\le q_{\text{difference}}(k_Z,k_X):=k_Z+k_X$ (B.5-B.6). If moreover $0<b_{\text{orig}}\le X,\mu_X$ and $Z,\mu_Z\le B_{\text{switch}}<\infty$, then
-> $$\Big|\frac{Z}{X}-\frac{\mu_Z}{\mu_X}\Big|\le q_{\text{ratio}}(k_Z,k_X):=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-k_Z}{b_{\text{orig}}+k_X}.\qquad(B.7\text{-}B.8)$$
+> $$
+> \Big|\frac{Z}{X}-\frac{\mu_Z}{\mu_X}\Big|\le q_{\text{ratio}}(k_Z,k_X):=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-k_Z}{b_{\text{orig}}+k_X}.\qquad(B.7\text{-}B.8)
+> $$
 > **Proof idea** (full derivation with B.9 and all four partial derivatives: [[Model Class Reliance - Appendix B Proofs of the Finite-Sample Bounds#^proof-lem-24]]). Both ratios lie in $[(A_Z-d_Z)/(a_X+d_X),\,A_Z/a_X]$, where $A_Z=\max(Z,\mu_Z)$, $a_X=\min(X,\mu_X)$, $d_Z=|Z-\mu_Z|$ and $d_X=|X-\mu_X|$. The width of this interval increases in $A_Z$, $d_Z$ and $d_X$ and decreases in $a_X$ (sign of partial derivatives), so it is maximized at the extreme constants.
 ^lem-24
 
@@ -100,23 +108,37 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!definition] Definition: $r$-margin-expectation-cover and covering number (Eq 4.4, p. 14)
 > A set of functions $\mathcal G_r$ is an **$r$-margin-expectation-cover** if for any $f\in\mathcal F$ and **any distribution $D$** there is $g\in\mathcal G_r$ with
-> $$\mathbb E_{Z\sim D}|L(f,Z)-L(g,Z)|\le r.\qquad(4.4)$$
+> $$
+> \mathbb E_{Z\sim D}|L(f,Z)-L(g,Z)|\le r.\qquad(4.4)
+> $$
 > The **covering number** $\mathcal N(\mathcal F,r)$ is the size of the smallest such cover. Probabilities and expectations are with respect to the population unless subscripted, e.g. $\mathbb P_D$, $\mathbb E_{V\sim D}$.
 ^def-covering
 
 > [!theorem] Theorem 5: Uniform bound for $\widehat{MR}$ (p. 14, Eq 4.5)
 > Given $r>0$, if **Assumptions 1 and 3 hold for all $f\in\mathcal F$**, then
-> $$\mathbb P\Big[\sup_{f\in\mathcal F}\big|\widehat{MR}(f)-MR(f)\big|>q(\delta,r,n)\Big]\le\delta,$$
-> $$q(\delta,r,n):=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-\Big\{B_{\text{ind}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))}{n}}+2r\sqrt2\Big\}}{b_{\text{orig}}+\Big\{B_{\text{ind}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big\}}.\qquad(4.5)$$
+> $$
+> \mathbb P\Big[\sup_{f\in\mathcal F}\big|\widehat{MR}(f)-MR(f)\big|>q(\delta,r,n)\Big]\le\delta,
+> $$
+> $$
+> q(\delta,r,n):=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-\Big\{B_{\text{ind}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))}{n}}+2r\sqrt2\Big\}}{b_{\text{orig}}+\Big\{B_{\text{ind}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big\}}.\qquad(4.5)
+> $$
 > The bound can be made arbitrarily small by increasing $n$ and decreasing $r$. So a model can be trained *and* have its reliance estimated on the same data, without sample splitting.
 ^thm-5
 
 > [!theorem] Theorem 25: Uniform deviation bounds via covering number (App B.5.1, p. 55)
 > If **Assumptions 1, 2 and 3 hold for all $f\in\mathcal F$**, then for any $r>0$:
-> $$\mathbb P_D\Big[\sup_f|\hat e_{\text{orig}}(f)-e_{\text{orig}}(f)|>B_{\text{ind}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big]\le\delta\qquad(B.22)$$
-> $$\mathbb P_D\Big[\sup_f|\hat{\mathbb E}\tilde L(f,Z)-\mathbb E\tilde L(f,Z)|>2B_{\text{ref}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big]\le\delta\qquad(B.23)$$
-> $$\mathbb P_D\Big[\sup_f|\hat e_{\text{switch}}(f)-e_{\text{switch}}(f)|>B_{\text{ind}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{n}}+2r\Big]\le\delta\qquad(B.24)$$
-> $$\mathbb P\Big[\sup_f\text{|ratio error|}>\mathcal Q_4\Big]\le\delta,\qquad \mathbb P_D\Big[\sup_f|\{\hat e_{\text{switch}}-\hat e_{\text{orig}}\}-\{e_{\text{switch}}-e_{\text{orig}}\}|>\mathcal Q_{4,\text{difference}}\Big]\le\delta\qquad(B.25\text{-}B.26)$$
+> $$
+> \mathbb P_D\Big[\sup_f|\hat e_{\text{orig}}(f)-e_{\text{orig}}(f)|>B_{\text{ind}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big]\le\delta\qquad(B.22)
+> $$
+> $$
+> \mathbb P_D\Big[\sup_f|\hat{\mathbb E}\tilde L(f,Z)-\mathbb E\tilde L(f,Z)|>2B_{\text{ref}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}+2r\Big]\le\delta\qquad(B.23)
+> $$
+> $$
+> \mathbb P_D\Big[\sup_f|\hat e_{\text{switch}}(f)-e_{\text{switch}}(f)|>B_{\text{ind}}\sqrt{\tfrac{\log(2\delta^{-1}\mathcal N(\mathcal F,r))}{n}}+2r\Big]\le\delta\qquad(B.24)
+> $$
+> $$
+> \mathbb P\Big[\sup_f\text{|ratio error|}>\mathcal Q_4\Big]\le\delta,\qquad \mathbb P_D\Big[\sup_f|\{\hat e_{\text{switch}}-\hat e_{\text{orig}}\}-\{e_{\text{switch}}-e_{\text{orig}}\}|>\mathcal Q_{4,\text{difference}}\Big]\le\delta\qquad(B.25\text{-}B.26)
+> $$
 > with $\mathcal Q_4:=q_{\text{ratio}}\big(B_{\text{ind}}\sqrt{\log(4\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))/n}+2r\sqrt2,\ B_{\text{ind}}\sqrt{\log(4\delta^{-1}\mathcal N(\mathcal F,r))/2n}+2r\big)$, and $\mathcal Q_{4,\text{difference}}$ the same with $q_{\text{difference}}$ (B.27-B.28). B.26 does not need Assumption 3. (Eq B.25 is printed with the ratio $\hat e_{\text{orig}}/\hat e_{\text{switch}}$. Theorem 5, the ratio $\hat e_{\text{switch}}/\hat e_{\text{orig}}$, "follows directly" from it.)
 >
 > **Proof idea for B.22 (App B.5.2).** Let $D^\star$ be the uniform mixture of the population $D_p$ and the sample distribution $D_s$. For any $f$ pick $g\in\mathcal G_r$ with $\mathbb E_{D^\star}|L(g)-L(f)|\le r$. Then $|\hat{\mathbb E}L(f)-\mathbb EL(f)|\le|\hat{\mathbb E}L(g)-\mathbb EL(g)|+2r$. A union bound over the $\mathcal N(\mathcal F,r)$ cover elements and Hoeffding's inequality finish the proof. This is why the cover must work for *any* distribution: the cover is chosen against a data-dependent mixture.
@@ -128,9 +150,15 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!theorem] Theorem 6: "Inner" MCR bounds (p. 15, Eqs 4.6-4.7)
 > Given $\epsilon\ge0$ and $r>0$, if **Assumptions 1, 2 and 3 hold for all $f\in\mathcal F$**, then
-> $$\mathbb P\Big(MCR_+(\epsilon)<\widehat{MCR}_+(\epsilon_{\text{in}})-\mathcal Q_{\text{in}}\Big)\le\delta,\qquad(4.6)$$
-> $$\mathbb P\Big(MCR_-(\epsilon)>\widehat{MCR}_-(\epsilon_{\text{in}})+\mathcal Q_{\text{in}}\Big)\le\delta,\qquad(4.7)$$
-> $$\epsilon_{\text{in}}:=\epsilon-2B_{\text{ref}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}-2r,\qquad\mathcal Q_{\text{in}}:=q\!\left(\tfrac\delta2,r,n\right)\ \text{(Eq 4.5)}.$$
+> $$
+> \mathbb P\Big(MCR_+(\epsilon)<\widehat{MCR}_+(\epsilon_{\text{in}})-\mathcal Q_{\text{in}}\Big)\le\delta,\qquad(4.6)
+> $$
+> $$
+> \mathbb P\Big(MCR_-(\epsilon)>\widehat{MCR}_-(\epsilon_{\text{in}})+\mathcal Q_{\text{in}}\Big)\le\delta,\qquad(4.7)
+> $$
+> $$
+> \epsilon_{\text{in}}:=\epsilon-2B_{\text{ref}}\sqrt{\frac{\log(4\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}-2r,\qquad\mathcal Q_{\text{in}}:=q\!\left(\tfrac\delta2,r,n\right)\ \text{(Eq 4.5)}.
+> $$
 > This gives an interval *inside* $[MCR_-(\epsilon),MCR_+(\epsilon)]$ with high probability. The source (p. 15) says: if $\widehat{MCR}_+(\epsilon_{\text{in}})\approx\widehat{MCR}_+(\epsilon)$, the estimator is "unlikely ... to substantially underestimate" $MCR_+(\epsilon)$.
 >
 > > [!warning] Likely typo in the source: "underestimate" should be "overestimate"
@@ -158,8 +186,12 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!theorem] Corollary 22: Bound on best-in-class MR (App A.4, p. 45)
 > Let $f^\star\in\arg\min_{f\in\mathcal F}e_{\text{orig}}(f)$, with $f_{\pm,\epsilon}$ as in Theorem 4. If $f_{+,\epsilon}$ and $f_{-,\epsilon}$ satisfy **Assumptions 1, 2 and 3**, then
-> $$\mathbb P\Big\{MR(f^\star)\in\big[\widehat{MCR}_-(\epsilon_{\text{best}})-\mathcal Q_{\text{best}},\ \widehat{MCR}_+(\epsilon_{\text{best}})+\mathcal Q_{\text{best}}\big]\Big\}\ge1-\delta,$$
-> $$\epsilon_{\text{best}}:=2B_{\text{ref}}\sqrt{\frac{\log(6\delta^{-1})}{2n}},\qquad\mathcal Q_{\text{best}}:=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-B_{\text{ind}}\sqrt{\frac{\log(12\delta^{-1})}{n}}}{b_{\text{orig}}+B_{\text{ind}}\sqrt{\frac{\log(12\delta^{-1})}{2n}}}.$$
+> $$
+> \mathbb P\Big\{MR(f^\star)\in\big[\widehat{MCR}_-(\epsilon_{\text{best}})-\mathcal Q_{\text{best}},\ \widehat{MCR}_+(\epsilon_{\text{best}})+\mathcal Q_{\text{best}}\big]\Big\}\ge1-\delta,
+> $$
+> $$
+> \epsilon_{\text{best}}:=2B_{\text{ref}}\sqrt{\frac{\log(6\delta^{-1})}{2n}},\qquad\mathcal Q_{\text{best}}:=\frac{B_{\text{switch}}}{b_{\text{orig}}}-\frac{B_{\text{switch}}-B_{\text{ind}}\sqrt{\frac{\log(12\delta^{-1})}{n}}}{b_{\text{orig}}+B_{\text{ind}}\sqrt{\frac{\log(12\delta^{-1})}{2n}}}.
+> $$
 > Uniqueness of $f^\star$ is not required; the bounds hold simultaneously for all minimizers. If $E(Y\mid X_1,X_2)=f^\star$, this bounds the reliance of the true regression function, which Proposition 19 turns into a causal statement ([[Model Reliance, Causal Effects and Conditional Model Reliance#^thm-prop19]]).
 >
 > **Proof (App B.4, p. 54).** Apply Theorem 4 with $\epsilon=0$ and $\delta/2$ to each side, since $MR(f^\star)\in[MCR_-(0),MCR_+(0)]$, and take a union bound.
@@ -169,8 +201,12 @@ Let $b_{\text{orig}},B_{\text{ind}},B_{\text{ref}},B_{\text{switch}}\in\mathbb R
 
 > [!definition] Error terms for $MR_{\text{difference}}$ (App A.5, p. 46)
 > With $MR_{\text{difference}}=e_{\text{switch}}-e_{\text{orig}}$, Theorems 4 and 6 and Corollary 22 hold **without Assumption 3**, using
-> $$\mathcal Q_{\text{out,difference}}:=\Big(1+\tfrac1{\sqrt2}\Big)\sqrt{\tfrac{\log(6\delta^{-1})}{n}}\,B_{\text{ind}},\qquad \mathcal Q_{\text{best,difference}}:=\Big(1+\tfrac1{\sqrt2}\Big)\sqrt{\tfrac{\log(12\delta^{-1})}{n}}\,B_{\text{ind}},$$
-> $$\mathcal Q_{\text{in,difference}}:=B_{\text{ind}}\Big\{\sqrt{\tfrac{\log(8\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))}{n}}+\sqrt{\tfrac{\log(8\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}\Big\}+2r(\sqrt2+1).$$
+> $$
+> \mathcal Q_{\text{out,difference}}:=\Big(1+\tfrac1{\sqrt2}\Big)\sqrt{\tfrac{\log(6\delta^{-1})}{n}}\,B_{\text{ind}},\qquad \mathcal Q_{\text{best,difference}}:=\Big(1+\tfrac1{\sqrt2}\Big)\sqrt{\tfrac{\log(12\delta^{-1})}{n}}\,B_{\text{ind}},
+> $$
+> $$
+> \mathcal Q_{\text{in,difference}}:=B_{\text{ind}}\Big\{\sqrt{\tfrac{\log(8\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))}{n}}+\sqrt{\tfrac{\log(8\delta^{-1}\mathcal N(\mathcal F,r))}{2n}}\Big\}+2r(\sqrt2+1).
+> $$
 > $b_{\text{orig}}$ and $B_{\text{switch}}$ disappear.
 >
 > **Uniform bound for $MR_{\text{difference}}$ (Theorem 5 analogue).** Proved as Eq B.26 of Theorem 25 (App B.5.1, B.5.6): $\mathbb P_D[\sup_f|\{\hat e_{\text{switch}}-\hat e_{\text{orig}}\}-\{e_{\text{switch}}-e_{\text{orig}}\}|>\mathcal Q_{4,\text{difference}}]\le\delta$, with $\mathcal Q_{4,\text{difference}}=q_{\text{difference}}\big(B_{\text{ind}}\sqrt{\log(4\delta^{-1}\mathcal N(\mathcal F,r\sqrt2))/n}+2r\sqrt2,\ B_{\text{ind}}\sqrt{\log(4\delta^{-1}\mathcal N(\mathcal F,r))/2n}+2r\big)$, again without Assumption 3.

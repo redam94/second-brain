@@ -46,9 +46,13 @@ aliases:
 ### Model and consistency (§3, eqs 10-11)
 
 > [!definition] Gaussian linear model and selection consistency (§3, p. 11)
-> $$Y=X\beta+\varepsilon,\qquad \varepsilon_1,\dots,\varepsilon_n\ \text{i.i.d.}\ \mathcal N(0,\sigma^2), \tag{10}$$
+> $$
+> Y=X\beta+\varepsilon,\qquad \varepsilon_1,\dots,\varepsilon_n\ \text{i.i.d.}\ \mathcal N(0,\sigma^2), \tag{10}
+> $$
 > with **fixed** $n\times p$ design $X$, columns normalised $\|X_k\|_2=1$, and $p\gg n$ allowed. A procedure $\hat S$ is **variable-selection consistent** if
-> $$P(\hat S=S)\to1\quad(n\to\infty). \tag{11}$$
+> $$
+> P(\hat S=S)\to1\quad(n\to\infty). \tag{11}
+> $$
 ^def-ss-consistency
 
 The usual growth restriction is $|S|\log p=o(n)$ (Meinshausen & Bühlmann 2006; Zhao & Yu 2006; Wainwright 2006). It is often realistic. The binding constraints are **design conditions**: for the Lasso, neighbourhood stability, equivalently the irrepresentable condition; for OMP, Tropp's exact recovery criterion. The §3 introduction calls it "sufficient and necessary" for consistent selection; §3.3 calls it only sufficient (see [[Randomised Orthogonal Matching Pursuit (ROMP) for Stability Selection#^note-ss-erc-necessity|ROMP note]]).
@@ -60,7 +64,9 @@ The usual growth restriction is $|S|\log p=o(n)$ (Meinshausen & Bühlmann 2006; 
 ^thm-ss-sec3-intro-claims
 
 > [!definition] Irrepresentable / neighbourhood-stability condition (§3.1, eq. 12, p. 12)
-> $$\max_{k\in N}\ \big|\operatorname{sign}(\beta_S)^\top(X_S^\top X_S)^{-1}X_S^\top X_k\big|<1.$$
+> $$
+> \max_{k\in N}\ \big|\operatorname{sign}(\beta_S)^\top(X_S^\top X_S)^{-1}X_S^\top X_k\big|<1.
+> $$
 > It is **sufficient** and **almost necessary** for consistent Lasso selection. "Almost" because the necessary version uses $\le$. Here $(X_S^\top X_S)^{-1}X_S^\top X_k$ is the vector of coefficients from regressing noise variable $X_k$ on the relevant variables $X_S$. The condition says this projection, weighted by the true signs, must not reach 1 in absolute value.
 ^def-ss-irrepresentable
 
@@ -68,7 +74,9 @@ The usual growth restriction is $|S|\log p=o(n)$ (Meinshausen & Bühlmann 2006; 
 
 > [!definition] Randomised Lasso with weakness $\alpha\in(0,1]$ (§3.1, eq. 13, p. 12)
 > Let $W_k$, $k=1,\dots,p$, be i.i.d. random variables in $[\alpha,1]$. For $\lambda\in\mathbb R$,
-> $$\hat\beta^{\lambda,W}=\arg\min_{\beta\in\mathbb R^p}\ \|Y-X\beta\|_2^2+\lambda\sum_{k=1}^p\frac{|\beta_k|}{W_k}.$$
+> $$
+> \hat\beta^{\lambda,W}=\arg\min_{\beta\in\mathbb R^p}\ \|Y-X\beta\|_2^2+\lambda\sum_{k=1}^p\frac{|\beta_k|}{W_k}.
+> $$
 > Each variable's penalty is a random value in $[\lambda,\lambda/\alpha]$. **Weight distribution used in the theory (p. 13):** independently, $W_k=\alpha$ with probability $p_w\in(0,1)$ and $W_k=1$ otherwise. Other perturbations "work often just as well in practice". $\alpha=1$ recovers the ordinary Lasso.
 ^def-ss-randomised-lasso
 

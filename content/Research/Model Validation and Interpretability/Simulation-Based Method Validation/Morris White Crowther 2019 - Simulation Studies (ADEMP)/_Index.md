@@ -11,7 +11,6 @@ source: "[[raw/Morris White Crowther 2019 - Using Simulation Studies to Evaluate
 source_location: "Whole paper (arXiv:1712.03198v3, pp.1-33): §1-§8, Tables 1-8, Figures 1-6, Appendix A; routing index for this note set."
 date_ingested: 2026-10-13
 folder: "Model Validation and Interpretability/Simulation-Based Method Validation/Morris White Crowther 2019 - Simulation Studies (ADEMP)"
-doc_type: index
 depends_on: []
 used_by: []
 aliases:

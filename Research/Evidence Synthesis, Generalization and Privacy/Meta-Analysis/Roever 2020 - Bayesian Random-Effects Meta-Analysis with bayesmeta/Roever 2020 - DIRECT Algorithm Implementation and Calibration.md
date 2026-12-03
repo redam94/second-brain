@@ -41,7 +41,9 @@ The algorithm is only summarised in this paper (details: Röver and Friede 2017,
 
 > [!definition] Symmetrised divergence between two normals (App. A.4, Eq. 45)
 > For $N(\mu_A,\sigma_A^2)$ and $N(\mu_B,\sigma_B^2)$:
-> $$D_s(p_A\,\|\,p_B)=\frac{(\mu_A-\mu_B)^2}{2}\left(\frac1{\sigma_A^2}+\frac1{\sigma_B^2}\right)+\frac{(\sigma_A^2-\sigma_B^2)^2}{2\sigma_A^2\sigma_B^2}.$$
+> $$
+> D_s(p_A\,\|\,p_B)=\frac{(\mu_A-\mu_B)^2}{2}\left(\frac1{\sigma_A^2}+\frac1{\sigma_B^2}\right)+\frac{(\sigma_A^2-\sigma_B^2)^2}{2\sigma_A^2\sigma_B^2}.
+> $$
 > The DIRECT algorithm uses this to decide how close neighbouring $\tau_j$ must be. For the shrinkage distributions the maximum divergence across the effect posterior and all $k$ shrinkage distributions is used so a single $\tau$-grid serves all three mixture types.
 ^def-symmetrised-divergence
 

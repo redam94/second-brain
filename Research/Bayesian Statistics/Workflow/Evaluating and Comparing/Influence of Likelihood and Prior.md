@@ -222,7 +222,9 @@ and compared."
 > from $\text{normal}(\mu,\sigma)$ to $t_\nu(\mu,\sigma)$, **we have to be careful with the prior on
 > $\sigma$. The scale parameter $\sigma$ looks the same for the two models, but the variance of the $t$
 > distribution is actually**
-> $$\frac{\nu}{\nu-2}\sigma^2 \quad\text{rather than}\quad \sigma^2$$
+> $$
+> \frac{\nu}{\nu-2}\sigma^2 \quad\text{rather than}\quad \sigma^2
+> $$
 > **Accordingly, if $\nu$ is small, $\sigma$ is no longer close to the residual standard deviation.**"
 >
 > "**In general, we need to think in terms of the joint prior over all the parameters in a model, to be

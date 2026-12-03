@@ -12,7 +12,7 @@ aliases:
   - Social Networks SR
   - Dyadic Models
 date_ingested: 2026-04-09
-doc_type: concept
+doc_type: tutorial
 source: "[[raw/Social Networks]]"
 source_location: "raw/Social Networks"
 depends_on:
@@ -46,12 +46,18 @@ Standard regression ignores this dyadic dependence. Social network models treat 
 
 Based on McElreath's Koster & Leckie-style household food sharing model:
 
-$$y_{AB} \sim \text{Poisson}(\lambda_{AB})$$
-$$\log \lambda_{AB} = \alpha + \underbrace{g_{AB}}_{\text{giving: A→B}} + \underbrace{r_A}_{\text{A's general giving}} + \underbrace{r_B}_{\text{B's general receiving}}$$
+$$
+y_{AB} \sim \text{Poisson}(\lambda_{AB})
+$$
+$$
+\log \lambda_{AB} = \alpha + \underbrace{g_{AB}}_{\text{giving: A→B}} + \underbrace{r_A}_{\text{A's general giving}} + \underbrace{r_B}_{\text{B's general receiving}}
+$$
 
 Where the key latent structure is the **dyadic** giving term $g_{AB}$:
 
-$$\begin{pmatrix} g_{AB} \\ g_{BA} \end{pmatrix} \sim \text{MVN}\!\left(\mathbf{0},\ \begin{pmatrix} \sigma^2 & \rho\sigma^2 \\ \rho\sigma^2 & \sigma^2 \end{pmatrix}\right)$$
+$$
+\begin{pmatrix} g_{AB} \\ g_{BA} \end{pmatrix} \sim \text{MVN}\!\left(\mathbf{0},\ \begin{pmatrix} \sigma^2 & \rho\sigma^2 \\ \rho\sigma^2 & \sigma^2 \end{pmatrix}\right)
+$$
 
 - $\rho$: **reciprocity** — how strongly giving in one direction predicts giving in return
 - $\sigma^2$: variance of dyadic effects (heterogeneity in relationship strength)

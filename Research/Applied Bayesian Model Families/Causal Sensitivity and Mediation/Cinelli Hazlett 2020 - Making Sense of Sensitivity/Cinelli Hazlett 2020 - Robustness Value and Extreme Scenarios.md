@@ -35,7 +35,9 @@ Both measures are consequences of the relative-bias identity $\text{rel. bias}=B
 
 > [!definition] Robustness value (Eq. 18)
 > Let $f_q:=q\,|f_{Y\sim D|X}|$. The **robustness value** for a proportional reduction $q$ of the point estimate is
-> $$RV_q=\tfrac12\left(\sqrt{f_q^4+4f_q^2}-f_q^2\right).$$
+> $$
+> RV_q=\tfrac12\left(\sqrt{f_q^4+4f_q^2}-f_q^2\right).
+> $$
 > A confounder with $R^2_{Y\sim Z|D,X}=R^2_{D\sim Z|X}=RV_q$ reduces $\hat\tau_{res}$ by exactly $100q\%$. Any confounder with *both* partial $R^2$ below $RV_q$ cannot. $RV\equiv RV_{q=1}$ (bring the estimate to zero).
 ^def-robustness-value
 
@@ -44,7 +46,9 @@ Both measures are consequences of the relative-bias identity $\text{rel. bias}=B
 > [!definition] Robustness value with statistical significance (Eqs. 19-20)
 > With $t^*_{\alpha,df-1}$ the critical $t$ and $f_{\alpha,df-1}:=|t^*_{\alpha,df-1}|/\sqrt{df-1}$, define $f_{q,\alpha}:=f_q-f_{\alpha,df-1}$.
 > If $f_{q,\alpha}<0$ then $RV_{q,\alpha}=0$; otherwise
-> $$RV_{q,\alpha}=\tfrac12\left(\sqrt{f_{q,\alpha}^4+4f_{q,\alpha}^2}-f_{q,\alpha}^2\right).$$
+> $$
+> RV_{q,\alpha}=\tfrac12\left(\sqrt{f_{q,\alpha}^4+4f_{q,\alpha}^2}-f_{q,\alpha}^2\right).
+> $$
 > A confounder with both partial $R^2$ equal to $RV_{q,\alpha}$ makes the adjusted test fail to reject $H_0:\tau=(1-q)|\hat\tau_{res}|$ at level $\alpha$ (equivalently the $1-\alpha$ CI covers $(1-q)|\hat\tau_{res}|$).
 ^def-robustness-value-alpha
 

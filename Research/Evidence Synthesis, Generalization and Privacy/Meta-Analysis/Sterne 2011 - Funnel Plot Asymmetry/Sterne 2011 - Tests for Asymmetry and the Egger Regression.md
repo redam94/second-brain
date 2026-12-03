@@ -34,9 +34,13 @@ This note gives the formal content of the testing section and of Box 2, the equi
 
 > [!definition] Funnel plot asymmetry test (Egger et al. 1997)
 > Let $\hat\theta_i$ be the effect estimate and $s_i$ its standard error in study $i=1,\dots,k$. The paper states the test as "a weighted linear regression of the effect estimates on their standard errors" for continuous outcomes, and for odds ratios "an inverse variance weighted linear regression of the log odds ratio on its standard error":
-> $$\hat\theta_i=\beta_0+\beta_1 s_i+s_i\,\varepsilon_i,\qquad\varepsilon_i\sim N(0,\sigma^2)\quad(\text{weights }1/s_i^2).$$
+> $$
+> \hat\theta_i=\beta_0+\beta_1 s_i+s_i\,\varepsilon_i,\qquad\varepsilon_i\sim N(0,\sigma^2)\quad(\text{weights }1/s_i^2).
+> $$
 > Egger et al.'s original form uses the **standard normal deviate** $\text{SND}_i=\hat\theta_i/s_i$ and **precision** $1/s_i$:
-> $$\frac{\hat\theta_i}{s_i}=a+b\,\frac1{s_i}+\varepsilon_i.$$
+> $$
+> \frac{\hat\theta_i}{s_i}=a+b\,\frac1{s_i}+\varepsilon_i.
+> $$
 > Asymmetry is measured by the intercept $a$; the null hypothesis of symmetry is $a=0$.
 
 ^def-egger-test

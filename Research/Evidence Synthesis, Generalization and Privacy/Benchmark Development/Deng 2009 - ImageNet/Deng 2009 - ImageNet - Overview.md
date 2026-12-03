@@ -87,6 +87,6 @@ The paper has five sections. Section 2 describes ImageNet's properties, Section 
 
 ## See Also
 
-- [[Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
 - [[Experimental Benchmarks for Observational Ad Measurement]]
 - [[Manheim Garrabrant 2018 - Variants of Goodhart's Law - Overview]] (what happens when a benchmark score becomes the target)

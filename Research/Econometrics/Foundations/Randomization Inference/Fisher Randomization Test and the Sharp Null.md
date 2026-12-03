@@ -33,7 +33,9 @@ aliases:
 ## Overview
 
 A null hypothesis is **sharp** (Rubin 2005) if it determines every entry of the "Science Table" $\{Y_i(j): i=1,\dots,N;\ j=1,\dots,J\}$ given the observed data. The canonical example is **Fisher's sharp null of no effect**:
-$$ H_{0\text F}:\quad Y_i(1) = Y_i(2) = \cdots = Y_i(J)\quad\text{for all } i=1,\dots,N. $$
+$$
+H_{0\text F}:\quad Y_i(1) = Y_i(2) = \cdots = Y_i(J)\quad\text{for all } i=1,\dots,N.
+$$
 For $J=2$ this is $Y_i(1) = Y_i(0)$ for every unit — the treatment changes *no* unit's outcome. Once we know this, the unobserved potential outcomes are filled in directly from the observed ones ($Y_i^*(j) = Y_i^{\text{obs}}$ for all $j$), so the entire Science Table is known and the statistic's null distribution is computable by enumeration.
 
 The deep point (Rubin 1980; Kempthorne & Doerfler 1969): the validity comes from the **assignment mechanism**, not from any exchangeability or i.i.d. assumption on the outcomes. Randomization alone justifies the test.
@@ -47,7 +49,9 @@ The deep point (Rubin 1980; Kempthorne & Doerfler 1969): the validity comes from
 
 > [!theorem] Finite-sample exactness of the FRT under the sharp null
 > Under a sharp null hypothesis, for **any** test statistic $T$ and **any** data-generating process for the potential outcomes, the FRT $p$-value
-> $$ p \;=\; (N!)^{-1}\sum_{\pi \in \Pi_N} \mathbf 1\!\left(T_\pi \ge T\right) $$
+> $$
+> p \;=\; (N!)^{-1}\sum_{\pi \in \Pi_N} \mathbf 1\!\left(T_\pi \ge T\right)
+> $$
 > is **finite-sample exact**: $\mathbb P(p \le \alpha) \le \alpha$ for every level $\alpha$ (with equality up to the discreteness of the randomization distribution). The $p$-value is a right-tail probability — larger $T$ means greater deviation from the null.
 
 ^thm-frt-exact

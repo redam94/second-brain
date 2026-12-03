@@ -33,16 +33,22 @@ aliases:
 **Frequentist benchmarks.** Turing: $\check U_{n,i}=(i+1)M_{i+1,n}/n$ (Eq. 30), so $\check U_{n,0}=M_{1,n}/n$ and coverage $1-M_{1,n}/n$. Good-Toulmin: $\check U_{n+m,0}=n^{-1}\sum_{i\ge1}(-\lambda)^{i-1}iM_{i,n}$, $\check K_m^{(n)}=\sum_{i\ge1}(-1)^{i-1}\lambda^iM_{i,n}$ with $\lambda=m/n$ (Eq. 31); alternating sums give inadmissible values for $m>n$ roughly.
 
 > [!theorem] Law of new species under Gibbs-type priors (Eq. 32)
-> $$P\big(K_m^{(n)}=j\mid X_{1:n}\big)=\frac{V_{n+m,k+j}}{V_{n,k}}\frac{\mathscr C(m,j;\sigma,-n+k\sigma)}{\sigma^j},$$
+> $$
+> P\big(K_m^{(n)}=j\mid X_{1:n}\big)=\frac{V_{n+m,k+j}}{V_{n,k}}\frac{\mathscr C(m,j;\sigma,-n+k\sigma)}{\sigma^j},
+> $$
 > with the non-central generalised factorial coefficient $\mathscr C(m,j;\sigma,-n+k\sigma)=\frac1{j!}\sum_{r=0}^j(-1)^r\binom jr\big(n-\sigma(r+k)\big)_m$. So $K_n$ is sufficient for predicting the number of new species.
 
 ^thm-new-species-law
 
 > [!theorem] Pitman-Yor estimators (Eqs. 34-35, 39, 42-43)
 > PY$(\sigma,\theta)$: $P(K_m^{(n)}=j\mid K_n=k)=\frac{(\theta/\sigma+k)_j}{(\theta+n)_m}\mathscr C(m,j;\sigma,-n+k\sigma)$; squared-loss estimator of overall variety
-> $$\hat K_m^{(n)}=\Big(k+\frac\theta\sigma\Big)\Big[\frac{(\theta+n+\sigma)_m}{(\theta+n)_m}-1\Big];$$
+> $$
+> \hat K_m^{(n)}=\Big(k+\frac\theta\sigma\Big)\Big[\frac{(\theta+n+\sigma)_m}{(\theta+n)_m}-1\Big];
+> $$
 > Bayesian Turing analogue $\hat U_{n,i}=\dfrac{i-\sigma}{\theta+n}M_{i,n}$ ($i\ge1$) and new-species discovery probability at step $n+m+1$
-> $$\hat U_{n+m,0}=\frac{\theta+k\sigma}{\theta+n}\,\frac{(\theta+n+\sigma)_m}{(\theta+n+1)_m}.$$
+> $$
+> \hat U_{n+m,0}=\frac{\theta+k\sigma}{\theta+n}\,\frac{(\theta+n+\sigma)_m}{(\theta+n+1)_m}.
+> $$
 > General Gibbs-type: $\hat U_{n,0}=V_{n+1,k+1}/V_{n,k}$ and $\hat U_{n,i}=\frac{V_{n+1,k}}{V_{n,k}}(i-\sigma)M_{i,n}$ (Eq. 39).
 
 ^thm-py-estimators

@@ -36,7 +36,9 @@ The $(1-1/e)$ a priori bound of Theorem 7 is loose in practice. Sections 4.3-4.5
 
 > [!theorem] Proposition 8 (online bound)
 > Assume the discretisation guarantees $\varepsilon$-monotonicity and greedy (or any method) returns $A_k$ with $|A_k|=k$. For each $y\in S$ let $\delta_y=MI(A_k\cup y)-MI(A_k)$; sort decreasingly to $\delta_{(1)}\ge\dots\ge\delta_{(k)}$. Then
-> $$\text{OPT}\le MI(A_k)+\sum_{i=1}^k\delta_{(i)}+k\varepsilon.$$
+> $$
+> \text{OPT}\le MI(A_k)+\sum_{i=1}^k\delta_{(i)}+k\varepsilon.
+> $$
 ^thm-online-bound
 
 *Proof.* Follows from submodularity (adding $A^*$ to $A_k$ gains at most the sum of the $k$ best marginal gains) and $\varepsilon$-monotonicity. Fig. 7 shows the online bound is much tighter than the a priori $1-1/e$ and $1-(1-1/k)^k$ bounds on both datasets; and since it holds for the output of *any* algorithm, it certifies heuristics such as local search.

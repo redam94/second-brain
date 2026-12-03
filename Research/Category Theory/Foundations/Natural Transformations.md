@@ -38,7 +38,9 @@ If functors are maps between categories, natural transformations are maps betwee
 > [!definition] Definition 1.3.1: Natural Transformation
 > Let $F, G: \mathcal{A} \to \mathcal{B}$ be functors. A **natural transformation** $\alpha: F \Rightarrow G$ consists of a family of maps $(\alpha_A: FA \to GA)_{A \in \mathcal{A}}$ in $\mathcal{B}$ such that for every $f: A \to A'$ in $\mathcal{A}$, the following square commutes:
 >
-> $$\begin{array}{ccc} FA & \xrightarrow{\alpha_A} & GA \\ Ff \downarrow & & \downarrow Gf \\ FA' & \xrightarrow{\alpha_{A'}} & GA' \end{array}$$
+> $$
+> \begin{array}{ccc} FA & \xrightarrow{\alpha_A} & GA \\ Ff \downarrow & & \downarrow Gf \\ FA' & \xrightarrow{\alpha_{A'}} & GA' \end{array}
+> $$
 >
 > i.e., $\alpha_{A'} \circ Ff = Gf \circ \alpha_A$.
 >
@@ -75,7 +77,9 @@ If functors are maps between categories, natural transformations are maps betwee
 ### The Interchange Law
 
 Vertical and horizontal composition satisfy the **interchange law**:
-$$(\beta' * \alpha') \circ (\beta * \alpha) = (\beta' \circ \beta) * (\alpha' \circ \alpha)$$
+$$
+(\beta' * \alpha') \circ (\beta * \alpha) = (\beta' \circ \beta) * (\alpha' \circ \alpha)
+$$
 whenever the composites make sense. This makes natural transformations the 2-cells of the 2-category **CAT**.
 
 ## Connections

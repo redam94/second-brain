@@ -41,8 +41,12 @@ aliases:
 
 > [!definition] Typical set via the log posterior density (Ch. 11.1, p. 193)
 > Writing
-> $$lp = \log p(\theta|y) \qquad\text{(the target function, or log posterior density)}$$
-> $$p(lp \mid y) \qquad\text{(the posterior density of the target function)}$$
+> $$
+> lp = \log p(\theta|y) \qquad\text{(the target function, or log posterior density)}
+> $$
+> $$
+> p(lp \mid y) \qquad\text{(the posterior density of the target function)}
+> $$
 > the **typical set** (at some level of coverage) is "**the set of parameter values for which the log
 > density (the target function) is close to its median.**"
 >
@@ -51,9 +55,13 @@ aliases:
 > effect on the values of $\theta$.**"
 >
 > **The information-theoretic alternative, and why it is not used here.** Another definition is
-> $$\left|\log p(\theta|y) + H\right| < \epsilon$$
+> $$
+> \left|\log p(\theta|y) + H\right| < \epsilon
+> $$
 > for some $\epsilon$, where $H$ is the **entropy**
-> $$H = -E(lp \mid y) = -\int \log\big(p(\theta|y)\big)\, p(\theta|y)\, d\theta$$
+> $$
+> H = -E(lp \mid y) = -\int \log\big(p(\theta|y)\big)\, p(\theta|y)\, d\theta
+> $$
 > "**This can be considered a special case of the concept of typical set in information theory.** … For
 > reasons discussed in Gelman (2020c), however, **we prefer the definition of typical set that uses a
 > central posterior interval for $lp$.**"

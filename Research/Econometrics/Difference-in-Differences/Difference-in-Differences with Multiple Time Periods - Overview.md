@@ -45,7 +45,9 @@ A unique feature is that it shows how to flexibly **incorporate covariates** int
 
 > [!definition] The three-step framework
 > Given $\mathcal{T}$ periods $t = 1,\dots,\mathcal{T}$, a "group" $g$ is the period a unit is **first** treated ($G = \infty$ for never-treated). The building block is
-> $$ ATT(g,t) = \mathbb{E}[Y_t(g) - Y_t(0) \mid G_g = 1], $$
+> $$
+> ATT(g,t) = \mathbb{E}[Y_t(g) - Y_t(0) \mid G_g = 1],
+> $$
 > the average effect at calendar time $t$ for the cohort first treated at $g$. **Step 1** point-identifies the family $\{ATT(g,t)\}$ under limited-anticipation + conditional parallel trends + overlap. **Step 2** aggregates: $\theta = \sum_{g}\sum_{t} w(g,t)\,ATT(g,t)$ for researcher-chosen weights $w(g,t)$. **Step 3** estimates each $ATT(g,t)$ by a plug-in DR/OR/IPW estimator and conducts simultaneous inference via a multiplier bootstrap.
 > ^framework
 

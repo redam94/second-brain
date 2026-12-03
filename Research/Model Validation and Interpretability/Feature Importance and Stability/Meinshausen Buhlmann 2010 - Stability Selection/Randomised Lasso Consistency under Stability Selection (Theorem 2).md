@@ -42,13 +42,17 @@ The theorem formalises what Fig. 1 (right) and Fig. 4 show: adding penalty rando
 
 > [!definition] Definition 4 - Sparse eigenvalues (p. 13, eq. 14)
 > For $K\subseteq\{1..p\}$ let $X_K$ be the columns of $X$ in $K$. For $k\le p$, the **minimal sparse eigenvalue** is
-> $$\phi_{min}(k)=\inf_{a\in\mathbb R^{\lceil k\rceil},\,K\subseteq\{1..p\}:|K|\le\lceil k\rceil}\ \frac{\|X_Ka\|_2}{\|a\|_2},$$
+> $$
+> \phi_{min}(k)=\inf_{a\in\mathbb R^{\lceil k\rceil},\,K\subseteq\{1..p\}:|K|\le\lceil k\rceil}\ \frac{\|X_Ka\|_2}{\|a\|_2},
+> $$
 > and the **maximal sparse eigenvalue** $\phi_{max}(k)$ is defined analogously with sup. These are related to Candès & Tao (2007), van de Geer (2008), Meinshausen & Yu (2009) and Bickel et al. (2007), and to the **sparse Riesz condition** of Zhang & Huang (2008).
 ^def-ss-sparse-eig
 
 > [!definition] Assumption 1 - Sparse eigenvalues (p. 13, eq. 15)
 > There exist $C>1$ and $\kappa\ge9$ such that, with $s=|S|$,
-> $$\frac{\phi_{max}(Cs^2)}{\phi_{min}^{3/2}(Cs^2)}<\sqrt C/\kappa.$$
+> $$
+> \frac{\phi_{max}(Cs^2)}{\phi_{min}^{3/2}(Cs^2)}<\sqrt C/\kappa.
+> $$
 > **Comparison (eq. 16).** The sparse Riesz condition of Zhang & Huang (2008) requires some $\bar C>0$ with $\phi_{max}((2+4\bar C)s+1)/\phi_{min}((2+4\bar C)s+1)<\bar C$. (The source writes $\bar C$ here, a constant distinct from Assumption 1's $C$.) That is, eigenvalues over $O(s)$-sized subsets are bounded away from $0$ and $\infty$. Assumption 1 is "significantly stronger" than (16) but "typically much weaker" than the irrepresentable condition needed for comparable results.
 ^asm-ss-sparse-eig
 
@@ -63,8 +67,12 @@ The theorem formalises what Fig. 1 (right) and Fig. 4 show: adding penalty rando
 > - **Weights:** $W_k=\alpha$ w.p. $p_w$, else $1$, independently.
 >
 > **Then** there is $\delta=\delta_s\in(0,1)$ such that for all $\pi_{thr}\ge1-\delta$, stability selection with the randomised Lasso satisfies, on a set $\Omega_A$ with $P(\Omega_A)\ge1-5/(p\vee a_n)$:
-> $$N\cap\hat S^{stable}_\lambda=\emptyset, \tag{17}$$
-> $$\big(S\setminus S_{small;\lambda}\big)\subseteq\hat S^{stable}_\lambda, \tag{18}$$
+> $$
+> N\cap\hat S^{stable}_\lambda=\emptyset, \tag{17}
+> $$
+> $$
+> \big(S\setminus S_{small;\lambda}\big)\subseteq\hat S^{stable}_\lambda, \tag{18}
+> $$
 > where $\hat S^{stable}_\lambda=\{k:\hat\Pi^\lambda_k\ge\pi_{thr}\}$ for any $\lambda\ge\lambda_{min}$, and $S_{small;\lambda}=\{k:|\beta_k|\le0.3(Cs)^{3/2}\lambda\}$.
 >
 > In words: **no noise variable is selected**, and all variables with large enough coefficients are selected.
@@ -74,7 +82,9 @@ The text layer of the PDF loses the extent of the square roots in $\nu$'s range 
 
 > [!theorem] Remark 2 - Consistency under beta-min (p. 14)
 > If $\min_{k\in S}|\beta_k|\ge(Cs)^{3/2}(0.3\lambda)$, then
-> $$P\big(S=\hat S^{stable}_\lambda\big)\ge1-1/(p\vee a_n).$$
+> $$
+> P\big(S=\hat S^{stable}_\lambda\big)\ge1-1/(p\vee a_n).
+> $$
 > This is consistent variable selection in the sense of (11) as $p\vee a_n\to\infty$, **even if the irrepresentable condition (12) is violated**. Without the lower bound, variables with too-small coefficients (those in $S_{small;\lambda}$) may be missed.
 ^rem-ss-remark2
 
@@ -86,7 +96,9 @@ The bound stated in Remark 2 is $1-1/(p\vee a_n)$, whereas the theorem gives $1-
 
 > [!theorem] Remark 4 - Adding subsampling (p. 14)
 > Theorem 2 randomises only the weights. Combining this with subsampling $n/2$ of $n$ works better empirically, and the theory extends. Let $\tilde\Pi^\lambda_k$ be the selection probability under both weights and subsampling, for $k\in S\setminus S_{small;\lambda}$. A Markov-type inequality gives
-> $$P(\tilde\Pi^\lambda_k\ge\pi_{thr})\ \ge\ \frac{E(\tilde\Pi^\lambda_k)-\pi_{thr}}{1-\pi_{thr}}\ \ge\ 1-\frac{5}{(p\vee a_{n/2})(1-\pi_{thr})},$$
+> $$
+> P(\tilde\Pi^\lambda_k\ge\pi_{thr})\ \ge\ \frac{E(\tilde\Pi^\lambda_k)-\pi_{thr}}{1-\pi_{thr}}\ \ge\ 1-\frac{5}{(p\vee a_{n/2})(1-\pi_{thr})},
+> $$
 > using $E(\tilde\Pi^\lambda_k)\ge1-5/(p\vee a_{n/2})$ from Theorem 2. If $5/(p\vee a_{n/2})\ll1-\pi_{thr}$, important variables are still selected w.h.p. A similar argument keeps noise variables out. **Recommendation:** "combining random weight perturbations with subsampling yields very competitive results and this is what we recommend to use."
 ^rem-ss-remark4
 
@@ -102,10 +114,14 @@ A weakness $\alpha<1$ has two effects. **(i)** It distorts the design's singular
 
 > [!theorem] Lemma 3 - Eigenvalue ratio under reweighting (p. 23, eq. 22)
 > Define $\bar C$ by $(2+4\bar C)s+1=Cs^2$ and assume $s\ge7$. ($\bar C$ is a second constant, determined by Assumption 1's $C$ and $s$: $\bar C=(Cs^2-2s-1)/(4s)$.) For weights in $[\alpha,1]$ with $\alpha^2\ge\nu\phi_{min}(Cs^2)/(Cs^2)$, $\nu\in\mathbb R^+$, under Assumption 1, for all realisations $W$:
-> $$\frac{\phi^w_{max}(Cs^2)}{\phi^w_{min}(Cs^2)}\le\frac{7\bar C}{\kappa\sqrt\nu}.$$
+> $$
+> \frac{\phi^w_{max}(Cs^2)}{\phi^w_{min}(Cs^2)}\le\frac{7\bar C}{\kappa\sqrt\nu}.
+> $$
 > **Sketch.**
 > 1. The source's explicit chain (p. 23) is
->    $$\frac{\phi_{max}(Cs^2)}{\phi_{min}^{3/2}(Cs^2)}\ <\ \frac{\sqrt C}{\kappa}\ =\ (Cs^2)^{-1/2}\,\frac{((2+4\bar C)s+1)/s}{\kappa}\ \le\ (Cs^2)^{-1/2}\,\frac{3+4\bar C}{\kappa}.$$
+>    $$
+>    \frac{\phi_{max}(Cs^2)}{\phi_{min}^{3/2}(Cs^2)}\ <\ \frac{\sqrt C}{\kappa}\ =\ (Cs^2)^{-1/2}\,\frac{((2+4\bar C)s+1)/s}{\kappa}\ \le\ (Cs^2)^{-1/2}\,\frac{3+4\bar C}{\kappa}.
+>    $$
 >    - The first inequality is Assumption 1, eq. (15).
 >    - The equality uses the definition $(2+4\bar C)s+1=Cs^2$: $\sqrt C=(Cs^2)^{1/2}/s=(Cs^2)^{-1/2}\cdot Cs^2/s=(Cs^2)^{-1/2}((2+4\bar C)s+1)/s$.
 >    - The second inequality is "by $s\ge1$" (source wording): $((2+4\bar C)s+1)/s=2+4\bar C+1/s\le3+4\bar C$.
@@ -117,14 +133,18 @@ A weakness $\alpha<1$ has two effects. **(i)** It distorts the design's singular
 
 > [!theorem] Lemma 4 - Relevant variables always selected (p. 24, eqs 24-26)
 > Let $\hat A^{\lambda,W}=\{k:\hat\beta^{\lambda,W}_k\ne0\}$. Suppose $\alpha^2\ge(7/\kappa)^2\phi_{min}(Cs^2)/(Cs^2)$. Under Theorem 2's assumptions there is $\Omega_0$ with $P(Y\in\Omega_0)\ge1-3/(p\vee a_n)$ such that for **all** weight realisations $w$, $p\ge5$, and $Y\in\Omega_0$:
-> $$|\hat A^{\lambda,w}\cup S|\le Cs^2\quad\text{and}\quad (S\setminus S_{small;\lambda})\subseteq\hat A^{\lambda,w}. \tag{24}$$
+> $$
+> |\hat A^{\lambda,w}\cup S|\le Cs^2\quad\text{and}\quad (S\setminus S_{small;\lambda})\subseteq\hat A^{\lambda,w}. \tag{24}
+> $$
 > **Proof (pp. 24).**
 > 1. The proof "follows mostly from Theorem 1 in Zhang and Huang (2008)" (Annals of Statistics 36:1567-1594), with $c_0=0$ in their notation. By definition $(2+4\bar C)s+1=Cs^2$, as in Lemma 3, so $Cs^2\le(2+4\bar C)s+1$.
 > 2. Their quantity $c^*/c_*$ equals $\phi^w_{max}(Cs^2)/\phi^w_{min}(Cs^2)$ here. For every realisation $W=w$, as long as $\alpha^2\ge(7/\kappa)^2\phi_{min}(Cs^2)/(Cs^2)$, Lemma 3 gives $\phi^w_{max}((2+4\bar C)s+1)/\phi^w_{min}((2+4\bar C)s+1)\le\bar C$. So all assumptions of their Theorem 1 hold with $\eta_1=0$, for every weight realisation.
 > 3. By their (2.20)-(2.24) there is $\Omega_0$ with $P(Y\in\Omega_0)\ge2-\exp(2/(p\vee a_n))-2/(p\vee a_n)^2\ge1-3/(p\vee a_n)$ for all $p\ge5$.
 > 4. On $\Omega_0$, their (2.21) gives $|\hat A^{\lambda,w}\cup S|\le(2+4\bar C)s\le Cs^2$ (eq. 25).
 > 5. Their (2.23) gives (eq. 26)
-> $$\sum_{k\in S}|\beta_k|^2\mathbf 1\{k\notin\hat A^{\lambda,w}\}\le\Big(\tfrac23\bar C+\tfrac{28}9\bar C^2+\tfrac{16}9\bar C^3\Big)s\lambda^2\le5.6\,\bar C^3s^3\lambda^2\le\big(0.3(Cs)^{3/2}\lambda\big)^2.$$
+> $$
+> \sum_{k\in S}|\beta_k|^2\mathbf 1\{k\notin\hat A^{\lambda,w}\}\le\Big(\tfrac23\bar C+\tfrac{28}9\bar C^2+\tfrac{16}9\bar C^3\Big)s\lambda^2\le5.6\,\bar C^3s^3\lambda^2\le\big(0.3(Cs)^{3/2}\lambda\big)^2.
+> $$
 >    - **First inequality:** in Zhang & Huang's notation, $1/(c_*c^*)\le c^*/c_*$. Their $n^{-2}$ factor is omitted because of the different normalisation of $X$ (unit-norm columns here).
 >    - **Second inequality:** the paper says it uses $4\bar C\le Cs$ (true, since $4\bar C s=Cs^2-2s-1<Cs^2$). A direct check: with $\bar C\ge1$ the bracket is at most $(\tfrac23+\tfrac{28}9+\tfrac{16}9)\bar C^3\approx5.56\,\bar C^3\le5.6\,\bar C^3$, and $s\le s^3$.
 >    - **Last inequality:** this is what defines $S_{small;\lambda}$. Squared, the right side is $0.09\,C^3s^3\lambda^2$, so read literally the step needs $5.6\,\bar C^3\le0.09\,C^3$, i.e. $\bar C\le0.25\,C$. But $\bar C=Cs/4-(2s+1)/(4s)\ge1.2\,C$ for $s\ge7$, $C>1$, so the step fails. See the note after this callout.
@@ -137,15 +157,21 @@ A weakness $\alpha<1$ has two effects. **(i)** It distorts the design's singular
 
 > [!theorem] Lemma 5 - Irrepresentability holds with positive probability over weights (p. 25, eqs 27-28)
 > Let $m=Cs^2$, $k\in\{1..p\}$, and let $K(w)\subseteq\{1..p\}$ depend on the weights, with $|K(w)|\le m$ and $k\notin K(w)$. Suppose a **monotonicity** property holds: $K(w)=A$ implies $K(v)=A$ whenever $v_j\le w_j$ for all $j$ with equality on $A$. Then for $\alpha^2\le\phi_{min}(m)/(\sqrt2\,m)$ (this matches Theorem 2's upper limit $\nu<1/\sqrt2$):
-> $$P_w\Big(\big\|\big((X^w_{K(w)})^\top X^w_{K(w)}\big)^{-1}(X^w_{K(w)})^\top X^w_k\big\|_1\le2^{-1/4}\Big)\ \ge\ p_w(1-p_w)^m. \tag{27}$$
+> $$
+> P_w\Big(\big\|\big((X^w_{K(w)})^\top X^w_{K(w)}\big)^{-1}(X^w_{K(w)})^\top X^w_k\big\|_1\le2^{-1/4}\Big)\ \ge\ p_w(1-p_w)^m. \tag{27}
+> $$
 > **Proof (p. 25).**
 > 1. Let $\tilde w$ be the realisation with $\tilde w_k=\alpha$ and $\tilde w_j=1$ for all $j\ne k$. Under the weight-sampling scheme it has probability $P(W=\tilde w)=p_w(1-p_w)^{p-1}$. This is tiny, so the proof does not use this single point.
 > 2. Let $A:=K(\tilde w)$. Define $\mathcal W\subseteq\{\alpha,1\}^p$ as all weights with $w_k=\alpha$, $w_j=1$ for $j\in A$, and arbitrary values for $j\notin A\cup\{k\}$. Then $P_w(w\in\mathcal W)=p_w(1-p_w)^{|A|}\ge p_w(1-p_w)^m$.
 > 3. Every $w\in\mathcal W$ satisfies $w_j\le\tilde w_j$ for all $j$, with equality on $A$. By the monotonicity assumption, $K(w)=A$ for all $w\in\mathcal W$.
 > 4. For $w\in\mathcal W$, the columns in $A$ are unscaled and column $k$ is scaled by $\alpha$, so
-> $$\big((X^w_A)^\top X^w_A\big)^{-1}(X^w_A)^\top X^w_k=\alpha\,(X_A^\top X_A)^{-1}X_A^\top X_k.$$
+> $$
+> \big((X^w_A)^\top X^w_A\big)^{-1}(X^w_A)^\top X^w_k=\alpha\,(X_A^\top X_A)^{-1}X_A^\top X_k.
+> $$
 > 5. With $\alpha^2\le\phi_{min}(m)/(\sqrt2 m)$, the result follows once one shows, for unit-norm columns,
-> $$\sup_{A:|A|\le m}\ \sup_{k\notin A}\ \|(X_A^\top X_A)^{-1}X_A^\top X_k\|_1^2\le m/\phi_{min}(m).\tag{28}$$
+> $$
+> \sup_{A:|A|\le m}\ \sup_{k\notin A}\ \|(X_A^\top X_A)^{-1}X_A^\top X_k\|_1^2\le m/\phi_{min}(m).\tag{28}
+> $$
 >    Then $\|\cdot\|_1^2\le\alpha^2m/\phi_{min}(m)\le1/\sqrt2$, i.e. $\|\cdot\|_1\le2^{-1/4}$.
 > 6. **Proof of (28).**
 >    - Let $\gamma:=(X_A^\top X_A)^{-1}X_A^\top X_k$. Since $\|\gamma\|_1\le\sqrt{|A|}\,\|\gamma\|_2$, it suffices to show $\sup\|\gamma\|_2^2\le1/\phi_{min}(m)$.
@@ -158,16 +184,22 @@ A weakness $\alpha<1$ has two effects. **(i)** It distorts the design's singular
 
 > [!theorem] Lemma 6 - Uniform noise bound (p. 25, eqs 29-30)
 > Let $P_A=X_A(X_A^\top X_A)^{-1}X_A^\top$. For $p>10$ there is $\Omega_1$ with $P(\Omega_1)\ge1-2/(p\vee a_n)$ on which
-> $$\sup_{|A|\le m}\ \sup_{k\notin A}\ |X_k^\top(1-P_A)\varepsilon|<2\sigma(\sqrt{2m}+1)\sqrt{\log(p\vee a_n)/n}.$$
+> $$
+> \sup_{|A|\le m}\ \sup_{k\notin A}\ |X_k^\top(1-P_A)\varepsilon|<2\sigma(\sqrt{2m}+1)\sqrt{\log(p\vee a_n)/n}.
+> $$
 > **Proof (pp. 25-26).**
 > 1. **Split.** For $k\notin A$, $|X_k^\top(1-P_A)\varepsilon|\le|X_k^\top\varepsilon|+|X_k^\top P_A\varepsilon|$ and $|X_k^\top P_A\varepsilon|\le\|P_A\varepsilon\|_2$ (unit-norm $X_k$).
 > 2. **Event $\Omega_1'$:** $\max_{k}|X_k^\top\varepsilon|\le2\sigma\sqrt{\log(p\vee a_n)/n}$. Since $\varepsilon_i$ are i.i.d. $\mathcal N(0,\sigma^2)$, the Gaussian tail gives $P(\Omega_1')\ge1-1/(p\vee a_n)$.
 > 3. **Event $\Omega_1''$:** $\sup_{|A|\le m}\|P_A\varepsilon\|_2\le2\sigma\sqrt{2m\log(p\vee a_n)/n}$ (eq. 30). The goal is $P(\Omega_1'')\ge1-1/(p\vee a_n)$. The argument follows a bound in Zhang & Huang (2008).
 > 4. **$\chi^2$ tail.** If $X_A$ has full rank $|A|$, then $n\|P_A\varepsilon\|_2^2/\sigma^2\sim\chi^2_{|A|}$. The standard tail bound used in the proof of Zhang & Huang's Theorem 3 gives
-> $$P\Big(n\|P_A\varepsilon\|_2^2/\sigma^2\ge|A|\big(1+4\log(p\vee a_n)\big)\Big)\le\Big((p\vee a_n)^{-4}\big(1+4\log(p\vee a_n)\big)\Big)^{|A|/2}\le(p\vee a_n)^{-3|A|/2}.$$
+> $$
+> P\Big(n\|P_A\varepsilon\|_2^2/\sigma^2\ge|A|\big(1+4\log(p\vee a_n)\big)\Big)\le\Big((p\vee a_n)^{-4}\big(1+4\log(p\vee a_n)\big)\Big)^{|A|/2}\le(p\vee a_n)^{-3|A|/2}.
+> $$
 >    The last step uses $1+4\log(p\vee a_n)\le p\vee a_n$, which holds for all $p>10$. The paper does not spell out how the threshold $|A|(1+4\log(p\vee a_n))$ maps onto the radius in (30).
 > 5. **Union bound.** Using $\binom p{|A|}\le p^{|A|}/|A|!$ and summing over subset sizes $|A|=2,\dots,m$:
-> $$P(\Omega_1'')\ge1-\sum_{|A|=2}^m\binom p{|A|}(p\vee a_n)^{-3|A|/2}\ge1-\sum_{|A|=2}^m\frac{(p\vee a_n)^{-|A|/2}}{|A|!}\ge1-\frac1{p\vee a_n}.$$
+> $$
+> P(\Omega_1'')\ge1-\sum_{|A|=2}^m\binom p{|A|}(p\vee a_n)^{-3|A|/2}\ge1-\sum_{|A|=2}^m\frac{(p\vee a_n)^{-|A|/2}}{|A|!}\ge1-\frac1{p\vee a_n}.
+> $$
 > 6. Set $\Omega_1=\Omega_1'\cap\Omega_1''$, so $P(\Omega_1)\ge1-2/(p\vee a_n)$ for all $p>10$. On $\Omega_1$ the two bounds add to $2\sigma(\sqrt{2m}+1)\sqrt{\log(p\vee a_n)/n}$.
 >
 > The source text says $P(\Omega_1')\ge1-1/(p\vee a_n)$ "for all $\delta\in(0,1)$", although no $\delta$ appears. The sum starts at $|A|=2$ as printed.
@@ -175,17 +207,25 @@ A weakness $\alpha<1$ has two effects. **(i)** It distorts the design's singular
 
 > [!theorem] Lemma 7 - Separation of selection probabilities (pp. 26-27, eqs 31-34)
 > Let $\delta_w=p_w(1-p_w)^{Cs^2}$ and $\hat\Pi^\lambda_k=P_w(k\in\hat A^{\lambda,W})$. Under Theorem 2's assumptions, with $p>10$, on $\Omega_A=\Omega_0\cap\Omega_1$ ($P\ge1-5/(p\vee a_n)$), for all $\lambda\ge\lambda_{min}$:
-> $$\max_{k\in N}\hat\Pi^\lambda_k<1-\delta_w,\tag{31}$$
-> $$\min_{k\in S\setminus S_{small;\lambda}}\hat\Pi^\lambda_k\ge1-\delta_w.\tag{32}$$
+> $$
+> \max_{k\in N}\hat\Pi^\lambda_k<1-\delta_w,\tag{31}
+> $$
+> $$
+> \min_{k\in S\setminus S_{small;\lambda}}\hat\Pi^\lambda_k\ge1-\delta_w.\tag{32}
+> $$
 > **Sketch of (31).**
 > 1. A noise variable $k$ enters only if the KKT condition $|(X^w_k)^\top(Y-X^w_{-k}\hat\beta^{\lambda,W,-k})|\ge\lambda$ holds (eq. 33). Here $\hat\beta^{\lambda,W,-k}$ is the fit with $\beta_k$ forced to 0.
 > 2. Let $\hat B=\hat A^{\lambda,W,-k}\cup S$ and split the residual into a $(1-P_{\hat B})$ part and a $P_{\hat B}$ part (eq. 34).
 > 3. **Projection invariance.** For every $w$, $P^w_{\hat B}=X^w_{\hat B}((X^w_{\hat B})^\top X^w_{\hat B})^{-1}(X^w_{\hat B})^\top=X_{\hat B}(X_{\hat B}^\top X_{\hat B})^{-1}X_{\hat B}^\top=P_{\hat B}$. Rescaling columns does not change their span, so the projection does not depend on the weights.
 > 4. **Left term of (34).** On $\Omega_0$, Lemma 4 gives $|\hat B|\le Cs^2$, and $S\subseteq\hat B$ by definition. So $(1-P_{\hat B})X\beta=0$ and the left term is pure noise:
-> $$(X^w_k)^\top(1-P^w_{\hat B})\varepsilon\le\sup_{A:|A|\le Cs^2}\ \sup_{k\notin A}|X_k^\top(1-P_A)\varepsilon|\cdot\frac{\|X^w_k\|_2}{\|X_k\|_2}<\lambda_{min}\frac{\|X^w_k\|_2}{\|X_k\|_2},$$
+> $$
+> (X^w_k)^\top(1-P^w_{\hat B})\varepsilon\le\sup_{A:|A|\le Cs^2}\ \sup_{k\notin A}|X_k^\top(1-P_A)\varepsilon|\cdot\frac{\|X^w_k\|_2}{\|X_k\|_2}<\lambda_{min}\frac{\|X^w_k\|_2}{\|X_k\|_2},
+> $$
 >    by Lemma 6 with $m=Cs^2$. This matches $\lambda_{min}=2\sigma(\sqrt{2C}\,s+1)\sqrt{\log(p\vee a_n)/n}$, because $\sqrt{2m}=\sqrt{2C}\,s$.
 > 5. **Right term of (34).** Using the KKT conditions of the restricted fit,
-> $$(X^w_k)^\top P^w_{\hat B}(Y-X^w_{-k}\hat\beta^{\lambda,W,-k})\le(X^w_k)^\top X^w_{\hat B}\big((X^w_{\hat B})^\top X^w_{\hat B}\big)^{-1}\operatorname{sign}(\hat\beta^{\lambda,W,-k})\lambda\le\big\|\big((X^w_{\hat B})^\top X^w_{\hat B}\big)^{-1}(X^w_{\hat B})^\top X^w_k\big\|_1\lambda.$$
+> $$
+> (X^w_k)^\top P^w_{\hat B}(Y-X^w_{-k}\hat\beta^{\lambda,W,-k})\le(X^w_k)^\top X^w_{\hat B}\big((X^w_{\hat B})^\top X^w_{\hat B}\big)^{-1}\operatorname{sign}(\hat\beta^{\lambda,W,-k})\lambda\le\big\|\big((X^w_{\hat B})^\top X^w_{\hat B}\big)^{-1}(X^w_{\hat B})^\top X^w_k\big\|_1\lambda.
+> $$
 > 6. **Applying Lemma 5 with $K(w)=\hat B$.** Check its three conditions:
 >    - $|\hat B|\le Cs^2$.
 >    - $k\notin\hat B$ for all $w$, by construction.

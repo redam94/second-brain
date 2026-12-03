@@ -46,7 +46,9 @@ Health-economic models choose among $T+1$ options, $t=0$ (current standard) and 
 ^def-phi-psi
 
 > [!definition] Expected Value of Partial Perfect Information (Eq. 1)
-> $$\text{EVPPI}=\mathbb{E}_{\phi}\Big[\max_t\ \mathbb{E}_{\psi\mid\phi}\big[NB_t(\theta)\big]\Big]-\max_t\ \mathbb{E}_{\theta}\big[NB_t(\theta)\big].$$
+> $$
+> \text{EVPPI}=\mathbb{E}_{\phi}\Big[\max_t\ \mathbb{E}_{\psi\mid\phi}\big[NB_t(\theta)\big]\Big]-\max_t\ \mathbb{E}_{\theta}\big[NB_t(\theta)\big].
+> $$
 > The first term is the value of deciding with $\phi$ known exactly (marginalising $\psi$ given $\phi$) and then averaging over what $\phi$ might turn out to be; the second is the value of deciding now.
 ^def-evppi
 

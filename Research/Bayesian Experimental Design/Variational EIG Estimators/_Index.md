@@ -43,6 +43,6 @@ concept_count: 5
 - [[../raw/Foster et al 2019 - Variational Bayesian Optimal Experimental Design.pdf]] — Foster, A., Jankowiak, M., Bingham, E., Horsfall, P., Teh, Y.W., Rainforth, T., Goodman, N. (2019), *Variational Bayesian Optimal Experimental Design*, **NeurIPS 32**, 14036–14047. arXiv:1903.05480.
 
 ## See Also
-- [[Gradient-Based Unified BOED/_Index|Gradient-Based Unified BOED]] — Foster 2020 makes these bounds differentiable in the design
+- [[Research/Bayesian Experimental Design/Gradient-Based Unified BOED/_Index|Gradient-Based Unified BOED]] — Foster 2020 makes these bounds differentiable in the design
 - [[Nested Estimation and Nested Monte Carlo]] — the NMC baseline these beat
 - [[Approximation Methods]] — variational inference background

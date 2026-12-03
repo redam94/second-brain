@@ -10,7 +10,7 @@ source: "[[raw/BayesWorkflow.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-04-08
 folder: "Bayesian Statistics/Workflow"
-doc_type: concept
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Evaluating Fitted Models]]"

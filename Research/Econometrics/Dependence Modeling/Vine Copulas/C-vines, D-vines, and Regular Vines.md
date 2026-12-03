@@ -44,12 +44,16 @@ Bedford and Cooke introduced regular vines as a graphical model for choosing *wh
 
 > [!definition] C-vine (canonical vine)
 > In a **C-vine**, each tree $T_j$ has a **unique pivotal node connected to $n-j$ edges** (a star). One variable is the "root" of tree 1 and conditions everything; the next variable roots tree 2, and so on. The $n$-dimensional C-vine density is
-> $$ \prod_{k=1}^{n} f(x_k)\;\prod_{j=1}^{n-1}\prod_{i=1}^{n-j} c_{j,j+i\mid 1,\dots,j-1}\big\{F(x_j\mid x_1,\dots,x_{j-1}),\,F(x_{j+i}\mid x_1,\dots,x_{j-1})\big\}. $$
+> $$
+> \prod_{k=1}^{n} f(x_k)\;\prod_{j=1}^{n-1}\prod_{i=1}^{n-j} c_{j,j+i\mid 1,\dots,j-1}\big\{F(x_j\mid x_1,\dots,x_{j-1}),\,F(x_{j+i}\mid x_1,\dots,x_{j-1})\big\}.
+> $$
 > **Use it when** a particular variable is known to govern interactions in the dataset; place that key variable at the root (e.g. a market index driving individual stocks). ^cvine
 
 > [!definition] D-vine (drawable vine)
 > In a **D-vine**, **no node in any tree is connected to more than two edges** — each tree is a path/line. Variables sit in a sequence and only "neighbouring" conditioned pairs are linked. The $n$-dimensional D-vine density is
-> $$ \prod_{k=1}^{n} f(x_k)\;\prod_{j=1}^{n-1}\prod_{i=1}^{n-j} c_{i,i+j\mid i+1,\dots,i+j-1}\big\{F(x_i\mid x_{i+1},\dots,x_{i+j-1}),\,F(x_{i+j}\mid x_{i+1},\dots,x_{i+j-1})\big\}, $$
+> $$
+> \prod_{k=1}^{n} f(x_k)\;\prod_{j=1}^{n-1}\prod_{i=1}^{n-j} c_{i,i+j\mid i+1,\dots,i+j-1}\big\{F(x_i\mid x_{i+1},\dots,x_{i+j-1}),\,F(x_{i+j}\mid x_{i+1},\dots,x_{i+j-1})\big\},
+> $$
 > where index $j$ identifies the tree and $i$ runs over the edges in each tree. **Use it when** variables have a natural linear ordering (e.g. a time/serial order, or a maturity ladder) and no single dominant variable exists. ^dvine
 
 > [!definition] When each structure is appropriate
@@ -94,4 +98,4 @@ Bedford and Cooke introduced regular vines as a graphical model for choosing *wh
 ## See Also
 
 - [[Factor Copulas - Overview]] — a C-vine rooted at a market variable parallels a one-factor model in spirit.
-- [[Econometrics/Dependence Modeling/_Index|Dependence Modeling]]
+- [[Research/Econometrics/Dependence Modeling/_Index|Dependence Modeling]]

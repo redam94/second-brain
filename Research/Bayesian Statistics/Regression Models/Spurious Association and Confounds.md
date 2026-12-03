@@ -17,7 +17,7 @@ aliases:
   - "Multivariate regression"
   - "Post-treatment bias"
   - "Masked relationship"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch. 5"
 depends_on:
   - "[[Linear Models in Statistical Rethinking]]"

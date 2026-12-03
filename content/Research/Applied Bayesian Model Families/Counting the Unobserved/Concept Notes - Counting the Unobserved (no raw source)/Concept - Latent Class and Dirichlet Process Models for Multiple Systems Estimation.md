@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature: Manrique-Vallier 2016 Biometri
 source_location: "n/a (synthesis; model details of LCMCR from memory and the cited papers, verify against the paper before relying on prior specifics)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Counting the Unobserved/Concept Notes - Counting the Unobserved (no raw source)"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Aleshin-Guendel 2020 - Mth Model and Identifiability Definition]]"
   - "[[Concept - Marginalising Latent Discrete Counts for HMC]]"

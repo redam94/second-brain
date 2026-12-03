@@ -35,26 +35,38 @@ The uncertainty principle is not a statement about experimental imprecision — 
 
 > [!definition] Canonical Commutation Relation
 > The position operator $\hat{X}$ and momentum operator $\hat{P}$ satisfy:
-> $$[\hat{X}, \hat{P}] = \hat{X}\hat{P} - \hat{P}\hat{X} = i\hbar$$
+> $$
+> [\hat{X}, \hat{P}] = \hat{X}\hat{P} - \hat{P}\hat{X} = i\hbar
+> $$
 > More generally, for any pair of self-adjoint operators $A$ and $B$:
-> $$[A, B] = AB - BA$$
+> $$
+> [A, B] = AB - BA
+> $$
 ^def-canonical-commutation
 
 **In position space**, the momentum operator acts as a derivative:
-$$\hat{P} = -i\hbar \frac{\partial}{\partial x}$$
+$$
+\hat{P} = -i\hbar \frac{\partial}{\partial x}
+$$
 This means the position and momentum representations are **Fourier transforms** of each other: a narrow position distribution corresponds to a broad momentum distribution, and vice versa.
 
 ## Heisenberg Uncertainty Principle
 
 > [!theorem] Heisenberg Uncertainty Principle
 > For any quantum state $\psi$, define the standard deviations of position and momentum:
-> $$\sigma_X = \sqrt{\langle X^2 \rangle - \langle X \rangle^2}, \quad \sigma_P = \sqrt{\langle P^2 \rangle - \langle P \rangle^2}$$
+> $$
+> \sigma_X = \sqrt{\langle X^2 \rangle - \langle X \rangle^2}, \quad \sigma_P = \sqrt{\langle P^2 \rangle - \langle P \rangle^2}
+> $$
 > Then:
-> $$\sigma_X\,\sigma_P \geq \frac{\hbar}{2}$$
+> $$
+> \sigma_X\,\sigma_P \geq \frac{\hbar}{2}
+> $$
 ^thm-heisenberg-uncertainty
 
 **General form** (Robertson inequality): For any two self-adjoint operators $A$, $B$:
-$$\sigma_A\,\sigma_B \geq \frac{1}{2}\left|\langle [A, B] \rangle\right|$$
+$$
+\sigma_A\,\sigma_B \geq \frac{1}{2}\left|\langle [A, B] \rangle\right|
+$$
 
 The Heisenberg relation $\sigma_X\sigma_P \geq \hbar/2$ is the special case with $[A,B] = i\hbar$.
 

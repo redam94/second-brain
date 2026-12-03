@@ -35,7 +35,9 @@ aliases:
 ^def-estimands
 
 For each $t$ the complete-data distribution mixes observed and missing parts:
-$$f(Y(t)|X)=f(T=t|X)f^{obs}_t(Y(t)|T=t,X)+f(T=1{-}t|X)f^{mis}_t(Y(t)|T=1{-}t,X).$$
+$$
+f(Y(t)|X)=f(T=t|X)f^{obs}_t(Y(t)|T=t,X)+f(T=1{-}t|X)f^{mis}_t(Y(t)|T=1{-}t,X).
+$$
 All factors are identified except $f^{mis}_t$, "completely uninformed by the data".
 
 > [!definition] Assumption 1 (unconfoundedness)
@@ -56,16 +58,22 @@ Many methods introduce sensitivity parameters informed by the observed data. Pat
 
 > [!example] Example 1: normal outcome, binary latent confounder (Fig. 1)
 > No covariates, Bernoulli-design treatment, possible latent class $U$:
-> $$U\sim\text{Bern}(\xi_u),\quad T|U\sim\text{Bern}(g(\alpha+\psi_TU)),\quad Y(t)|U\sim N(\mu_t+\psi_YU,\sigma^2).$$
+> $$
+> U\sim\text{Bern}(\xi_u),\quad T|U\sim\text{Bern}(g(\alpha+\psi_TU)),\quad Y(t)|U\sim N(\mu_t+\psi_YU,\sigma^2).
+> $$
 > At $(\psi_T,\psi_Y)=(0,0)$ this is random assignment. The observed outcome is a two-component normal mixture,
-> $$Y(t)|T=t\sim h_{\psi_T}\,N(\mu_t+\psi_Y,\sigma^2)+(1-h_{\psi_T})N(\mu_t,\sigma^2),\qquad h_{\psi_T}=f(U=1|T).$$
+> $$
+> Y(t)|T=t\sim h_{\psi_T}\,N(\mu_t+\psi_Y,\sigma^2)+(1-h_{\psi_T})N(\mu_t,\sigma^2),\qquad h_{\psi_T}=f(U=1|T).
+> $$
 > Observed and missing potential-outcome distributions share the same mixture components but differ in weights; weights and component means are identifiable under weak conditions (Everitt 1985). In the figure (simulated with $\xi_u=1/2$, $\alpha=0$, $\mu_t=0$, $\psi_T=-1$, $\psi_Y=5$, $\sigma^2=1$) only the true $(\psi_T,\psi_Y)$ ($\Delta\psi_T=\Delta\psi_Y=0$) reproduces the observed control density; the other grid cells ($\Delta\in\{-2,0,2\}$) visibly misfit. A competent analyst would reject them, and the investigator could even reject unconfoundedness by fit alone, but only under the parametric form assumed.
 ^ex-latent-class
 
 Extensions with covariates or nonparametric regression (Imbens 2003; Dorie et al. 2016) leave residuals as normal mixtures and the same identification issue.
 
 ### The factorization view (Sec. 2.2, Eq. 1)
-$$f^{mis}_{\psi,t}(Y(t)|T=1{-}t,X)\propto\frac{f_\psi(T=t|Y(t),X)}{f_\psi(T=1{-}t|Y(t),X)}f^{obs}_t(Y(t)|T=t,X).$$
+$$
+f^{mis}_{\psi,t}(Y(t)|T=1{-}t,X)\propto\frac{f_\psi(T=t|Y(t),X)}{f_\psi(T=1{-}t|Y(t),X)}f^{obs}_t(Y(t)|T=t,X).
+$$
 The fraction is an importance weight turning the observed outcome distribution into the missing one. The observed-data distributions $f^{obs}_t$ are free of $\psi$, so model checking and sensitivity analysis are cleanly separated.
 
 ### Related methods (Sec. 2.3)

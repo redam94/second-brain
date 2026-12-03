@@ -15,7 +15,7 @@ aliases:
 source: "[[raw/The Besag-York-Mollie Model for Spatial Data]]"
 date_ingested: 2026-04-09
 folder: "Bayesian Statistics/Advanced Models"
-doc_type: concept
+doc_type: tutorial
 source_location: "raw/The Besag-York-Mollie Model for Spatial Data"
 depends_on:
   - "[[Nonparametric Models Overview]]"

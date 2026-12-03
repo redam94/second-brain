@@ -16,7 +16,7 @@ source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-07-06
 folder: "Econometrics/Identification Strategies"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 4, pp. 83-163"
 depends_on:
   - "[[Omitted Variables Bias]]"

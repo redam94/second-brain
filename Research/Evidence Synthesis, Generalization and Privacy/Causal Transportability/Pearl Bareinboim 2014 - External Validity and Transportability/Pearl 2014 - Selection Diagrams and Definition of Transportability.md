@@ -39,7 +39,9 @@ Section 3 showed transportability is a causal notion; Section 4 builds the repre
 ### 4.1 Selection variables
 
 Let $P(v\mid do(x))$ be the distribution of $V$ in the experimental study on $\Pi$ (with $X$ randomized). Let $P^*(v\mid do(x))$ be the distribution of $V$ if the study were conducted on $\Pi^*$. The difference is attributed to a set $S$ of **selection variables**:
-$$P^*(v\mid do(x))=P(v\mid do(x),s^*)$$
+$$
+P^*(v\mid do(x))=P(v\mid do(x),s^*)
+$$
 (footnote 16: alternatively write $P(v\mid do(x),s)$ and $P(v\mid do(x),s^*)$; only the *location* of $S$ matters). $S$ represents all factors by which populations may differ or that "threaten" transport. Each $S_i$ corresponds to a mechanism that differs. In Fig. 4(a), $P(z)\neq P(z\mid s)$ where $S$ stands for all factors responsible for drawing subjects of age $Z=z$ to NYC rather than LA. Equally important is the **absence** of an $S$ pointing to $Y$ in Fig. 4(a): the age-specific effects are invariant.
 
 Footnote 15: disparities can also come from *design* differences (two samples drawn by different criteria from one population), usually called sampling selection bias (Heckman 1979; Hernan et al. 2004; Cole and Stuart 2010; Pearl 2013; Bareinboim, Tian and Pearl 2014). **This paper treats only nature-induced, not man-made, disparities.** (Man-made selection bias is treated in the 2016 paper: [[Bareinboim 2016 - Sample Selection Bias and Recoverability]].)

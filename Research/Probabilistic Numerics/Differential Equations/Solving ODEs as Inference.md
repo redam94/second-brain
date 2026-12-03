@@ -43,9 +43,13 @@ The key conceptual move (Skilling 1991; Hennig & Hauberg 2014; Chkrebtii et al. 
 
 > [!definition] ODE and IVP (Def. 36.1, 36.2)
 > An **ordinary differential equation** is a relation
-> $$ x'(t) = f(x(t)), \qquad \text{for all } t \in [0,T], $$
+> $$
+> x'(t) = f(x(t)), \qquad \text{for all } t \in [0,T],
+> $$
 > between a curve $x : [0,T] \to \mathbb{R}^d$ and a **vector field** (dynamics) $f : V \to \mathbb{R}^d$ on a non-empty open set $V \subseteq \mathbb{R}^d$. The curve $x$ is a **solution of the initial value problem (IVP)** if additionally
-> $$ x(0) = x_0 \in \mathbb{R}^d. $$
+> $$
+> x(0) = x_0 \in \mathbb{R}^d.
+> $$
 > If an additional **final condition** $x(T) = x_T$ is imposed, the problem becomes a **boundary value problem (BVP)**. ^def-ivp
 >
 > Symbols: $x(t)$ the solution/state at time $t$; $x'(t) = \tfrac{d}{dt}x(t)$ its time derivative; $f$ the vector field mapping state to derivative; $x_0$ the (known) initial state; $[0,T]$ the time interval; $d$ the state dimension.
@@ -58,7 +62,9 @@ Not every IVP has a well-defined solution (multiple solutions, or blow-up before
 
 > [!definition] Local Lipschitz assumption (Assumption 36.3)
 > $V \subseteq \mathbb{R}^d$ is open, $x_0 \in V$, and $f$ is **locally Lipschitz continuous**: for each subset $U \subseteq V$ there is $L_U > 0$ with
-> $$ \|f(x) - f(y)\| \le L_U \|x - y\|, \qquad \forall x,y \in U. $$
+> $$
+> \|f(x) - f(y)\| \le L_U \|x - y\|, \qquad \forall x,y \in U.
+> $$
 
 > [!theorem] Picard–Lindelöf (Theorem 36.4)
 > Under Assumption 36.3, choose $\delta > 0$ with $\overline{B_\delta(x_0)} := \{x : \|x - x_0\| \le \delta\} \subseteq V$ and set $M := \sup_{x \in \overline{B_\delta(x_0)}} \|f(x)\|$. Then there is a **unique local solution** $x : [0, \delta/M] \to \mathbb{R}^d$. If $V = \mathbb{R}^d$ and $M < \infty$, the unique global solution exists on $[0,\infty)$. ^thm-picard
@@ -75,7 +81,9 @@ This regularity is the crucial fact exploited by probabilistic solvers: if $f$ i
 The solution can be regarded as **curve fitting of a time series** using information about $x'(t)$ at grid points $0 = t_0 < t_1 < \dots < t_N = T$, obtained from evaluations of $f$. Jointly modelling $[x, x']$ with a Gaussian process and treating this as GP regression is the abstract idea; the naive cost is $\mathcal{O}(N^3)$. Restricting to **Gauss–Markov priors** (laws of linear time-invariant SDEs) collapses the cost to $\mathcal{O}(N)$ via [[Bayesian Filtering and Smoothing|Kalman filtering/smoothing]] — see [[ODE Filters and Smoothers]].
 
 The pivotal insight (developed fully in [[Classical ODE Solvers as Regression]]) is that after discarding the artificial local "flow map" constructs of classical numerics, approximating $x$ is **nothing but a regression on the data set**
-$$ \big\{ x(0) \stackrel{!}{=} x_0, \quad x'(t_n) \stackrel{!}{=} f(\hat{x}(t_n)); \; n = 0,\dots,N \big\}, $$
+$$
+\big\{ x(0) \stackrel{!}{=} x_0, \quad x'(t_n) \stackrel{!}{=} f(\hat{x}(t_n)); \; n = 0,\dots,N \big\},
+$$
 where $\hat{x}(t_n)$ is the solver's current numerical estimate. The circularity ($\hat{x}$ appears on both sides) is harmless because the solver, like a filter, proceeds **sequentially through time**: at each $t_n$ a predictive mean conditioned on preceding steps is already available.
 
 ### Relation to integration

@@ -19,13 +19,13 @@ concept_count: 5
 > - Need **the key theorem** ($h(W)=\mathrm{tr}\,e^{W\circ W}-d$, acyclicity)? → [[Smooth Characterization of Acyclicity]]
 > - Need the optimization (augmented Lagrangian, L-BFGS, thresholding, Algorithm 1)? → [[NOTEARS Algorithm]]
 > - Need empirical results (vs FGS, SHD/FDR, Sachs data)? → [[NOTEARS Experiments]]
-> - Need the PC algorithm, FCI, GES, or LiNGAM/ANM (constraint- & score-based discovery)? → [[Causal Discovery/Constraint and Score-Based Discovery/_Index|Constraint and Score-Based Discovery]]
+> - Need the PC algorithm, FCI, GES, or LiNGAM/ANM (constraint- & score-based discovery)? → [[Research/Causal Discovery/Constraint and Score-Based Discovery/_Index|Constraint and Score-Based Discovery]]
 
 ## Sub-topics
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[Causal Discovery/Constraint and Score-Based Discovery/_Index\|Constraint and Score-Based Discovery]] | 5 | Markov & faithfulness assumptions / CPDAG, the PC algorithm & FCI (constraint-based), GES (score-based), functional causal models (LiNGAM, ANM) — Glymour, Zhang & Spirtes (2019) |
+| [[Research/Causal Discovery/Constraint and Score-Based Discovery/_Index\|Constraint and Score-Based Discovery]] | 5 | Markov & faithfulness assumptions / CPDAG, the PC algorithm & FCI (constraint-based), GES (score-based), functional causal models (LiNGAM, ANM) — Glymour, Zhang & Spirtes (2019) |
 
 ## Concept Map
 

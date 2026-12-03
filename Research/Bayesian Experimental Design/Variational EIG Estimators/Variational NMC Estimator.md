@@ -36,9 +36,13 @@ The posterior and marginal estimators are fast but converge to a *biased* answer
 
 > [!definition] Definition: VNMC bound and estimator (Foster 2019, Eqs. 10–11)
 > The upper bound uses one sample $y,\theta_0$ from the model and $L$ samples $\theta_{1:L}$ from the proposal:
-> $$\mathrm{EIG}(d)\le \mathcal{U}_{\text{VNMC}}(d,L) := \mathbb{E}\!\left[\log p(y\mid\theta_0,d) - \log\frac1L\sum_{\ell=1}^L \frac{p(\theta_\ell,y\mid d)}{q_v(\theta_\ell\mid y,d)}\right],$$
+> $$
+> \mathrm{EIG}(d)\le \mathcal{U}_{\text{VNMC}}(d,L) := \mathbb{E}\!\left[\log p(y\mid\theta_0,d) - \log\frac1L\sum_{\ell=1}^L \frac{p(\theta_\ell,y\mid d)}{q_v(\theta_\ell\mid y,d)}\right],
+> $$
 > expectation over $y,\theta_0\sim p(y,\theta_0\mid d)\prod_{\ell=1}^L q_v(\theta_\ell\mid y,d)$. The final EIG estimator uses $M\gg L$ inner samples after training $\phi$:
-> $$\hat\mu_{\text{VNMC}}(d) := \frac1N\sum_{n=1}^N\!\left(\log p(y_n\mid\theta_{n,0},d) - \log\frac1M\sum_{m=1}^M \frac{p(y_n,\theta_{n,m}\mid d)}{q_v(\theta_{n,m}\mid y_n,d,\phi_K)}\right).$$
+> $$
+> \hat\mu_{\text{VNMC}}(d) := \frac1N\sum_{n=1}^N\!\left(\log p(y_n\mid\theta_{n,0},d) - \log\frac1M\sum_{m=1}^M \frac{p(y_n,\theta_{n,m}\mid d)}{q_v(\theta_{n,m}\mid y_n,d,\phi_K)}\right).
+> $$
 ^def-vnmc
 
 > [!theorem] Lemma 1 — Properties of the VNMC bound (Foster 2019)

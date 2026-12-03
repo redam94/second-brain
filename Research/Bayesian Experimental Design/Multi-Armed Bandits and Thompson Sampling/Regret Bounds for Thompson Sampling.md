@@ -45,9 +45,13 @@ Regret quantifies the entire point of exploring: an algorithm with zero regret w
 
 > [!definition] Cumulative and Bayesian regret
 > For the $K$-action bandit, per-period regret is $\mathrm{regret}_t(\theta) = \max_k \theta_k - \theta_{x_t}$ and cumulative regret over $T$ periods is
-> $$\mathrm{Regret}(T) = \sum_{t=1}^T\big(\max_{1\le k\le K}\theta_k - \theta_{x_t}\big).$$
+> $$
+> \mathrm{Regret}(T) = \sum_{t=1}^T\big(\max_{1\le k\le K}\theta_k - \theta_{x_t}\big).
+> $$
 > More generally, with expected reward $\mu(x,\theta)=\mathbb{E}[r(g(x,\theta,w_t))\mid\theta]$ and optimal action $x^*\in\arg\max_x\mu(x,\theta)$,
-> $$\mathbb{E}[\mathrm{Regret}(T)] = \mathbb{E}\Big[\sum_{t=1}^T\big(\mu(x^*,\theta)-\mu(x_t,\theta)\big)\Big],$$
+> $$
+> \mathbb{E}[\mathrm{Regret}(T)] = \mathbb{E}\Big[\sum_{t=1}^T\big(\mu(x^*,\theta)-\mu(x_t,\theta)\big)\Big],
+> $$
 > where the outer expectation integrates over $\theta\sim p(\theta)$, the noise $(w_t)$, and the algorithm's randomization — this is the **Bayesian regret**.
 ^def-regret
 
@@ -55,7 +59,9 @@ Regret quantifies the entire point of exploring: an algorithm with zero regret w
 
 > [!theorem] Lai–Robbins asymptotic bound (Eq. 8.1)
 > For the Beta-Bernoulli bandit with a unique optimal action $k^*$,
-> $$\lim_{T\to\infty} \frac{\mathbb{E}[\mathrm{Regret}(T)\mid\theta]}{\log(T)} = \sum_{k\neq k^*} \frac{\theta_{k^*}-\theta_k}{d_{\mathrm{KL}}(\theta_{k^*}\|\theta_k)},$$
+> $$
+> \lim_{T\to\infty} \frac{\mathbb{E}[\mathrm{Regret}(T)\mid\theta]}{\log(T)} = \sum_{k\neq k^*} \frac{\theta_{k^*}-\theta_k}{d_{\mathrm{KL}}(\theta_{k^*}\|\theta_k)},
+> $$
 > where $d_{\mathrm{KL}}$ is the Bernoulli KL divergence. Lai & Robbins (1985) prove **no algorithm can do asymptotically better** than this rate; TS attains it (Chapelle & Li 2011, empirically; Agrawal & Goyal 2012/2013a, Kaufmann et al. 2012, proofs), and the result extends to Gaussian and general one-parameter exponential-family rewards (Honda & Takemura 2014).
 ^thm-lai-robbins
 
@@ -63,7 +69,9 @@ This asymptotic ($T\to\infty$) result focuses on the regime where the agent is a
 
 > [!theorem] Instance-independent (worst-case) regret bound (Eq. 8.3)
 > With a uniform prior, TS on the $K$-action Bernoulli bandit satisfies, uniformly over $\theta'$,
-> $$\max_{\theta'} \mathbb{E}[\mathrm{Regret}(T)\mid\theta=\theta'] = O(\sqrt{KT\log(T)}) \qquad \text{(Agrawal \& Goyal 2013a)}.$$
+> $$
+> \max_{\theta'} \mathbb{E}[\mathrm{Regret}(T)\mid\theta=\theta'] = O(\sqrt{KT\log(T)}) \qquad \text{(Agrawal \& Goyal 2013a)}.
+> $$
 > This is nearly order-optimal: some prior over instances forces $\Omega(\sqrt{KT})$ expected regret for *any* algorithm (Bubeck & Cesa-Bianchi 2012).
 ^thm-worst-case-bernoulli
 
@@ -73,13 +81,17 @@ Because TS's action-selection satisfies $\mathbb{E}[U_t(x_t)] = \mathbb{E}[U_t(x
 
 > [!theorem] Linear-bandit regret bound (Eq. 8.5)
 > If $\mu(x,\theta)=x^\top\theta$ for $x,\theta\in\mathbb{R}^d$ with sub-Gaussian reward noise, existing UCB analyses (Dani et al. 2008; Rusmevichientong & Tsitsiklis 2010; Abbasi-Yadkori et al. 2011) translate to
-> $$\mathbb{E}[\mathrm{Regret}(T)] = O(d\sqrt{T}\log(T))$$
+> $$
+> \mathbb{E}[\mathrm{Regret}(T)] = O(d\sqrt{T}\log(T))
+> $$
 > for TS, for **any** prior over a compact parameter set — depending on the model's **dimension** $d$, not the number of actions (which may be infinite).
 ^thm-linear-regret
 
 > [!theorem] General eluder-dimension bound (Eq. 8.6)
 > Across a broad class of reward-function families $\mathcal F=\{\mu(\cdot,\theta):\theta\in\Theta\}$, both TS and well-designed UCB algorithms satisfy
-> $$\mathbb{E}[\mathrm{Regret}(T)] = \tilde O\Big(\sqrt{\dim_E(\mathcal F, T^{-2})\,\log\big(N(\mathcal F,T^{-2},\|\cdot\|_\infty)\big)\,T}\Big),$$
+> $$
+> \mathbb{E}[\mathrm{Regret}(T)] = \tilde O\Big(\sqrt{\dim_E(\mathcal F, T^{-2})\,\log\big(N(\mathcal F,T^{-2},\|\cdot\|_\infty)\big)\,T}\Big),
+> $$
 > where $N(\cdot)$ is the covering number of $\mathcal F$ at resolution $T^{-2}$ (a supervised-learning-style complexity measure) and $\dim_E$ is the **eluder dimension** — a new complexity measure (Russo & Van Roy 2013, 2014b) capturing how effectively unobserved actions' values can be inferred from observed ones. Classical measures like VC dimension are **insufficient** for bounding online-decision regret; the eluder dimension is what plays that role here. Specialized to the linear model, $\dim_E=O(d\log T)$ and $\log N = O(d\log T)$, recovering $\tilde O(d\sqrt T)$.
 ^thm-eluder-bound
 
@@ -87,13 +99,17 @@ Because TS's action-selection satisfies $\mathbb{E}[U_t(x_t)] = \mathbb{E}[U_t(x
 
 > [!definition] Information ratio (Eq. 8.7)
 > For any model and algorithm,
-> $$\Gamma_t = \frac{\big(\mathbb{E}[\mu(x^*,\theta)-\mu(x_t,\theta)]\big)^2}{I\big(x^*;(x_t,y_t)\mid \mathbb{H}_{t-1}\big)},$$
+> $$
+> \Gamma_t = \frac{\big(\mathbb{E}[\mu(x^*,\theta)-\mu(x_t,\theta)]\big)^2}{I\big(x^*;(x_t,y_t)\mid \mathbb{H}_{t-1}\big)},
+> $$
 > the squared expected per-period regret divided by the [[Expected Information Gain|mutual information]] between the optimal action $x^*$ and the impending observation. It is interpreted as the **expected cost, in regret, per bit of information acquired** about $x^*$.
 ^def-info-ratio
 
 > [!theorem] Information-theoretic regret bound (Eq. 8.8; Russo & Van Roy 2016)
 > For any model and algorithm, with $\overline\Gamma=\max_t \Gamma_t$,
-> $$\mathbb{E}[\mathrm{Regret}(T)] \le \sqrt{\overline\Gamma\, H(x^*)\, T},$$
+> $$
+> \mathbb{E}[\mathrm{Regret}(T)] \le \sqrt{\overline\Gamma\, H(x^*)\, T},
+> $$
 > where $H(x^*)$ is the **Shannon entropy of the prior over the optimal action**. Proof sketch: $\mathbb{E}[\mathrm{Regret}(T)]=\sum_t\sqrt{\Gamma_t I(x^*;(x_t,y_t)\mid\mathbb H_{t-1})} \le \sqrt{\overline\Gamma T \sum_t I(x^*;(x_t,y_t)\mid \mathbb H_{t-1})} \le \sqrt{\overline\Gamma\,T\,H(x^*)}$ (Cauchy–Schwarz/Jensen, then the chain rule for mutual information: cumulative information gained about $x^*$ cannot exceed its prior entropy).
 ^thm-info-ratio-bound
 

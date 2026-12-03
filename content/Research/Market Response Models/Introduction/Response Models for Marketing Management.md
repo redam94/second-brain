@@ -9,14 +9,15 @@ tags:
   - topic/marketing
   - source/hanssens-parsons-schultz-2001
   - source/ingested
+  - doc/concept-note
 date_created: 2026-04-11
 date_ingested: 2026-04-11
 date_updated: 2026-04-11
 folder: "Market Response Models/Introduction"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 1"
 chapter: "1"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 1, pp. 3-21"
 depends_on:
   - "[[Market Response Models - Overview]]"

@@ -42,7 +42,9 @@ Each greedy step needs $H(y\mid A)$ (an $O(k^3)$ solve) and $H(y\mid\bar A)$ (an
 
 > [!theorem] Theorem 9
 > With $\varepsilon_1$-approximate monotonicity and truncation parameter $\varepsilon_2$, Algorithm 3 returns $A\subseteq S$ with
-> $$MI(A)\ge(1-1/e)\big(\text{OPT}-k\varepsilon_1-2kn\varepsilon_2/\sigma^4\big)$$
+> $$
+> MI(A)\ge(1-1/e)\big(\text{OPT}-k\varepsilon_1-2kn\varepsilon_2/\sigma^4\big)
+> $$
 > in time $O(nd^3+nk+kd^4)$; with Relaxed Heaps $O(nd^3+kd\log n+kd^4)$, better when $d\log n\ll n$. Lazy evaluation can be combined.
 ^thm-local-kernel
 

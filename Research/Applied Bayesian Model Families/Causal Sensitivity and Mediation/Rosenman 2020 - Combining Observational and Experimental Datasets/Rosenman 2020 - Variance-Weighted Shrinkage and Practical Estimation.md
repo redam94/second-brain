@@ -34,8 +34,12 @@ $\kappa_2$ is the heteroscedastic analogue of $\kappa_1$: component-wise rather 
 
 > [!definition] $\kappa_2$ family (Sec. 4.3)
 > Structure $\kappa(\lambda\Sigma_r,\hat\tau_r,\hat\tau_o)=\hat\tau_r-\lambda\Sigma_r(\hat\tau_r-\hat\tau_o)$. Minimising the URE:
-> $$\lambda_2^{URE}=\frac{\text{Tr}(\Sigma_r^2D)}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)},\quad\kappa_2=\hat\tau_r-\frac{\text{Tr}(\Sigma_r^2D)\,\Sigma_r}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)}(\hat\tau_r-\hat\tau_o),$$
-> $$\kappa_{2+}=\hat\tau_o+\left[I_K-\frac{\text{Tr}(\Sigma_r^2D)\Sigma_r}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)+}\right](\hat\tau_r-\hat\tau_o),$$
+> $$
+> \lambda_2^{URE}=\frac{\text{Tr}(\Sigma_r^2D)}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)},\quad\kappa_2=\hat\tau_r-\frac{\text{Tr}(\Sigma_r^2D)\,\Sigma_r}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)}(\hat\tau_r-\hat\tau_o),
+> $$
+> $$
+> \kappa_{2+}=\hat\tau_o+\left[I_K-\frac{\text{Tr}(\Sigma_r^2D)\Sigma_r}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)+}\right](\hat\tau_r-\hat\tau_o),
+> $$
 > and corrected $\kappa_{2+}^*$ with scale $a_2^*=1-\dfrac{2(\hat\tau_o-\hat\tau_r)^T\Sigma_r^4D^2(\hat\tau_o-\hat\tau_r)}{(\hat\tau_o-\hat\tau_r)^T\Sigma_r^2D(\hat\tau_o-\hat\tau_r)}\cdot\dfrac1{\text{Tr}(\Sigma_rD)}$. (Exact positive-part placement as printed; the PDF extraction of the "+" subscript is ambiguous.)
 ^def-kappa2
 
@@ -49,14 +53,18 @@ $\kappa_2$ is the heteroscedastic analogue of $\kappa_1$: component-wise rather 
 
 ### Variance estimation (Sec. 4.4.1)
 $\Sigma_r$ is unknown; following Green et al. (2005) replace it by
-$$\hat\sigma_{rk}^2=\frac1{n_{rkt}}\sum_{i\in R_k}W_i(Y_i-\bar Y_{rkt})^2+\frac1{n_{rkc}}\sum_{i\in R_k}(1-W_i)(Y_i-\bar Y_{rkc})^2$$
+$$
+\hat\sigma_{rk}^2=\frac1{n_{rkt}}\sum_{i\in R_k}W_i(Y_i-\bar Y_{rkt})^2+\frac1{n_{rkc}}\sum_{i\in R_k}(1-W_i)(Y_i-\bar Y_{rkc})^2
+$$
 (as printed in the paper; the Neyman variance estimator has $1/\{n(n-1)\}$ factors for each arm, i.e. $s_t^2/n_{rkt}+s_c^2/n_{rkc}$, so treat the printed normalisation as shorthand), with $\bar Y_{rkt},\bar Y_{rkc}$ the arm means. It is unbiased under Assumption 2 (constant effect within stratum). If effects are heterogeneous within strata it overestimates the variance (Imbens & Rubin 2015), which for $\kappa_{1+}$ yields too much shrinkage toward $\hat\tau_o$ (the factor is linear in $\text{Tr}(\Sigma_rD)$) and for $\kappa_{2+}$ may over-shrink some and under-shrink others. Mitigations: smaller strata (so Assumption 2 is likelier), or a "menu" of estimators computed under various assumed potential-outcome correlations (correlation 1 = Assumption 2; Imbens & Rubin Chapter 6).
 
 ### Propensity adjustment (Sec. 4.4.2)
 Because the observational study is typically much larger, adjusting by the estimated propensity score is good practice (bias drops, variance rise is modest). If strata are $K$ treatments fit a propensity model per arm; if subgroups, one model for all of $O$.
 
 > [!definition] Stabilised IPW (SIPW) estimator of stratum $k$
-> $$\hat\tau_{ok}=\left(\sum_{i\in O_k}\frac{W_i}{\hat p_i}\right)^{-1}\sum_{i\in O_k}\frac{W_iY_i}{\hat p_i}-\left(\sum_{i\in O_k}\frac{1-W_i}{1-\hat p_i}\right)^{-1}\sum_{i\in O_k}\frac{(1-W_i)Y_i}{1-\hat p_i}$$
+> $$
+> \hat\tau_{ok}=\left(\sum_{i\in O_k}\frac{W_i}{\hat p_i}\right)^{-1}\sum_{i\in O_k}\frac{W_iY_i}{\hat p_i}-\left(\sum_{i\in O_k}\frac{1-W_i}{1-\hat p_i}\right)^{-1}\sum_{i\in O_k}\frac{(1-W_i)Y_i}{1-\hat p_i}
+> $$
 > (Horvitz-Thompson with normalised weights). It admits the Zhao et al. (2019) sensitivity analysis used in [[Rosenman 2020 - Sensitivity Analysis and Implied Gamma]].
 ^def-sipw
 

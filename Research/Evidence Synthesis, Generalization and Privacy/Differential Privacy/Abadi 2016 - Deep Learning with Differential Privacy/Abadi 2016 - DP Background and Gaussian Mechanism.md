@@ -33,7 +33,9 @@ Section 2.1 fixes the notation used everywhere else in the paper: adjacency, the
 
 > [!definition] Definition 1: $(\varepsilon,\delta)$-differential privacy
 > A randomized mechanism $\mathcal M:\mathcal D\to\mathcal R$ with domain $\mathcal D$ and range $\mathcal R$ satisfies $(\varepsilon,\delta)$-DP if for any two adjacent inputs $d,d'\in\mathcal D$ and any subset of outputs $S\subseteq\mathcal R$,
-> $$\Pr[\mathcal M(d)\in S]\le e^{\varepsilon}\Pr[\mathcal M(d')\in S]+\delta.$$
+> $$
+> \Pr[\mathcal M(d)\in S]\le e^{\varepsilon}\Pr[\mathcal M(d')\in S]+\delta.
+> $$
 > Adjacent means the datasets differ in a single entry: one image-label pair present in one and absent in the other (add/remove adjacency). The $\delta$ term (Dwork et al.) allows plain $\varepsilon$-DP to be broken with probability $\delta$, and $\delta$ should preferably be smaller than $1/|d|$.
 ^def-abadi-dp
 
@@ -44,7 +46,9 @@ Section 2.1 fixes the notation used everywhere else in the paper: adjacency, the
 
 > [!definition] Sensitivity and the Gaussian mechanism
 > For a real-valued $f:\mathcal D\to\mathbb R$ the sensitivity is $S_f=\max_{d,d'\text{ adjacent}}|f(d)-f(d')|$. The Gaussian noise mechanism is
-> $$\mathcal M(d)\triangleq f(d)+\mathcal N(0,S_f^2\sigma^2),$$
+> $$
+> \mathcal M(d)\triangleq f(d)+\mathcal N(0,S_f^2\sigma^2),
+> $$
 > i.e. noise with standard deviation $S_f\sigma$. A single application satisfies $(\varepsilon,\delta)$-DP if $\delta\ge\tfrac45\exp\!\big(-(\sigma\varepsilon)^2/2\big)$ and $\varepsilon<1$ (Dwork and Roth, Theorem 3.22). The analysis can be applied post hoc, and there are infinitely many $(\varepsilon,\delta)$ pairs satisfying it.
 ^def-abadi-gaussian
 

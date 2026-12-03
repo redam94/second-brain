@@ -9,12 +9,13 @@ tags:
   - topic/econometrics
   - topic/marketing
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_ingested: 2026-04-11
 date_updated: 2026-04-11
 source: "Hanssens, Parsons & Schultz (2001) Market Response Models: Econometric and Time Series Analysis, 2nd Ed."
 chapter: "1-10 (full book)"
-status: complete
-doc_type: overview
+status: ingested
+doc_type: concept-note
 source_location: "full book, pp. 3-425"
 depends_on: []
 used_by:

@@ -43,7 +43,9 @@ A **regularisation path** shows coefficients $\{\hat\beta^\lambda_k;\lambda\in\L
 
 > [!definition] Definition 1 - Selection probabilities (§2.1, eq. 5, p. 4)
 > Let $I$ be a random subsample of $\{1,\dots,n\}$ of size $\lfloor n/2\rfloor$, drawn **without replacement**. Write $\hat S^\lambda=\hat S^\lambda(I)$ for the selected set computed on $I$. For every set $K\subseteq\{1,\dots,p\}$,
-> $$\hat\Pi^\lambda_K=P^*\big(K\subseteq\hat S^\lambda(I)\big).$$
+> $$
+> \hat\Pi^\lambda_K=P^*\big(K\subseteq\hat S^\lambda(I)\big).
+> $$
 > **Remark 1:** $P^*$ is with respect to the random subsampling *and* any other randomness in $\hat S^\lambda$ (e.g. the randomised Lasso of §3.1).
 ^def-ss-selection-prob
 
@@ -57,7 +59,9 @@ A **regularisation path** shows coefficients $\{\hat\beta^\lambda_k;\lambda\in\L
 
 > [!definition] Definition 2 - Stable variables (§2.3, eq. 7, p. 6)
 > For a cutoff $0<\pi_{thr}<1$ and a set of regularisation parameters $\Lambda$, the **set of stable variables** is
-> $$\hat S^{stable}=\Big\{k:\max_{\lambda\in\Lambda}\hat\Pi^\lambda_k\ge\pi_{thr}\Big\}.$$
+> $$
+> \hat S^{stable}=\Big\{k:\max_{\lambda\in\Lambda}\hat\Pi^\lambda_k\ge\pi_{thr}\Big\}.
+> $$
 ^def-ss-stable-set
 
 **Contrast with traditional selection (eq. 6).** Ordinary selection picks *one* element of $\{\hat S^\lambda;\lambda\in\Lambda\}$. This has two problems: the true $S$ may not be in that list, and even if it is, finding the right $\lambda$ is hard in high dimensions. Stability selection instead perturbs the data many times and keeps everything that appears in a large fraction of the resulting sets. The result need not equal $\hat S^\lambda$ for any single $\lambda$.

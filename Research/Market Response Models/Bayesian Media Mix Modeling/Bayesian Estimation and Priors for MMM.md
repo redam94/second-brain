@@ -49,7 +49,9 @@ Because the adstock and Hill transforms make the model nonlinear in its paramete
 
 > [!definition] Likelihood, posterior, and MCMC
 > Let $\Phi$ be all model parameters, $\mathbf{X}$ the media, $\mathbf{Z}$ the controls, $\mathbf{y}$ the response. The frequentist MLE is $\hat\Phi = \arg\max_\Phi \mathcal{L}(\mathbf{y}\mid\mathbf{X},\mathbf{Z},\Phi)$ (Eq. 8), where the paper describes $\mathcal{L}$ as the **log likelihood** given the data and parameters. For the variance and asymptotic distribution of the MLE it refers to Lehmann & Casella (1998, p. 449). The Bayesian posterior is
-> $$ p(\Phi \mid \mathbf{y},\mathbf{X}) \;\propto\; \mathcal{L}(\mathbf{y}\mid\mathbf{X},\mathbf{Z},\Phi)\,\pi(\Phi). \tag{9}$$
+> $$
+> p(\Phi \mid \mathbf{y},\mathbf{X}) \;\propto\; \mathcal{L}(\mathbf{y}\mid\mathbf{X},\mathbf{Z},\Phi)\,\pi(\Phi). \tag{9}
+> $$
 > Conjugate priors would give an analytic posterior, but here samples are drawn by MCMC. Two samplers: a **customized Gibbs sampler** using a slice sampler (Neal 2003) in C++/BOOM (Scott 2016), and a **STAN** implementation using **Hamiltonian Monte Carlo** (HMC). High posterior correlation among the transformation parameters challenges STAN — it can take hours/days on a few-thousand points — so the custom Gibbs sampler is much more efficient. Gibbs sampling is cited to Gelfand & Smith (1990) and Geman & Geman (1984), HMC to Hoffman & Gelman (2014). Posterior summaries: mean, median or mode, plus quantile-based credible intervals (Hartigan 2012; Hoff 2009), which the paper calls "a more informative summary". The full citation map is in [[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]. See [[MCMC Basics]].
 ^likelihood-posterior
 

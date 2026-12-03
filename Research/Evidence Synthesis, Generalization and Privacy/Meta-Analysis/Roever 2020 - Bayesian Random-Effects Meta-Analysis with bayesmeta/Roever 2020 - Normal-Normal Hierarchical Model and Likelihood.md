@@ -34,7 +34,9 @@ The model is the same as the random-effects model of [[Viechtbauer 2010 - Fixed,
 
 > [!definition] Normal-normal hierarchical model (Eq. 1-2)
 > Data: $k$ estimates $y_i$ of $\mu$ with known standard errors $\sigma_i$, $i=1,\dots,k$.
-> $$y_i\mid\theta_i,\sigma_i\sim N(\theta_i,\sigma_i^2),\qquad \theta_i\mid\mu,\tau\sim N(\mu,\tau^2),\ \tau\ge0 .$$
+> $$
+> y_i\mid\theta_i,\sigma_i\sim N(\theta_i,\sigma_i^2),\qquad \theta_i\mid\mu,\tau\sim N(\mu,\tau^2),\ \tau\ge0 .
+> $$
 > The $\theta_i$ (true study-specific effects) are exchangeable. Sampling error magnitude is $\sigma_i$.
 ^def-nnhm
 
@@ -43,8 +45,12 @@ The model is the same as the random-effects model of [[Viechtbauer 2010 - Fixed,
 ^def-nnhm-marginal
 
 > [!definition] Likelihood (Eq. 13-14)
-> $$p(\vec y\mid\mu,\tau,\vec\sigma)=(2\pi)^{-k/2}\prod_{i=1}^k\frac{1}{\sqrt{\sigma_i^2+\tau^2}}\exp\!\left(-\frac12\frac{(y_i-\mu)^2}{\sigma_i^2+\tau^2}\right),$$
-> $$\log p(\vec y\mid\mu,\tau,\vec\sigma)=-\tfrac k2\log(2\pi)-\tfrac12\sum_{i=1}^k\left[\log(\sigma_i^2+\tau^2)+\frac{(y_i-\mu)^2}{\sigma_i^2+\tau^2}\right].$$
+> $$
+> p(\vec y\mid\mu,\tau,\vec\sigma)=(2\pi)^{-k/2}\prod_{i=1}^k\frac{1}{\sqrt{\sigma_i^2+\tau^2}}\exp\!\left(-\frac12\frac{(y_i-\mu)^2}{\sigma_i^2+\tau^2}\right),
+> $$
+> $$
+> \log p(\vec y\mid\mu,\tau,\vec\sigma)=-\tfrac k2\log(2\pi)-\tfrac12\sum_{i=1}^k\left[\log(\sigma_i^2+\tau^2)+\frac{(y_i-\mu)^2}{\sigma_i^2+\tau^2}\right].
+> $$
 ^def-nnhm-likelihood
 
 Scope: the model is applied to other data types after transformation to a real-valued scale, e.g. log odds ratios from binary data (Hedges and Olkin 1985; Hartung et al. 2008; Borenstein et al. 2009; Viechtbauer 2010; Higgins and Green 2011), see [[Viechtbauer 2010 - Effect Size Measures and escalc]].

@@ -41,28 +41,50 @@ Bayesian filtering computes the **filtering distribution** $p(\mathbf{x}_k \mid 
 > [!theorem] Theorem: Bayesian filtering equations (Särkkä Thm. 4.1)
 > Starting from the prior $p(\mathbf{x}_0)$, the predicted and filtering distributions obey, for $k=1,2,\dots$:
 > - **Prediction step** (Chapman–Kolmogorov equation):
->   $$p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}) = \int p(\mathbf{x}_k \mid \mathbf{x}_{k-1})\, p(\mathbf{x}_{k-1} \mid \mathbf{y}_{1:k-1})\, \mathrm{d}\mathbf{x}_{k-1}. \tag{4.11}$$
+>   $$
+>   p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}) = \int p(\mathbf{x}_k \mid \mathbf{x}_{k-1})\, p(\mathbf{x}_{k-1} \mid \mathbf{y}_{1:k-1})\, \mathrm{d}\mathbf{x}_{k-1}. \tag{4.11}
+>   $$
 > - **Update step** (Bayes' rule):
->   $$p(\mathbf{x}_k \mid \mathbf{y}_{1:k}) = \frac{1}{Z_k}\, p(\mathbf{y}_k \mid \mathbf{x}_k)\, p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}), \tag{4.12}$$
->   $$Z_k = \int p(\mathbf{y}_k \mid \mathbf{x}_k)\, p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1})\, \mathrm{d}\mathbf{x}_k. \tag{4.13}$$
+>   $$
+>   p(\mathbf{x}_k \mid \mathbf{y}_{1:k}) = \frac{1}{Z_k}\, p(\mathbf{y}_k \mid \mathbf{x}_k)\, p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}), \tag{4.12}
+>   $$
+>   $$
+>   Z_k = \int p(\mathbf{y}_k \mid \mathbf{x}_k)\, p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1})\, \mathrm{d}\mathbf{x}_k. \tag{4.13}
+>   $$
 > The normalizer $Z_k = p(\mathbf{y}_k \mid \mathbf{y}_{1:k-1})$ is the one-step predictive density of the data — the building block of the [[Marginal Likelihood via the Kalman Filter|marginal likelihood]].
 ^thm-bayes-filter
 
 > [!theorem] Theorem: Kalman filter (Särkkä Thm. 4.2)
 > For the linear-Gaussian model $\mathbf{x}_k=\mathbf{A}_{k-1}\mathbf{x}_{k-1}+\mathbf{q}_{k-1}$, $\mathbf{y}_k=\mathbf{H}_k\mathbf{x}_k+\mathbf{r}_k$, the filtering distributions are Gaussian,
-> $$p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{m}_k^-, \mathbf{P}_k^-), \quad p(\mathbf{x}_k \mid \mathbf{y}_{1:k}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{m}_k, \mathbf{P}_k), \quad p(\mathbf{y}_k \mid \mathbf{y}_{1:k-1}) = \mathcal{N}(\mathbf{y}_k \mid \mathbf{H}_k\mathbf{m}_k^-, \mathbf{S}_k), \tag{4.19}$$
+> $$
+> p(\mathbf{x}_k \mid \mathbf{y}_{1:k-1}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{m}_k^-, \mathbf{P}_k^-), \quad p(\mathbf{x}_k \mid \mathbf{y}_{1:k}) = \mathcal{N}(\mathbf{x}_k \mid \mathbf{m}_k, \mathbf{P}_k), \quad p(\mathbf{y}_k \mid \mathbf{y}_{1:k-1}) = \mathcal{N}(\mathbf{y}_k \mid \mathbf{H}_k\mathbf{m}_k^-, \mathbf{S}_k), \tag{4.19}
+> $$
 > computed by the following recursion, started from $\mathbf{m}_0,\mathbf{P}_0$.
 >
 > **Prediction step:**
-> $$\mathbf{m}_k^- = \mathbf{A}_{k-1}\,\mathbf{m}_{k-1}$$
-> $$\mathbf{P}_k^- = \mathbf{A}_{k-1}\,\mathbf{P}_{k-1}\,\mathbf{A}_{k-1}^{\mathsf T} + \mathbf{Q}_{k-1} \tag{4.20}$$
+> $$
+> \mathbf{m}_k^- = \mathbf{A}_{k-1}\,\mathbf{m}_{k-1}
+> $$
+> $$
+> \mathbf{P}_k^- = \mathbf{A}_{k-1}\,\mathbf{P}_{k-1}\,\mathbf{A}_{k-1}^{\mathsf T} + \mathbf{Q}_{k-1} \tag{4.20}
+> $$
 >
 > **Update step:**
-> $$\mathbf{v}_k = \mathbf{y}_k - \mathbf{H}_k\,\mathbf{m}_k^- \qquad \text{(innovation / measurement residual)}$$
-> $$\mathbf{S}_k = \mathbf{H}_k\,\mathbf{P}_k^-\,\mathbf{H}_k^{\mathsf T} + \mathbf{R}_k \qquad \text{(innovation covariance)}$$
-> $$\mathbf{K}_k = \mathbf{P}_k^-\,\mathbf{H}_k^{\mathsf T}\,\mathbf{S}_k^{-1} \qquad \text{(Kalman gain)}$$
-> $$\mathbf{m}_k = \mathbf{m}_k^- + \mathbf{K}_k\,\mathbf{v}_k$$
-> $$\mathbf{P}_k = \mathbf{P}_k^- - \mathbf{K}_k\,\mathbf{S}_k\,\mathbf{K}_k^{\mathsf T} \tag{4.21}$$
+> $$
+> \mathbf{v}_k = \mathbf{y}_k - \mathbf{H}_k\,\mathbf{m}_k^- \qquad \text{(innovation / measurement residual)}
+> $$
+> $$
+> \mathbf{S}_k = \mathbf{H}_k\,\mathbf{P}_k^-\,\mathbf{H}_k^{\mathsf T} + \mathbf{R}_k \qquad \text{(innovation covariance)}
+> $$
+> $$
+> \mathbf{K}_k = \mathbf{P}_k^-\,\mathbf{H}_k^{\mathsf T}\,\mathbf{S}_k^{-1} \qquad \text{(Kalman gain)}
+> $$
+> $$
+> \mathbf{m}_k = \mathbf{m}_k^- + \mathbf{K}_k\,\mathbf{v}_k
+> $$
+> $$
+> \mathbf{P}_k = \mathbf{P}_k^- - \mathbf{K}_k\,\mathbf{S}_k\,\mathbf{K}_k^{\mathsf T} \tag{4.21}
+> $$
 ^thm-kalman
 
 > [!note] Reading the equations
@@ -93,8 +115,12 @@ Bayesian filtering computes the **filtering distribution** $p(\mathbf{x}_k \mid 
 
 > [!example] Kalman filter for the Gaussian random walk (Särkkä Ex. 4.2)
 > For the local-level model ($A=1$, $H=1$, scalar $Q,R$) the recursion collapses to scalars:
-> $$m_k^- = m_{k-1}, \qquad P_k^- = P_{k-1} + Q,$$
-> $$m_k = m_k^- + \frac{P_k^-}{P_k^- + R}\,(y_k - m_k^-), \qquad P_k = P_k^- - \frac{(P_k^-)^2}{P_k^- + R}. \tag{4.31}$$
+> $$
+> m_k^- = m_{k-1}, \qquad P_k^- = P_{k-1} + Q,
+> $$
+> $$
+> m_k = m_k^- + \frac{P_k^-}{P_k^- + R}\,(y_k - m_k^-), \qquad P_k = P_k^- - \frac{(P_k^-)^2}{P_k^- + R}. \tag{4.31}
+> $$
 > The scalar gain $K_k = P_k^- / (P_k^- + R)$ interpolates between trusting the prediction ($R$ large $\Rightarrow K\to 0$) and trusting the measurement ($R$ small $\Rightarrow K\to 1$). This same filter is smoothed in [[The RTS Smoother]].
 
 > [!example] Kalman filter for car tracking (Särkkä Ex. 4.3)

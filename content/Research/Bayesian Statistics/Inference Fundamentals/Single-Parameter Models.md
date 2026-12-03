@@ -12,7 +12,7 @@ folder: "Bayesian Statistics/Inference Fundamentals"
 aliases:
   - "Conjugate priors"
   - "Beta-binomial"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.2, pp. 29-62"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

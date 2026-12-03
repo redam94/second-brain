@@ -44,7 +44,9 @@ Observed per stop: race $r_i$, department $d_i$, search $S_i\in\{0,1\}$, hit $H_
 
 > [!theorem] Sufficient statistics and exact likelihood (Eq. 3)
 > Aggregate $S_{rd}=\sum_{i\in T_{rd}}S_i$, $H_{rd}=\sum_{i\in T_{rd}}H_i$, with $n_{rd}$ stops fixed. Then
-> $$S_{rd}\sim\text{Bin}(n_{rd},p_{rd}),\ p_{rd}=1-I_{t_{rd}}(\phi_{rd},\lambda_{rd});\qquad H_{rd}\sim\text{Bin}(S_{rd},q_{rd}),\ q_{rd}=\mathbb E[p\mid p\ge t_{rd}]=\phi_{rd}\,\frac{1-I_{t_{rd}}(\mu_{rd},\lambda_{rd}+1)}{1-I_{t_{rd}}(\phi_{rd},\lambda_{rd})},$$
+> $$
+> S_{rd}\sim\text{Bin}(n_{rd},p_{rd}),\ p_{rd}=1-I_{t_{rd}}(\phi_{rd},\lambda_{rd});\qquad H_{rd}\sim\text{Bin}(S_{rd},q_{rd}),\ q_{rd}=\mathbb E[p\mid p\ge t_{rd}]=\phi_{rd}\,\frac{1-I_{t_{rd}}(\mu_{rd},\lambda_{rd}+1)}{1-I_{t_{rd}}(\phi_{rd},\lambda_{rd})},
+> $$
 > with $I_x(\phi,\lambda)$ the beta CDF in mean/count parametrisation and $\mu_{rd}=(\phi_{rd}\lambda_{rd}+1)/(\lambda_{rd}+1)$. The likelihood thus has $2DR$ binomial terms, independent of the number of stops.
 >
 > *Proof.* $\mathbb E[p\mid p\ge t]=\frac{1}{1-F(t)}\int_t^1 p\,f(p)\,dp$, and $p\,\text{Beta}(p;\alpha,\beta)=\frac{\alpha}{\alpha+\beta}\text{Beta}(p;\alpha+1,\beta)$, giving $\phi\,(1-F(t;\alpha+1,\beta))/(1-F(t;\alpha,\beta))$, whose first argument pair in mean/count form is $(\mu,\lambda+1)$. $\square$

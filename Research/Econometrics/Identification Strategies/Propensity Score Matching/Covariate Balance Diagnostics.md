@@ -37,7 +37,9 @@ Since matching only equates the *observed* covariates, balance is the in-sample 
 
 > [!definition] Standardized difference in means (standardized bias)
 > For each covariate, the **standardized difference in means** is
-> $$ \text{SMD} = \frac{\bar X_t - \bar X_c}{\sigma_t}, $$
+> $$
+> \text{SMD} = \frac{\bar X_t - \bar X_c}{\sigma_t},
+> $$
 > where $\sigma_t$ is the standard deviation in the **full treated group** (the *same* standardization is used before and after matching so the comparison is meaningful). It is like an effect size and is compared before vs. after matching. Compute it for each covariate **and for two-way interactions and squares**. For binary covariates, use the same formula or a simple difference in proportions.
 
 ^def-smd

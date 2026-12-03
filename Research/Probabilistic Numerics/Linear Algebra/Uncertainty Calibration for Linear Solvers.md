@@ -41,9 +41,13 @@ From [[Conjugate Gradients as Probabilistic Inference]] and [[Computational Cons
 
 > [!definition] Calibrated $W_0$ with a null-space scale
 > Set $W_0$ to act like $A$ on $\mathrm{span}(S)$ and estimate its effect on the complement using regularity assumptions:
-> $$W_0=\tilde Y\tilde Y^\top+(I-S(S^\top S)^{-1}S^\top)\,\Omega\,(I-S(S^\top S)^{-1}S^\top), \tag{21.1}$$
+> $$
+> W_0=\tilde Y\tilde Y^\top+(I-S(S^\top S)^{-1}S^\top)\,\Omega\,(I-S(S^\top S)^{-1}S^\top), \tag{21.1}
+> $$
 > with a general spd $\Omega$. The projection matrices ensure $\Omega$ only acts on the space **not** covered by $A_M=\tilde Y\tilde Y^\top$, so any such $\Omega$ still reproduces the mean $A_M$ (20.3). For simplicity take a **scalar** $\Omega=\omega I$ (21.2): with no specific prior knowledge there is no way to prefer directions in the null-space of $S$. Then
-> $$W_M=W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0=\omega(I-S(S^\top S)^{-1}S^\top). \tag{via 21.1}$$
+> $$
+> W_M=W_0-W_0 S(S^\top W_0 S)^{-1}S^\top W_0=\omega(I-S(S^\top S)^{-1}S^\top). \tag{via 21.1}
+> $$
 > The scale $\omega$ scales the remaining uncertainty over the **entire null-space of $S$** — the space CG has not yet explored.
 
 ^def-W0
@@ -54,9 +58,13 @@ The diagonal/off-diagonal trade-off of (20.4)–(20.6) persists: calibrated vari
 
 > [!definition] Rayleigh coefficients
 > During a CG run on $A$, the projected values
-> $$a(m):=\frac{s_m^\top A s_m}{s_m^\top s_m}$$
+> $$
+> a(m):=\frac{s_m^\top A s_m}{s_m^\top s_m}
+> $$
 > (the $m$-th direction's **Rayleigh coefficient**) are computed essentially for free (the term $s_m^\top A s_m$ is line 7 of Algorithm 17.2, up to rescaling). For spd $A$ with eigenvalues $\lambda_1\ge\dots\ge\lambda_N$,
-> $$\lambda_1\ge a(m)\ge\lambda_N\ \ \forall m,\qquad\text{and}\qquad \sigma^2\le\frac{v^\top Av}{v^\top v}\le\mathrm{tr}\,A\ \ \forall v.$$
+> $$
+> \lambda_1\ge a(m)\ge\lambda_N\ \ \forall m,\qquad\text{and}\qquad \sigma^2\le\frac{v^\top Av}{v^\top v}\le\mathrm{tr}\,A\ \ \forall v.
+> $$
 > So $\{a(m)\}$ carry (loose) spectral information about $A$ at no extra cost.
 
 ^def-rayleigh
@@ -65,16 +73,22 @@ Empirically (SARCOS kernel-ridge example, Fig. 21.1): the collected projections 
 
 > [!definition] Rayleigh regression
 > Fit a parametric curve to the $M$ observed $\log_{10}a(m)$, e.g.
-> $$\hat a(m)=\sigma^2+10^{\xi_1+\xi_2 m}+10^{\xi_3+\xi_4 m}, \tag{21.4}$$
+> $$
+> \hat a(m)=\sigma^2+10^{\xi_1+\xi_2 m}+10^{\xi_3+\xi_4 m}, \tag{21.4}
+> $$
 > with constants $\xi_1,\dots,\xi_4$ found by least squares (the posterior mean of parametric Gaussian regression). Then estimate the average projection scale from stopping point $M$ to $N$:
-> $$\omega_{\text{projections}}:=\frac{1}{N-M}\int_M^N\hat a(m)\,\mathrm{d}m. \tag{21.5}$$
+> $$
+> \omega_{\text{projections}}:=\frac{1}{N-M}\int_M^N\hat a(m)\,\mathrm{d}m. \tag{21.5}
+> $$
 > A more automatic GP-regression version on $\log a(m)$ is possible (Wenger & Hennig, 2020).
 
 ^def-rayleigh-reg
 
 > [!theorem] Predicting general matrix projections
 > Under the posterior $p(A)=\mathcal{N}(A;A_M,W_M\otimes_{\!\ominus}W_M)$, the marginal over a projection $Av=(I\otimes v)^\top\vec{A}$ is Gaussian:
-> $$p(Av)=\mathcal{N}\Big(Av;\,A_M v,\ \underbrace{\tfrac12\big(W_M v^\top W_M v+(W_M v)(v^\top W_M)\big)}_{=:\Sigma_v}\Big).$$
+> $$
+> p(Av)=\mathcal{N}\Big(Av;\,A_M v,\ \underbrace{\tfrac12\big(W_M v^\top W_M v+(W_M v)(v^\top W_M)\big)}_{=:\Sigma_v}\Big).
+> $$
 > With $\omega$ set by Rayleigh regression (SARCOS: $\omega\approx0.02$ after $M=300$, vs radically larger $\omega=\mathrm{tr}\,A$), the standardised elements $z=\Sigma_v^{-1/2}(Av-\mathbb{E}[Av])$ are close to standard-normal for random $v$ (Gaussian/uniform/binary), Fig. 21.2 — the posterior captures the two moments of $Av$ well **without access to** the distribution of $v$. This is a new, genuinely probabilistic error estimate emerging from the interpretation of linear solvers.
 
 ^thm-projection
@@ -84,7 +98,9 @@ Why the good Gaussian fit is unsurprising: for $v_i\sim p_v$ i.i.d., $[Av]_i=\su
 ### The hard part: individual matrix elements
 
 Predicting single elements $[A]_{ij}$ (deterministic, not smeared by randomness) is genuinely harder. The marginal is
-$$p([A]_{ij}\mid Y,S)=\mathcal{N}\big([A]_{ij};[A_M]_{ij},\tfrac12([W_M]_{ii}[W_M]_{jj}+[W_M]_{ij}^2)\big),$$
+$$
+p([A]_{ij}\mid Y,S)=\mathcal{N}\big([A]_{ij};[A_M]_{ij},\tfrac12([W_M]_{ii}[W_M]_{jj}+[W_M]_{ij}^2)\big),
+$$
 and (20.5)–(20.6) show **no** scalar $\omega$ (nor even a full spd $W_0$) makes this variance a tight prediction of the error on *all* elements simultaneously. Two options:
 
 > [!definition] Two calibration regimes for elements
@@ -99,10 +115,16 @@ An alternative, fully Bayesian calibration uses the scalar-covariance prior $p_A
 
 > [!theorem] Gauss–Gamma posterior on the scale (Eqs. 22.7–22.11)
 > With prior $\mathcal{N}(\alpha;\mu_0,\beta^2/\lambda_0)\,\mathcal{G}(\beta^{-2};a_0,b_0)$ and marginal likelihood $p(Y,S\mid\alpha,\beta)=\mathcal{N}(\vec{Y};\alpha\vec{S},\beta^2(I\otimes S)^\top(I\otimes_{\!\ominus}I)(I\otimes S))$, the posterior sufficient statistics are
-> $$\mu_N=\frac{\lambda_0\mu_0+M\bar\alpha}{\lambda_0+M},\quad \lambda_N=\lambda_0+M,\quad a_N=a_0+\tfrac12(NM-\tfrac12(M^2-M)),$$
-> $$b_N=b_0+\tfrac12\Big(M\hat\beta^2+\tfrac{\lambda_0 M}{\lambda_0+M}(\bar\alpha-\mu_0)^2\Big),$$
+> $$
+> \mu_N=\frac{\lambda_0\mu_0+M\bar\alpha}{\lambda_0+M},\quad \lambda_N=\lambda_0+M,\quad a_N=a_0+\tfrac12(NM-\tfrac12(M^2-M)),
+> $$
+> $$
+> b_N=b_0+\tfrac12\Big(M\hat\beta^2+\tfrac{\lambda_0 M}{\lambda_0+M}(\bar\alpha-\mu_0)^2\Big),
+> $$
 > where, writing the SVD $S=V\Sigma U^\top$,
-> $$\bar\alpha=\tfrac1M\sum_{i=1}^M(V^\top AV)_{ii},\qquad \hat\beta^2=\tfrac1M\sum_{ij=1}^M\Big((V^\top AV)_{ij}^2-\tfrac{(V^\top AV)_{ii}(V^\top AV)_{jj}}{M}\Big).$$
+> $$
+> \bar\alpha=\tfrac1M\sum_{i=1}^M(V^\top AV)_{ii},\qquad \hat\beta^2=\tfrac1M\sum_{ij=1}^M\Big((V^\top AV)_{ij}^2-\tfrac{(V^\top AV)_{ii}(V^\top AV)_{jj}}{M}\Big).
+> $$
 > Interpretation: the sufficient statistics compute an **empirical expectation over the elements of $A$ in the left-singular basis of $S$**. $\bar\alpha$ is an empirical mean over the (rotated) diagonal; $\hat\beta^2$ is an empirical variance. When $S$ is orthonormal, $V=S$ and $V^\top AV=S^\top AS=Y^\top S$ directly. Both direct and iterative conjugate solvers thus project along a transformation of orthogonal directions — for CG, the sequence of residuals $r_i=Ax_i-b$.
 
 ^thm-gauss-gamma

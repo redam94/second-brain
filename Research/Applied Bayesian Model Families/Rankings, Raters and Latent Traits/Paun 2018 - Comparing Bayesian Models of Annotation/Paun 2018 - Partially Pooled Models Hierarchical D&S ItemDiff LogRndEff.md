@@ -43,7 +43,9 @@ All three use softmax-link logits instead of Dirichlet rows: annotator ability $
 
 > [!definition] Logistic random effects (LOGRNDEFF; Carpenter 2008)
 > Annotator ability as in HIERD&S ($\zeta,\Omega$) and item difficulty $\theta_{i,k}\sim N(0,X_{c_i,k})$ with $X\sim\text{HalfNormal}(0,1)$. Annotation:
-> $$y_{i,n}\sim\text{Categorical}\bigl(\text{softmax}(\beta_{jj[i,n],c_i}-\theta_i)\bigr).$$
+> $$
+> y_{i,n}\sim\text{Categorical}\bigl(\text{softmax}(\beta_{jj[i,n],c_i}-\theta_i)\bigr).
+> $$
 > The subtractive "ability minus difficulty" is the Rasch-model structure (see [[Bürkner 2021 - IRT Model Classes 1PL 2PL and Extensions]]).
 > ^def-logrndeff
 

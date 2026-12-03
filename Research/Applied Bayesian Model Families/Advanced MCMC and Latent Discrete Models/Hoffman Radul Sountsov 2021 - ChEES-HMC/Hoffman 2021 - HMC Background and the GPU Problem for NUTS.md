@@ -37,7 +37,9 @@ The target is $p(\theta)\propto e^{\mathcal L(\theta)}$ on $\theta\in\mathbb R^D
 
 > [!definition] Leapfrog integrator
 > One leapfrog update with step size $\epsilon$ is
-> $$r\leftarrow r+\tfrac{\epsilon}{2}\nabla\mathcal L(\theta);\quad \theta\leftarrow\theta+\epsilon r;\quad r\leftarrow r+\tfrac{\epsilon}{2}\nabla\mathcal L(\theta).$$
+> $$
+> r\leftarrow r+\tfrac{\epsilon}{2}\nabla\mathcal L(\theta);\quad \theta\leftarrow\theta+\epsilon r;\quad r\leftarrow r+\tfrac{\epsilon}{2}\nabla\mathcal L(\theta).
+> $$
 > $\text{leapfrog}_{\epsilon,L}(\theta,r)$ denotes $L$ such updates. It is reversible and volume preserving, so with $(\theta',-r')=\text{leapfrog}_{\epsilon,L}(\theta,r)$ the pair $(\theta',r')$ is a Metropolis proposal accepted with probability $\alpha=\min\{1,p(\theta',r')/p(\theta,r)\}$ (paper eq. 1 and the text following it). Momenta are then refreshed $r\sim\mathcal N(0,I)$, a valid Gibbs move.
 ^def-leapfrog
 

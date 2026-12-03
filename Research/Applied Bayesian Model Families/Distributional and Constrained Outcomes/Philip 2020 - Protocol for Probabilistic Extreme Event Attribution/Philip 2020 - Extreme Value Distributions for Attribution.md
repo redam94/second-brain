@@ -39,13 +39,17 @@ Sec. 4.1 on data: ideally 150 years of homogeneous observations; station data ar
 
 > [!definition] Generalized extreme value (Eq. 2)
 > For the maximum of a large sample (annual or seasonal block maxima),
-> $$P(x)=\exp\left[-\left(1+\xi\,\frac{x-\mu}{\sigma}\right)^{-1/\xi}\right],\qquad 1+\xi\frac{x-\mu}{\sigma}>0,$$
+> $$
+> P(x)=\exp\left[-\left(1+\xi\,\frac{x-\mu}{\sigma}\right)^{-1/\xi}\right],\qquad 1+\xi\frac{x-\mu}{\sigma}>0,
+> $$
 > $\mu$ location, $\sigma>0$ scale, $\xi$ shape (tail). $\xi>0$ heavy upper tail (Fréchet), $\xi=0$ Gumbel, $\xi<0$ bounded upper tail (reversed Weibull; upper limit $\mu-\sigma/\xi$). Extension: the $r$ largest values per year (Coles 2001) - more data but requires declustering.
 ^def-gev
 
 > [!definition] Generalized Pareto, peaks over threshold (Eq. 1)
 > A low tail is first converted to a high tail by multiplying the variable by $-1$. For exceedances over threshold $\mu$ (written for the upper tail as the paper does, with $x$ the excess variable),
-> $$H(\mu-x)=1-\left(1-\frac{\xi x}{\sigma}\right)^{-1/\xi},$$
+> $$
+> H(\mu-x)=1-\left(1-\frac{\xi x}{\sigma}\right)^{-1/\xi},
+> $$
 > $\sigma$ scale, $\xi$ shape. Penalise $|\xi|\gtrsim0.4$ (Katz et al. 2002). Precipitation lows: demand zero probability below zero ($\xi<0$, $\sigma<\mu\xi$-type constraint). For $\xi<0$ require the observed event below the upper limit.
 ^def-gpd
 

@@ -11,7 +11,6 @@ source: "[[raw/Strobl et al 2008 - Conditional Variable Importance for Random Fo
 source_location: "Strobl et al. (2008), BMC Bioinformatics 9:307, whole paper (§1-§5, Figs 1-4); index of the notes in this folder"
 date_ingested: 2026-10-13
 folder: "Model Validation and Interpretability/Feature Importance and Stability/Strobl et al 2008 - Conditional Variable Importance"
-doc_type: index
 depends_on:
   - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
 used_by: []

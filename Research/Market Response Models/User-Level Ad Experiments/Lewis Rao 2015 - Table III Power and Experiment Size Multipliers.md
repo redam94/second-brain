@@ -40,7 +40,9 @@ The multipliers turn ROI standard errors into "the financial commitment necessar
 
 > [!definition] Definition: Expected t and experiment multiplier (§III.C, Table III notes a-b)
 > For a hypothesis pair $H_0:\text{ROI}=r_0$ vs $H_a:\text{ROI}=r_a$, with experiment $j$'s ROI standard error $s_j$,
-> $$E[t]_j=\frac{r_a-r_0}{s_j},\qquad \text{Multiplier}_j=\left(\frac{3}{E[t]_j}\right)^2 .$$
+> $$
+> E[t]_j=\frac{r_a-r_0}{s_j},\qquad \text{Multiplier}_j=\left(\frac{3}{E[t]_j}\right)^2 .
+> $$
 > $E[t]=3$ gives 91% power for a one-sided 5% test ($\Phi(3-1.645)=0.91$). Because $s_j\propto1/\sqrt N$, scaling $N$ by $k$ scales $E[t]$ by $\sqrt k$.
 ^def-lr-multiplier
 

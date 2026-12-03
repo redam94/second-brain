@@ -47,7 +47,9 @@ aliases:
 >
 > Label the original data $y_1$ and the new data $y_2$. Given draws $\theta^s$ from
 > $p(\theta|y_1) \propto p(\theta)p(y_1|\theta)$, the goal is draws from
-> $$p(\theta \mid y_1, y_2) \propto p(\theta)\, p(y_1|\theta)\, p(y_2|\theta)$$
+> $$
+> p(\theta \mid y_1, y_2) \propto p(\theta)\, p(y_1|\theta)\, p(y_2|\theta)
+> $$
 >
 > **The assumption, and what to do if it fails:** "**we assume the model specification is rich enough that we
 > can consider $y_1$ and $y_2$ as independent given the parameters; if not, the model should be expanded so
@@ -95,7 +97,9 @@ aliases:
 >
 > **The hierarchical decomposition that makes it work.** With global parameters $\phi$ and local parameters
 > $\xi_1, \xi_2$:
-> $$p(\theta \mid y_1, y_2) \propto p(\phi)\, p(\xi_1|\phi)\, p(y_1|\phi,\xi_1)\, p(\xi_2|\phi)\, p(y_2|\phi,\xi_2)$$
+> $$
+> p(\theta \mid y_1, y_2) \propto p(\phi)\, p(\xi_1|\phi)\, p(y_1|\phi,\xi_1)\, p(\xi_2|\phi)\, p(y_2|\phi,\xi_2)
+> $$
 >
 > > "**In that case, the only piece of information that needs to be conveyed from the intermediate posterior
 > > to the final computation are the simulations of $\phi$, which could be a relatively low-dimensional

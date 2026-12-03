@@ -8,7 +8,7 @@ tags:
   - topic/machine-learning
 date_ingested: 2026-09-18
 folder: "Bayesian Statistics/Computation/Neural Simulation-Based Inference"
-parent: "[[Bayesian Statistics/Computation/_Index|Computation]]"
+parent: "[[Research/Bayesian Statistics/Computation/_Index|Computation]]"
 ---
 
 # Neural Simulation-Based Inference - Index

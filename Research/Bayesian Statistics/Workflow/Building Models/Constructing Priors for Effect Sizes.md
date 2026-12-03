@@ -51,7 +51,9 @@ aliases:
 > for this sort of study."
 >
 > **The posterior** (normal-normal precision-weighted combination):
-> $$\hat{\theta} = \frac{\frac{1}{0.10^2}\cdot 0 + \frac{1}{0.20^2}\cdot 0.42}{\frac{1}{0.10^2} + \frac{1}{0.20^2}} = 0.08, \qquad \text{se} = \sqrt{\frac{1}{\frac{1}{0.10^2} + \frac{1}{0.20^2}}} = 0.09$$
+> $$
+> \hat{\theta} = \frac{\frac{1}{0.10^2}\cdot 0 + \frac{1}{0.20^2}\cdot 0.42}{\frac{1}{0.10^2} + \frac{1}{0.20^2}} = 0.08, \qquad \text{se} = \sqrt{\frac{1}{\frac{1}{0.10^2} + \frac{1}{0.20^2}}} = 0.09
+> $$
 >
 > "which is **much more reasonable than the inferential summary from the local data alone.** You could
 > argue against the $\text{normal}(0,0.10)$, and that's fine too, in that this would be part of a
@@ -205,8 +207,12 @@ the coefficients of these predictors to be near zero.**"
 > > $\sqrt{1.8^2 - 1} = 1.5$ and $\sqrt{3.7^2 - 1} = 3.5$."
 >
 > **The two ready-to-use priors on the signal-to-noise ratio:**
-> $$\text{Cochrane (medical trials):}\quad 0.42\,\text{normal}(0, 1.5) + 0.58\,\text{normal}(0, 3.5)$$
-> $$\text{OSC (psychology):}\quad 0.57\,\text{normal}(0, 1.2) + 0.43\,\text{normal}(0, 4.1)$$
+> $$
+> \text{Cochrane (medical trials):}\quad 0.42\,\text{normal}(0, 1.5) + 0.58\,\text{normal}(0, 3.5)
+> $$
+> $$
+> \text{OSC (psychology):}\quad 0.57\,\text{normal}(0, 1.2) + 0.43\,\text{normal}(0, 4.1)
+> $$
 >
 > **Why the medical distribution is broader:** "**medical experiments have higher stakes and are
 > designed to have high power, so their corpus contains fewer studies with very low signal-to-noise

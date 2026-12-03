@@ -33,13 +33,17 @@ Because $\mathbb{E}_{\psi\mid\phi}[NB_t(\phi,\psi)]$ is a function of $\phi$ onl
 ## Main Content
 
 > [!definition] Regression model for the inner expectation
-> $$NB_t(\theta^s)=\mathbb{E}_{\psi\mid\phi^s}\!\big[NB_t(\phi^s,\psi^s)\big]+\varepsilon^s=g_t(\phi^s)+\varepsilon^s,\qquad \varepsilon^s\sim N(0,\sigma_\varepsilon^2).$$
+> $$
+> NB_t(\theta^s)=\mathbb{E}_{\psi\mid\phi^s}\!\big[NB_t(\phi^s,\psi^s)\big]+\varepsilon^s=g_t(\phi^s)+\varepsilon^s,\qquad \varepsilon^s\sim N(0,\sigma_\varepsilon^2).
+> $$
 > The $\phi^s$ are "observed covariates" and $NB_t(\theta^s)$ the "observed response", $s=1..S$ simulations.
 ^def-evppi-regression
 
 > [!theorem] Regression EVPPI estimator (Strong et al. 2014)
 > Fit $\hat g_t$ for each option $t$ and let $\hat g_t(\phi^s)$ be the fitted values. Then
-> $$\widehat{\text{EVPPI}}=\frac1S\sum_{s=1}^S\max_t\hat g_t(\phi^s)-\max_t\frac1S\sum_{s=1}^S\hat g_t(\phi^s).$$
+> $$
+> \widehat{\text{EVPPI}}=\frac1S\sum_{s=1}^S\max_t\hat g_t(\phi^s)-\max_t\frac1S\sum_{s=1}^S\hat g_t(\phi^s).
+> $$
 > The five steps: (1) sample $\theta^s$; (2) compute $NB_t(\theta^s)$; (3) regress each $NB_t$ on $\phi$; (4) take fitted values; (5) apply the formula. Strong et al. supply R code with **GAM** (spline smoothers; `gam` chooses basis dimension automatically) and **Gaussian process** regression (a specific structure with analytic results, so no user-supplied model).
 ^thm-evppi-regression
 

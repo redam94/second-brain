@@ -49,14 +49,18 @@ Let $\Psi_h : \mathbb{R}^d\to\mathbb{R}^d$ be a classical deterministic solver o
 Model this unknown error by a random variable and add it after every step:
 
 > [!definition] Additive-noise perturbative solver (Eqs. 40.2–40.3, Conrad et al. 2017)
-> $$ \hat X_n = \Psi_{h_n}(\hat X_{n-1}) + \xi_n(h_n), \qquad \hat X_0 = x_0, $$
+> $$
+> \hat X_n = \Psi_{h_n}(\hat X_{n-1}) + \xi_n(h_n), \qquad \hat X_0 = x_0,
+> $$
 > where $\xi_n(h_n) := \int_0^{h_n}\chi_n(s)\,ds$ models the off-mesh error accumulation, with $\{\chi_n\}$ **independent** zero-mean GPs on $[0,h_n]$ satisfying $\mathbb{E}(\|\xi_n(t)\xi_n(t)^\top\|_F^2) \le C t^{2p+1}$ (Assumption 40.2) — i.e. local standard deviation of order $p + 1/2$. Each random draw $\{\hat X_n\}$ is a numerically possible trajectory. ^def-additive
 >
 > Note the key contrast with ODE filters: filters put their probabilistic model (the prior) on $x$ via the SDE (38.4); perturbative solvers put their model (40.2) on the numerical *error*.
 
 > [!theorem] Mean-square convergence (Theorem 40.5, Lie–Stuart–Sullivan 2019; from Conrad et al. 2017)
 > Suppose Assumptions 40.1, 40.2 hold, fix $x_0$; assume the flow map is globally Lipschitz with $\text{Lip}(\Phi_t)\le 1 + Ct$ (Assumption 40.4, holds if $f$ globally Lipschitz), $\Psi_t(Y)\in L^2$. With $h := \max_n h_n$ there is $C>0$ (independent of $h$) such that
-> $$ \mathbb{E}\Big(\max_{n=0,\dots,N}\|\hat X_n - x(t_n)\|^2\Big) \le C\, h^{2\min(p,q)}, $$
+> $$
+> \mathbb{E}\Big(\max_{n=0,\dots,N}\|\hat X_n - x(t_n)\|^2\Big) \le C\, h^{2\min(p,q)},
+> $$
 > and hence the expected global error is of rate $\min(p,q)$:
 > $$
 > \mathbb{E}\Big(\max_{n=0,\dots,N}\|\hat X_n - x(t_n)\|\Big) \le C\, h^{\min(p,q)}.
@@ -73,12 +77,16 @@ Model this unknown error by a random variable and add it after every step:
 The additive-noise method has two drawbacks: (i) for fixed $h$ the extra noise usually raises the global error; (ii) if $\Psi_h$ is **geometric** (preserves mass, symplecticity, first integrals), adding noise destroys these invariants. Remedy (Abdulle & Garegnani 2020): randomise the **step sizes** instead.
 
 > [!definition] Randomised-step perturbative solver (Eq. 40.5)
-> $$ \hat X_n = \Psi_{H_n}(\hat X_{n-1}), \qquad \hat X_0 = x_0, $$
+> $$
+> \hat X_n = \Psi_{H_n}(\hat X_{n-1}), \qquad \hat X_0 = x_0,
+> $$
 > where each step $H_n$ is a random variable satisfying (Assumption 40.6): (i) $H_n>0$ a.s.; (ii) $\mathbb{E}(H_n) = h$; (iii) $\exists\, p\ge 1/2, C>0$ with $\mathbb{E}(|H_n - h|^2)\le Ch^{2p+1}$; (iv) if $\Psi$ implicit, $H_n$ a.s. small enough for well-posedness. The stochasticity is transferred from additive noise to the step size, keeping $\Psi$'s geometric structure intact for every realisation. ^def-randstep
 
 > [!theorem] Mean-square convergence, randomised steps (Theorem 40.7, Abdulle & Garegnani 2020)
 > Under Assumptions 40.1 and 40.6, $f$ globally Lipschitz, $t_n = nh$ with $Nh=T$, there is $C>0$ (independent of $h$) such that
-> $$ \max_{n=0,\dots,N}\mathbb{E}\big(\|\hat X_n - x(t_n)\|^2\big) \le C\, h^{2\min(p,q)}, $$
+> $$
+> \max_{n=0,\dots,N}\mathbb{E}\big(\|\hat X_n - x(t_n)\|^2\big) \le C\, h^{2\min(p,q)},
+> $$
 > and the global maximum of expected errors is of rate $\min(p,q)$. ^thm-conv-step
 >
 > *Proof sketch.* See Abdulle & Garegnani (2020, Thm. 2). As before, recommend $p=q$. $\square$

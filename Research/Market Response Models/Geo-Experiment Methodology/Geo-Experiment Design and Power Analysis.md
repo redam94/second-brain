@@ -51,7 +51,9 @@ GBR's statistical power comes from **replication across geos** — more geos mea
 
 > [!definition] GBR response model (Vaver & Koehler 2011, Eq. 1)
 > After the experiment, the results are analyzed with the cross-sectional regression, one observation per geo $i=1,\dots,N$:
-> $$y_{i,1} = \beta_0 + \beta_1 y_{i,0} + \beta_2 \delta_i + \epsilon_i$$
+> $$
+> y_{i,1} = \beta_0 + \beta_1 y_{i,0} + \beta_2 \delta_i + \epsilon_i
+> $$
 > where $y_{i,1}$ is the aggregate response metric (e.g., offline sales, clicks) during the test period for geo $i$, $y_{i,0}$ is the aggregate response metric during the pretest period for geo $i$, and $\delta_i$ is the ad-spend differential — the difference between geo $i$'s actual test-period ad spend and the spend that *would have* occurred without the experiment. The model is fit by **weighted least squares** with weights $w_i = 1/y_{i,0}$, which controls for the heteroscedasticity caused by geos of very different sizes.
 >
 > $\beta_0$ and $\beta_1$ absorb seasonal differences in the response metric common to the pretest→test transition; $\beta_2$, the coefficient of primary interest, **is the return on ad spend (ROAS)** — the incremental response generated per incremental dollar of ad spend.
@@ -62,13 +64,17 @@ GBR's statistical power comes from **replication across geos** — more geos mea
 If there is no ad spend at all during the pretest period, $\delta_i$ is simply the treatment geo's test-period spend. If spend is nonzero pretest and is then increased or decreased, the counterfactual ("what spend would have been without the experiment") must be estimated. This uses a **second, auxiliary linear model** fit on the control geos only:
 
 > [!definition] Ad-spend counterfactual model (Eq. 2)
-> $$s_{i,1} = \gamma_0 + \gamma_1 s_{i,0} + \mu_i, \qquad i \in \text{control geos } C$$
+> $$
+> s_{i,1} = \gamma_0 + \gamma_1 s_{i,0} + \mu_i, \qquad i \in \text{control geos } C
+> $$
 > fit by weighted least squares with weights $w_i = 1/s_{i,0}$, where $s_{i,1}, s_{i,0}$ are geo $i$'s ad spend in the test and pretest periods. Because it is estimated only from control geos, whose campaigns are unmodified, this model characterizes the seasonal drift of ad spend absent any treatment effect, and its fitted value is the spend *counterfactual*.
 ^def-spend-counterfactual
 
 The spend differential is then
 
-$$\delta_i = \begin{cases} s_{i,1} - (\gamma_0 + \gamma_1 s_{i,0}) & i \in T \\ 0 & i \in C \end{cases}$$
+$$
+\delta_i = \begin{cases} s_{i,1} - (\gamma_0 + \gamma_1 s_{i,0}) & i \in T \\ 0 & i \in C \end{cases}
+$$
 
 — zero for control geos, since by construction they continue to operate at baseline. If instead the target aggregate spend change $\Delta$ can be hypothesized directly (e.g., a planned budget change), $\delta_i$ can be prorated across treatment geos by their pretest response volume: $\delta_i = \Delta(y_{i,0}/\sum_i y_{i,0})$ for $i\in T$, $0$ otherwise.
 
@@ -80,7 +86,9 @@ Geos are randomly assigned to treatment/control — randomization is what guards
 
 > [!theorem] Variance of $\hat\beta_2$ (Vaver & Koehler 2011, Eqs. 4–5; derivation in Appendix)
 > For an experiment with $N$ geos, let $\bar y_0 = \frac1N\sum_i y_{i,0}$ and $\bar\delta = \frac1N \sum_i \delta_i$. Linear theory gives
-> $$\mathrm{var}(\beta_2) = \frac{\sigma_\epsilon^2}{\left(1-\rho_{y\delta}^2\right)\left[\sum_{i=1}^N w_i(\delta_i-\bar\delta)^2\right]}, \qquad \rho_{y\delta}^2 = \frac{\left[\sum_i w_i(y_{i,0}-\bar y_0)(\delta_i - \bar\delta)\right]^2}{\sum_i w_i(y_{i,0}-\bar y_0)^2 \sum_i w_i (\delta_i-\bar\delta)^2}$$
+> $$
+> \mathrm{var}(\beta_2) = \frac{\sigma_\epsilon^2}{\left(1-\rho_{y\delta}^2\right)\left[\sum_{i=1}^N w_i(\delta_i-\bar\delta)^2\right]}, \qquad \rho_{y\delta}^2 = \frac{\left[\sum_i w_i(y_{i,0}-\bar y_0)(\delta_i - \bar\delta)\right]^2}{\sum_i w_i(y_{i,0}-\bar y_0)^2 \sum_i w_i (\delta_i-\bar\delta)^2}
+> $$
 > where $\sigma_\epsilon^2$ is the residual variance of the model, and $\rho_{y\delta}$ is the (weighted) correlation between pretest response and spend differential across geos. The half-width of the two-sided 95% confidence interval for ROAS is $2\sqrt{\mathrm{var}(\beta_2)}$.
 ^thm-gbr-variance
 

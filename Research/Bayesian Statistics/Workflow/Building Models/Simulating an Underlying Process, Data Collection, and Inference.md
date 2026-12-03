@@ -68,7 +68,9 @@ aliases:
 > 2. Draw the two exam scores independently: $x_i, y_i \sim \text{normal}(\eta_i, 10)$.
 >
 > This induces a correlation between the two scores of
-> $$\frac{20^2}{20^2 + 10^2} = 0.8$$
+> $$
+> \frac{20^2}{20^2 + 10^2} = 0.8
+> $$
 > "**we designed the simulation with this high value to make patterns apparent in the graphs.**"
 >
 > **The hypothetical intervention:** a treatment performed after the midterm that **adds exactly 10
@@ -90,7 +92,9 @@ aliases:
 
 > [!example] Scenario 2 — Unbalanced assignment, linear response (Figure 6.5)
 > The probability of treatment now depends on the midterm score:
-> $$\Pr(z=1) = \text{logit}^{-1}\!\left(\frac{x - 50}{10}\right)$$
+> $$
+> \Pr(z=1) = \text{logit}^{-1}\!\left(\frac{x - 50}{10}\right)
+> $$
 > so **the treatment is preferentially given to the less well-performing students.**
 >
 > "The underlying regression lines are the same as before, **as this simulation changes the distribution

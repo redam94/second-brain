@@ -48,22 +48,30 @@ The paper stresses that subsampling had mostly been used for standard errors and
 
 > [!definition] Sparse structure, signal set and noise set (§1.1)
 > Let $\beta\in\mathbb R^p$ be **sparse**: $\|\beta\|_0=s<p$. Define
-> $$S=\{k:\beta_k\ne0\},\qquad N=\{k:\beta_k=0\}.$$
+> $$
+> S=\{k:\beta_k\ne0\},\qquad N=\{k:\beta_k=0\}.
+> $$
 > The goal of **structure estimation** is to infer $S$ from noisy observations. Throughout, $S$ is the set of relevant variables and $N$ the noise variables, with $|S|+|N|=p$.
 ^def-ss-structure
 
 ### Example 1: variable selection in linear regression (eqs 1-2)
 
 Data $(X^{(1)},Y^{(1)}),\dots,(X^{(n)},Y^{(n)})$, typically i.i.d., with univariate $Y$ and $p$-dimensional $X$:
-$$Y=X\beta+\varepsilon, \tag{1}$$
+$$
+Y=X\beta+\varepsilon, \tag{1}
+$$
 where $Y=(Y_1,\dots,Y_n)$, $X$ is the $n\times p$ design and $\varepsilon$ has i.i.d. components.
 
 The classical route penalises the negative log-likelihood by $\|\beta\|_0$. This is infeasible for large $p$ even with branch-and-bound. Its convex relaxation is the **Lasso** (Tibshirani 1996; Chen et al. 2001):
 
 > [!definition] Lasso estimator and selected set (eq. 2)
-> $$\hat\beta^\lambda=\arg\min_{\beta\in\mathbb R^p}\ \|Y-X\beta\|_2^2+\lambda\sum_{k=1}^p|\beta_k|,$$
+> $$
+> \hat\beta^\lambda=\arg\min_{\beta\in\mathbb R^p}\ \|Y-X\beta\|_2^2+\lambda\sum_{k=1}^p|\beta_k|,
+> $$
 > with $\lambda\in\mathbb R^+$ and columns standardised, $\|X_k\|_2^2=\sum_i (X_k^{(i)})^2=1$. The estimated support is
-> $$\hat S^\lambda=\{k:\hat\beta^\lambda_k\ne0\}.$$
+> $$
+> \hat S^\lambda=\{k:\hat\beta^\lambda_k\ne0\}.
+> $$
 > The problem is convex, so it is feasible for large $p$, and it sets coefficients exactly to zero.
 ^def-ss-lasso
 
@@ -71,12 +79,18 @@ The open issues (§1.1, p. 3) are choosing $\lambda$ for consistent selection, a
 
 ### Example 2: Gaussian graphical modelling (eqs 3-4)
 
-$$X^{(1)},\dots,X^{(n)}\ \text{i.i.d.}\sim\mathcal N_d(\mu,\Sigma). \tag{3}$$
+$$
+X^{(1)},\dots,X^{(n)}\ \text{i.i.d.}\sim\mathcal N_d(\mu,\Sigma). \tag{3}
+$$
 $X_j$ and $X_k$ are conditionally dependent given all other components iff $(\Sigma^{-1})_{jk}\ne0$, and then the graph has an edge $j$-$k$ (Lauritzen 1996). The structure lives on the index set $G=\{(j,k):1\le j<k\le d\}$, with $p=\binom d2$, and
-$$S=\{(j,k)\in G:(\Sigma^{-1})_{jk}\ne0\}.$$
+$$
+S=\{(j,k)\in G:(\Sigma^{-1})_{jk}\ne0\}.
+$$
 
 > [!definition] Graphical Lasso (eq. 4; Friedman et al. 2008)
-> $$\hat\Theta^\lambda=\arg\min_{\Theta\ \text{nonneg. def.}}\Big\{-\log\det\Theta+\operatorname{tr}(S\Theta)+\lambda\sum_{j<k}|\Theta_{jk}|\Big\},$$
+> $$
+> \hat\Theta^\lambda=\arg\min_{\Theta\ \text{nonneg. def.}}\Big\{-\log\det\Theta+\operatorname{tr}(S\Theta)+\lambda\sum_{j<k}|\Theta_{jk}|\Big\},
+> $$
 > where $S$ here denotes the empirical covariance. This is the $\ell_1$-penalised Gaussian log-likelihood, partially maximised over $\mu$. Estimated edge set: $\hat S^\lambda=\{(j,k)\in G:\hat\Theta^\lambda_{jk}\ne0\}$.
 ^def-ss-glasso
 

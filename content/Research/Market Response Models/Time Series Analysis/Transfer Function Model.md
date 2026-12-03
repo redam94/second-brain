@@ -10,14 +10,15 @@ tags:
   - topic/time-series
   - topic/transfer-function
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_ingested: 2026-04-11
 date_created: 2026-04-11
 date_updated: 2026-04-11
 folder: "Market Response Models/Time Series Analysis"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 7"
 chapter: "7"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 7, Sec. 7.1, pp. 286-297"
 depends_on:
   - "[[Single Marketing Time Series]]"

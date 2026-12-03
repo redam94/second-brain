@@ -53,9 +53,13 @@ Spurious regression is the time-series version of the [[Garden of Forking Paths]
 
 > [!definition] Spurious (nonsense) regression
 > Let $x_t$ and $y_t$ be **independent** integrated processes of order one, $I(1)$, e.g. two driftless random walks
-> $$x_t = x_{t-1} + u_t,\qquad y_t = y_{t-1} + v_t,\qquad u_t \perp v_s\ \ \forall\, t,s,$$
+> $$
+> x_t = x_{t-1} + u_t,\qquad y_t = y_{t-1} + v_t,\qquad u_t \perp v_s\ \ \forall\, t,s,
+> $$
 > with $u_t, v_t$ i.i.d. $(0,\sigma^2)$. A **spurious regression** is the OLS fit
-> $$y_t = \alpha + \beta x_t + e_t,\qquad t = 1,\dots,T,$$
+> $$
+> y_t = \alpha + \beta x_t + e_t,\qquad t = 1,\dots,T,
+> $$
 > in which the true $\beta = 0$, yet the usual OLS output (large $R^2$, $|t_{\hat\beta}| \gg 2$) suggests a strong relationship. Under the null the error $e_t = y_t - \alpha$ is itself $I(1)$, so every classical assumption behind the $t$-test (stationary, weakly dependent errors with finite variance) fails: the residual variance grows with $T$ and the usual standard error formula, which assumes independent errors, drastically understates the true sampling variability of $\hat\beta$.
 
 ^def-spurious-regression
@@ -183,7 +187,9 @@ Granger & Newbold, "Spurious Regressions in Econometrics" (*Journal of Econometr
 
 > [!theorem] Rule of thumb: $R^2 > DW$ (the folk condensation of Granger & Newbold 1974)
 > If a levels regression of one time series on others yields a coefficient of determination larger than its Durbin-Watson statistic,
-> $$R^2 > d = \frac{\sum_{t=2}^{T}(\hat e_t - \hat e_{t-1})^2}{\sum_{t=1}^{T}\hat e_t^2} \approx 2(1-\hat\rho_1),$$
+> $$
+> R^2 > d = \frac{\sum_{t=2}^{T}(\hat e_t - \hat e_{t-1})^2}{\sum_{t=1}^{T}\hat e_t^2} \approx 2(1-\hat\rho_1),
+> $$
 > suspect a spurious regression: the fit is likely an artefact of shared persistence rather than a real relationship. ($\hat\rho_1$ = first-order residual autocorrelation.)
 >
 > **Attribution:** the 1974 paper does not state this inequality as such. It concludes that a high $R^2$ with a low $d$ is no evidence of a relationship and that a low $d$ signals mis-specification. "$R^2 > d$" is the compact version usually attributed to Granger and Newbold in later teaching.

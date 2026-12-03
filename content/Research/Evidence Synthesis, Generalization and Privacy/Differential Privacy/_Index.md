@@ -6,7 +6,6 @@ tags:
   - topic/differential-privacy
 parent: "[[../_Index|Evidence Synthesis, Generalization and Privacy]]"
 date_updated: 2026-11-08
-doc_type: index
 concept_count: 60
 ---
 

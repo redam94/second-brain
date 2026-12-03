@@ -35,9 +35,13 @@ Both examples use the logistic-mEF machinery of [[Franks 2019 - Logistic Selecti
 **Data/setup.** Third National Health and Nutrition Examination Survey (CDC 1997). Treatment $t=1$: taking two or more anti-hypertensive medications; outcome: diastolic blood pressure (mmHg). Covariates: race, gender, age, income, BMI, insurance, etc. Follows Dorie et al. (2016).
 
 **Model.**
-$$f^{obs}_t(Y(t)|T=t,X)\sim N(\mu_t(X),\sigma_t^2),\ (\mu_t(X),\sigma_t^2)\sim\text{BART}(X|T=t)\ (19\text{-}20),\quad f(T|Y(t),X)\sim\text{Bern}(\text{logit}^{-1}(\alpha_t(X)+\gamma_tY(t)))\ (21).$$
+$$
+f^{obs}_t(Y(t)|T=t,X)\sim N(\mu_t(X),\sigma_t^2),\ (\mu_t(X),\sigma_t^2)\sim\text{BART}(X|T=t)\ (19\text{-}20),\quad f(T|Y(t),X)\sim\text{Bern}(\text{logit}^{-1}(\alpha_t(X)+\gamma_tY(t)))\ (21).
+$$
 Missing outcomes: $N(\mu_t(X)+\gamma_t\sigma_t^2,\sigma_t^2)$ (22; strict-sign note in [[Franks 2019 - Logistic Selection with Exponential Family Mixtures]]). Independent BART priors per arm for the mean surface and residual variance; unlike Dorie et al., BART models only the observed potential outcomes with no latent confounder inside BART. The complete-data marginal is the mixture over units (Eq. 23):
-$$f(Y(t))\approx\sum_{i:T_i=t}\tfrac1{N_t}N(\mu_t(X_i),\sigma_t^2)+\sum_{j:T_j=1-t}\tfrac1{N_{1-t}}N(\mu_t(X_j)+\gamma_t\sigma_t^2,\sigma_t^2).$$
+$$
+f(Y(t))\approx\sum_{i:T_i=t}\tfrac1{N_t}N(\mu_t(X_i),\sigma_t^2)+\sum_{j:T_j=1-t}\tfrac1{N_{1-t}}N(\mu_t(X_j)+\gamma_t\sigma_t^2,\sigma_t^2).
+$$
 
 **Calibration.** BMI has partial variance explained $\rho^2_{X_{BMI}|X_{-BMI}}\approx0.04$. Residual SDs $\hat\sigma_{r0}\approx11.2$, $\hat\sigma_{r1}\approx10.9$; Eq. 18 gives $\sigma_{rt}|\gamma_t|\approx0.52$, i.e. $|\gamma_0|\approx0.046$, $|\gamma_1|\approx0.048$. The sensitivity analysis is limited to $|\gamma|$ up to this scale.
 
@@ -55,11 +59,15 @@ $$f(Y(t))\approx\sum_{i:T_i=t}\tfrac1{N_t}N(\mu_t(X_i),\sigma_t^2)+\sum_{j:T_j=1
 **Data/setup.** Abadie, Angrist & Imbens (2002) Job Training Partnership Act randomised trial. Only individuals randomly assigned to treatment are used; compare participants ($T=1$) with non-participants ($T=0$). Selection bias is a clear concern by construction. Covariates are excluded from effect estimation (used only for calibration). Outcome: income $Y(t)$, zero for the unemployed ($W(t)=0$), and $\log Y(t)>0$ otherwise.
 
 **Observed model: two-part Dirichlet-process mixture.**
-$$f^{obs}_t(\log Y_i(t)|T=t,W=1)\sim N(\mu_{it},\sigma_{it}^2),\ (\mu_{it},\sigma_{it})\sim G,\ G\sim DP(\alpha G_0)\ (24\text{-}26)$$
+$$
+f^{obs}_t(\log Y_i(t)|T=t,W=1)\sim N(\mu_{it},\sigma_{it}^2),\ (\mu_{it},\sigma_{it})\sim G,\ G\sim DP(\alpha G_0)\ (24\text{-}26)
+$$
 with conjugate normal-inverse-gamma $G_0$, fitted with the `dirichletprocess` R package (truncated stick-breaking).
 
 **Selection specification (separate for employed and unemployed).**
-$$f(T=t|\log Y(t),W(t)=1)\sim\text{logit}^{-1}(\beta_t+\gamma_t\log Y(t))\ (27),\qquad f(T=t|W(t)=0)\sim\text{logit}^{-1}(\alpha_t+\omega_t1\{W(t)=0\})\ (28).$$
+$$
+f(T=t|\log Y(t),W(t)=1)\sim\text{logit}^{-1}(\beta_t+\gamma_t\log Y(t))\ (27),\qquad f(T=t|W(t)=0)\sim\text{logit}^{-1}(\alpha_t+\omega_t1\{W(t)=0\})\ (28).
+$$
 Missing log incomes remain a DP-mixture of normals with different component means and weights (as in Example 4); missing employment is Bernoulli with additive log-odds shift $\omega_t$ (as in Example 2). The slice analysed sets $\gamma_0=\gamma_1=\gamma$.
 
 **Calibration.** For employed individuals the variance in $T$ explained by $X$ (race, marital status, gender, age, high school diploma) is $\rho^2_X\approx0.01$; with $\text{Var}(m(X_A=\emptyset))=0$, Eq. 18 gives $|\gamma_t|\approx0.1$. For the unemployed, $\rho^2_{W(t)}\approx0.015$ gives $|\omega_t|\approx0.5$.

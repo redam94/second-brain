@@ -49,7 +49,9 @@ the advertiser, AMSS summarises them with two time-varying parameters (p.18).
 > - $\beta_s\in\mathbb R$: drop in purchase probability per unit price increase. Usually $\beta_s>0$.
 >
 > At unit price $p_t>0$,
-> $$r^{(y^*)}_{t,s}=(\alpha_s-\beta_s p_t)\vee0\wedge1 .$$
+> $$
+> r^{(y^*)}_{t,s}=(\alpha_s-\beta_s p_t)\vee0\wedge1 .
+> $$
 > Segments with high favorability, loyalty or availability should have **higher $\alpha_s$ and smaller $\beta_s$**.
 ^def-amss-demand-curve
 
@@ -68,7 +70,9 @@ favorable (solid, highest intercept), somewhat favorable (dash), neutral (dot), 
 >   - $\omega=0.5$: the default for **switchers** (Fig. 6 middle).
 >
 > Purchase probabilities are
-> $$r^{(z)}_{t,s}=\bigl\{\gamma_{t,s}-(1-\omega_{t,s})\,r^{(y^*)}_{t,s}\bigr\}\vee0,\qquad r^{(y)}_{t,s}=\max\bigl(r^{(y^*)}_{t,s},\gamma_{t,s}\bigr)-r^{(z)}_{t,s}.$$
+> $$
+> r^{(z)}_{t,s}=\bigl\{\gamma_{t,s}-(1-\omega_{t,s})\,r^{(y^*)}_{t,s}\bigr\}\vee0,\qquad r^{(y)}_{t,s}=\max\bigl(r^{(y^*)}_{t,s},\gamma_{t,s}\bigr)-r^{(z)}_{t,s}.
+> $$
 ^def-amss-competition
 
 **Figure 6 (p.20)** plots the probabilities against price. The light region is the competitor's share $r^{(z)}$ and the
@@ -78,9 +82,13 @@ $\max(r^{(y^*)},\gamma)$. $\omega$ decides how that total is split where the two
 > [!definition] Sales draws (§2.4.1, p.19)
 > Let $a^{(w)}_{t,K,s}$, $a^{(y)}_{t,K,s}$ and $a^{(z)}_{t,K,s}$ be the numbers who buy nothing, buy the advertiser's
 > brand, and buy a competitor's:
-> $$\bigl(a^{(w)},a^{(y)},a^{(z)}\bigr)_{t,K,s}\sim\text{Multinomial}\bigl(n_{t,K,s},\ (1-r^{(y)}_{t,s}-r^{(z)}_{t,s},\ r^{(y)}_{t,s},\ r^{(z)}_{t,s})\bigr).$$
+> $$
+> \bigl(a^{(w)},a^{(y)},a^{(z)}\bigr)_{t,K,s}\sim\text{Multinomial}\bigl(n_{t,K,s},\ (1-r^{(y)}_{t,s}-r^{(z)}_{t,s},\ r^{(y)}_{t,s},\ r^{(z)}_{t,s})\bigr).
+> $$
 > With $\lambda^{(y)}$ the mean units per category purchaser, brand units are
-> $$y_{t,s}\sim a^{(y)}_{t,K,s}+\text{Poisson}\bigl(a^{(y)}_{t,K,s}(\lambda^{(y)}-1)\bigr),$$
+> $$
+> y_{t,s}\sim a^{(y)}_{t,K,s}+\text{Poisson}\bigl(a^{(y)}_{t,K,s}(\lambda^{(y)}-1)\bigr),
+> $$
 > and **revenue** $=y_{t,s}\,p_t$. The paper describes competitor units $z_{t,s}$ but does not write them out; they
 > presumably follow the same form.
 >

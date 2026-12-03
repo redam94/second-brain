@@ -33,7 +33,9 @@ Direct likelihood evaluation costs $O(n^2)$ (each $\lambda(t_i)$ sums over earli
 
 > [!theorem] Point-process likelihood (Daley & Vere-Jones, Prop. 7.2.III, 7.3.III)
 > For a temporal process with conditional intensity $\lambda$, $L(\Theta)=\Big[\prod_{i=1}^n\lambda(t_i)\Big]\exp\!\big(-\int_0^T\lambda(t)\,dt\big)$. For the spatio-temporal case on $\mathcal X\times[0,T)$ (eq. 8):
-> $$\ell(\Theta)=\sum_{i=1}^n\log\lambda(s_i,t_i)-\int_0^T\!\!\int_{\mathcal X}\lambda(s,t)\,ds\,dt.$$
+> $$
+> \ell(\Theta)=\sum_{i=1}^n\log\lambda(s_i,t_i)-\int_0^T\!\!\int_{\mathcal X}\lambda(s,t)\,ds\,dt.
+> $$
 > With marks: $\ell=\sum\log\lambda_g(s_i,t_i)+\sum\log f(\kappa_i\mid s_i,t_i)-\iint\lambda_g$.
 
 ^thm-pp-likelihood
@@ -47,7 +49,9 @@ Direct likelihood evaluation costs $O(n^2)$ (each $\lambda(t_i)$ sums over earli
 
 > [!theorem] EM with branching structure (Veen & Schoenberg 2008)
 > Let $u_i=0$ if event $i$ is background and $u_i=j$ if triggered by event $j$. Complete-data log-likelihood:
-> $$\ell_c(\Theta)=\sum_i\mathbb 1(u_i{=}0)\log\mu(s_i)+\sum_i\sum_j\mathbb 1(u_i{=}j)\log g(s_i-s_j,t_i-t_j)-\iint\lambda.$$
+> $$
+> \ell_c(\Theta)=\sum_i\mathbb 1(u_i{=}0)\log\mu(s_i)+\sum_i\sum_j\mathbb 1(u_i{=}j)\log g(s_i-s_j,t_i-t_j)-\iint\lambda.
+> $$
 > E step (eqs. 9-10): $\Pr(u_i=j)=\dfrac{g(s_i-s_j,t_i-t_j)}{\lambda(s_i,t_i)}$ for $t_j<t_i$ (0 otherwise), and $\Pr(u_i=0)=\dfrac{\mu(s_i)}{\lambda(s_i,t_i)}=1-\sum_{j<i}\Pr(u_i=j)$. M step: maximise $\mathbb E[\ell_c]$ with these weights; repeat until convergence.
 
 ^thm-hawkes-em

@@ -215,9 +215,13 @@ The paper grounds each dimension in brand-growth thinking (Sharp 2010; Millward 
 > Event $(t,k)$ selects an **affected population** $a_{t,k,s}\le n_{t,k,s}$ in each segment and a **transition matrix**
 > $Q^{(t,k)}=(q^{(t,k)}_{s,s'})_{\mathcal S\times\mathcal S}$. Both depend on the pre-event segmentation and the event
 > specification. Migrations out of $s$ are
-> $$m_{t,k,s,\cdot}=(m_{t,k,s,s'})_{s'\in\mathcal S}\sim\text{Multinomial}\!\left(a_{t,k,s},\;q^{(t,k)}_{s,\cdot}\right)\tag{1}$$
+> $$
+> m_{t,k,s,\cdot}=(m_{t,k,s,s'})_{s'\in\mathcal S}\sim\text{Multinomial}\!\left(a_{t,k,s},\;q^{(t,k)}_{s,\cdot}\right)\tag{1}
+> $$
 > and the post-event segmentation is
-> $$n_{t,k+1,s'}=n_{t,k,s'}-a_{t,k,s'}+\sum_{s\in\mathcal S}m_{t,k,s,s'},\qquad s'\in\mathcal S.\tag{2}$$
+> $$
+> n_{t,k+1,s'}=n_{t,k,s'}-a_{t,k,s'}+\sum_{s\in\mathcal S}m_{t,k,s,s'},\qquad s'\in\mathcal S.\tag{2}
+> $$
 > Here $m_{t,k,s,s'}$ is the number of people moving from $s$ to $s'$. The diagonal $q_{s,s}$ is the probability of
 > staying put.
 ^def-amss-migration-law

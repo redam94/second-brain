@@ -44,7 +44,9 @@ This note collects the *active* / *adaptive* branch of Bayesian quadrature and i
 ### Model evidence: the canonical non-negative integrand
 
 > [!definition] Model evidence / marginal likelihood as a quadrature problem
-> $$ \underbrace{p(\mathcal D)}_{F}=\int \underbrace{p(\mathcal D\mid x)}_{f(x)}\ \underbrace{p(x)\,\mathrm dx}_{\mathrm d\nu(x)}. \tag{10.11}$$
+> $$
+> \underbrace{p(\mathcal D)}_{F}=\int \underbrace{p(\mathcal D\mid x)}_{f(x)}\ \underbrace{p(x)\,\mathrm dx}_{\mathrm d\nu(x)}. \tag{10.11}
+> $$
 > The integrand $f(x)=p(\mathcal D\mid x)\ge0$ (a likelihood) is non-negative with large dynamic range; $\nu=p$ is the prior. Solving such integrals is a key step in Bayesian inference and, speculatively, toward AI.
 > ^def-model-evidence
 
@@ -58,24 +60,34 @@ To date, *all* adaptive BQ schemes target this non-negative setting.
 
 > [!definition] WSABI — warped sequential active Bayesian integration (Gunter et al. 2014)
 > Model the **square-root** of the integrand (minus a constant $\alpha\in\mathbb R$) with a GP: given data $\mathcal D$,
-> $$ f(x)=\alpha+\tfrac12\tilde f(x)^2, \qquad p(\tilde f\mid\mathcal D)=\mathcal{GP}(\tilde f;\tilde m,\tilde{\mathbb V}), $$
+> $$
+> f(x)=\alpha+\tfrac12\tilde f(x)^2, \qquad p(\tilde f\mid\mathcal D)=\mathcal{GP}(\tilde f;\tilde m,\tilde{\mathbb V}),
+> $$
 > with $\tilde m,\tilde{\mathbb V}$ the usual GP posterior mean/covariance. Squaring guarantees $f\ge\alpha$. A squared-GP has *smaller* dynamic range than an exponentiated GP (a step back from BBQ in expressiveness), but the required approximations are far cheaper. Two implementations of the square transform:
 > - **Linearised (WSABI-L):**
-> $$ m^{\mathcal L}(x)=\alpha+\tfrac12\tilde m(x)^2,\qquad \mathbb V^{\mathcal L}(x,x')=\tilde m(x)\tilde{\mathbb V}(x,x')\tilde m(x'). \tag{10.12}$$
+> $$
+> m^{\mathcal L}(x)=\alpha+\tfrac12\tilde m(x)^2,\qquad \mathbb V^{\mathcal L}(x,x')=\tilde m(x)\tilde{\mathbb V}(x,x')\tilde m(x'). \tag{10.12}
+> $$
 > - **Moment-matched (WSABI-M):**
-> $$ m^{\mathcal M}(x)=\alpha+\tfrac12\big(\tilde m(x)^2+\tilde{\mathbb V}(x,x)\big),\quad \mathbb V^{\mathcal M}(x,x')=\tfrac12\tilde{\mathbb V}(x,x')^2+\tilde m(x)\tilde{\mathbb V}(x,x')\tilde m(x'). \tag{10.13}$$
+> $$
+> m^{\mathcal M}(x)=\alpha+\tfrac12\big(\tilde m(x)^2+\tilde{\mathbb V}(x,x)\big),\quad \mathbb V^{\mathcal M}(x,x')=\tfrac12\tilde{\mathbb V}(x,x')^2+\tilde m(x)\tilde{\mathbb V}(x,x')\tilde m(x'). \tag{10.13}
+> $$
 > In either case the resulting posterior over the integrand is again a GP, so the standard GP quadrature equations apply. A closely related scheme, **MMLT** (moment-matched log transformation, Chai & Garnett 2019), moment-matches the *exponential* transform, cheaper than BBQ.
 > ^def-wsabi
 
 ### Uncertainty sampling: the active design rule
 
 Both WSABI and MMLT use the **pointwise variance in the integrand** (not the integral) as loss, sampling where the function is most uncertain — **uncertainty sampling**:
-$$ x_{i+1}=\arg\max_x \mathbb V(x,x), $$
+$$
+x_{i+1}=\arg\max_x \mathbb V(x,x),
+$$
 with $\mathbb V(x,x)=\mathbb V^{\mathcal L}(x,x)$ (linearised) or $\mathbb V^{\mathcal M}(x,x)$ (moment-matched). Reducing pointwise variance should also reduce integral variance in the limit — but the link to the *ultimate* goal (integral square-error) is indirect.
 
 > [!theorem] Weak adaptivity (Kanagawa & Hennig 2019)
 > A general adaptive BQ scheme with sequential design $x_{i+1}=\arg\max_x a_i(x)$, where
-> $$ a_i(x)=T\big(q^2(x)\,\tilde{\mathbb V}(x,x)\big)\,b_i(x), $$
+> $$
+> a_i(x)=T\big(q^2(x)\,\tilde{\mathbb V}(x,x)\big)\,b_i(x),
+> $$
 > ($\tilde{\mathbb V}$ the GP posterior variance, $q$ a positive function e.g. the integration measure, $T$ the warping/transformation, $b_i$ an "adaptivity" function) is **weakly adaptive** — and hence consistent, subject to regularity — if $b_i$ is bounded away from $0$ and $\infty$. Moment-matched WSABI and MMLT satisfy this; linearised WSABI needs a minor modification. Weak adaptivity guarantees the scheme is not "too adaptive": it can be "stuck for a while, but not forever", giving a worst-case rate *approaching* that of non-adaptive BQ.
 > ^thm-weak-adaptivity
 

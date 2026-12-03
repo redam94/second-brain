@@ -35,8 +35,12 @@ Setup: simple random sample of size $n$; for unit $i$ observe $(T_i,M_i,X_i,Y_i)
 ## Main Content
 
 > [!definition] Causal mediation effect, natural direct effect, total effect (Eqs. 1-3)
-> $$\delta_i(t)=Y_i(t,M_i(1))-Y_i(t,M_i(0)),\qquad \zeta_i(t)=Y_i(1,M_i(t))-Y_i(0,M_i(t)),$$
-> $$\tau_i=Y_i(1,M_i(1))-Y_i(0,M_i(0))=\delta_i(t)+\zeta_i(1-t),\quad t=0,1.$$
+> $$
+> \delta_i(t)=Y_i(t,M_i(1))-Y_i(t,M_i(0)),\qquad \zeta_i(t)=Y_i(1,M_i(t))-Y_i(0,M_i(t)),
+> $$
+> $$
+> \tau_i=Y_i(1,M_i(1))-Y_i(0,M_i(0))=\delta_i(t)+\zeta_i(1-t),\quad t=0,1.
+> $$
 > $\bar\delta(t)=E[\delta_i(t)]$ is the **ACME**, $\bar\zeta(t)=E[\zeta_i(t)]$ the **average natural direct effect**, $\bar\tau=\bar\delta(t)+\bar\zeta(1-t)$.
 ^def-acme
 
@@ -44,21 +48,35 @@ Terminology: Pearl (2001) calls $\delta_i(t)$ the natural indirect effect; Robin
 
 > [!definition] Assumption 1: sequential ignorability (Eqs. 4-5)
 > For $t,t'\in\{0,1\}$ and all $x\in\mathcal X$:
-> $$\{Y_i(t',m),M_i(t)\}\perp\!\!\!\perp T_i\mid X_i=x\qquad(4)$$
-> $$Y_i(t',m)\perp\!\!\!\perp M_i(t)\mid T_i=t,X_i=x\qquad(5)$$
+> $$
+> \{Y_i(t',m),M_i(t)\}\perp\!\!\!\perp T_i\mid X_i=x\qquad(4)
+> $$
+> $$
+> Y_i(t',m)\perp\!\!\!\perp M_i(t)\mid T_i=t,X_i=x\qquad(5)
+> $$
 > with positivity $0<\Pr(T_i=t|X_i=x)$ and $0<p(M_i(t)=m|T_i=t,X_i=x)$. Treatment is first ignorable given pre-treatment $X$; then the mediator is ignorable given the observed treatment *and* $X$. Unlike Robins' sequential ignorability, (5) must hold **without** conditioning on post-treatment confounders.
 ^asm-sequential-ignorability
 
 > [!theorem] Theorem 1: nonparametric identification
 > Under Assumption 1, for $t=0,1$,
-> $$\bar\delta(t)=\iint E(Y_i\mid M_i=m,T_i=t,X_i=x)\,\{dF_{M_i|T_i=1,X_i=x}(m)-dF_{M_i|T_i=0,X_i=x}(m)\}\,dF_{X_i}(x),$$
-> $$\bar\zeta(t)=\iint\{E(Y_i|M_i=m,T_i=1,X_i=x)-E(Y_i|M_i=m,T_i=0,X_i=x)\}\,dF_{M_i|T_i=t,X_i=x}(m)\,dF_{X_i}(x).$$
+> $$
+> \bar\delta(t)=\iint E(Y_i\mid M_i=m,T_i=t,X_i=x)\,\{dF_{M_i|T_i=1,X_i=x}(m)-dF_{M_i|T_i=0,X_i=x}(m)\}\,dF_{X_i}(x),
+> $$
+> $$
+> \bar\zeta(t)=\iint\{E(Y_i|M_i=m,T_i=1,X_i=x)-E(Y_i|M_i=m,T_i=0,X_i=x)\}\,dF_{M_i|T_i=t,X_i=x}(m)\,dF_{X_i}(x).
+> $$
 ^thm-nonparametric-identification
 
 *Proof sketch (Appendix A; the paper's chain has seven equalities, condensed here).* Eq. (4) implies $Y_i(t',m)\perp T_i\mid M_i(t)=m',X_i=x$ (Eq. 25). Then
-$$E[Y_i(t,M_i(t'))|X_i=x]=\int E[Y_i(t,m)\mid M_i(t')=m,X_i=x]\,dF_{M_i(t')|X_i=x}(m)$$
-$$=\int E[Y_i(t,m)\mid M_i(t')=m,T_i=t',X_i=x]\,dF_{M_i(t')|T_i=t',X_i}(m)\quad(\text{by 4})$$
-$$=\int E[Y_i(t,m)\mid T_i=t',X_i=x]\,dF(\cdot)\;=\;\int E[Y_i(t,m)|T_i=t,X_i=x]\,dF(\cdot)$$
+$$
+E[Y_i(t,M_i(t'))|X_i=x]=\int E[Y_i(t,m)\mid M_i(t')=m,X_i=x]\,dF_{M_i(t')|X_i=x}(m)
+$$
+$$
+=\int E[Y_i(t,m)\mid M_i(t')=m,T_i=t',X_i=x]\,dF_{M_i(t')|T_i=t',X_i}(m)\quad(\text{by 4})
+$$
+$$
+=\int E[Y_i(t,m)\mid T_i=t',X_i=x]\,dF(\cdot)\;=\;\int E[Y_i(t,m)|T_i=t,X_i=x]\,dF(\cdot)
+$$
 (Eq. 5 removes the conditioning on $M_i(t')$; Eq. 4 then lets $T_i$ be switched between $t'$ and $t$), then Eq. 5 again with $M_i(t)=m$, $T_i=t$, and consistency $M_i=M_i(T_i)$, $Y_i=Y_i(T_i,M_i(T_i))$ give $\int E(Y_i|M_i=m,T_i=t,X_i=x)\,dF_{M_i|T_i=t',X_i=x}(m)$. Integrating over $X$ and differencing in $t'$ yields $\bar\delta(t)$; $\bar\zeta(t)$ follows from $\bar\tau=\bar\zeta(t)+\bar\delta(t')$.
 
 ### Remarks
@@ -71,7 +89,9 @@ $$=\int E[Y_i(t,m)\mid T_i=t',X_i=x]\,dF(\cdot)\;=\;\int E[Y_i(t,m)|T_i=t,X_i=x]
 
 > [!example] Binary $T$, binary $M$ (Eqs. 16-17)
 > For discrete $M$: $\bar\delta(t)=\sum_m E(Y|M=m,T=t,X)\{\Pr(M=m|T=1,X)-\Pr(M=m|T=0,X)\}$. For $J=2$:
-> $$\bar\delta(t)=\{\Pr(M=1|T=1,X)-\Pr(M=1|T=0,X)\}\{E(Y|M=1,T=t,X)-E(Y|M=0,T=t,X)\}.$$
+> $$
+> \bar\delta(t)=\{\Pr(M=1|T=1,X)-\Pr(M=1|T=0,X)\}\{E(Y|M=1,T=t,X)-E(Y|M=0,T=t,X)\}.
+> $$
 > The ACME is the product of the effect of $T$ on $M$ and the effect of $M$ on $Y$ (holding $T=t$). Numerical check: $\Pr(M{=}1|T{=}1)=0.7,\ \Pr(M{=}1|T{=}0)=0.3$, $E(Y|M{=}1,T{=}t)-E(Y|M{=}0,T{=}t)=2$ gives $\bar\delta(t)=0.4\times2=0.8$.
 ^ex-binary-acme
 

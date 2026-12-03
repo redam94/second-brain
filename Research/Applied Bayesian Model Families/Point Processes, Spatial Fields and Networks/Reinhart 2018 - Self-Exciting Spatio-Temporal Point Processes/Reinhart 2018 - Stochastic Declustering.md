@@ -32,7 +32,9 @@ A nonparametric $\mu(s)$ fitted on *all* events would absorb triggered events. D
 
 > [!theorem] Declustering identity (eqs. 11-13)
 > With total spatial intensity $m_1(s)=\lim_{T\to\infty}\frac1T\int_0^T\lambda(s,t)dt$, we have $\mu(s)\approx m_1(s)-\frac1T\sum_i\int_0^T g(s-s_i,t-t_i)\,dt$. With kernel $k$: $\hat m_1(s)=\frac1T\sum_ik(s-s_i)$, $\hat\gamma(s)=\frac1T\sum_i\Pr(u_i\ne0)k(s-s_i)$, hence
-> $$\hat\mu(s)=\frac1T\sum_{i=1}^n\big(1-\Pr(u_i\neq0)\big)\,k(s-s_i)=\frac1T\sum_i\Pr(u_i=0)\,k(s-s_i).$$
+> $$
+> \hat\mu(s)=\frac1T\sum_{i=1}^n\big(1-\Pr(u_i\neq0)\big)\,k(s-s_i)=\frac1T\sum_i\Pr(u_i=0)\,k(s-s_i).
+> $$
 
 ^thm-declustering-identity
 

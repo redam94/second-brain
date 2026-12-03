@@ -12,7 +12,7 @@ folder: "Bayesian Statistics/Workflow"
 aliases:
   - "Bayesian Workflow"
   - "Gelman et al. 2020"
-doc_type: overview
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

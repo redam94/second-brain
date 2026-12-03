@@ -9,7 +9,7 @@ source: "Concept note, no raw source (sources: MacKenzie et al. 2002; Barker et 
 source_location: "n/a (synthesis)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Counting the Unobserved/Concept Notes - Counting the Unobserved (no raw source)"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[MacKenzie 2002 - Occupancy Model and Likelihood]]"
   - "[[Barker 2018 - N-Mixture Model and the Capture-Recapture View]]"

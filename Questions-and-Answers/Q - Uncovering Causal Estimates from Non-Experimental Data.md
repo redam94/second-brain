@@ -40,11 +40,15 @@ aliases:
 
 All non-experimental causal identification confronts the same fundamental obstacle. For each individual $i$, we observe only one potential outcome:
 
-$$Y_i = Y_{0i} + (Y_{1i} - Y_{0i})D_i$$
+$$
+Y_i = Y_{0i} + (Y_{1i} - Y_{0i})D_i
+$$
 
 A naive comparison of treated vs. untreated groups conflates the average treatment effect on the treated (ATT) with **selection bias** — the systematic difference in baseline outcomes between groups:
 
-$$E[Y_i|D_i=1] - E[Y_i|D_i=0] = \underbrace{E[Y_{1i}-Y_{0i}|D_i=1]}_{\text{ATT}} + \underbrace{E[Y_{0i}|D_i=1] - E[Y_{0i}|D_i=0]}_{\text{selection bias}}$$
+$$
+E[Y_i|D_i=1] - E[Y_i|D_i=0] = \underbrace{E[Y_{1i}-Y_{0i}|D_i=1]}_{\text{ATT}} + \underbrace{E[Y_{0i}|D_i=1] - E[Y_{0i}|D_i=0]}_{\text{selection bias}}
+$$
 
 Each strategy below eliminates or neutralizes this selection bias term through a different mechanism ([[The Selection Problem]], MHE Ch. 2).
 
@@ -53,7 +57,9 @@ Each strategy below eliminates or neutralizes this selection bias term through a
 ### Strategy 1: Conditional Independence Assumption (CIA) — Selection on Observables
 
 > [!definition] CIA / Unconfoundedness
-> $$Y_{si} \perp\!\!\!\perp S_i \mid X_i$$
+> $$
+> Y_{si} \perp\!\!\!\perp S_i \mid X_i
+> $$
 > Conditional on observed covariates $X_i$, treatment is as good as randomly assigned. Also called **ignorability** ([[Potential Outcomes Framework]]) or **unconfoundedness**.
 
 **When it works**: All confounders are observed and controlled for. Treatment selection is entirely driven by observable characteristics.
@@ -78,7 +84,9 @@ DAGs formalize which variables to condition on using graphical rules ([[Directed
 
 > [!theorem] Backdoor Adjustment Formula ([[Directed Acyclic Graphs#^thm-backdoor]])
 > If a set $Z$ blocks all backdoor paths from treatment $X$ to outcome $Y$ without opening collider paths or blocking front-door paths:
-> $$P(Y \mid \text{do}(X=x)) = \sum_z P(Y \mid X=x, Z=z)\, P(Z=z)$$
+> $$
+> P(Y \mid \text{do}(X=x)) = \sum_z P(Y \mid X=x, Z=z)\, P(Z=z)
+> $$
 
 **The three junction types** determine what to condition on:
 - **Fork** $A \leftarrow B \rightarrow C$: condition on $B$ to block confounding
@@ -98,7 +106,9 @@ When unobserved confounders make the CIA implausible, an instrument $z_i$ provid
 2. **Exclusion restriction**: $\text{Cov}(\eta_i, z_i) = 0$ — instrument affects outcome *only* through treatment
 
 **The IV estimand (Wald estimator):**
-$$\hat\rho = \frac{E[Y_i|z_i=1] - E[Y_i|z_i=0]}{E[s_i|z_i=1] - E[s_i|z_i=0]} = \frac{\text{reduced form}}{\text{first stage}}$$
+$$
+\hat\rho = \frac{E[Y_i|z_i=1] - E[Y_i|z_i=0]}{E[s_i|z_i=1] - E[s_i|z_i=0]} = \frac{\text{reduced form}}{\text{first stage}}
+$$
 
 **2SLS** — the standard implementation: regress treatment on the instrument to get $\hat{s}_i$, then regress outcome on $\hat{s}_i$.
 
@@ -114,10 +124,14 @@ $$\hat\rho = \frac{E[Y_i|z_i=1] - E[Y_i|z_i=0]}{E[s_i|z_i=1] - E[s_i|z_i=0]} = \
 DiD uses panel data (units observed before and after treatment) to difference out time-invariant unobserved confounders ([[Differences-in-Differences]], MHE Ch. 5).
 
 **The DiD estimator:**
-$$\hat\beta_{DD} = (\bar Y_{\text{treat,after}} - \bar Y_{\text{treat,before}}) - (\bar Y_{\text{control,after}} - \bar Y_{\text{control,before}})$$
+$$
+\hat\beta_{DD} = (\bar Y_{\text{treat,after}} - \bar Y_{\text{treat,before}}) - (\bar Y_{\text{control,after}} - \bar Y_{\text{control,before}})
+$$
 
 **Underlying regression:**
-$$Y_{ist} = \gamma_s + \lambda_t + \beta D_{st} + \varepsilon_{ist}$$
+$$
+Y_{ist} = \gamma_s + \lambda_t + \beta D_{st} + \varepsilon_{ist}
+$$
 
 where $\gamma_s$ are group fixed effects and $\lambda_t$ are time effects.
 
@@ -135,7 +149,9 @@ A **Bayesian DiD** formulation ([[Bayesian Difference in Differences]]) encodes 
 When treatment is assigned by a rule based on a running variable crossing a threshold, comparing units just above and below the cutoff provides local causal estimates ([[Regression Discontinuity Designs]], MHE Ch. 6).
 
 **Sharp RD** — deterministic jump at cutoff $x_0$:
-$$\lim_{\delta\to0} E[Y_i | x_0 < x_i < x_0+\delta] - E[Y_i | x_0-\delta < x_i < x_0] = E[Y_{1i}-Y_{0i}|x_i=x_0]$$
+$$
+\lim_{\delta\to0} E[Y_i | x_0 < x_i < x_0+\delta] - E[Y_i | x_0-\delta < x_i < x_0] = E[Y_{1i}-Y_{0i}|x_i=x_0]
+$$
 
 **Fuzzy RD** — probabilistic jump at cutoff. Estimated as **IV** with $\mathbf{1}(x_i \geq x_0)$ as the instrument for $D_i$, yielding LATE at the cutoff ([[Local Average Treatment Effects]]).
 
@@ -150,11 +166,15 @@ $$\lim_{\delta\to0} E[Y_i | x_0 < x_i < x_0+\delta] - E[Y_i | x_0-\delta < x_i <
 For aggregate units (states, countries) where DiD has too few observations, synthetic control constructs a weighted combination of untreated units that mimics the treated unit's pre-treatment trajectory ([[Synthetic Control]]).
 
 > [!definition] Synthetic Control Estimator ([[Synthetic Control#^def-synth-estimator]])
-> $$\hat Y_{1t}^N = \sum_{j=2}^{J+1} w_j Y_{jt}$$
+> $$
+> \hat Y_{1t}^N = \sum_{j=2}^{J+1} w_j Y_{jt}
+> $$
 > Weights $w_j \geq 0$, $\sum w_j = 1$ are chosen to minimize pre-treatment divergence between the treated unit and its synthetic version.
 
 Treatment effect:
-$$\hat\tau_{1t} = Y_{1t}^I - \hat Y_{1t}^N$$
+$$
+\hat\tau_{1t} = Y_{1t}^I - \hat Y_{1t}^N
+$$
 
 **Inference** uses permutation (placebo) tests — apply the same procedure to each donor unit and compare the resulting "effects" to the actual treated unit's effect ([[Synthetic Control#^def-constrained-synth]]).
 
@@ -259,7 +279,7 @@ Other approaches: Rosenbaum & Rubin (1983) hidden binary confounder model, copul
 - **Regression Kink Designs (RKD)**: The vault covers RD designs but not the related RKD strategy (where the *slope* of the treatment function jumps at a threshold). No vault coverage — consider ingesting Card et al. (2015) or Nielsen et al. (2010).
 - **Front-Door Criterion**: DAGs note covers backdoor adjustment but the vault has limited coverage of Pearl's front-door criterion for settings where all backdoor paths cannot be blocked. Consider ingesting Pearl (2009) *Causality* Ch. 3.
 - **Staggered DiD / Callaway-Sant'Anna**: The vault's DiD note covers classical two-period DiD. Recent literature on heterogeneous-timing DiD (Callaway & Sant'Anna 2021, Goodman-Bacon 2021) is not yet ingested.
-- **Causal Discovery / Structure Learning**: The vault covers eliciting expert knowledge for DAGs ([[Knowledge Elicitation/_Index|Knowledge Elicitation]]) but has limited coverage of automated causal discovery algorithms (PC, FCI, NOTEARS).
+- **Causal Discovery / Structure Learning**: The vault covers eliciting expert knowledge for DAGs ([[Research/Bayesian Statistics/Causal Inference/Knowledge Elicitation/_Index|Knowledge Elicitation]]) but has limited coverage of automated causal discovery algorithms (PC, FCI, NOTEARS).
 
 ## Follow-Up Questions
 

@@ -7,7 +7,7 @@ tags:
   - topic/online-experimentation
 date_ingested: 2026-09-18
 folder: "Research Methodology/Experimental Design/Online Experimentation"
-parent: "[[Research Methodology/Experimental Design/_Index|Experimental Design]]"
+parent: "[[Research/Research Methodology/Experimental Design/_Index|Experimental Design]]"
 ---
 
 # Online Experimentation - Index

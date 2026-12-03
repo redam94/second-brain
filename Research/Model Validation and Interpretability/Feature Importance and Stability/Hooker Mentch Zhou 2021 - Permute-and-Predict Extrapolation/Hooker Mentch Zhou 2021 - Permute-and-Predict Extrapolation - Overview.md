@@ -122,7 +122,7 @@ aliases:
 - Choosing among importance variants after seeing results is one of the [[Researcher Degrees of Freedom]].
 
 ## See Also
-- [[Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]] — routing table for this note set
+- [[Research/Model Validation and Interpretability/Feature Importance and Stability/Hooker Mentch Zhou 2021 - Permute-and-Predict Extrapolation/_Index|Index: Hooker Mentch Zhou 2021]] — routing table for this note set
 - [[Variance-Based Sensitivity and Sobol Indices]] — PaP importance equals a Sobol index when features are independent
 - [[SHAP and Causal Interpretation of Predictive Models]] — interpretation-as-causation warnings
 - [[Dillon et al - SHAP and Causal Insights - Overview]] — practical SHAP caveats

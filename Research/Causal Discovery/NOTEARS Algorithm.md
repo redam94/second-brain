@@ -45,7 +45,9 @@ deliberately built from off-the-shelf solver components.
 ### The equality-constrained program (ECP)
 
 > [!theorem] Program (9): ECP (NOTEARS §4)
-> $$(\text{ECP}) \qquad \min_{W\in\mathbb{R}^{d\times d}} F(W) \quad \text{subject to} \quad h(W) = 0.$$
+> $$
+> (\text{ECP}) \qquad \min_{W\in\mathbb{R}^{d\times d}} F(W) \quad \text{subject to} \quad h(W) = 0.
+> $$
 > Equivalent to program (3). Its advantage: amenable to classical constrained-optimization
 > techniques. But $\{W : h(W)=0\}$ is a **nonconvex** set, so (9) inherits the difficulties of
 > nonconvex optimization — NOTEARS settles for **stationary points** of (9).
@@ -56,9 +58,13 @@ deliberately built from off-the-shelf solver components.
 > [!definition] Augmented Lagrangian (NOTEARS §4.1, Eqs. 10-12)
 > The augmented Lagrangian augments the objective with a **quadratic penalty** $\frac{\rho}{2}|h(W)|^2$
 > ($\rho > 0$) plus the Lagrange-multiplier term:
-> $$L^{\rho}(W,\alpha) = F(W) + \frac{\rho}{2}\,|h(W)|^2 + \alpha\, h(W).$$
+> $$
+> L^{\rho}(W,\alpha) = F(W) + \frac{\rho}{2}\,|h(W)|^2 + \alpha\, h(W).
+> $$
 > The dual function and dual problem are
-> $$D(\alpha) = \min_{W\in\mathbb{R}^{d\times d}} L^{\rho}(W,\alpha), \qquad \max_{\alpha\in\mathbb{R}} D(\alpha).$$
+> $$
+> D(\alpha) = \min_{W\in\mathbb{R}^{d\times d}} L^{\rho}(W,\alpha), \qquad \max_{\alpha\in\mathbb{R}} D(\alpha).
+> $$
 ^def-auglag
 
 > [!note] Why augmented Lagrangian (vs. plain quadratic penalty)
@@ -73,7 +79,9 @@ $D(\alpha) = L^\rho(W_\alpha^\star, \alpha)$. Since $D(\alpha)$ is **linear in $
 derivative is simply $\nabla D(\alpha) = h(W_\alpha^\star)$. Hence dual **gradient ascent**:
 
 > [!theorem] Dual update (NOTEARS §4.1, Eq. 14)
-> $$\alpha \leftarrow \alpha + \rho\, h(W_\alpha^\star).$$
+> $$
+> \alpha \leftarrow \alpha + \rho\, h(W_\alpha^\star).
+> $$
 ^thm-dual-update
 
 > [!theorem] Proposition 3: Convergence rate (NOTEARS §4.1; Cor. 11.2.1, Nemirovski 1999)
@@ -87,8 +95,10 @@ derivative is simply $\nabla D(\alpha) = h(W_\alpha^\star)$. Hence dual **gradie
 Each subproblem $\min_W L^\rho(W,\alpha)$ is, writing $w = \mathrm{vec}(W)\in\mathbb{R}^p$ with $p=d^2$:
 
 > [!definition] Subproblem (NOTEARS §4.2, Eqs. 15-16)
-> $$\min_{w\in\mathbb{R}^p} f(w) + \lambda\lVert w \rVert_1, \qquad
-> f(w) = \ell(W;\mathbf{X}) + \frac{\rho}{2}|h(W)|^2 + \alpha\, h(W),$$
+> $$
+> \min_{w\in\mathbb{R}^p} f(w) + \lambda\lVert w \rVert_1, \qquad
+> f(w) = \ell(W;\mathbf{X}) + \frac{\rho}{2}|h(W)|^2 + \alpha\, h(W),
+> $$
 > where $f$ is the **smooth** part of the objective.
 ^def-subproblem
 
@@ -99,10 +109,14 @@ Two regimes:
   Procedure 18.2) handles the nonconvexity.
 - **$\lambda > 0$**: a composite (smooth + $\ell_1$) problem solved by **proximal quasi-Newton (PQN)**
   ([Zhong et al., 2014]). At step $k$, find a descent direction via a quadratic model of the smooth part:
-  $$d_k = \arg\min_{d\in\mathbb{R}^p}\; g_k^T d + \tfrac{1}{2}d^T B_k d + \lambda\lVert w_k + d\rVert_1,$$
+  $$
+  d_k = \arg\min_{d\in\mathbb{R}^p}\; g_k^T d + \tfrac{1}{2}d^T B_k d + \lambda\lVert w_k + d\rVert_1,
+  $$
   where $g_k = \nabla f(w_k)$ and $B_k$ is the **L-BFGS approximation of the Hessian**. Each coordinate
   $j$ has a **closed-form** update $d \leftarrow d + z^\star e_j$ via soft-thresholding $S(\cdot)$:
-  $$z^\star = \arg\min_z \tfrac{1}{2}\underbrace{B_{jj}}_{a} z^2 + \underbrace{(g_j + (Bd)_j)}_{b} z + \lambda\underbrace{|w_j + d_j + z|}_{c} = -d + S\!\Big(c - \tfrac{b}{a}, \tfrac{\lambda}{a}\Big).$$
+  $$
+  z^\star = \arg\min_z \tfrac{1}{2}\underbrace{B_{jj}}_{a} z^2 + \underbrace{(g_j + (Bd)_j)}_{b} z + \lambda\underbrace{|w_j + d_j + z|}_{c} = -d + S\!\Big(c - \tfrac{b}{a}, \tfrac{\lambda}{a}\Big).
+  $$
 
 > [!note] Efficiency from low-rank structure
 > The low-rank structure of the L-BFGS Hessian $B_k$ enables fast coordinate updates: precomputation
@@ -116,7 +130,9 @@ Two regimes:
 > [!definition] Hard thresholding (NOTEARS §4.3)
 > After obtaining a stationary point $\widetilde W_{\text{ECP}}$ of (10), given a threshold
 > $\omega > 0$, set any weight smaller than $\omega$ in absolute value to zero:
-> $$\widehat W := \widetilde W_{\text{ECP}} \circ \mathbb{1}\big(|\widetilde W_{\text{ECP}}| > \omega\big).$$
+> $$
+> \widehat W := \widetilde W_{\text{ECP}} \circ \mathbb{1}\big(|\widetilde W_{\text{ECP}}| > \omega\big).
+> $$
 ^def-threshold
 
 > [!note] Why thresholding works here

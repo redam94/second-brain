@@ -67,7 +67,7 @@ concept_count: 20
 
 ## See Also
 
-- [[Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
-- [[Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Deng 2009 - ImageNet/_Index|Index: Deng 2009 - ImageNet]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
 - [[Evaluating LLM Systems - Benchmarks, Hallucination and Human Preference]]
 - [[Experimental Benchmarks for Observational Ad Measurement]]

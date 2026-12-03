@@ -7,7 +7,7 @@ tags:
   - topic/customer-lifetime-value
 date_ingested: 2026-09-18
 folder: "Market Response Models/Customer Lifetime Value"
-parent: "[[Market Response Models/_Index|Market Response Models]]"
+parent: "[[Research/Market Response Models/_Index|Market Response Models]]"
 ---
 
 # Customer Lifetime Value - Index

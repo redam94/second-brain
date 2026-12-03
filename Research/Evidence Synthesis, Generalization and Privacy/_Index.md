@@ -9,7 +9,6 @@ tags:
   - topic/differential-privacy
 parent: "[[../_Index|Research]]"
 date_updated: 2026-11-08
-doc_type: index
 concept_count: 190
 ---
 
@@ -17,18 +16,18 @@ concept_count: 190
 
 > [!abstract] Routing Summary
 > This topic covers **what we can legitimately conclude from many studies, from benchmark scores, from one population about another, and from data released under a privacy guarantee**. It has 4 clusters built from 24 primary sources: 190 content notes plus 28 indexes, ingested 2026-11-08.
-> - Need to pool effects across studies or experiments (random effects, $\tau^2$, HKSJ, Bayesian meta-analysis, publication bias)? → [[Meta-Analysis/_Index|Meta-Analysis]]
-> - Need how benchmarks are built, documented and gamed, or how to compare causal estimators on simulated ground truth? → [[Benchmark Development/_Index|Benchmark Development]]
-> - Need to carry a causal effect from a trial or test market to a new population (selection diagrams, transport formulas, participation weighting, site-selection bias)? → [[Causal Transportability/_Index|Causal Transportability]]
-> - Need formal privacy guarantees (Laplace/Gaussian mechanisms, composition, RDP, GDP, DP-SGD, Census TopDown)? → [[Differential Privacy/_Index|Differential Privacy]]
+> - Need to pool effects across studies or experiments (random effects, $\tau^2$, HKSJ, Bayesian meta-analysis, publication bias)? → [[Research/Evidence Synthesis, Generalization and Privacy/Meta-Analysis/_Index|Meta-Analysis]]
+> - Need how benchmarks are built, documented and gamed, or how to compare causal estimators on simulated ground truth? → [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/_Index|Benchmark Development]]
+> - Need to carry a causal effect from a trial or test market to a new population (selection diagrams, transport formulas, participation weighting, site-selection bias)? → [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/_Index|Causal Transportability]]
+> - Need formal privacy guarantees (Laplace/Gaussian mechanisms, composition, RDP, GDP, DP-SGD, Census TopDown)? → [[Research/Evidence Synthesis, Generalization and Privacy/Differential Privacy/_Index|Differential Privacy]]
 ^routing-summary
 
 ## Clusters
 
-- [[Meta-Analysis/_Index|Meta-Analysis]] (48 notes, 6 sources) — COVERS: Viechtbauer 2010 (metafor: DL/REML, $Q$, $I^2$, meta-regression, BCG example), IntHout 2014 (HKSJ vs DL), Röver 2020 (bayesmeta: $\tau$ priors, DIRECT, shrinkage), Sterne 2011 (funnel asymmetry, Egger test), Andrews & Kasy 2019 (identifying and correcting publication bias), Meager 2019 (Bayesian hierarchical pooling of seven RCTs).
-- [[Benchmark Development/_Index|Benchmark Development]] (46 notes, 6 sources) — COVERS: Deng 2009 (ImageNet), Wang 2018 (GLUE), Liang 2022 (HELM), Gebru 2021 (Datasheets for Datasets), Dehghani 2021 (Benchmark Lottery), Dorie 2019 (ACIC 2016 causal-inference competition).
-- [[Causal Transportability/_Index|Causal Transportability]] (36 notes, 5 sources) — COVERS: Pearl & Bareinboim 2014 (selection diagrams, S-admissibility), Bareinboim & Pearl 2016 (data fusion), Degtiar & Rose 2023 (review of estimators), Dahabreh et al. 2020 (trial-to-target estimators), Allcott 2015 (Opower site-selection bias).
-- [[Differential Privacy/_Index|Differential Privacy]] (60 notes, 7 sources) — COVERS: Dwork et al. 2006 (Laplace mechanism), Dwork & Roth 2014 Ch. 1–3 (toolbox, composition), Wasserman & Zhou 2010 (statistical rates), Mironov 2017 (Rényi DP), Dong, Roth & Su 2022 (Gaussian DP), Abadi et al. 2016 (DP-SGD), Abowd et al. 2022 (2020 Census TopDown).
+- [[Research/Evidence Synthesis, Generalization and Privacy/Meta-Analysis/_Index|Meta-Analysis]] (48 notes, 6 sources) — COVERS: Viechtbauer 2010 (metafor: DL/REML, $Q$, $I^2$, meta-regression, BCG example), IntHout 2014 (HKSJ vs DL), Röver 2020 (bayesmeta: $\tau$ priors, DIRECT, shrinkage), Sterne 2011 (funnel asymmetry, Egger test), Andrews & Kasy 2019 (identifying and correcting publication bias), Meager 2019 (Bayesian hierarchical pooling of seven RCTs).
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/_Index|Benchmark Development]] (46 notes, 6 sources) — COVERS: Deng 2009 (ImageNet), Wang 2018 (GLUE), Liang 2022 (HELM), Gebru 2021 (Datasheets for Datasets), Dehghani 2021 (Benchmark Lottery), Dorie 2019 (ACIC 2016 causal-inference competition).
+- [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/_Index|Causal Transportability]] (36 notes, 5 sources) — COVERS: Pearl & Bareinboim 2014 (selection diagrams, S-admissibility), Bareinboim & Pearl 2016 (data fusion), Degtiar & Rose 2023 (review of estimators), Dahabreh et al. 2020 (trial-to-target estimators), Allcott 2015 (Opower site-selection bias).
+- [[Research/Evidence Synthesis, Generalization and Privacy/Differential Privacy/_Index|Differential Privacy]] (60 notes, 7 sources) — COVERS: Dwork et al. 2006 (Laplace mechanism), Dwork & Roth 2014 Ch. 1–3 (toolbox, composition), Wasserman & Zhou 2010 (statistical rates), Mironov 2017 (Rényi DP), Dong, Roth & Su 2022 (Gaussian DP), Abadi et al. 2016 (DP-SGD), Abowd et al. 2022 (2020 Census TopDown).
 
 ## Cross-Cutting Concepts
 
@@ -50,6 +49,6 @@ All 24 PDFs are in this folder's `raw/` directory. Planned but not ingested: Col
 
 ## See Also
 
-- [[Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — false discovery, overfitting and simulation-based validation
-- [[Market Response Models/User-Level Ad Experiments/_Index|User-Level Ad Experiments]] — experimental benchmarks and privacy-era measurement limits
+- [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — false discovery, overfitting and simulation-based validation
+- [[Research/Market Response Models/User-Level Ad Experiments/_Index|User-Level Ad Experiments]] — experimental benchmarks and privacy-era measurement limits
 - [[Hierarchical Models]] — the shared statistical model behind meta-analysis and pooling

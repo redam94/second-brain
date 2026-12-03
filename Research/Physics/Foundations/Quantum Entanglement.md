@@ -34,7 +34,9 @@ When two quantum systems combine, the state of the composite system lives in the
 
 > [!definition] Tensor Product Hilbert Space
 > For two quantum systems $A$ and $B$ with Hilbert spaces $\mathcal{H}_A$ and $\mathcal{H}_B$, the combined system has Hilbert space:
-> $$\mathcal{H}_{AB} = \mathcal{H}_A \otimes \mathcal{H}_B$$
+> $$
+> \mathcal{H}_{AB} = \mathcal{H}_A \otimes \mathcal{H}_B
+> $$
 > If system $A$ is in state $\psi_A$ and system $B$ in state $\psi_B$, the combined state is the **product state** $\psi_A \otimes \psi_B$.
 ^def-tensor-product
 
@@ -42,7 +44,9 @@ When two quantum systems combine, the state of the composite system lives in the
 
 > [!definition] Entanglement
 > A state $\Psi \in \mathcal{H}_{AB}$ is **entangled** if it cannot be written as a product state $\psi_A \otimes \psi_B$. For example, if $\psi_A, \phi_A \in \mathcal{H}_A$ and $\psi_B, \phi_B \in \mathcal{H}_B$ are valid states, then:
-> $$\Psi = \frac{1}{\sqrt{2}}\left(\psi_A \otimes \psi_B + \phi_A \otimes \phi_B\right)$$
+> $$
+> \Psi = \frac{1}{\sqrt{2}}\left(\psi_A \otimes \psi_B + \phi_A \otimes \phi_B\right)
+> $$
 > is a valid joint state that is **not separable** — it is entangled.
 ^def-entanglement
 
@@ -64,7 +68,9 @@ When a quantum system interacts with its environment, it becomes entangled with 
 
 > [!definition] Decoherence
 > A quantum system interacting with an environment $E$ evolves from:
-> $$\psi_\text{system} \otimes \psi_E \quad\to\quad \sum_n c_n\, \phi_n^\text{system} \otimes \phi_n^E$$
+> $$
+> \psi_\text{system} \otimes \psi_E \quad\to\quad \sum_n c_n\, \phi_n^\text{system} \otimes \phi_n^E
+> $$
 > After tracing out the environment, the reduced density matrix of the system becomes approximately diagonal in the "pointer basis", suppressing quantum interference terms.
 ^def-decoherence
 

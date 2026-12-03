@@ -41,7 +41,7 @@ concept_count: 7
 - [[raw/ProbabilisticNumerics.pdf]] — Hennig, Osborne & Kersting, *Probabilistic Numerics: Computation as Machine Learning* (CUP, 2022), Part I "Mathematical Background" + Introduction, book pp. 1-62.
 
 ## See Also
-- [[Integration/_Index|Integration]] — Bayesian quadrature and integration as inference.
-- [[Linear Algebra/_Index|Linear Algebra]] — probabilistic linear solvers and conjugate gradients.
-- [[Optimisation/_Index|Optimisation]] — local/global optimisation, Bayesian optimisation.
-- [[Differential Equations/_Index|Differential Equations]] — ODE filters, solvers as inference.
+- [[Research/Probabilistic Numerics/Integration/_Index|Integration]] — Bayesian quadrature and integration as inference.
+- [[Research/Probabilistic Numerics/Linear Algebra/_Index|Linear Algebra]] — probabilistic linear solvers and conjugate gradients.
+- [[Research/Probabilistic Numerics/Optimisation/_Index|Optimisation]] — local/global optimisation, Bayesian optimisation.
+- [[Research/Probabilistic Numerics/Differential Equations/_Index|Differential Equations]] — ODE filters, solvers as inference.

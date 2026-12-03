@@ -13,7 +13,7 @@ source_location: "Sec. 3.2, pp. 8-12"
 date_ingested: 2026-04-09
 date_updated: 2026-10-13
 folder: "Bayesian Statistics/Inference Fundamentals"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Hierarchical Models]]"
   - "[[Multiple Comparisons - Bayesian Perspective]]"

@@ -52,7 +52,9 @@ The two experiments have different jobs. The toy example builds intuition for th
 > **Prediction and loss.** Predict $\mathrm{sign}\,f(X_1,X_2)$. Use hinge loss $(1-yf)_+$, a convex surrogate for 0-1 loss $\mathbb 1[y\ne\mathrm{sign}f]$.
 >
 > **Class.** Degree-3 polynomial classifiers
-> $$\mathcal F_{d3}=\{f_\theta:f_\theta=\theta_1+\theta_2x_1+\theta_3x_2+\theta_4x_1^2+\theta_5x_2^2+\theta_6x_1x_2+\theta_7x_1^3+\theta_8x_2^3+\theta_9x_1^2x_2+\theta_{10}x_1x_2^2;\ \|\theta_{[-1]}\|_2^2\le r_{d3}\},$$
+> $$
+> \mathcal F_{d3}=\{f_\theta:f_\theta=\theta_1+\theta_2x_1+\theta_3x_2+\theta_4x_1^2+\theta_5x_2^2+\theta_6x_1x_2+\theta_7x_1^3+\theta_8x_2^3+\theta_9x_1^2x_2+\theta_{10}x_1x_2^2;\ \|\theta_{[-1]}\|_2^2\le r_{d3}\},
+> $$
 > with $r_{d3}$ chosen by 10-fold CV on the training data.
 >
 > **Reference and threshold.** $\mathcal A_{d3}$ minimizes hinge loss over the convex feasible region. $f_{\text{ref}}=\mathcal A_{d3}(\text{training})$, and $\epsilon=0.10\times$ the CV loss of $\mathcal A_{d3}$, so $\mathcal R(\epsilon)$ contains models within about 10% of $f_{\text{ref}}$'s loss. AR, MR and MCR are computed on the **test** sample, with $\widehat{MR}$ via $\hat e_{\text{divide}}$.

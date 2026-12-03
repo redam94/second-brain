@@ -37,7 +37,9 @@ Composition is the central requirement for modular private algorithm design: an 
 
 > [!definition] Definition 3.1 (tensor product)
 > For trade-off functions $f=T(P,Q)$ and $g=T(P',Q')$,
-> $$f\otimes g\triangleq T(P\times P',\ Q\times Q').$$
+> $$
+> f\otimes g\triangleq T(P\times P',\ Q\times Q').
+> $$
 > The $n$-fold product is $f^{\otimes n}$. It is well defined (independent of the representing distributions; Lemma C.2 in Appendix C), and satisfies: (1) $\otimes$ is commutative and associative; (2) if $g_1\ge g_2$ then $f\otimes g_1\ge f\otimes g_2$; (3) $f\otimes\text{Id}=f$ with $\text{Id}(x)=1-x$ (the trade-off function of identical distributions); (4) $(f\otimes g)^{-1}=f^{-1}\otimes g^{-1}$, hence the product of symmetric functions is symmetric. Trade-off functions form a commutative monoid.
 ^def-tensor-product
 
@@ -58,21 +60,29 @@ This follows from rotational invariance of Gaussians with identity covariance (p
 ### Central limit theorems (Sec. 3.2)
 
 For a trade-off function $f=T(P,Q)$, define four functionals (all in $[0,+\infty]$; all are 0 for $\text{Id}$):
-$$\text{kl}(f)=-\int_0^1\log|f'(x)|dx,\quad\kappa_2(f)=\int_0^1\log^2|f'(x)|dx,\quad\kappa_3(f)=\int_0^1|\log|f'(x)||^3dx,\quad\bar\kappa_3(f)=\int_0^1\big|\log|f'(x)|+\text{kl}(f)\big|^3dx.$$
+$$
+\text{kl}(f)=-\int_0^1\log|f'(x)|dx,\quad\kappa_2(f)=\int_0^1\log^2|f'(x)|dx,\quad\kappa_3(f)=\int_0^1|\log|f'(x)||^3dx,\quad\bar\kappa_3(f)=\int_0^1\big|\log|f'(x)|+\text{kl}(f)\big|^3dx.
+$$
 They compute moments of the log-likelihood ratio of $P$ and $Q$; in particular $\text{kl}(f)$ is the KL divergence of $P$ and $Q$. Let $\mathbf{kl}=(\text{kl}(f_1),\dots,\text{kl}(f_n))$ and likewise $\boldsymbol\kappa_2,\boldsymbol{\bar\kappa}_3$.
 
 > [!theorem] Theorem 3.4 (Berry-Esseen-type CLT for $f$-DP)
 > Let $f_1,\dots,f_n$ be symmetric trade-off functions with $\kappa_3(f_i)<\infty$. Define
-> $$\mu=\frac{2\|\mathbf{kl}\|_1}{\sqrt{\|\boldsymbol\kappa_2\|_1-\|\mathbf{kl}\|_2^2}},\qquad\gamma=\frac{0.56\,\|\boldsymbol{\bar\kappa}_3\|_1}{\big(\|\boldsymbol\kappa_2\|_1-\|\mathbf{kl}\|_2^2\big)^{3/2}},$$
+> $$
+> \mu=\frac{2\|\mathbf{kl}\|_1}{\sqrt{\|\boldsymbol\kappa_2\|_1-\|\mathbf{kl}\|_2^2}},\qquad\gamma=\frac{0.56\,\|\boldsymbol{\bar\kappa}_3\|_1}{\big(\|\boldsymbol\kappa_2\|_1-\|\mathbf{kl}\|_2^2\big)^{3/2}},
+> $$
 > and assume $\gamma<\tfrac12$. Then for all $\alpha\in[\gamma,1-\gamma]$,
-> $$G_\mu(\alpha+\gamma)-\gamma\ \le\ f_1\otimes f_2\otimes\cdots\otimes f_n(\alpha)\ \le\ G_\mu(\alpha-\gamma)+\gamma.$$
+> $$
+> G_\mu(\alpha+\gamma)-\gamma\ \le\ f_1\otimes f_2\otimes\cdots\otimes f_n(\alpha)\ \le\ G_\mu(\alpha-\gamma)+\gamma.
+> $$
 ^thm-clt-berry-esseen
 
 The lower bound says the composition is approximately $\mu$-GDP, the upper bound says how tight that is ($\gamma$). $G_\mu$ is extended to be 1 on $(-\infty,0)$ and 0 on $(1,\infty)$ to drop the range restriction. If all $f_i=f\ne\text{Id}$, then $\mu\sim\sqrt n\to\infty$ (blatant non-privacy); the theorem is useful when each $f_i$ is close to $\text{Id}$ so $\mu$ converges and $\gamma\to0$. The condition $\kappa_3<\infty$ excludes $f_{\varepsilon,\delta}$ with $\delta>0$ (since $f(0)<1$), handled in [[Dong Roth Su 2022 - Composition of Approximate DP and Berry-Esseen]].
 
 > [!theorem] Theorem 3.5 (asymptotic CLT)
 > Let $\{f_{ni}:1\le i\le n\}_{n\ge1}$ be a triangular array of symmetric trade-off functions with, for constants $K\ge0$, $s>0$, as $n\to\infty$: (1) $\sum_i\text{kl}(f_{ni})\to K$; (2) $\max_i\text{kl}(f_{ni})\to0$; (3) $\sum_i\kappa_2(f_{ni})\to s^2$; (4) $\sum_i\kappa_3(f_{ni})\to0$. Then
-> $$\lim_{n\to\infty}f_{n1}\otimes\cdots\otimes f_{nn}(\alpha)=G_{2K/s}(\alpha)\quad\text{uniformly on }[0,1].$$
+> $$
+> \lim_{n\to\infty}f_{n1}\otimes\cdots\otimes f_{nn}(\alpha)=G_{2K/s}(\alpha)\quad\text{uniformly on }[0,1].
+> $$
 ^thm-clt-asymptotic
 
 So the composition is asymptotically $2K/s$-GDP: GDP is the **only** parameterized family that faithfully represents the effect of composition; neither $\varepsilon$-DP nor $(\varepsilon,\delta)$-DP can be tracked losslessly (the family $f_{\varepsilon,\delta}$ cannot represent the limit). Conditions mirror Lindeberg's: both $\text{kl}$ and $\kappa_2$ should be $O(1/n)$ for most components, and no single mechanism should dominate (condition 2). In all the paper's applications $s=\sqrt{2K}$, so the composition is asymptotically $s$-GDP; proving this in general or finding a counterexample is left open.

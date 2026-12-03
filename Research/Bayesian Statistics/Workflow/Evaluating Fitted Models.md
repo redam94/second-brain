@@ -9,7 +9,7 @@ tags:
 source: "[[raw/BayesWorkflow.pdf]]"
 date_ingested: 2026-04-08
 folder: "Bayesian Statistics/Workflow"
-doc_type: concept
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Fitting and Validating Computation]]"
@@ -31,7 +31,7 @@ expanded_by:
 ---
 
 > [!info] Expanded in the 2026 textbook
-> The 2020 paper's model-evaluation material becomes the 16 notes of [[Evaluating and Comparing/_Index|Evaluating and Comparing]] in [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]].
+> The 2020 paper's model-evaluation material becomes the 16 notes of [[Research/Bayesian Statistics/Workflow/Evaluating and Comparing/_Index|Evaluating and Comparing]] in [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]].
 >
 > **Closest book counterparts:**
 > - [[Posterior Predictive Checking]] — the full graphical repertoire
@@ -51,7 +51,9 @@ expanded_by:
 
 Posterior predictive checking (Box, 1980; Gelman et al., 1996) generates replicated datasets $y^{\text{rep}}$ from the posterior predictive distribution:
 
-$$y^{\text{rep}} \sim p(y^{\text{rep}}|y) = \int p(y^{\text{rep}}|\theta)\,p(\theta|y)\,d\theta$$
+$$
+y^{\text{rep}} \sim p(y^{\text{rep}}|y) = \int p(y^{\text{rep}}|\theta)\,p(\theta|y)\,d\theta
+$$
 
 Compare $y^{\text{rep}}$ to observed data $y$ using summary statistics or visual checks. If the observed data look unrepresentative of the posterior predictive distribution, the model fails to capture some aspect of the data. See [[Model Checking]] for foundational discussion.
 

@@ -39,20 +39,26 @@ The intractability of the EIG ([[Expected Information Gain]]) is *double*: both 
 
 > [!definition] Definition: Nested Monte Carlo EIG estimator (Rainforth 2023 Eq. 7 / Foster 2019 Eq. 4)
 > Approximate the inner marginal $p(y_n\mid\xi)$ with an $M$-sample average over fresh prior draws $\theta_{n,m}\sim p(\theta)$:
-> $$\hat\mu_{\mathrm{NMC}}(\xi) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_{n,0},\xi)}{\frac1M\sum_{m=1}^M p(y_n\mid\theta_{n,m},\xi)}, \qquad \theta_{n,0},\theta_{n,m}\overset{\text{i.i.d.}}{\sim} p(\theta),\ y_n\sim p(y\mid\theta_{n,0},\xi)$$
+> $$
+> \hat\mu_{\mathrm{NMC}}(\xi) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_{n,0},\xi)}{\frac1M\sum_{m=1}^M p(y_n\mid\theta_{n,m},\xi)}, \qquad \theta_{n,0},\theta_{n,m}\overset{\text{i.i.d.}}{\sim} p(\theta),\ y_n\sim p(y\mid\theta_{n,0},\xi)
+> $$
 > Total computational cost is $C = NM$.
 ^def-nmc
 
 > [!theorem] Convergence rate of NMC (Rainforth et al. 2018)
 > The NMC estimator has asymptotic mean-squared error $\mathrm{MSE} = \mathcal{O}\!\left(\dfrac{a}{N} + \dfrac{b}{M^2}\right)$ for model-dependent constants $a,b$, and is **consistent** as $N,M\to\infty$ (under weak conditions). Balancing the two error terms at fixed budget $C=NM$ gives the optimal allocation $M\propto\sqrt{N}$, yielding an overall rate of
-> $$\mathrm{RMSE} = \mathcal{O}\!\left(C^{-1/3}\right).$$
+> $$
+> \mathrm{RMSE} = \mathcal{O}\!\left(C^{-1/3}\right).
+> $$
 > Compare $\mathcal{O}(C^{-1/2})$ for conventional (non-nested) Monte Carlo. **Two undesirable properties:** (i) NMC is *biased* for any finite $M$ (a nonlinear $\log$ of unbiased inner estimates is biased), and (ii) it is *expensive* because cost scales as $C=NM$.
 ^thm-nmc-rate
 
 ### Importance-sampled NMC
 
 Replacing the simple inner average with an importance-sampling estimate using a proposal $q(\theta\mid y,\xi)$ improves the constants $a,b$ and reduces finite-sample bias (Rainforth 2023, Eq. 8):
-$$\hat\mu_{\mathrm{NMC},q}(\xi) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_n,\xi)}{\frac1M\sum_{m=1}^M \frac{p(y_n\mid\theta'_m,\xi)\,p(\theta'_m)}{q(\theta'_m\mid y_n)}}, \qquad \theta'_m\sim q(\theta'_m\mid y_n).$$
+$$
+\hat\mu_{\mathrm{NMC},q}(\xi) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_n,\xi)}{\frac1M\sum_{m=1}^M \frac{p(y_n\mid\theta'_m,\xi)\,p(\theta'_m)}{q(\theta'_m\mid y_n)}}, \qquad \theta'_m\sim q(\theta'_m\mid y_n).
+$$
 Learning a good amortized proposal $q$ is precisely what the [[Variational NMC Estimator|variational NMC]] estimator does — standard NMC is the special case $q=p(\theta)$.
 
 ### Two routes past the $\mathcal{O}(C^{-1/3})$ wall

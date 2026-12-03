@@ -50,7 +50,9 @@ Note the noise convention: replace-one neighbors change one clipped gradient by 
 
 > [!theorem] Theorem 5.2 (CLT for subsampled mechanisms)
 > Suppose $f$ is a symmetric trade-off function with $f(0)=1$ and $\int_0^1(|f'(x)|-1)_+^4dx<\infty$, and $p\sqrt T\to p_0>0$ as $T\to\infty$. Then uniformly,
-> $$C_p(f)^{\otimes T}\ \longrightarrow\ G_{p_0\sqrt{2\chi^2_+(f)}},\qquad\chi^2_+(f)=\int_0^1\big(|f'(x)|-1\big)_+^2dx,$$
+> $$
+> C_p(f)^{\otimes T}\ \longrightarrow\ G_{p_0\sqrt{2\chi^2_+(f)}},\qquad\chi^2_+(f)=\int_0^1\big(|f'(x)|-1\big)_+^2dx,
+> $$
 > with $a_+=\max\{a,0\}$.
 ^thm-clt-subsampled
 
@@ -58,14 +60,18 @@ The correct scaling between sampling ratio and iterations is $p\sim1/\sqrt T$.
 
 > [!theorem] Lemma 5.3 and Corollary 5.4 (asymptotic GDP for NoisySGD)
 > $\chi^2_+(G_\mu)=e^{\mu^2}\Phi(3\mu/2)+3\Phi(-\mu/2)-2$. Hence if $m\sqrt T/n\to c$, NoisySGD is asymptotically $\mu$-GDP with
-> $$\mu=\sqrt2\,c\cdot\sqrt{e^{\sigma^{-2}}\,\Phi(1.5\,\sigma^{-1})+3\,\Phi(-0.5\,\sigma^{-1})-2}.$$
+> $$
+> \mu=\sqrt2\,c\cdot\sqrt{e^{\sigma^{-2}}\,\Phi(1.5\,\sigma^{-1})+3\,\Phi(-0.5\,\sigma^{-1})-2}.
+> $$
 ^thm-noisysgd-asymptotic
 
 With epochs $E=Tm/n$, the assumption is $Em/n\to c^2$. Deep learning typically has small $Em/n$: AlexNet uses $m=128$, $E\approx90$, $n\approx1.2\times10^6$, so $Em/n=0.0096<0.01$.
 
 > [!theorem] Lemma 5.5 and Corollary 5.6 (Berry-Esseen bound for NoisySGD)
 > Let $Z(x)=\log\big(p\,e^{\mu x-\mu^2/2}+1-p\big)$ and $\varphi$ the standard normal density, $p=m/n$, $\mu=\sigma^{-1}$. Then $\text{kl}(C_p(G_\mu))=p\int_{\mu/2}^\infty Z(x)\big(\varphi(x-\mu)-\varphi(x)\big)dx$, with $\kappa_2$ and $\bar\kappa_3$ given by analogous integrals (Lemma 5.5). With
-> $$\tilde\mu=\frac{2\sqrt T\,\text{kl}(C_p(G_\mu))}{\sqrt{\kappa_2(C_p(G_\mu))-\text{kl}^2(C_p(G_\mu))}},\qquad\gamma=\frac{0.56}{\sqrt T}\cdot\frac{\bar\kappa_3(C_p(G_\mu))}{\big(\kappa_2(C_p(G_\mu))-\text{kl}^2(C_p(G_\mu))\big)^{3/2}},$$
+> $$
+> \tilde\mu=\frac{2\sqrt T\,\text{kl}(C_p(G_\mu))}{\sqrt{\kappa_2(C_p(G_\mu))-\text{kl}^2(C_p(G_\mu))}},\qquad\gamma=\frac{0.56}{\sqrt T}\cdot\frac{\bar\kappa_3(C_p(G_\mu))}{\big(\kappa_2(C_p(G_\mu))-\text{kl}^2(C_p(G_\mu))\big)^{3/2}},
+> $$
 > NoisySGD is $f$-DP with $f(\alpha)=\max\{G_{\tilde\mu}(\alpha+\gamma)-\gamma,\ 0\}$.
 ^thm-noisysgd-berry-esseen
 

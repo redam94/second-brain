@@ -141,7 +141,9 @@ aliases:
 >
 > The $\gamma$ metric instead "**takes the likelihood of observing the most extreme point on the empirical
 > cumulative distribution function if the rank distribution was indeed uniform**":
-> $$\gamma = 2 \min_{1 \le i \le M+1}\Big[\min\big(\text{binomial}(R_i \mid S, z_i),\ 1 - \text{binomial}(R_i - 1 \mid S, z_i)\big)\Big]$$
+> $$
+> \gamma = 2 \min_{1 \le i \le M+1}\Big[\min\big(\text{binomial}(R_i \mid S, z_i),\ 1 - \text{binomial}(R_i - 1 \mid S, z_i)\big)\Big]
+> $$
 > where $M$ is the number of posterior draws, $S$ the number of simulations (and thus of observed ranks),
 > $z_i = \frac{i}{M+1}$ the expected proportion of ranks smaller than $i$, $R_i$ the observed count of ranks
 > smaller than $i$, and $\text{binomial}(R|S,p)$ the binomial CDF.

@@ -27,7 +27,9 @@ aliases:
 > The **central technical contribution** of NOTEARS. It constructs a function
 > $h : \mathbb{R}^{d\times d} \to \mathbb{R}$ whose zero level set **exactly** characterizes
 > acyclic graphs and which is **smooth** with an easily computed gradient:
-> $$h(W) = \mathrm{tr}\!\big(e^{W\circ W}\big) - d = 0 \iff W \text{ is a DAG}.$$
+> $$
+> h(W) = \mathrm{tr}\!\big(e^{W\circ W}\big) - d = 0 \iff W \text{ is a DAG}.
+> $$
 > The construction proceeds in two steps — first for binary matrices via the **matrix
 > exponential** (Prop. 2), then extended to real weighted matrices via the **Hadamard
 > product** $W\circ W$ (Theorem 1). This replaces the combinatorial DAG constraint with a
@@ -60,13 +62,17 @@ The build-up: **Prop. 1** (infinite series, conceptually clean but needs spectra
 > [!theorem] Proposition 1: Infinite-series characterization (NOTEARS §3.1, Eq. 5)
 > Suppose $B \in \{0,1\}^{d\times d}$ and its **spectral radius** $r(B) < 1$. Then $B$ is a DAG
 > if and only if
-> $$\mathrm{tr}\,(I-B)^{-1} = d.$$
+> $$
+> \mathrm{tr}\,(I-B)^{-1} = d.
+> $$
 >
 > **Proof.** The fact that $\mathrm{tr}\,B^k$ counts the number of **length-$k$ closed walks** in
 > the directed graph. An acyclic graph has $\mathrm{tr}\,B^k = 0$ for all $k = 1,\dots,\infty$.
 > So $B$ has no cycles iff $f(B)=\sum_{k=1}^{\infty}\sum_{i=1}^{d}(B^k)_{ii} = 0$. Then since
 > $r(B)<1$ the Neumann series converges:
-> $$\mathrm{tr}\,(I-B)^{-1} = \mathrm{tr}\sum_{k=0}^{\infty} B^k = \mathrm{tr}\,I + \sum_{k=1}^{\infty}\mathrm{tr}\,B^k = d + \sum_{k=1}^{\infty}\sum_{i=1}^{d}(B^k)_{ii} = d + f(B).$$
+> $$
+> \mathrm{tr}\,(I-B)^{-1} = \mathrm{tr}\sum_{k=0}^{\infty} B^k = \mathrm{tr}\,I + \sum_{k=1}^{\infty}\mathrm{tr}\,B^k = d + \sum_{k=1}^{\infty}\sum_{i=1}^{d}(B^k)_{ii} = d + f(B).
+> $$
 > The result follows. $\square$
 ^thm-prop1
 
@@ -79,7 +85,9 @@ The build-up: **Prop. 1** (infinite series, conceptually clean but needs spectra
 
 > [!theorem] Proposition 2: Matrix-exponential characterization (NOTEARS §3.1, Eq. 6)
 > A binary matrix $B \in \{0,1\}^{d\times d}$ is a DAG **if and only if**
-> $$\mathrm{tr}\,e^{B} = d.$$
+> $$
+> \mathrm{tr}\,e^{B} = d.
+> $$
 >
 > **Proof.** As in Prop. 1, $B$ has no cycles iff $(B^k)_{ii}=0$ for all $k\ge 1$ and all $i$,
 > which holds iff $\sum_{k=1}^{\infty}\sum_{i=1}^{d}(B^k)_{ii}/k! = \mathrm{tr}\,e^{B} - d = 0$. $\square$
@@ -100,10 +108,14 @@ the **Hadamard product** $W \circ W$ (entrywise $w_{ij}^2 \ge 0$):
 
 > [!theorem] Theorem 1: Smooth acyclicity characterization (NOTEARS §3.2, Eqs. 7-8)
 > A matrix $W \in \mathbb{R}^{d\times d}$ is a DAG **if and only if**
-> $$h(W) = \mathrm{tr}\!\big(e^{W\circ W}\big) - d = 0,$$
+> $$
+> h(W) = \mathrm{tr}\!\big(e^{W\circ W}\big) - d = 0,
+> $$
 > where $\circ$ is the Hadamard (entrywise) product and $e^{A}$ is the matrix exponential.
 > Moreover, $h$ has the **simple gradient**
-> $$\nabla h(W) = \big(e^{W\circ W}\big)^{T} \circ 2W,$$
+> $$
+> \nabla h(W) = \big(e^{W\circ W}\big)^{T} \circ 2W,
+> $$
 > and **satisfies all desiderata (a)–(d)**.
 ^thm-theorem1
 

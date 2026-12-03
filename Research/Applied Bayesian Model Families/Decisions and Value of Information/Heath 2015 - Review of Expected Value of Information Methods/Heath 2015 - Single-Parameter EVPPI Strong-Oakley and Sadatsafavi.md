@@ -45,7 +45,9 @@ Both methods rest on two ideas stated in Sec. 3.2: (i) provided the optimal deci
 
 > [!definition] Sadatsafavi et al. segmentation estimator
 > Same steps 1-4, then split the sorted list at $M$ cut points $\varphi_{L_1}..\varphi_{L_M}$ (the segmentation vector) so that sub-list $m$ holds all $\varphi$ with $\varphi_{L_m}\le\varphi<\varphi_{L_{m+1}}$; set
-> $$\widehat{\text{EVPPI}}=\max_{(\varphi_{L_1},\dots,\varphi_{L_M})}\ \frac1M\sum_{m=1}^M\max_t\overline{NB}^m_t-\max_t\overline{NB}_t.$$
+> $$
+> \widehat{\text{EVPPI}}=\max_{(\varphi_{L_1},\dots,\varphi_{L_M})}\ \frac1M\sum_{m=1}^M\max_t\overline{NB}^m_t-\max_t\overline{NB}_t.
+> $$
 > It is asymptotically unbiased if the search uses the true number of decision changes.
 ^def-sadatsafavi
 

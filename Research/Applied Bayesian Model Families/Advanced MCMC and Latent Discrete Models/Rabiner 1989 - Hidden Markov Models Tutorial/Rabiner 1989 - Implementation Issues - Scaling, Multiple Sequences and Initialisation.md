@@ -34,13 +34,17 @@ Section V is explicitly practical ("seat-of-the-pants experience gained from wor
 
 > [!theorem] Scaling (eqs 91-103)
 > $\alpha_t(i)$ is a sum of terms $\prod a\prod b$ each below 1, so for $t\gtrsim100$ the dynamic range exceeds any machine precision. Define, with $\tilde\alpha_t(i)=\sum_j\hat\alpha_{t-1}(j)a_{ji}b_i(O_t)$ and scale $c_t=1/\sum_i\tilde\alpha_t(i)$ (eq. 91): $\hat\alpha_t(i)=c_t\tilde\alpha_t(i)$. Then $\hat\alpha_t(i)=\Big(\prod_{s\le t}c_s\Big)\alpha_t(i)=C_t\alpha_t(i)$ and $\hat\alpha_t(i)=\alpha_t(i)/\sum_j\alpha_t(j)$. Scaled backward variables use the same factors: $\hat\beta_t(i)=c_t\beta_t(i)$ ($\hat\beta_t=D_t\beta_t$ with $D_t=\prod_{s\ge t}c_s$). In the reestimation of $a_{ij}$ the factor $C_tD_{t+1}=\prod_{s=1}^Tc_s=C_T$ is independent of $t$ and cancels between numerator and denominator, giving the exact unscaled formula in terms of scaled variables (eq. 98). Since $\prod_tc_t\sum_i\alpha_T(i)=1$:
-> $$P(O\mid\lambda)=\frac1{\prod_{t=1}^Tc_t},\qquad\log P(O\mid\lambda)=-\sum_{t=1}^T\log c_t.$$
+> $$
+> P(O\mid\lambda)=\frac1{\prod_{t=1}^Tc_t},\qquad\log P(O\mid\lambda)=-\sum_{t=1}^T\log c_t.
+> $$
 > Scaling can be applied only when needed (set $c_t=1$ at other times). Viterbi needs no scaling if done in logs ($\phi_t$ recursion, eqs 104-105).
 ^thm-scaling
 
 > [!theorem] Multiple observation sequences (eqs 106-111)
 > For left-right models a single sequence cannot train all parameters. With $K$ independent sequences $\mathbf O^{(k)}$, maximise $P(\mathbf O\mid\lambda)=\prod_kP(\mathbf O^{(k)}\mid\lambda)=\prod_kP_k$. Add the per-sequence expected counts:
-> $$\bar a_{ij}=\frac{\sum_k\frac1{P_k}\sum_{t=1}^{T_k-1}\alpha_t^k(i)a_{ij}b_j(O^{(k)}_{t+1})\beta^k_{t+1}(j)}{\sum_k\frac1{P_k}\sum_{t=1}^{T_k-1}\alpha^k_t(i)\beta^k_t(i)},\quad\bar b_j(\ell)=\frac{\sum_k\frac1{P_k}\sum_{t:O_t=v_\ell}\alpha^k_t(j)\beta^k_t(j)}{\sum_k\frac1{P_k}\sum_t\alpha^k_t(j)\beta^k_t(j)}.$$
+> $$
+> \bar a_{ij}=\frac{\sum_k\frac1{P_k}\sum_{t=1}^{T_k-1}\alpha_t^k(i)a_{ij}b_j(O^{(k)}_{t+1})\beta^k_{t+1}(j)}{\sum_k\frac1{P_k}\sum_{t=1}^{T_k-1}\alpha^k_t(i)\beta^k_t(i)},\quad\bar b_j(\ell)=\frac{\sum_k\frac1{P_k}\sum_{t:O_t=v_\ell}\alpha^k_t(j)\beta^k_t(j)}{\sum_k\frac1{P_k}\sum_t\alpha^k_t(j)\beta^k_t(j)}.
+> $$
 > $\pi_i$ is not reestimated for left-right ($\pi_1=1$). With scaling, the same scale factors cancel in $1/P_k$ (eq. 111). This is the batched analogue of E24's "padded multi-track HMM" (elk tracks as independent sequences with shared parameters).
 ^thm-multiple-sequences
 

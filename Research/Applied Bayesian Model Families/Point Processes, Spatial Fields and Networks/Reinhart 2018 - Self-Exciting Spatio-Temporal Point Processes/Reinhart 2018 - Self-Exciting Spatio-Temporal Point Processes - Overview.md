@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Reinhart 2018 - Hawkes Processes and Conditional Intensity]]"
 used_by:
-  - "[[Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]]"
 aliases:
   - "Reinhart 2018 overview"
   - "Self-exciting point process review"
@@ -75,4 +75,4 @@ See the worked branching-ratio and EM sketches in [[Reinhart 2018 - Likelihood, 
 - Conditional-intensity likelihood parallels hazard modelling: [[Survival Analysis]].
 
 ## See Also
-[[Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]] | [[Hierarchical Models]] | [[Prior Predictive Checking]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]] | [[Hierarchical Models]] | [[Prior Predictive Checking]]

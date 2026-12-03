@@ -9,7 +9,6 @@ tags:
   - topic/differential-privacy
 parent: "[[../_Index|Research]]"
 date_updated: 2026-11-08
-doc_type: index
 concept_count: 190
 ---
 

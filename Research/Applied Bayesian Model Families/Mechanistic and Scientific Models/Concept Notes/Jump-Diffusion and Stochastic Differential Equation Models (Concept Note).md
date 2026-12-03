@@ -33,13 +33,17 @@ A pure diffusion $dX=\mu\,dt+\sigma\,dW$ cannot produce the heavy tails of daily
 ## Main Content
 
 > [!definition] Merton jump-diffusion for log-prices
-> $$d\log S_t=(\mu-\tfrac12\sigma^2)\,dt+\sigma\,dW_t+J\,dN_t,\qquad N_t\sim\text{Poisson process}(\lambda),\quad J\sim N(\mu_J,\sigma_J^2).$$
+> $$
+> d\log S_t=(\mu-\tfrac12\sigma^2)\,dt+\sigma\,dW_t+J\,dN_t,\qquad N_t\sim\text{Poisson process}(\lambda),\quad J\sim N(\mu_J,\sigma_J^2).
+> $$
 > $\lambda$ jump intensity (per unit time), $\mu_J,\sigma_J$ jump-size mean and sd. (Written as the log-price process without the compensator for the mean jump.)
 ^def-merton-jd
 
 > [!theorem] Poisson-mixture transition density
 > The log-return $r=\log S_{t+\Delta}-\log S_t$ has density
-> $$p(r\mid\theta)=\sum_{n=0}^{\infty}\frac{e^{-\lambda\Delta}(\lambda\Delta)^n}{n!}\ \mathcal N\!\big(r;\ (\mu-\tfrac12\sigma^2)\Delta+n\mu_J,\ \sigma^2\Delta+n\sigma_J^2\big).$$
+> $$
+> p(r\mid\theta)=\sum_{n=0}^{\infty}\frac{e^{-\lambda\Delta}(\lambda\Delta)^n}{n!}\ \mathcal N\!\big(r;\ (\mu-\tfrac12\sigma^2)\Delta+n\mu_J,\ \sigma^2\Delta+n\sigma_J^2\big).
+> $$
 > *Reason:* conditional on $n$ jumps in the interval, the return is the Brownian increment plus a sum of $n$ independent normal jumps, which is normal with the stated mean and variance; weight by the Poisson probability of $n$.
 ^thm-merton-mixture
 

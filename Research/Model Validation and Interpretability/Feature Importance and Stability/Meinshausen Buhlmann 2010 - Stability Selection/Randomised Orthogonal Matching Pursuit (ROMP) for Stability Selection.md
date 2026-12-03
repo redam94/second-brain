@@ -50,7 +50,9 @@ aliases:
 **Nested output.** ROMP is an incremental selector: the tuning parameter is the number of steps $q$, and $\hat S^m$ grows with $m$. So **pointwise control** at $q$ equals control over the whole path up to $q$, and $q_\Lambda\le q$ is known exactly ([[Stability Selection PFER Bound (Theorem 1) and Its Proof#^def-ss-pointwise|pointwise control]]).
 
 > [!definition] Exact recovery condition for OMP (Tropp 2004; §3.3, eq. 19)
-> $$\max_{k\in N}\ \big\|(X_S^\top X_S)^{-1}X_S^\top X_k\big\|_1<1.$$
+> $$
+> \max_{k\in N}\ \big\|(X_S^\top X_S)^{-1}X_S^\top X_k\big\|_1<1.
+> $$
 > It is **sufficient** for consistent selection. If it fails, some coefficient vectors exist for which OMP, or its weak variant, does not recover $S$ exactly. It is "rather similar" to the irrepresentable condition (12). It is in fact at least as strong: (19) bounds the full $\ell_1$ norm, while (12) bounds only the sign-weighted sum.
 ^def-ss-erc
 

@@ -37,7 +37,9 @@ aliases:
 ## Overview
 
 Constructing a Bayesian analysis is conceptually simple: define a joint distribution over parameters $\theta$ and measurements $y$,
-$$\pi(y,\theta) = \pi(y \mid \theta)\,\pi(\theta),$$
+$$
+\pi(y,\theta) = \pi(y \mid \theta)\,\pi(\theta),
+$$
 and condition on an observation $\tilde{y}$ to get the posterior $\pi(\theta \mid \tilde{y}) \propto \pi(\tilde{y}, \theta)$. Implementing the inference *accurately*, however, is hard. Every algorithm — Monte Carlo methods (MCMC), or deterministic approximations like INLA (Rue, Martino & Chopin 2009) and ADVI (Kucukelbir et al. 2017) — requires the posterior to have favorable properties to succeed. An algorithm that works in one analysis can fail spectacularly in another. We always get *some* answer, but without validation we have no idea how good it is.
 
 SBC answers the question: **does my algorithm actually sample the posterior of the model I think I specified?** It requires just one assumption — that we have a generative model for the data. It is purely a *computational* check: it validates the inference pipeline (algorithm + implementation), not whether the model itself is adequate for the real world.

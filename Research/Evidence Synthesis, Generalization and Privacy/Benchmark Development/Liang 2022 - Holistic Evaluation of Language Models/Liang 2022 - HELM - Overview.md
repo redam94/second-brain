@@ -100,6 +100,6 @@ aliases:
 
 ## See Also
 
-- [[Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
 - [[Wang 2018 - GLUE - Overview]]
 - [[Deng 2009 - ImageNet - Overview]]

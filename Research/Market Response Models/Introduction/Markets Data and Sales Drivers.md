@@ -9,14 +9,15 @@ tags:
   - topic/market-response
   - topic/data
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-06-22
 date_ingested: 2026-04-11
 folder: "Market Response Models/Introduction"
 source: "Hanssens, Parsons & Schultz (2001) Ch. 2"
 chapter: "2"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 2, pp. 23-85"
 depends_on:
   - "[[Market Response Models - Overview]]"
@@ -58,7 +59,9 @@ used_by:
 > [!definition] Stock Variable (Advertising Goodwill)
 > An **advertising goodwill stock** $G_t$ accumulates past advertising with geometric decay:
 >
-> $$G_t = A_t + \lambda G_{t-1}, \quad 0 < \lambda < 1$$
+> $$
+> G_t = A_t + \lambda G_{t-1}, \quad 0 < \lambda < 1
+> $$
 >
 > where $\lambda$ is the **retention rate** (carryover parameter) and $A_t$ is current advertising spend. The stock formulation is equivalent to the Koyck distributed lag — see [[Carryover Effects and Distributed Lags]].
 > ^def-stock
@@ -80,7 +83,9 @@ used_by:
 > [!definition] GRPs
 > **Gross Rating Points** = reach × frequency. One GRP = 1% of the target audience exposed once. GRPs are the standard currency for advertising media planning and are used as the advertising input $A_t$ in many response models.
 >
-> $$\text{GRP} = \text{Reach} \times \text{Average Frequency}$$
+> $$
+> \text{GRP} = \text{Reach} \times \text{Average Frequency}
+> $$
 > ^def-grp
 
 ## Baseline Volume
@@ -93,7 +98,9 @@ Baseline decomposition is essential for ROI calculation of trade promotions (whi
 
 ## Market Share
 
-$$MS_t = \frac{Q_t}{Q_{T,t}}$$
+$$
+MS_t = \frac{Q_t}{Q_{T,t}}
+$$
 
 where $Q_{T,t}$ = total category sales. Market share is bounded in $[0,1]$, motivating the logit/MCI share models in [[Market Share Models]].
 

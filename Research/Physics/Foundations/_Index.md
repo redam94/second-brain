@@ -5,7 +5,7 @@ tags:
   - source/ingested
   - topic/physics
   - topic/quantum-mechanics
-parent: "[[Physics/_Index|Physics]]"
+parent: "[[Research/Physics/_Index|Physics]]"
 date_updated: 2026-09-18
 concept_count: 7
 ---

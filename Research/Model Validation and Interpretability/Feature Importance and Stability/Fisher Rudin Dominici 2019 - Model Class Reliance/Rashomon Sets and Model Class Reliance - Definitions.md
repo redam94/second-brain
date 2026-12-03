@@ -67,9 +67,13 @@ The authors deliberately say "model reliance" rather than "importance" to signal
 
 > [!definition] Definition: Population and empirical $\epsilon$-Rashomon sets (§2.1 p. 5; Eq 4.1 p. 11; §4.1 p. 14)
 > Given a prespecified reference model $f_{\text{ref}}$ and $\epsilon\ge 0$:
-> $$\mathcal R(\epsilon,f_{\text{ref}},\mathcal F):=\{f\in\mathcal F: e_{\text{orig}}(f)\le e_{\text{orig}}(f_{\text{ref}})+\epsilon\},\qquad e_{\text{orig}}(f)=\mathbb E L(f,Z).$$
+> $$
+> \mathcal R(\epsilon,f_{\text{ref}},\mathcal F):=\{f\in\mathcal F: e_{\text{orig}}(f)\le e_{\text{orig}}(f_{\text{ref}})+\epsilon\},\qquad e_{\text{orig}}(f)=\mathbb E L(f,Z).
+> $$
 > The empirical analogue is
-> $$\hat{\mathcal R}(\epsilon,f_{\text{ref}},\mathcal F):=\{f\in\mathcal F:\hat e_{\text{orig}}(f)\le \hat e_{\text{orig}}(f_{\text{ref}})+\epsilon\},\qquad \hat e_{\text{orig}}(f)=\tfrac1n\textstyle\sum_i L(f,\mathbf Z_{[i,\cdot]}).$$
+> $$
+> \hat{\mathcal R}(\epsilon,f_{\text{ref}},\mathcal F):=\{f\in\mathcal F:\hat e_{\text{orig}}(f)\le \hat e_{\text{orig}}(f_{\text{ref}})+\epsilon\},\qquad \hat e_{\text{orig}}(f)=\tfrac1n\textstyle\sum_i L(f,\mathbf Z_{[i,\cdot]}).
+> $$
 > To allow $\epsilon<0$ (needed for the inner bound, Theorem 6), the empirical set is generalized to $\hat{\mathcal R}(\epsilon)=\{f_{\text{ref}}\}\cup\{f\in\mathcal F:\hat e_{\text{orig}}(f)\le\hat e_{\text{orig}}(f_{\text{ref}})+\epsilon\}$, which is never empty. The abbreviations $\mathcal R(\epsilon)$ and $\hat{\mathcal R}(\epsilon)$ are used when $f_{\text{ref}}$ and $\mathcal F$ are clear.
 ^def-rashomon-set
 
@@ -91,14 +95,22 @@ The authors deliberately say "model reliance" rather than "importance" to signal
 ### Model reliance (informal) and model class reliance
 
 > [!definition] Definition: Informal model reliance, population and in-sample (Eqs 2.1 and 2.3, pp. 5-6)
-> $$MR(f):=\frac{\text{Expected loss of }f\text{ under noise}}{\text{Expected loss of }f\text{ without noise}}\qquad(2.1)$$
-> $$\widehat{MR}(f):=\frac{\text{In-sample loss of }f\text{ under noise}}{\text{In-sample loss of }f\text{ without noise}}\qquad(2.3)$$
+> $$
+> MR(f):=\frac{\text{Expected loss of }f\text{ under noise}}{\text{Expected loss of }f\text{ without noise}}\qquad(2.1)
+> $$
+> $$
+> \widehat{MR}(f):=\frac{\text{In-sample loss of }f\text{ under noise}}{\text{In-sample loss of }f\text{ without noise}}\qquad(2.3)
+> $$
 > In Fig. 1-A the x-axis reads MR as the *percent increase* in $f$'s expected loss when noise is added to $X_1$. The added noise must render $X_1$ completely uninformative of $Y$ without altering the marginal distribution of $X_1$ (§2.1, p. 5, citing Breiman 2001 and Breiman et al. 2001). Eq 2.3 is "the extent to which $f$ appears to rely on $X_1$ in a given sample" (p. 6). The formal versions, $MR(f)=e_{\text{switch}}(f)/e_{\text{orig}}(f)$ (Eq 3.1) and its U-statistic estimator (Eq 3.6), are in [[Model Reliance - Permutation Importance as a U-Statistic#^def-mr]].
 ^def-mr-informal
 
 > [!definition] Definition: Model class reliance, population and empirical (Eqs 2.2 and 2.4, pp. 6)
-> $$[MCR_-(\epsilon),\,MCR_+(\epsilon)]:=\Big[\min_{f\in\mathcal R(\epsilon)}MR(f),\ \max_{f\in\mathcal R(\epsilon)}MR(f)\Big]\qquad(2.2)$$
-> $$[\widehat{MCR}_-(\epsilon),\,\widehat{MCR}_+(\epsilon)]:=\Big[\min_{f\in\hat{\mathcal R}(\epsilon)}\widehat{MR}(f),\ \max_{f\in\hat{\mathcal R}(\epsilon)}\widehat{MR}(f)\Big]\qquad(2.4)$$
+> $$
+> [MCR_-(\epsilon),\,MCR_+(\epsilon)]:=\Big[\min_{f\in\mathcal R(\epsilon)}MR(f),\ \max_{f\in\mathcal R(\epsilon)}MR(f)\Big]\qquad(2.2)
+> $$
+> $$
+> [\widehat{MCR}_-(\epsilon),\,\widehat{MCR}_+(\epsilon)]:=\Big[\min_{f\in\hat{\mathcal R}(\epsilon)}\widehat{MR}(f),\ \max_{f\in\hat{\mathcal R}(\epsilon)}\widehat{MR}(f)\Big]\qquad(2.4)
+> $$
 > Here $\widehat{MR}(f)$ is the in-sample loss under noise divided by the in-sample loss without noise (Eq 2.3; formal Eq 3.6).
 ^def-mcr
 

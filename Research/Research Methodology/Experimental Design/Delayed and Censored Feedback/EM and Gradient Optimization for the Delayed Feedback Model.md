@@ -39,13 +39,17 @@ The joint likelihood derived in [[Delayed Feedback Model for Conversion Predicti
 
 > [!definition] E-step: posterior probability of eventual conversion (Chapelle Eq. 10)
 > For an unlabeled example ($y_i=0$), define $w_i := \Pr(C=1\mid X=x_i, Y=0, E=e_i)$. Using Bayes' rule and the censored-survival term derived in [[Delayed Feedback Model for Conversion Prediction]]:
-> $$w_i = \Pr(Y=0\mid C=1, X=x_i, E=e_i)\,\Pr(C=1\mid X=x_i) = \exp(-\lambda(x_i)e_i)\,p(x_i)$$
+> $$
+> w_i = \Pr(Y=0\mid C=1, X=x_i, E=e_i)\,\Pr(C=1\mid X=x_i) = \exp(-\lambda(x_i)e_i)\,p(x_i)
+> $$
 > For a labeled example ($y_i=1$), $w_i=1$ trivially (Eq. 3: observing a conversion resolves $C=1$ with certainty).
 ^def-em-estep
 
 > [!theorem] M-step: decomposed weighted log-likelihood (Chapelle Eqs. 11–13)
 > Treating each unlabeled example as a **soft mixture** of a positive example (weight $w_i$) and a negative example (weight $1-w_i$), the expected complete-data log-likelihood to maximize is:
-> $$\sum_i w_i \log p(x_i) + (1-w_i)\log(1-p(x_i)) \;+\; \sum_i \big[\log\lambda(x_i)\big] y_i - \lambda(x_i)\, t_i\, w_i, \qquad t_i := \begin{cases} e_i & y_i=0 \\ d_i & y_i=1\end{cases}$$
+> $$
+> \sum_i w_i \log p(x_i) + (1-w_i)\log(1-p(x_i)) \;+\; \sum_i \big[\log\lambda(x_i)\big] y_i - \lambda(x_i)\, t_i\, w_i, \qquad t_i := \begin{cases} e_i & y_i=0 \\ d_i & y_i=1\end{cases}
+> $$
 > This objective **decomposes** into two independent, convex sub-problems:
 > 1. A **weighted logistic regression** for $p(x)$ (soft labels $w_i$).
 > 2. A **weighted/censored exponential regression** for $\lambda(x)$ — identical to standard survival-time exponential regression (Kalbfleisch & Prentice §3.5), except each *censored* observation's censoring time $t_i=e_i$ is scaled by $w_i$, the posterior probability that this example is even a "real" (eventually-converting) censored case rather than a true negative. When $w_i$ is small, that observation contributes almost nothing to the delay likelihood.
@@ -56,8 +60,12 @@ This EM approach converges but is a **nested optimization** (each M-step itself 
 ### Direct joint (gradient) optimization
 
 > [!definition] Definition: Regularized negative log-likelihood (Chapelle Eqs. 14–15)
-> $$\arg\min_{\mathbf{w}_c,\mathbf{w}_d}\; L(\mathbf{w}_c,\mathbf{w}_d) + \frac{\mu}{2}\big(\lVert \mathbf{w}_c\rVert_2^2 + \lVert \mathbf{w}_d\rVert_2^2\big)$$
-> $$L = -\!\!\sum_{i:y_i=1}\!\!\big[\log p(x_i) + \log\lambda(x_i) - \lambda(x_i) d_i\big] \;-\!\!\sum_{i:y_i=0}\!\!\log\big[1-p(x_i)+p(x_i)\exp(-\lambda(x_i)e_i)\big]$$
+> $$
+> \arg\min_{\mathbf{w}_c,\mathbf{w}_d}\; L(\mathbf{w}_c,\mathbf{w}_d) + \frac{\mu}{2}\big(\lVert \mathbf{w}_c\rVert_2^2 + \lVert \mathbf{w}_d\rVert_2^2\big)
+> $$
+> $$
+> L = -\!\!\sum_{i:y_i=1}\!\!\big[\log p(x_i) + \log\lambda(x_i) - \lambda(x_i) d_i\big] \;-\!\!\sum_{i:y_i=0}\!\!\log\big[1-p(x_i)+p(x_i)\exp(-\lambda(x_i)e_i)\big]
+> $$
 > This is exactly the likelihood of [[Delayed Feedback Model for Conversion Prediction#thm-dfm-likelihood]], optimized **directly** by L-BFGS rather than via EM. Chapelle notes $L$ is **not convex** overall (Fig. 3 shows two comparable basins in a toy example — low-conversion/short-delay vs. high-conversion/long-delay), though the ambiguity shrinks with more data and caused no observed local-minima issues in practice.
 ^def-em-joint-objective
 
@@ -67,7 +75,9 @@ The gradients (Eqs. 16–17) make the two limiting behaviors from [[Delayed Feed
 
 > [!theorem] Corollary: reduction to censored exponential regression
 > In the degenerate case where every user eventually converts ($C\equiv 1$, so $w_i\equiv 1$), the delay term of Eq. 13 becomes a **standard right-censored exponential regression** exactly as in [[Survival Analysis]]: unconverted examples are censored observations at time $e_i$, converted examples are exact event times $d_i$. Without features this has the closed-form MLE
-> $$\frac{1}{\hat\lambda} = \frac{\sum_i t_i}{\sum_i y_i}$$
+> $$
+> \frac{1}{\hat\lambda} = \frac{\sum_i t_i}{\sum_i y_i}
+> $$
 > (total time-at-risk over number of observed events — the classic exponential MLE under censoring). The full Delayed Feedback Model is thus a **generalization of censored survival regression** in which each censored time is additionally down-weighted by the posterior probability $w_i$ that the unit was ever "at risk" of the event at all.
 ^thm-em-survival-reduction
 

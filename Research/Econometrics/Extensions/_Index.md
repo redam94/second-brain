@@ -3,7 +3,7 @@ title: "Index: Extensions"
 tags:
   - type/index
   - source/ingested
-parent: "[[Econometrics/_Index|Econometrics]]"
+parent: "[[Research/Econometrics/_Index|Econometrics]]"
 date_updated: 2026-06-28
 concept_count: 23
 ---
@@ -15,17 +15,17 @@ concept_count: 23
 > - Need distributional effects or QTE? → [[Quantile Regression]]
 > - Need multinomial logit/probit or random utility? → [[Discrete Choice Models]]
 > - Need robust SEs, clustering, or Moulton factor? → [[Standard Errors and Clustering]]
-> - Need random-coefficients logit / BLP demand estimation (contraction mapping, GMM instruments, PyBLP)? → [[BLP Demand Estimation/_Index|BLP Demand Estimation]]
-> - Need simulation-based estimation (MSM, indirect inference, EMM, weighting, Python code)? → [[Simulation-Based Estimation/_Index|Simulation-Based Estimation]]
-> - Need SMM applied to copulas (Oh & Patton: theory, testing, application)? → [[Copula SMM/_Index|Copula SMM]]
+> - Need random-coefficients logit / BLP demand estimation (contraction mapping, GMM instruments, PyBLP)? → [[Research/Econometrics/Extensions/BLP Demand Estimation/_Index|BLP Demand Estimation]]
+> - Need simulation-based estimation (MSM, indirect inference, EMM, weighting, Python code)? → [[Research/Econometrics/Extensions/Simulation-Based Estimation/_Index|Simulation-Based Estimation]]
+> - Need SMM applied to copulas (Oh & Patton: theory, testing, application)? → [[Research/Econometrics/Extensions/Copula SMM/_Index|Copula SMM]]
 
 ## Sub-topics
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[BLP Demand Estimation/_Index\|BLP Demand Estimation]] | 6 | Random-coefficients logit demand, the BLP contraction mapping, GMM estimation with instruments for price endogeneity, numerical integration/optimization, supply side & markups — Conlon & Gortmaker (2020), PyBLP |
-| [[Simulation-Based Estimation/_Index\|Simulation-Based Estimation]] | 15 | General MSM/SMM/indirect inference/EMM theory and implementation — Liesenfeld & Breitung (1998), Evans (2024) — plus the foundational time-series SME theory (geometric ergodicity, AUC condition, consistency, asymptotic normality) — Duffie & Singleton (1993) |
-| [[Copula SMM/_Index\|Copula SMM]] | 5 | SMM for copula models: dependence measures, estimator, asymptotic theory, J-test, Monte Carlo — Oh & Patton (2011) |
+| [[Research/Econometrics/Extensions/BLP Demand Estimation/_Index\|BLP Demand Estimation]] | 6 | Random-coefficients logit demand, the BLP contraction mapping, GMM estimation with instruments for price endogeneity, numerical integration/optimization, supply side & markups — Conlon & Gortmaker (2020), PyBLP |
+| [[Research/Econometrics/Extensions/Simulation-Based Estimation/_Index\|Simulation-Based Estimation]] | 15 | General MSM/SMM/indirect inference/EMM theory and implementation — Liesenfeld & Breitung (1998), Evans (2024) — plus the foundational time-series SME theory (geometric ergodicity, AUC condition, consistency, asymptotic normality) — Duffie & Singleton (1993) |
+| [[Research/Econometrics/Extensions/Copula SMM/_Index\|Copula SMM]] | 5 | SMM for copula models: dependence measures, estimator, asymptotic theory, J-test, Monte Carlo — Oh & Patton (2011) |
 
 ## Standalone Notes
 

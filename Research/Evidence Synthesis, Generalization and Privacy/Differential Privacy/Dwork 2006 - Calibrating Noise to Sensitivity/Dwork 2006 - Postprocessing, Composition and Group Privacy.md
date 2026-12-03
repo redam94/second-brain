@@ -59,7 +59,9 @@ The paper remarks that this holds even when later mechanisms are chosen adaptive
 
 > [!proof]- Proof (pp. 28-29; $k=2$, discrete $O$)
 > Fix neighbours $x,x'$ and the analyst's coins (or take a deterministic analyst). Let $\mathcal{M}_1$ be the first mechanism chosen. The second depends on the first output $a$: call it $\mathcal{M}_2^{(a)}$ with privacy loss $\varepsilon_2^{(a)}$. For an event $S\subseteq O\times O$ let $S_a=\{s:(a,s)\in S\}$. Then
-> $$\Pr(\mathcal{M}(x)\in S)=\sum_{a\in O}\Pr(\mathcal{M}_1(x)=a)\Pr(\mathcal{M}_2^{(a)}(x)\in S_a).$$
+> $$
+> \Pr(\mathcal{M}(x)\in S)=\sum_{a\in O}\Pr(\mathcal{M}_1(x)=a)\Pr(\mathcal{M}_2^{(a)}(x)\in S_a).
+> $$
 > DP of $\mathcal{M}_1$ and of each $\mathcal{M}_2^{(a)}$ bounds each factor by $e^{\varepsilon_1}$ and $e^{\varepsilon_2^{(a)}}$ times the corresponding factor at $x'$. Since $\varepsilon_1+\varepsilon_2^{(a)}\le\varepsilon$ for all $a$ (budget rule), $\Pr(\mathcal{M}(x)\in S)\le e^{\varepsilon}\Pr(\mathcal{M}(x')\in S)$. Induction extends to all finite $k$. The decision to stop is not disclosive, since it depends only on the $\varepsilon_i$ values, which the analyst chose.
 
 Two consequences stated in the paper: (i) DP algorithms can be built modularly (an interactive protocol is DP if each round is; later rounds may depend on earlier outputs); (ii) running DP mechanisms on *different* datasets still composes for individuals appearing in several, e.g. two hospitals with overlapping patients running $\varepsilon$-DP algorithms produce a joint output that is $2\varepsilon$-DP. "Many natural approaches to defining privacy do not yield composable definitions."
@@ -83,7 +85,9 @@ Two consequences stated in the paper: (i) DP algorithms can be built modularly (
 - **Semantic-privacy / prior-vs-posterior.** The paper's definition of semantic privacy bounds a Bayesian adversary's posterior relative to its prior under assumptions on the prior's form; such assumptions are known to be necessary (Dwork 2006; Dwork-Naor 2010; Kifer-Machanavajjhala 2011).
 - **Game-theoretic (McSherry-Talwar 2007).** If individual $i$ has nonnegative utility $u_i:O\to\mathbb{R}_{\ge0}$ over outcomes, then for neighbours differing in $i$'s data: $E[u_i(\mathcal{M}(x))]\le e^{\varepsilon}E[u_i(\mathcal{M}(x'))]$ and $\ge e^{-\varepsilon}E[u_i(\mathcal{M}(x'))]$, so there is little incentive to misreport.
 - **Hypothesis-testing (Wasserman-Zhou 2010).** Fix an $\varepsilon$-DP mechanism, an i.i.d. data distribution, an index $i$ and disjoint sets $S,T$ of possible values of $x_i$. Any test of $H_1:x_i\in S$ versus $x_i\in T$ based on $\mathcal{M}(x)$ and full knowledge of the product distribution and mechanism satisfies
-  $$1-\beta\le e^{\varepsilon}\alpha,\tag{3}$$
+  $$
+  1-\beta\le e^{\varepsilon}\alpha,\tag{3}
+  $$
   with $\alpha$ the significance level and $1-\beta$ the power. "The test rejects the hypothesis with approximately the same probability regardless of whether the hypothesis is true." Proved in [[Wasserman Zhou 2010 - Differential Privacy as a Hypothesis-Testing Constraint]].
 - **Variants.** $(\varepsilon,\delta)$-DP (first stated in Dwork et al. 2006a) adds $+\delta$ to inequality (1); when $\delta\ll1/n$ it has semantics similar to $\varepsilon$-DP (Kasiviswanathan-Smith 2008). Other variants incorporate graphs, dependencies among records, adversarial uncertainty, computation, and better composition.
 

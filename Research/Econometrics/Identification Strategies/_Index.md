@@ -3,7 +3,7 @@ title: "Index: Identification Strategies"
 tags:
   - type/index
   - source/ingested
-parent: "[[Econometrics/_Index|Econometrics]]"
+parent: "[[Research/Econometrics/_Index|Econometrics]]"
 date_updated: 2026-09-18
 concept_count: 20
 ---
@@ -12,7 +12,7 @@ concept_count: 20
 
 > [!abstract] Routing Summary
 > This folder covers quasi-experimental methods from MHE Chapters 4-6, plus Bayesian and advanced synthetic control methods, DAG-based causal identification, and Bayesian propensity score weighting. Contains 16 notes plus the Propensity Score Matching sub-topic.
-> - Need the classical Rosenbaum-Rubin propensity-score matching framework, caliper matching, covariate-balance and overlap diagnostics? → [[Propensity Score Matching/_Index|Propensity Score Matching]] (8 notes: Stuart 2010 cluster + Rosenbaum–Rubin synthesis notes, consolidated 2026-09-18)
+> - Need the classical Rosenbaum-Rubin propensity-score matching framework, caliper matching, covariate-balance and overlap diagnostics? → [[Research/Econometrics/Identification Strategies/Propensity Score Matching/_Index|Propensity Score Matching]] (8 notes: Stuart 2010 cluster + Rosenbaum–Rubin synthesis notes, consolidated 2026-09-18)
 > - Need instrumental variables or 2SLS? → [[Instrumental Variables]]
 > - Need LATE theorem or complier characterization? → [[Local Average Treatment Effects]]
 > - Need difference-in-differences or fixed effects? → [[Differences-in-Differences]]
@@ -24,7 +24,7 @@ concept_count: 20
 > - Need to assess if SC is appropriate for your setting? → [[Synthetic Control Requirements]]
 > - Need multiple treated units, bias correction, or matrix completion? → [[Synthetic Control Extensions]]
 > - Need GSC for multiple treated units with IFE model and bootstrap inference? → [[Generalized Synthetic Control Method]]
-> - Need **synthetic difference-in-differences**, event-study designs, pre-trend testing pitfalls, or Honest DiD sensitivity analysis? → [[Synthetic Difference-in-Differences/_Index|Synthetic Difference-in-Differences]]
+> - Need **synthetic difference-in-differences**, event-study designs, pre-trend testing pitfalls, or Honest DiD sensitivity analysis? → [[Research/Econometrics/Identification Strategies/Synthetic Difference-in-Differences/_Index|Synthetic Difference-in-Differences]]
 > - Need DAG concepts, forks/chains/colliders, backdoor adjustment, d-separation? → [[DAGs and Causal Identification]]
 > - Need Bayesian inverse probability weighting / Liao-Zigler marginalization method? → [[Bayesian Inverse Probability Weighting]] (merged note, lives in Bayesian Statistics / Advanced Models; includes the R/brms implementation)
 
@@ -32,8 +32,8 @@ concept_count: 20
 
 | Sub-topic | Notes | Covers |
 |-----------|-------|--------|
-| [[Propensity Score Matching/_Index\|Propensity Score Matching]] | 8 | Propensity score & the balancing property (Rosenbaum-Rubin), matching methods & distance measures (nearest-neighbor, caliper, Mahalanobis, full/optimal), covariate balance diagnostics, common support / overlap — Stuart (2010) |
-| [[Synthetic Difference-in-Differences/_Index\|Synthetic Difference-in-Differences]] | 8 | SDID unit and time weights, SDID vs DiD vs SC (weighted TWFE family, double robustness), bootstrap / jackknife / placebo inference, SDID for geo experiments and marketing panels, event-study designs, pre-trend testing pitfalls (Roth 2022), Honest DiD (Rambachan & Roth 2023) — Arkhangelsky et al. 2021 |
+| [[Research/Econometrics/Identification Strategies/Propensity Score Matching/_Index\|Propensity Score Matching]] | 8 | Propensity score & the balancing property (Rosenbaum-Rubin), matching methods & distance measures (nearest-neighbor, caliper, Mahalanobis, full/optimal), covariate balance diagnostics, common support / overlap — Stuart (2010) |
+| [[Research/Econometrics/Identification Strategies/Synthetic Difference-in-Differences/_Index\|Synthetic Difference-in-Differences]] | 8 | SDID unit and time weights, SDID vs DiD vs SC (weighted TWFE family, double robustness), bootstrap / jackknife / placebo inference, SDID for geo experiments and marketing panels, event-study designs, pre-trend testing pitfalls (Roth 2022), Honest DiD (Rambachan & Roth 2023) — Arkhangelsky et al. 2021 |
 
 ## Concept Map
 

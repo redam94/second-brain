@@ -53,7 +53,9 @@ The template of applied statistics: "Faced with an applied problem, think of a d
 
 > [!definition] Model (R) — the Gaussian linear regression data model (§5.1, p. 202)
 > Data are independent draws from
-> $$y=b_0+\sum_{m=1}^{M}b_m x_m+\varepsilon,\qquad \varepsilon\sim N(0,\sigma^2),$$
+> $$
+> y=b_0+\sum_{m=1}^{M}b_m x_m+\varepsilon,\qquad \varepsilon\sim N(0,\sigma^2),
+> $$
 > with coefficients $\{b_m\}$ and $\sigma^2$ to be estimated. Given that the data are generated this way, one can derive tests, confidence intervals, distributions of the residual sum of squares and asymptotics.
 ^def-model-R
 

@@ -49,7 +49,9 @@ If the uniform assumption is wrong (activity grows through the phase, material i
 
 > [!theorem] Refinements keeping the span prior neutral (Eqs. 26-30)
 > With more than two boundaries the boundary events themselves are no longer uniform in span. Treat the inner boundaries $t_k$ as a uniform phase between the first $t_a$ and last $t_m$: $p(t_k\mid t_a,t_m)=p_H(t_a,t_k,t_m)/(t_m-t_a)$ (Eq. 26), e.g. contiguous 2-phase: extra factor $1/(t_c-t_a)$ (Eq. 27), hiatus: $1/(t_d-t_a)^2$ (Eq. 28; Nicholls and Jones 2001). If $t_a,t_m$ also have limits (lower/upper $llim_a,ulim_a,llim_m,ulim_m$), multiply by $1/g$ with
-> $$g=\min\{(ulim_m-llim_a)-(t_m-t_a),\ (t_m-t_a)-(llim_m-ulim_a),\ ulim_a-llim_a,\ ulim_m-llim_m\}\quad\text{(Eqs. 29-30)}$$
+> $$
+> g=\min\{(ulim_m-llim_a)-(t_m-t_a),\ (t_m-t_a)-(llim_m-ulim_a),\ ulim_a-llim_a,\ ulim_m-llim_m\}\quad\text{(Eqs. 29-30)}
+> $$
 > to maintain a uniform effective prior for $t_m-t_a$ (Bronk Ramsey 2008). OxCal 4 option `UniformSpanPrior` (default on). The authors stress these refinements "will only make very slight differences in practice".
 ^thm-span-refinement
 

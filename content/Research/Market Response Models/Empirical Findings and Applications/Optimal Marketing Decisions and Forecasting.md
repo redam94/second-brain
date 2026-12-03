@@ -9,12 +9,13 @@ tags:
   - topic/optimization
   - topic/forecasting
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 source: "Hanssens, Parsons & Schultz (2001) Chs. 9-10"
 chapter: "9-10"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 9, pp. 357-403"
 depends_on:
   - "[[Advertising and Promotion Effects]]"

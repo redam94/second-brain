@@ -9,7 +9,6 @@ source: "[[raw/Blei Ng Jordan 2003 - Latent Dirichlet Allocation.pdf]]"
 source_location: "Index"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Blei 2003 - Latent Dirichlet Allocation"
-doc_type: paper
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 6

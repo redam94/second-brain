@@ -41,9 +41,13 @@ The section's stated aim is to "show numerically that the marginal expectation $
 
 > [!definition] Definition: Shapley kernel regression (§4.1.1, eq. 15, p.7; Charnes et al. 1988)
 > The Shapley values $(\phi_1,\dots,\phi_n)$ of a set function $g$ solve
-> $$\min_{\phi_1,\dots,\phi_n}\ \sum_{T\subseteq U}\Big[g(T)-\sum_{j\in T}\phi_j\Big]^2 k(U,T),\tag{15}$$
+> $$
+> \min_{\phi_1,\dots,\phi_n}\ \sum_{T\subseteq U}\Big[g(T)-\sum_{j\in T}\phi_j\Big]^2 k(U,T),\tag{15}
+> $$
 > with **Shapley kernel weights**
-> $$k(U,T)=\frac{|U|-1}{\binom{|U|}{|T|}\,|T|\,(|U|-|T|)} .$$
+> $$
+> k(U,T)=\frac{|U|-1}{\binom{|U|}{|T|}\,|T|\,(|U|-|T|)} .
+> $$
 > Since $k(U,U)=\infty$, one imposes the constraint $\sum_j\phi_j=g(U)$, or, numerically, sets $k(U,U)$ to a large number. (Likewise $k(U,\emptyset)=\infty$, which is consistent with $g(\emptyset)=0$.)
 ^def-eq15-shapley-kernel
 
@@ -57,14 +61,18 @@ The section's stated aim is to "show numerically that the marginal expectation $
 ### §4.1.2 Approximating the set function
 
 Lundberg & Lee (2017) define $f_T(x)=\mathbb E[f(x_T,X_{\bar T})\mid X_T=x_T]$. To evaluate it, they assume feature independence (or weak dependence), so that $\mathbb E[f(x_T,X_{\bar T})\mid X_T=x_T]\approx\mathbb E[f(x_T,X_{\bar T})]$, and use
-$$f_{T,\text{KernelSHAP}}(x)\approx\frac1K\sum_{k}f\big(x_T,x^k_{\bar T}\big),\tag{16}$$
+$$
+f_{T,\text{KernelSHAP}}(x)\approx\frac1K\sum_{k}f\big(x_T,x^k_{\bar T}\big),\tag{16}
+$$
 where $x^k_{\bar T}$, $k=1,\dots,K$, are samples from $X_{\bar T}$. In the paper's view, (16) is a Monte Carlo estimate of the *correct* marginal quantity (4), not an approximation of (3). The authors also note that approximating the marginal expectation is computationally cheap compared with kernel estimation of the conditional (p.7).
 
 ### §4.2 Ground truth for linear models
 
 > [!theorem] Linear ground truth (§4.2, p.7)
 > For $f(x)=\alpha_0+\sum_i\alpha_ix_i$ with $\alpha_i\in\mathbb R$,
-> $$f(x)-\mathbb E[f(X)]=\sum_i\alpha_i\,(x_i-\mathbb E X_i),$$
+> $$
+> f(x)-\mathbb E[f(X)]=\sum_i\alpha_i\,(x_i-\mathbb E X_i),
+> $$
 > "and hence, the attribution of $x_j$ is $\alpha_j(x_j-\mathbb E[X_j])$". Write $\mathrm{contr}_j(x):=\alpha_j(x_j-\mathbb E X_j)$. The reported error is $\phi_j-\mathrm{contr}_j(x)$.
 ^thm-linear-ground-truth
 
@@ -76,9 +84,13 @@ The authors note that Shapley values can also be computed for non-linear functio
 
 > [!definition] Definition: Gaussian conditional used for the exact conditional expectation (§4.2.1, p.8; Aas et al. 2019, §3.1)
 > If $X\sim N(\mu,\Sigma)$ with
-> $$\mu=\begin{pmatrix}\mu_T\\\mu_{\bar T}\end{pmatrix},\qquad\Sigma=\begin{pmatrix}\Sigma_{TT}&\Sigma_{T\bar T}\\\Sigma_{\bar TT}&\Sigma_{\bar T\bar T}\end{pmatrix},$$
+> $$
+> \mu=\begin{pmatrix}\mu_T\\\mu_{\bar T}\end{pmatrix},\qquad\Sigma=\begin{pmatrix}\Sigma_{TT}&\Sigma_{T\bar T}\\\Sigma_{\bar TT}&\Sigma_{\bar T\bar T}\end{pmatrix},
+> $$
 > then $P(X_{\bar T}\mid X_T=x_T)=N(\mu_{\bar T\mid T},\Sigma_{\bar T\mid T})$ with
-> $$\mu_{\bar T\mid T}=\mu_{\bar T}+\Sigma_{\bar TT}\Sigma_{TT}^{-1}(x_T-\mu_T),\qquad \Sigma_{\bar T\mid T}=\Sigma_{\bar T\bar T}-\Sigma_{\bar TT}\Sigma_{TT}^{-1}\Sigma_{T\bar T}.$$
+> $$
+> \mu_{\bar T\mid T}=\mu_{\bar T}+\Sigma_{\bar TT}\Sigma_{TT}^{-1}(x_T-\mu_T),\qquad \Sigma_{\bar T\mid T}=\Sigma_{\bar T\bar T}-\Sigma_{\bar TT}\Sigma_{TT}^{-1}\Sigma_{T\bar T}.
+> $$
 > The conditional expectation can therefore be approximated by sampling $X_{\bar T}$ directly from this distribution. (Background: [[Gaussian Distributions and Algebra]].)
 ^def-gaussian-conditional
 
@@ -121,11 +133,17 @@ The authors note that Shapley values can also be computed for non-linear functio
 > [!algorithm] Aas et al. (2019) kernel estimator of the conditional set function (§4.2.2, p.8)
 > Given a sample $\{x^i\}$ and the point to explain, $x$:
 > 1. Let $\Sigma_T$ be the sample covariance matrix of $X_T$. For each sample point $x^i$, compute the scaled **Mahalanobis distance** (Mahalanobis 1936)
-> $$\mathrm{dist}_T(x,x^i):=\sqrt{\frac{(x_T-x^i_T)'\,\Sigma_T^{-1}\,(x_T-x^i_T)}{|T|}} .$$
+> $$
+> \mathrm{dist}_T(x,x^i):=\sqrt{\frac{(x_T-x^i_T)'\,\Sigma_T^{-1}\,(x_T-x^i_T)}{|T|}} .
+> $$
 > 2. Compute kernel weights with bandwidth $\sigma^2>0$:
-> $$w_T(x,x^i):=\exp\!\Big(-\frac{\mathrm{dist}_T(x,x^i)^2}{2\sigma^2}\Big).$$
+> $$
+> w_T(x,x^i):=\exp\!\Big(-\frac{\mathrm{dist}_T(x,x^i)^2}{2\sigma^2}\Big).
+> $$
 > 3. Sort the weights $w_T(x,x^i)$ (the paper says "in increasing order"; the intent is that the $K$ retained instances are the most heavily weighted) and let $\tilde x^i$ be the correspondingly ordered instances. Approximate
-> $$g_{\text{cond}}(T):=\frac{\sum_{i=1}^K w_T(x,\tilde x^i)\,f(\tilde x^i_{\bar T},x_T)}{\sum_{i=1}^K w_T(x,\tilde x^i)} .$$
+> $$
+> g_{\text{cond}}(T):=\frac{\sum_{i=1}^K w_T(x,\tilde x^i)\,f(\tilde x^i_{\bar T},x_T)}{\sum_{i=1}^K w_T(x,\tilde x^i)} .
+> $$
 >
 > This is a Nadaraya-Watson-style estimate of $\mathbb E[f(x_T,X_{\bar T})\mid X_T=x_T]$. Its quality degrades quickly as $|T|$ grows (curse of dimensionality).
 ^alg-aas-kernel-conditional

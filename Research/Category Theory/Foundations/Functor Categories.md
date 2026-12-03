@@ -52,7 +52,9 @@ Well-definedness requires that $[\mathcal{A}, \mathcal{B}]$ is locally small whe
 
 > [!definition] Definition: Presheaf and Presheaf Category
 > A **presheaf** on a category $\mathcal{A}$ is a functor $X: \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$. The **presheaf category** (or **category of presheaves**) on $\mathcal{A}$ is:
-> $$\hat{\mathcal{A}} = [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$$
+> $$
+> \hat{\mathcal{A}} = [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]
+> $$
 ^presheaf-def
 
 **Key fact**: When $\mathcal{A}$ is small, $\hat{\mathcal{A}}$ is a very well-behaved category. It has all limits and colimits (computed pointwise for limits), it is cartesian closed ([[Synthesis/Cartesian Closed Categories]]), and the Yoneda embedding $H^\bullet: \mathcal{A} \to \hat{\mathcal{A}}$ is fully faithful.
@@ -76,7 +78,9 @@ A natural transformation $\alpha: F \Rightarrow G$ is an isomorphism in $[\mathc
 ### The Hom Bifunctor
 
 For a locally small category $\mathcal{A}$, the **hom bifunctor** is:
-$$\mathcal{A}(-, -): \mathcal{A}^{\mathrm{op}} \times \mathcal{A} \to \mathbf{Set}$$
+$$
+\mathcal{A}(-, -): \mathcal{A}^{\mathrm{op}} \times \mathcal{A} \to \mathbf{Set}
+$$
 sending $(A, B) \mapsto \mathcal{A}(A, B)$ and $(f, g) \mapsto (h \mapsto g \circ h \circ f)$.
 
 For fixed $A$, this gives the **representable functor** $\mathcal{A}(A, -): \mathcal{A} \to \mathbf{Set}$ ([[Representables/Representable Functors]]).

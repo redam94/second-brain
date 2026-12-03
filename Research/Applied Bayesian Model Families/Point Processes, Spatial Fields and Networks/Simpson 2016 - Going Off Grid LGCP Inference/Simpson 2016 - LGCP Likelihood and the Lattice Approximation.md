@@ -32,7 +32,9 @@ Point data arise in ecology, biology and economics; MCMC for Cox processes is ha
 
 > [!definition] Inhomogeneous Poisson process likelihood (eq. 1)
 > On bounded $\Omega\subset\mathbb R^2$ with intensity surface $\lambda(s)$, $N(D)\sim\text{Poisson}(\Lambda(D))$, $\Lambda(D)=\int_D\lambda(s)ds$, and for a pattern $Y=\{s_i\}$
-> $$\pi(Y\mid\lambda)=\exp\Big\{|\Omega|-\int_\Omega\lambda(s)\,ds\Big\}\prod_{s_i\in Y}\lambda(s_i).$$
+> $$
+> \pi(Y\mid\lambda)=\exp\Big\{|\Omega|-\int_\Omega\lambda(s)\,ds\Big\}\prod_{s_i\in Y}\lambda(s_i).
+> $$
 
 ^def-ipp-likelihood
 

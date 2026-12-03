@@ -38,8 +38,10 @@ The variance terms behind $S_i$ and $S_{Ti}$ (see [[Variance-Based Sensitivity a
 
 > [!definition] Saltelli sampling scheme & cost
 > Draw two independent $(N \times p)$ quasi-random (Sobol-sequence) matrices $A$ and $B$. For each factor $i$, form $A_B^{(i)}$ = matrix $A$ with **only column $i$ replaced by column $i$ of $B$**. Running the model on $A$, $B$, and all $p$ matrices $A_B^{(i)}$ yields estimators
-> $$ V_i \approx \frac{1}{N}\sum_{j=1}^{N} f(B)_j\,\big(f(A_B^{(i)})_j - f(A)_j\big), \qquad
-> E[V(Y\mid X_{\sim i})] \approx \frac{1}{2N}\sum_{j=1}^{N}\big(f(A)_j - f(A_B^{(i)})_j\big)^2 $$
+> $$
+> V_i \approx \frac{1}{N}\sum_{j=1}^{N} f(B)_j\,\big(f(A_B^{(i)})_j - f(A)_j\big), \qquad
+> E[V(Y\mid X_{\sim i})] \approx \frac{1}{2N}\sum_{j=1}^{N}\big(f(A)_j - f(A_B^{(i)})_j\big)^2
+> $$
 > giving $S_i = V_i/V(Y)$ and $S_{Ti}=1-\dfrac{V(\mathbb{E}[Y\mid X_{\sim i}])}{V(Y)}$.
 > **Total model evaluations = $N(p+2)$** for first- + total-order; **$N(2p+2)$** if second-order $S_{ij}$ are also estimated. $N$ is the base sample size (often $N=2^m$, e.g. 1024).
 
@@ -47,18 +49,26 @@ The variance terms behind $S_i$ and $S_{Ti}$ (see [[Variance-Based Sensitivity a
 
 > [!definition] FAST — Fourier Amplitude Sensitivity Test
 > FAST "is based on periodic search sampling using a period search function and applies a decomposition of variance based on Fourier Transform." Each factor is driven along a search curve at a distinct **integer frequency** $\omega_i$:
-> $$ X_i(s_j) = G_i\!\big(\sin(\omega_i s_j)\big),\quad Y = f\big(X_1(s),\dots,X_k(s)\big) $$
+> $$
+> X_i(s_j) = G_i\!\big(\sin(\omega_i s_j)\big),\quad Y = f\big(X_1(s),\dots,X_k(s)\big)
+> $$
 > By Parseval's theorem the output variance is recovered from Fourier coefficients $A_p, B_p$:
-> $$ V(Y) = \frac{1}{2\pi}\int_{-\pi}^{\pi} f^2(s)\,ds - [\mathbb{E}(Y)]^2 \approx 2\sum_{p=1}^{\infty}\big(A_p^2 + B_p^2\big) $$
+> $$
+> V(Y) = \frac{1}{2\pi}\int_{-\pi}^{\pi} f^2(s)\,ds - [\mathbb{E}(Y)]^2 \approx 2\sum_{p=1}^{\infty}\big(A_p^2 + B_p^2\big)
+> $$
 > and the first-order index reads off the spectral power at $X_i$'s frequency and its harmonics:
-> $$ S_i = \frac{V_i}{V(Y)} \approx \frac{\sum_{q=1}^{M}\big(A_{q\omega_i}^2 + B_{q\omega_i}^2\big)}{\sum_{i=1}^{n}\sum_{q=1}^{M}\big(A_{q\omega_i}^2 + B_{q\omega_i}^2\big)}, \qquad S_{Ti} = S_i + S_{i,\sim i}. $$
+> $$
+> S_i = \frac{V_i}{V(Y)} \approx \frac{\sum_{q=1}^{M}\big(A_{q\omega_i}^2 + B_{q\omega_i}^2\big)}{\sum_{i=1}^{n}\sum_{q=1}^{M}\big(A_{q\omega_i}^2 + B_{q\omega_i}^2\big)}, \qquad S_{Ti} = S_i + S_{i,\sim i}.
+> $$
 > FAST "achieves a better estimate in terms of robustness and speed of convergence than Sobol" and handles nonlinear, non-monotonic models.
 
 ^fast
 
 > [!definition] RBD and FAST_RBD (HFR)
 > As $p$ grows, classic FAST suffers error and cost from resolving all higher-order harmonics. **RBD** uses a **single frequency $\omega$ for all parameters** (set to 1 for simplicity) with **random permutation** of the sample-point coordinates to restore stochasticity:
-> $$ X_i(s_j) = G_i\!\big(\sin(\omega s_{i_j})\big),\quad i=1,\dots,k. $$
+> $$
+> X_i(s_j) = G_i\!\big(\sin(\omega s_{i_j})\big),\quad i=1,\dots,k.
+> $$
 > **Hybrid FAST_RBD (HFR)** groups the $k$ parameters into equal partitions, assigning one frequency per partition — "a balance between the accuracy of FAST and the computational efficiency of RBD."
 
 ^rbd

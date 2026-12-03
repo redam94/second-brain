@@ -60,9 +60,15 @@ The three clusters cite two books — Särkkä (2013) for the [[State-Space Mode
 2. **Forward pass.** Chapman–Kolmogorov prediction then Bayes update; in the linear-Gaussian case only $(\mathbf m_k,\mathbf P_k)$ move:
 
 > [!theorem] Kalman filter ([[The Kalman Filter#^thm-kalman]]; identical to [[Bayesian Filtering and Smoothing#^thm-kalman-filter]])
-> $$\mathbf m_k^- = \mathbf A\mathbf m_{k-1},\qquad \mathbf P_k^- = \mathbf A\mathbf P_{k-1}\mathbf A^{\mathsf T}+\mathbf Q$$
-> $$\mathbf v_k=\mathbf y_k-\mathbf H\mathbf m_k^-,\quad \mathbf S_k=\mathbf H\mathbf P_k^-\mathbf H^{\mathsf T}+\mathbf R,\quad \mathbf K_k=\mathbf P_k^-\mathbf H^{\mathsf T}\mathbf S_k^{-1}$$
-> $$\mathbf m_k=\mathbf m_k^-+\mathbf K_k\mathbf v_k,\qquad \mathbf P_k=\mathbf P_k^--\mathbf K_k\mathbf S_k\mathbf K_k^{\mathsf T}$$
+> $$
+> \mathbf m_k^- = \mathbf A\mathbf m_{k-1},\qquad \mathbf P_k^- = \mathbf A\mathbf P_{k-1}\mathbf A^{\mathsf T}+\mathbf Q
+> $$
+> $$
+> \mathbf v_k=\mathbf y_k-\mathbf H\mathbf m_k^-,\quad \mathbf S_k=\mathbf H\mathbf P_k^-\mathbf H^{\mathsf T}+\mathbf R,\quad \mathbf K_k=\mathbf P_k^-\mathbf H^{\mathsf T}\mathbf S_k^{-1}
+> $$
+> $$
+> \mathbf m_k=\mathbf m_k^-+\mathbf K_k\mathbf v_k,\qquad \mathbf P_k=\mathbf P_k^--\mathbf K_k\mathbf S_k\mathbf K_k^{\mathsf T}
+> $$
 
 3. **Backward pass.** The RTS smoother with gain $\mathbf G_k=\mathbf P_k\mathbf A^{\mathsf T}[\mathbf P_{k+1}^-]^{-1}$ gives $p(\mathbf x_k\mid\mathbf y_{1:T})$, and $\mathbf P_k^s\preceq\mathbf P_k$ except at the endpoint ([[The RTS Smoother#^thm-rts]]). The ODE smoothers EKS0/EKS1 use the very same recursion ([[ODE Filters and Smoothers]], Eqs. 38.23–38.25).
 4. **Free marginal likelihood.** The update normaliser is $p(\mathbf y_k\mid\mathbf y_{1:k-1})=\mathcal N(\mathbf H\mathbf m_k^-,\mathbf S_k)$, so $p(\mathbf y_{1:T}\mid\boldsymbol\theta)$ is a recursive sum of $\tfrac12\log|2\pi\mathbf S_k|+\tfrac12\mathbf v_k^{\mathsf T}\mathbf S_k^{-1}\mathbf v_k$ ([[Marginal Likelihood via the Kalman Filter#^thm-energy]]). The PN book states the same prediction-error decomposition and uses it to calibrate the prior scale ([[Hierarchical Inference in Gaussian Models#^def-runtime-calibration]]).

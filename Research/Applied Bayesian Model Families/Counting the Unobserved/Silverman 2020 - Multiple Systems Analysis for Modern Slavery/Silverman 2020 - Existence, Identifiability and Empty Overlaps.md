@@ -39,7 +39,9 @@ For all data sets in the paper every model passes the checks, so the observed in
 
 > [!theorem] Empty-overlap posterior (Sec. 6.2)
 > Suppose lists 1 and 2 have no case in common, so $N_A=0$ for every $A\supseteq\{1,2\}$. For such $B$ write $\lambda_B=C_B\exp(\beta_{12})$ where $C_B>0$ depends only on the other parameters. The conditional log likelihood of $\beta_{12}$ is
-> $$\log L(\beta_{12}\mid\text{rest})=-C\,e^{\beta_{12}},\quad C=\sum_{B\supseteq\{1,2\}}C_B>0,$$
+> $$
+> \log L(\beta_{12}\mid\text{rest})=-C\,e^{\beta_{12}},\quad C=\sum_{B\supseteq\{1,2\}}C_B>0,
+> $$
 > maximised as $\beta_{12}\to-\infty$ whatever $C$ is. With an improper uniform prior, the posterior density is proportional to $\exp(-Ce^{\beta})$, which is not integrable at $-\infty$ (for every $y$, $P(\beta_{12}>y)/P(\beta_{12}\le y)=0$): the posterior is a point mass at $\beta_{12}=-\infty$ with probability 1. This holds conditional on all other parameters, hence unconditionally. Each $N_B$ with $B\supseteq\{1,2\}$ is then Poisson(0), the constant zero, and the other parameters are fitted by omitting these cells.
 ^thm-empty-overlap-minus-infinity
 

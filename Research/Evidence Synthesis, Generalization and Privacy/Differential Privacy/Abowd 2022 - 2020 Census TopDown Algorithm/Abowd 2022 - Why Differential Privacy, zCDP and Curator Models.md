@@ -53,7 +53,9 @@ DP gives *relative* guarantees that hold for arbitrary attacker priors and strat
 
 > [!definition] Definition 2: zero-concentrated DP (zCDP)
 > Given $\rho\ge0$, a randomized mechanism $M:\mathcal X^n\to\mathcal Y$ satisfies $\rho$-zCDP if for all $x\sim x'$ and all $\alpha\in(1,\infty)$,
-> $$D_\alpha\big(M(x)\Vert M(x')\big)\le\rho\,\alpha,\qquad D_\alpha(P\Vert Q)=\frac1{\alpha-1}\log\sum_{E\in\mathcal Y}P(E)^\alpha Q(E)^{(1-\alpha)},$$
+> $$
+> D_\alpha\big(M(x)\Vert M(x')\big)\le\rho\,\alpha,\qquad D_\alpha(P\Vert Q)=\frac1{\alpha-1}\log\sum_{E\in\mathcal Y}P(E)^\alpha Q(E)^{(1-\alpha)},
+> $$
 > the Renyi divergence of order $\alpha$ (Bun-Steinke).
 ^def-zcdp
 

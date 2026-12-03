@@ -63,8 +63,12 @@ The relevant question is whether paid search increases the number of *sessions*,
 
 > [!definition] Visit-substitution IV regression (§4.4, pp. 19-20)
 > The paper describes the estimator in one sentence: "regressing the log of eBay visit counts from either organic search or from direct navigation on the log of eBay visit counts from paid search, using the experiment as an instrument" (p. 19). Written out:
-> $$\ln(\text{Visits}^{c}_{it})=\eta_c\ln(\text{Visits}^{paid}_{it})+[\text{unreported controls}]+e_{it},\qquad c\in\{\text{organic},\ \text{direct}\},$$
-> $$\ln(\text{Visits}^{paid}_{it})=\pi\,Z_{it}+[\text{same controls}]+v_{it}.$$
+> $$
+> \ln(\text{Visits}^{c}_{it})=\eta_c\ln(\text{Visits}^{paid}_{it})+[\text{unreported controls}]+e_{it},\qquad c\in\{\text{organic},\ \text{direct}\},
+> $$
+> $$
+> \ln(\text{Visits}^{paid}_{it})=\pi\,Z_{it}+[\text{same controls}]+v_{it}.
+> $$
 > $\eta_c<0$ measures substitution.
 ^def-visit-iv
 
@@ -97,7 +101,9 @@ So the 42% "new" clicks can be mostly *repeat referring clicks within sessions t
 ### How much recovery do the elasticities imply?
 
 Let $P$, $O$ and $D$ be baseline paid, organic and direct visits. For a small proportional cut $\epsilon$ in paid visits, lost visits are $\epsilon P$ and recovered visits are $\epsilon(0.5\,O+0.23\,D)$. The **recovery ratio** is
-$$\rho=\frac{0.5\,O+0.23\,D}{P}.$$
+$$
+\rho=\frac{0.5\,O+0.23\,D}{P}.
+$$
 $\rho=1$ means full recovery. $\rho>1$ would mean switching off ads *raises* total visits, which is implausible, so it signals that the constant-elasticity form is being extrapolated outside its range. The paper does not report $P$, $O$ or $D$, so $\rho$ cannot be computed from the source.
 
 ### Why incremental clicks are not incremental sales (§6, p. 23)

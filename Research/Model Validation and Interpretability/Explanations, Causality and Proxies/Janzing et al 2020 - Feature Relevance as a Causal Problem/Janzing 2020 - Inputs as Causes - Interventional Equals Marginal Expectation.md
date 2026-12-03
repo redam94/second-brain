@@ -60,7 +60,9 @@ This separation lets us "talk about a hypothetical scenario where the inputs are
 
 > [!theorem] Proposition: Interventional = marginal expectation (§3, eq. 14, p.5)
 > Under the causal structure of Fig. 2, with the inputs $X_1,\dots,X_n$ the only causes of $Y$ and an intervention that "leaves the remaining components unaffected", the remaining inputs are "sampled from their natural joint distribution without conditioning", and
-> $$\mathbb E\big[Y\mid do(X_T=x_T)\big]=\mathbb E\big[f(x_T,X_{\bar T})\big].\tag{14}$$
+> $$
+> \mathbb E\big[Y\mid do(X_T=x_T)\big]=\mathbb E\big[f(x_T,X_{\bar T})\big].\tag{14}
+> $$
 > **Proof sketch.** In the post-intervention graph, $X_T$ has no parents. $X_{\bar T}$ keeps its parents $\tilde X_{\bar T}$ and hence its marginal law $P_{X_{\bar T}}$, which does not depend on $x_T$ because the link $\tilde X_T\to X_T$ is cut. $Y$ is a deterministic function of $(X_T,X_{\bar T})$. So $\mathbb E[Y\mid do(x_T)]=\int f(x_T,x_{\bar T})\,dP_{X_{\bar T}}(x_{\bar T})$. Equivalently, apply the back-door/adjustment formula with $X_{\bar T}$ as the adjustment set. It blocks every back-door path from $X_T$ to $Y$, because all of them run $X_T\leftarrow\tilde X_T\cdots\tilde X_{\bar T}\to X_{\bar T}\to Y$. ∎
 ^thm-eq14-interventional-marginal
 

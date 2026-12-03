@@ -50,10 +50,14 @@ When recovering $S$ "a natural goal is to include as few variables of the set $N
 > **Assume:**
 > 1. **Exchangeability.** The distribution of $\{\mathbf 1\{k\in\hat S^\lambda\},k\in N\}$ is exchangeable for all $\lambda\in\Lambda$.
 > 2. **Not worse than random guessing.** For any $\lambda\in\Lambda$,
-> $$\frac{E(|S\cap\hat S^\lambda|)}{E(|N\cap\hat S^\lambda|)}\ \ge\ \frac{|S|}{|N|}. \tag{8}$$
+> $$
+> \frac{E(|S\cap\hat S^\lambda|)}{E(|N\cap\hat S^\lambda|)}\ \ge\ \frac{|S|}{|N|}. \tag{8}
+> $$
 >
 > **Then** the expected number $V$ of falsely selected variables satisfies
-> $$E(V)\ \le\ \frac{1}{2\pi_{thr}-1}\,\frac{q_\Lambda^2}{p}. \tag{9}$$
+> $$
+> E(V)\ \le\ \frac{1}{2\pi_{thr}-1}\,\frac{q_\Lambda^2}{p}. \tag{9}
+> $$
 ^thm-ss-pfer
 
 **Error-rate vocabulary.** $E(V)$ is the **per-family error rate (PFER)**. $E(V)/p$ is the **per-comparison error rate** (the source writes "FCER"; Dudoit et al. 2003). Since $P(V>0)\le E(V)$, any PFER bound is also a **familywise error rate (FWER)** bound. The paper says the minimal achievable non-trivial PFER is $1/p^2$ ($\pi_{thr}=1$, $q_\Lambda=1$), and considers this low enough for practical purposes once $p$ exceeds about 10 (pp. 7-8). Lowering $q_\Lambda$ or raising $\pi_{thr}$ lowers $E(V)$.
@@ -99,13 +103,17 @@ $\pi_{thr}$ has a small influence: for $\pi_{thr}\in(0.6,0.9)$ results "tend to 
 
 > [!definition] Definition 5 - Simultaneous selection probability (App. §6.1, eq. 20, p. 21)
 > Let $I_1,I_2\subset\{1..n\}$ be a random split into disjoint halves, $|I_i|=\lfloor n/2\rfloor$. Define $\hat S^{simult,\lambda}=\hat S^\lambda(I_1)\cap\hat S^\lambda(I_2)$ and, for $K\subseteq\{1..p\}$,
-> $$\hat\Pi^{simult,\lambda}_K=P^*\big(K\subseteq\hat S^{simult,\lambda}\big),$$
+> $$
+> \hat\Pi^{simult,\lambda}_K=P^*\big(K\subseteq\hat S^{simult,\lambda}\big),
+> $$
 > with $P^*$ over the random split (and any algorithmic randomness).
 ^def-ss-simult
 
 > [!theorem] Lemma 1 - Lower bound for simultaneous selection probabilities (App. §6.1, eq. 21, p. 22)
 > For any $K\subseteq\{1..p\}$ and every $\omega\in\Omega$:
-> $$\hat\Pi^{simult,\lambda}_K\ \ge\ 2\hat\Pi^\lambda_K-1.$$
+> $$
+> \hat\Pi^{simult,\lambda}_K\ \ge\ 2\hat\Pi^\lambda_K-1.
+> $$
 > **Proof.** Let $s_K(\{a,b\})$ be the four joint probabilities for $K$ being selected ($1$) or not ($0$) on $I_1$ and on $I_2$. The two halves are dependent, since they partition the same sample.
 > 1. $\hat\Pi^{simult}_K=s_K(\{1,1\})$.
 > 2. $\hat\Pi^\lambda_K=s_K(\{1,0\})+s_K(\{1,1\})$ and $1-\hat\Pi^\lambda_K=s_K(\{0,1\})+s_K(\{0,0\})$.

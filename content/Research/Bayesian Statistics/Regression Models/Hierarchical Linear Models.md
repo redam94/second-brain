@@ -13,7 +13,7 @@ aliases:
   - "Multilevel regression"
   - "Varying intercepts and slopes"
   - "Mixed effects models"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.15:381-402"
 depends_on:
   - "[[Bayesian Linear Regression]]"

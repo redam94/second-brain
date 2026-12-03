@@ -62,7 +62,9 @@ aliases:
 ### Model 1 — two movies
 
 > [!definition] The model, and what it deliberately ignores (Ch. 16.1, pp. 263-264)
-> $$y_i \sim \text{normal}(\theta_{j[i]},\ \sigma_y), \qquad i = 1,\dots,N$$
+> $$
+> y_i \sim \text{normal}(\theta_{j[i]},\ \sigma_y), \qquad i = 1,\dots,N
+> $$
 > with $\theta_j$ the true popularity of movie $j$.
 >
 > **The simplifications, stated openly:** "**we're pretending ratings are continuous unbounded numbers
@@ -135,7 +137,9 @@ aliases:
 > theta <- rnorm(J, 3.0, 0.5)
 > y <- rnorm(N, theta[movie], 2.0)
 > ```
-> $$\theta_j \sim \text{normal}(3.0,\ 0.5), \qquad z_i \sim \text{normal}(\theta_{j[i]},\ 2.0)$$
+> $$
+> \theta_j \sim \text{normal}(3.0,\ 0.5), \qquad z_i \sim \text{normal}(\theta_{j[i]},\ 2.0)
+> $$
 >
 > **Check 1 — coverage (Figure 16.1).** "**Roughly half the 50% intervals and 95% of the 95% intervals contain
 > the true parameter value, which is about what we would expect to see, given that we have simulated data from
@@ -161,7 +165,9 @@ aliases:
 > movies.**"
 >
 > The model, for rating $y_i$ of movie $j[i]$ by rater $k[i]$:
-> $$y_i \sim \text{normal}(a_{j[i]} - b_{k[i]},\ \sigma_y)$$
+> $$
+> y_i \sim \text{normal}(a_{j[i]} - b_{k[i]},\ \sigma_y)
+> $$
 > - **$a_j$** = movie **"quality"** — "the average rating that movie $j$ would receive, if it were reviewed by
 >   average raters";
 > - **$b_k$** = rater **"difficulty"** — "higher values correspond to raters who give tougher judgments of
@@ -179,10 +185,16 @@ aliases:
 
 > [!important] The non-centered reparameterization, introduced as good default practice
 > The natural form:
-> $$a_j \sim \text{normal}(\mu, \sigma_a), \qquad b_k \sim \text{normal}(0, \sigma_b)$$
+> $$
+> a_j \sim \text{normal}(\mu, \sigma_a), \qquad b_k \sim \text{normal}(0, \sigma_b)
+> $$
 > is re-expressed **before any computational problem appears**:
-> $$y_i \sim \text{normal}(\mu + \sigma_a \alpha_{j[i]} - \sigma_b \beta_{k[i]},\ \sigma_y)$$
-> $$\alpha_j \sim \text{normal}(0,1), \qquad \beta_k \sim \text{normal}(0,1)$$
+> $$
+> y_i \sim \text{normal}(\mu + \sigma_a \alpha_{j[i]} - \sigma_b \beta_{k[i]},\ \sigma_y)
+> $$
+> $$
+> \alpha_j \sim \text{normal}(0,1), \qquad \beta_k \sim \text{normal}(0,1)
+> $$
 >
 > "**This new version, called the non-centered parameterization … is convenient because it separates the
 > scaled and unscaled parameters; also it can have certain computational advantages.** The new models are

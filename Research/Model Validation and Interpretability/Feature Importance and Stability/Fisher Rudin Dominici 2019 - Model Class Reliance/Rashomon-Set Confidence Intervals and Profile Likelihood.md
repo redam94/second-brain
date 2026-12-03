@@ -37,9 +37,13 @@ The idea behind Theorem 4, isolated here, is that "models with near-optimal perf
 
 > [!theorem] Proposition 7: Finite-sample CIs from Rashomon sets (§5.1, p. 17)
 > Let $\phi:\mathcal F\to\mathbb R$ be a characteristic of interest that can be computed exactly for any $f$. Let
-> $$\epsilon':=\epsilon+2B_{\text{ref}}\sqrt{\frac{\log(2\delta^{-1})}{2n}},\qquad\hat\phi_-(\epsilon'):=\min_{f\in\hat{\mathcal R}(\epsilon')}\phi(f),\qquad\hat\phi_+(\epsilon'):=\max_{f\in\hat{\mathcal R}(\epsilon')}\phi(f).$$
+> $$
+> \epsilon':=\epsilon+2B_{\text{ref}}\sqrt{\frac{\log(2\delta^{-1})}{2n}},\qquad\hat\phi_-(\epsilon'):=\min_{f\in\hat{\mathcal R}(\epsilon')}\phi(f),\qquad\hat\phi_+(\epsilon'):=\max_{f\in\hat{\mathcal R}(\epsilon')}\phi(f).
+> $$
 > If **Assumption 2 holds for all $f\in\mathcal R(\epsilon)$**, then
-> $$\mathbb P\Big(\{\phi(f):f\in\mathcal R(\epsilon)\}\subseteq\big[\hat\phi_-(\epsilon'),\hat\phi_+(\epsilon')\big]\Big)\ge1-\delta.$$
+> $$
+> \mathbb P\Big(\{\phi(f):f\in\mathcal R(\epsilon)\}\subseteq\big[\hat\phi_-(\epsilon'),\hat\phi_+(\epsilon')\big]\Big)\ge1-\delta.
+> $$
 > The CI has a rigorous coverage rate *and* a coherent in-sample reading: it is the range of $\phi$ over models whose empirical loss is not much above that of $f_{\text{ref}}$.
 >
 > **Examples of $\phi$:** for $f_\beta(x)=x'\beta$, $\phi(f_\beta)=\|\beta\|_2^2$ or $\phi(f_\beta)=f_\beta(x_{\text{new}})$, the risk assigned to a given covariate profile.
@@ -79,8 +83,12 @@ Proposition 7 assumes $\phi(f)$ is known exactly once $f$ is known. That fails f
 > - Let $\phi(f_{(\gamma,\psi)})=\gamma$.
 >
 > **Result.** The $(1-\delta)$ profile-likelihood interval is
-> $$\mathrm{PLI}(\delta)=\Big\{\gamma:\log\mathcal L(\mathbf Z;\hat\theta)-\log\mathcal L(\mathbf Z;\hat\theta_\gamma)\le\tfrac{\chi_{1,1-\delta}}2\Big\},\qquad \hat\theta_\gamma=\arg\max_{\{\theta:\phi(f_\theta)=\gamma\}}\mathcal L(\mathbf Z;\theta)$$
-> $$=\Big\{\gamma:\exists\hat\theta_\gamma,\ \phi(f_{\hat\theta_\gamma})=\gamma,\ f_{\hat\theta_\gamma}\in\hat{\mathcal R}\big(\tfrac{\chi_{1,1-\delta}}{2n},f_{\hat\theta},\mathcal F\big)\Big\}.\qquad(A.5)$$
+> $$
+> \mathrm{PLI}(\delta)=\Big\{\gamma:\log\mathcal L(\mathbf Z;\hat\theta)-\log\mathcal L(\mathbf Z;\hat\theta_\gamma)\le\tfrac{\chi_{1,1-\delta}}2\Big\},\qquad \hat\theta_\gamma=\arg\max_{\{\theta:\phi(f_\theta)=\gamma\}}\mathcal L(\mathbf Z;\theta)
+> $$
+> $$
+> =\Big\{\gamma:\exists\hat\theta_\gamma,\ \phi(f_{\hat\theta_\gamma})=\gamma,\ f_{\hat\theta_\gamma}\in\hat{\mathcal R}\big(\tfrac{\chi_{1,1-\delta}}{2n},f_{\hat\theta},\mathcal F\big)\Big\}.\qquad(A.5)
+> $$
 > Here $\chi_{1,1-\delta}$ is the $1-\delta$ quantile of $\chi^2_1$. If $\mathrm{PLI}$ is a contiguous interval, it equals $[\hat\phi_-(\chi_{1,1-\delta}/2n),\hat\phi_+(\chi_{1,1-\delta}/2n)]$, an empirical Rashomon set with $f_{\text{ref}}=\hat\theta$.
 ^thm-pli
 

@@ -36,32 +36,52 @@ A Markov chain plus local observations lets inference factorise into *local* mes
 ### Markov chain and message passing
 > [!definition] Markov chain (Def. 5.1)
 > A set of latent states $X=[x_t]_{t=0,\dots,T}$ with joint density $p(X)$ is a **Markov chain** if each state is conditionally independent of all earlier ones given its direct precursor:
-> $$ p(x_t\mid x_0,\dots,x_{t-1})=p(x_t\mid x_{t-1}). \tag{5.1} $$
+> $$
+> p(x_t\mid x_0,\dots,x_{t-1})=p(x_t\mid x_{t-1}). \tag{5.1}
+> $$
 > Observations depend only on the local state: $p(y_t\mid X)=p(y_t\mid x_t)$. These two structural restrictions make inference on the latent states linear in $T$.
 ^def-markov-chain
 
 Recursive prediction follows from marginalising the chain:
-$$ \textbf{Predict:}\quad p(x_t\mid y_{0:t-1})=\int p(x_t\mid x_{t-1})\,p(x_{t-1}\mid y_{0:t-1})\,\mathrm{d}x_{t-1} \tag{5.2} $$
+$$
+\textbf{Predict:}\quad p(x_t\mid y_{0:t-1})=\int p(x_t\mid x_{t-1})\,p(x_{t-1}\mid y_{0:t-1})\,\mathrm{d}x_{t-1} \tag{5.2}
+$$
 (the **Chapman–Kolmogorov** equation), and updating by Bayes' theorem:
-$$ \textbf{Update:}\quad p(x_t\mid y_{0:t})=\frac{p(y_t\mid x_t)\,p(x_t\mid y_{0:t-1})}{\int p(y_t\mid x_t)\,p(x_t\mid y_{0:t-1})\,\mathrm{d}x_t}. \tag{5.3} $$
+$$
+\textbf{Update:}\quad p(x_t\mid y_{0:t})=\frac{p(y_t\mid x_t)\,p(x_t\mid y_{0:t-1})}{\int p(y_t\mid x_t)\,p(x_t\mid y_{0:t-1})\,\mathrm{d}x_t}. \tag{5.3}
+$$
 The forward pass ("filtering") produces $p(x_t\mid y_{0:t})$; a backward pass ("smoothing") then computes the full marginals $p(x_t\mid y)$ conditioned on *all* data via
-$$ p(x_t\mid y)=p(x_t\mid y_{0:t})\int p(x_{t+1}\mid x_t)\,\frac{p(x_{t+1}\mid y)}{p(x_{t+1}\mid y_{0:t})}\,\mathrm{d}x_{t+1}. \tag{5.7} $$
+$$
+p(x_t\mid y)=p(x_t\mid y_{0:t})\int p(x_{t+1}\mid x_t)\,\frac{p(x_{t+1}\mid y)}{p(x_{t+1}\mid y_{0:t})}\,\mathrm{d}x_{t+1}. \tag{5.7}
+$$
 
 ### Linear-Gaussian state-space model
 > [!definition] Linear (time-invariant) Gaussian state-space model
-> $$ p(x_0)=\mathcal{N}(x_0;m_0,P_0),\quad p(x_{t+1}\mid x_t)=\mathcal{N}(x_{t+1};A_t x_t,Q_t),\quad p(y_t\mid x_t)=\mathcal{N}(y_t;H_t x_t,R_t). \tag{5.8-5.9} $$
+> $$
+> p(x_0)=\mathcal{N}(x_0;m_0,P_0),\quad p(x_{t+1}\mid x_t)=\mathcal{N}(x_{t+1};A_t x_t,Q_t),\quad p(y_t\mid x_t)=\mathcal{N}(y_t;H_t x_t,R_t). \tag{5.8-5.9}
+> $$
 > Equivalently, dynamic model $x_{t+1}=A_t x_t+\xi_t$, $\xi_t\sim\mathcal{N}(0,Q_t)$, and measurement model $y_t=H_t x_t+\zeta_t$, $\zeta_t\sim\mathcal{N}(0,R_t)$. Here $A_t$ = transition matrix, $H_t$ = measurement/observation matrix, $Q_t$ = process-noise covariance, $R_t$ = observation-noise covariance (all from the discretised SDE, see [[Gauss-Markov Processes and SDEs]]). If the parameters are time-invariant ($A,Q,H,R$), the system is **linear time-invariant (LTI)**.
 ^def-lg-statespace
 
 ### The Kalman filter (predict/update)
 > [!theorem] Kálmán filter — one step
 > Under the linear-Gaussian model, predictive and updated marginals stay Gaussian. **Predict** (Chapman–Kolmogorov becomes):
-> $$ p(x_{t+1}\mid y_{0:t})=\mathcal{N}(x_{t+1};m^-_{t+1},P^-_{t+1}),\quad m^-_{t+1}=A_t m_t,\quad P^-_{t+1}=A_t P_t A_t^\top+Q_t. \tag{5.10-5.11} $$
+> $$
+> p(x_{t+1}\mid y_{0:t})=\mathcal{N}(x_{t+1};m^-_{t+1},P^-_{t+1}),\quad m^-_{t+1}=A_t m_t,\quad P^-_{t+1}=A_t P_t A_t^\top+Q_t. \tag{5.10-5.11}
+> $$
 > **Update** (given the new observation $y_t$), $p(x_t\mid y_{0:t})=\mathcal{N}(x_t;m_t,P_t)$ with
-> $$ z_t := y_t-H_t m^-_t \quad(\text{innovation residual}), $$
-> $$ S_t := H_t P^-_t H_t^\top + R_t \quad(\text{innovation covariance}), $$
-> $$ K_t := P^-_t H_t^\top S_t^{-1} \quad(\text{Kálmán gain}), $$
-> $$ m_t = m^-_t + K_t z_t,\qquad P_t = (I-K_t H_t)P^-_t. \tag{5.12-5.13} $$
+> $$
+> z_t := y_t-H_t m^-_t \quad(\text{innovation residual}),
+> $$
+> $$
+> S_t := H_t P^-_t H_t^\top + R_t \quad(\text{innovation covariance}),
+> $$
+> $$
+> K_t := P^-_t H_t^\top S_t^{-1} \quad(\text{Kálmán gain}),
+> $$
+> $$
+> m_t = m^-_t + K_t z_t,\qquad P_t = (I-K_t H_t)P^-_t. \tag{5.12-5.13}
+> $$
 ^thm-kalman-filter
 
 For latent dimension $L$ and observation dimension $V$, one filter step costs $\mathcal{O}(L^3+V^3)$ (matrix products in the predict, inversion of $S_t$ in the update); across $N$ steps the total is $\mathcal{O}(N(L^3+V^3))$ — **linear in time $N$**, with constant memory (Algorithm 5.3, `Predict`).
@@ -69,8 +89,12 @@ For latent dimension $L$ and observation dimension $V$, one filter step costs $\
 ### The RTS smoother (backward pass)
 > [!theorem] Rauch–Tung–Striebel smoother — one step
 > The full posterior marginals $p(x_t\mid y)=\mathcal{N}(x_t;m^s_t,P^s_t)$ (conditioned on all past *and future* data) are computed by a backward recursion from $t=T-1$ down to $0$, using the filtering outputs $(m_t,P_t)$ and the next step's predictive $(m^-_{t+1},P^-_{t+1})$ and smoothed $(m^s_{t+1},P^s_{t+1})$:
-> $$ G_t := P_t A_t^\top (P^-_{t+1})^{-1} \quad(\text{smoother gain}), $$
-> $$ m^s_t = m_t + G_t\,(m^s_{t+1}-m^-_{t+1}),\qquad P^s_t = P_t + G_t\,(P^s_{t+1}-P^-_{t+1})\,G_t^\top. \tag{5.15} $$
+> $$
+> G_t := P_t A_t^\top (P^-_{t+1})^{-1} \quad(\text{smoother gain}),
+> $$
+> $$
+> m^s_t = m_t + G_t\,(m^s_{t+1}-m^-_{t+1}),\qquad P^s_t = P_t + G_t\,(P^s_{t+1}-P^-_{t+1})\,G_t^\top. \tag{5.15}
+> $$
 > The smoother, touching no observations directly, costs $\mathcal{O}(L^3)$ per step.
 ^thm-rts-smoother
 

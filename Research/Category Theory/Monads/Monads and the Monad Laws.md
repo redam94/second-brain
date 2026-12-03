@@ -46,11 +46,15 @@ The abstract definition is simple to state but it is the engine of the whole cha
 > so that the following diagrams commute in the functor category $\mathsf{C}^\mathsf{C}$:
 >
 > **Associativity.**
-> $$T^3 \xrightarrow{\;T\mu\;} T^2, \qquad \mu T\big\downarrow \quad \big\downarrow\mu, \qquad T^2 \xrightarrow{\;\mu\;} T$$
+> $$
+> T^3 \xrightarrow{\;T\mu\;} T^2, \qquad \mu T\big\downarrow \quad \big\downarrow\mu, \qquad T^2 \xrightarrow{\;\mu\;} T
+> $$
 > i.e. $\quad \mu \cdot T\mu \;=\; \mu \cdot \mu T \colon T^3 \Rightarrow T.$
 >
 > **Unit (left and right).** With $\eta T, T\eta\colon T \Rightarrow T^2$ flanking $\mu\colon T^2\Rightarrow T$ and identities on the diagonals:
-> $$\mu \cdot \eta T \;=\; \mathrm{id}_T \;=\; \mu \cdot T\eta \colon T \Rightarrow T.$$
+> $$
+> \mu \cdot \eta T \;=\; \mathrm{id}_T \;=\; \mu \cdot T\eta \colon T \Rightarrow T.
+> $$
 >
 > Here $T\mu, \mu T$ etc. are *whiskered* composites of $\mu$ with $T$. ^def-monad
 
@@ -69,7 +73,9 @@ These are the canonical monads on $\mathsf{Set}$ (Examples 5.1.4–5.1.5); each 
 
 > [!example] The free-monoid / list monad (Example 5.1.4(ii))
 > Induced by the free $\dashv$ forgetful adjunction between monoids and sets. The endofunctor is
-> $$TA \;:=\; \coprod_{n\ge 0} A^n,$$
+> $$
+> TA \;:=\; \coprod_{n\ge 0} A^n,
+> $$
 > the set of finite **lists** of elements of $A$ (hence "list monad" in CS). The unit $\eta_A\colon A\to TA$ sends $a$ to the singleton list $[a]$ (the evident coproduct inclusion). The multiplication $\mu_A\colon T^2A\to TA$ is **concatenation**: it flattens a list of lists into a single list. ^ex-list
 
 > [!example] The maybe monad (Example 5.1.4(i))

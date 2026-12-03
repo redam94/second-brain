@@ -411,7 +411,9 @@ aliases:
 > "For the $d$-dimensional unit normal with symmetric jumping kernel
 > $\theta^* | \theta^{t-1} \sim \text{MVN}(\theta^{t-1}, \sigma_{\text{jump}}^2 I_d)$, the kernel that
 > maximizes Metropolis efficiency has
-> $$\sigma_{\text{jump}} \approx 2.4/\sqrt{d}$$
+> $$
+> \sigma_{\text{jump}} \approx 2.4/\sqrt{d}
+> $$
 > **and it has an efficiency of approximately $0.33/d$, implying that roughly $3d$ iterations of the chain
 > are required to get the equivalent of one new independent draw**" (Gelman, Roberts, and Gilks 1996).
 >

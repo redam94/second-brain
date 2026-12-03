@@ -4,12 +4,12 @@ tags:
   - source/ingested
   - topic/advanced-mcmc
   - type/concept
-  - doc/concept
+  - doc/concept-note
 source: "concept note, no raw source"
 source_location: "Concept note, no raw source (Kim, Shephard and Chib 1998 as used in Hoffman 2021 eq. 16 and Hoffman 2022 Table 1; Betancourt and Girolami 2015; Yao et al. 2018; Zhang et al. 2022)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Advanced MCMC and Latent Discrete Models/Concept Notes - Discrete Latents and Inference Frontier"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Betancourt 2015 - Hierarchical Geometry and the Funnel]]"
   - "[[Hoffman 2021 - Experiments - ESS per Gradient and GPU Throughput]]"

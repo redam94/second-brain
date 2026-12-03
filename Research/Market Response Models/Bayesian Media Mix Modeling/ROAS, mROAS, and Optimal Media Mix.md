@@ -56,13 +56,17 @@ ROAS and mROAS can be computed overall or per channel; per-channel is what guide
 
 > [!definition] ROAS (return on ad spend)
 > Let $\hat Y_t^m(\cdot;\Phi)$ be predicted sales as a function of channel $m$'s spend (sum of the non-noise terms in the model; apply the inverse transform if $y$ was log-sales). With historical spend $x_{t,m}$ and counterfactual spend $\tilde x_{t,m}$ (channel $m$ set to zero during the change period):
-> $$ \text{ROAS}_m = \frac{\sum_{t_0 \le t \le t_1 + L - 1}\big[\hat Y_t^m(x_{t-L+1,m},\dots,x_{t,m};\Phi) - \hat Y_t^m(\tilde x_{t-L+1,m},\dots,\tilde x_{t,m};\Phi)\big]}{\sum_{t_0 \le t \le t_1} x_{t,m}}. $$
+> $$
+> \text{ROAS}_m = \frac{\sum_{t_0 \le t \le t_1 + L - 1}\big[\hat Y_t^m(x_{t-L+1,m},\dots,x_{t,m};\Phi) - \hat Y_t^m(\tilde x_{t-L+1,m},\dots,\tilde x_{t,m};\Phi)\big]}{\sum_{t_0 \le t \le t_1} x_{t,m}}.
+> $$
 > The numerator sums the sales difference over **both the change period and the post-change period** (up to $t_1 + L - 1$) to capture carryover. Because effects are additive, $\text{ROAS}_m$ depends only on channel $m$. (Eq. 10)
 ^roas-eq
 
 > [!definition] mROAS (marginal ROAS)
 > The additional revenue from a one-unit (here, +1%) increase in spend — the derivative of cumulative predicted sales w.r.t. cumulative spend. With $\bar x_{t,m}$ = historical spend increased by 1% during the change period:
-> $$ \text{mROAS}_m = \frac{\sum_{t_0 \le t \le t_1 + L - 1}\big[\hat Y_t^m(\bar x_{t-L+1,m},\dots;\Phi) - \hat Y_t^m(x_{t-L+1,m},\dots;\Phi)\big]}{0.01 \times \sum_{t_0 \le t \le t_1} x_{t,m}}. $$
+> $$
+> \text{mROAS}_m = \frac{\sum_{t_0 \le t \le t_1 + L - 1}\big[\hat Y_t^m(\bar x_{t-L+1,m},\dots;\Phi) - \hat Y_t^m(x_{t-L+1,m},\dots;\Phi)\big]}{0.01 \times \sum_{t_0 \le t \le t_1} x_{t,m}}.
+> $$
 > Computed analytically for tractable models or numerically by a small perturbation. (Eq. 11)
 >
 > **The way the perturbation is spread matters.** The paper notes (p. 9) that how the small spend increase is distributed across the change period changes the computed mROAS. Adding 1% to every week (a multiplicative change) gives a different number than adding the same total to a few weeks, because the Hill curve is evaluated at different adstocked levels. The authors call the multiplicative 1% change "a simple way", not the only valid one. Report the perturbation scheme with any mROAS.
@@ -76,7 +80,9 @@ ROAS and mROAS can be computed overall or per channel; per-channel is what guide
 
 > [!definition] Optimal media mix under a budget constraint
 > With total change-period budget $\mathcal{C}$, the optimal mix $\mathbf{X}^o = \{x^o_{t,m}\}$ solves
-> $$ \max \ \sum_{t_0 \le t \le t_1+L-1} \hat Y_t(\,\cdot;\Phi) \quad \text{s.t.} \quad \sum_{t_0\le t\le t_1}\sum_m x_{t,m} = \mathcal{C}. \tag{12-13}$$
+> $$
+> \max \ \sum_{t_0 \le t \le t_1+L-1} \hat Y_t(\,\cdot;\Phi) \quad \text{s.t.} \quad \sum_{t_0\le t\le t_1}\sum_m x_{t,m} = \mathcal{C}. \tag{12-13}
+> $$
 > The objective includes post-change sales (carryover). Solved by constrained optimization (e.g. Lagrange multipliers). To cut free parameters, fix the **flight pattern** (e.g. constant weekly spend $x_{t,m}=c_m/(t_1-t_0+1)$), reducing the constraint to $\sum_m c_m = \mathcal{C}$ (Eq. 14). With a fixed flight pattern the problem has only **$M$ free parameters** (one total per channel), instead of $M\times(t_1-t_0+1)$ weekly values. Other flight patterns are possible, e.g. a **multiplicative change to historical spend** (scale each channel's historical weekly series by a factor, which keeps its within-period shape). Two Bayesian routes: (A) optimize the *average* predicted sales across all $J$ posterior samples (Eq. 15) — gives one **stable** optimal mix; (B) optimize each sample separately (Eq. 16) — gives a **posterior distribution** of the optimal mix that reveals its uncertainty. The paper's examples optimise only two channels (simulated Media 1 vs 2; TV vs magazines), but it states that **both approaches apply to media mixes with more than two channels** (p. 10).
 ^optimal-mix
 

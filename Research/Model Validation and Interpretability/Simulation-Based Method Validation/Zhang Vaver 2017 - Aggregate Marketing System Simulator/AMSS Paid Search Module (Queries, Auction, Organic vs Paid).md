@@ -77,7 +77,9 @@ segmentations before and after.
 > 4. **Auction: CPC and maximum share of voice.** The competitive landscape is summarised by a bid range
 >    $[\eta^{(m)}_t,\eta^{(M)}_t]$. Below $\eta^{(m)}_t$ the advertiser loses every auction. At or above $\eta^{(M)}_t$
 >    it wins every auction.
->    $$c_t=\eta^{(m)}_t\vee c^*_t\wedge\eta^{(M)}_t,\qquad p^{(u)}_t=0\vee\frac{c^*_t-\eta^{(m)}_t}{\eta^{(M)}_t-\eta^{(m)}_t}\wedge1 .$$
+>    $$
+>    c_t=\eta^{(m)}_t\vee c^*_t\wedge\eta^{(M)}_t,\qquad p^{(u)}_t=0\vee\frac{c^*_t-\eta^{(m)}_t}{\eta^{(M)}_t-\eta^{(m)}_t}\wedge1 .
+>    $$
 >    $\vee$ is max and $\wedge$ is min. Maximum SOV is "the fraction of search queries matching the keyword list whose
 >    auctions the advertiser can win at the current bid" (footnote 6). The realised SOV can be lower when the cap binds.
 >    For branded campaigns, which win cheaply thanks to quality-score relevance, set a low $[\eta^{(m)},\eta^{(M)}]$.
@@ -114,7 +116,9 @@ segmentations before and after.
 > [[AMSS Traditional Media Module (Reach, Frequency, Hill Effect)]]: the moments of the number not reached, with
 > mean $\mu_1$ and variance $\mu_2-\mu_1^2$. Exposure types are disjoint: **(a)** organic only, $n^{(w)}-n^{(u)}$; **(b)** paid
 > impression without a click, $n^{(u)}-n^{(v)}$; **(c)** paid click, $n^{(v)}$. The effect size is
-> $$e_{t,s}=\psi^{(k)}_w\frac{n^{(w)}_{t,s}-n^{(u)}_{t,s}}{a_{t,k,s}}+\psi^{(k)}_u\frac{n^{(u)}_{t,s}-n^{(v)}_{t,s}}{a_{t,k,s}}+\psi^{(k)}_v\frac{n^{(v)}_{t,s}}{a_{t,k,s}} .$$
+> $$
+> e_{t,s}=\psi^{(k)}_w\frac{n^{(w)}_{t,s}-n^{(u)}_{t,s}}{a_{t,k,s}}+\psi^{(k)}_u\frac{n^{(u)}_{t,s}-n^{(v)}_{t,s}}{a_{t,k,s}}+\psi^{(k)}_v\frac{n^{(v)}_{t,s}}{a_{t,k,s}} .
+> $$
 > Search uses **no frequency curve**: a person "will feel the full effect of any search volume at a frequency of 1."
 > Usually $\psi_v=1$. The maximal matrix $\mathcal Q^{(k)}$ is built from per-dimension $\mathcal Q^{(k,l)}$ exactly as
 > in the traditional module.
@@ -152,7 +156,9 @@ Counterfactuals must be set on the budget or the campaign settings. See
 > **Settings.** Spend cap and keyword list are fixed and spend is **uncapped**. The bid rises linearly with budget from
 > 0.8 at budget 0. The search budget is larger each year to create variation.
 > **Effect** on activity only:
-> $$\mathcal Q^{(search,3)}=\begin{pmatrix}0.05&0.95&0\\0&0.85&0.15\\0&0&1\end{pmatrix},\qquad\psi^{search}=(0.0,\ 0.1,\ 1.0).$$
+> $$
+> \mathcal Q^{(search,3)}=\begin{pmatrix}0.05&0.95&0\\0&0.85&0.15\\0&0&1\end{pmatrix},\qquad\psi^{search}=(0.0,\ 0.1,\ 1.0).
+> $$
 > **Solution.** A click moves an inactive person to exploratory with probability $1.0\times0.95=95\%$, and an
 > exploratory person to purchase with probability $1.0\times0.15=15\%$. An impression without a click gives 9.5% and
 > 1.5%. Organic-only exposure gives 0%.

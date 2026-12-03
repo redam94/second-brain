@@ -47,26 +47,32 @@ Transportability, introduced in ref. 45 (the 2014 paper reviewed in [[Pearl Bare
 
 $X$ treatment, $Y$ outcome, $Z$ age; $S\to Z$ and no $S\to Y$.
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 Q&=P(y\mid do(x),S=s^*)\\
 &=\sum_z P(y\mid do(x),S=s^*,z)\,P(z\mid S=s^*,do(x))\\
 &=\sum_z P(y\mid do(x),z)\,P(z\mid S=s^*,do(x))\\
 &=\sum_z P(y\mid do(x),z)\,P(z\mid S=s^*)\\
 &=\sum_z P(y\mid do(x),z)\,P^*(z)
-\end{aligned}\qquad[15]$$
+\end{aligned}\qquad[15]
+$$
 
 Justification (paper): the first line conditions on $Z$; the second uses the independence $(S\perp Y\mid Z)_{G_{\overline X}}$, called **S-admissibility**, "the graphical mirror of S-ignorability"; the third is Rule 3 of the do-calculus ($Z$ is a pretreatment variable not affected by $do(x)$); the last is the definition of the $S$-node. Equation 15 is a **transport formula**: the first factor is estimable from $\pi$, the second from $\pi^*$.
 
 ### Fig. 5B: language as proxy for unmeasured age (Eq. 16)
 
 $Z$ = language skills, a proxy for unmeasured age; populations differ in how $Z$ depends on age, with the same age distribution. A simple derivation (ref 45) gives the **different** equation
-$$Q=P(y\mid do(x)),\qquad[16]$$
+$$
+Q=P(y\mid do(x)),\qquad[16]
+$$
 i.e. direct transport with no reweighting.
 
 ### Fig. 5C: post-treatment biomarker (Eq. 17)
 
 $Z$ is a post-treatment biomarker and populations differ in how $Z$ depends on $X$:
-$$Q=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad[17]$$
+$$
+Q=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad[17]
+$$
 To estimate the effect in $\pi^*$, estimate the $z$-specific effect in $\pi$ and average over $z$ weighted by $P^*(z\mid x)$ estimated at $\pi^*$ rather than the traditional $P^*(z)$.
 
 ### Fig. 5D: not transportable

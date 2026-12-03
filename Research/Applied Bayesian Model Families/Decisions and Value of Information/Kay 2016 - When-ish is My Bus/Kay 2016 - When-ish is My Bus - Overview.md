@@ -65,4 +65,4 @@ Dotplot-20 with a 3-of-20 rule ("we are willing to miss the bus 3/20 times") giv
 - Base: [[Posterior Predictive Checking]] for predictive distributions.
 
 ## See Also
-- [[Kay 2016 - When-ish is My Bus/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Kay 2016 - When-ish is My Bus/_Index|Index for this source]]

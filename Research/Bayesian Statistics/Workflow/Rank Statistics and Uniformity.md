@@ -35,12 +35,16 @@ Cook, Gelman & Rubin (2006) tested an empirical *CDF* value, which is continuous
 ## Main Content
 
 Consider one iteration of the generative-then-fit process:
-$$\tilde\theta \sim \pi(\theta), \qquad \tilde y \sim \pi(y \mid \tilde\theta), \qquad \{\theta_1,\dots,\theta_L\} \sim \pi(\theta \mid \tilde y). \tag{2}$$
+$$
+\tilde\theta \sim \pi(\theta), \qquad \tilde y \sim \pi(y \mid \tilde\theta), \qquad \{\theta_1,\dots,\theta_L\} \sim \pi(\theta \mid \tilde y). \tag{2}
+$$
 By the self-consistency identity (see [[Data-Averaged Posterior Self-Consistency]]), the prior draw $\tilde\theta$ and an *exact* posterior sample are distributed according to the same distribution.
 
 > [!definition] Rank statistic (Eq. 4.1)
 > For any one-dimensional random variable / test function $f:\Theta \to \mathbb{R}$, the **rank statistic** of the prior draw relative to the posterior sample is the number of posterior values whose $f$-image falls below the prior draw's:
-> $$r\big(\{f(\theta_1),\dots,f(\theta_L)\},\, f(\tilde\theta)\big) = \sum_{l=1}^{L} \mathbb{I}\big[f(\theta_l) < f(\tilde\theta)\big] \;\in\; \{0,1,\dots,L\}.$$
+> $$
+> r\big(\{f(\theta_1),\dots,f(\theta_L)\},\, f(\tilde\theta)\big) = \sum_{l=1}^{L} \mathbb{I}\big[f(\theta_l) < f(\tilde\theta)\big] \;\in\; \{0,1,\dots,L\}.
+> $$
 > Here $L$ is the number of posterior draws, $\theta_l$ the $l$-th posterior draw, $\tilde\theta$ the prior draw (ground truth), and $\mathbb{I}[\cdot]$ the indicator. There are $L+1$ possible rank values (the prior draw can fall in any of the $L+1$ gaps among the $L$ ordered posterior values).
 > ^def-rank
 
@@ -50,7 +54,9 @@ By the self-consistency identity (see [[Data-Averaged Posterior Self-Consistency
 > ^thm-uniformity
 
 **Proof sketch (Appendix B).** Relabel the posterior draws so $f_1 \le f_2 \le \dots \le f_L$ (with $f_l = f(\theta_l)$, $\tilde f = f(\tilde\theta)$). Writing the PMF of the rank via the multinomial/order-statistic combinatorial factor $\tfrac{L!}{r!(L-r)!}$ and the events $\{f_l < \tilde f\}^r$, $\{f_l \ge \tilde f\}^{L-r}$, one uses that conditioning on $\tilde y$ makes the posterior draws independent of the conditioning configuration, $\pi(f_l \mid f, y) = \pi(f_l \mid y)$, and crucially that **the model used to simulate the data is the same as the one used to fit it**, so $\pi(f_l \mid y) = \pi(f \mid y)$ (the posterior draw and the prior draw share a distribution given $y$). Substituting the probability-integral change of variables $u(y) = \int_{-\infty}^{f} \mathrm{d}f'\,\pi(f'\mid y)$ collapses the inner integral to $\int_0^1 u^r (1-u)^{L-r}\,\mathrm{d}u = \tfrac{r!(L-r)!}{(L+1)!}$ (a Beta integral). The combinatorial prefactor cancels it, leaving
-$$\pi(r) = \frac{1}{L+1}\int \mathrm{d}y\,\pi(y) = \frac{1}{L+1},$$
+$$
+\pi(r) = \frac{1}{L+1}\int \mathrm{d}y\,\pi(y) = \frac{1}{L+1},
+$$
 uniform over the $L+1$ ranks. $\square$
 
 **Why ranks, not CDF values.** The rank is integer-valued by construction, so the uniform distribution is *discrete uniform* on $\{0,\dots,L\}$ — exact and finite-sample, with no $\Phi^{-1}$-at-0-or-1 boundary problem and no continuity correction (contrast Cook, Gelman & Rubin 2006 / Blom 1958).

@@ -35,7 +35,9 @@ When $\theta$ is high-dimensional, learning a good amortized *posterior* $q_p(\t
 ## Main Content
 
 > [!definition] Definition: Variational marginal estimator (Foster 2019, Eq. 9)
-> $$\mathrm{EIG}(d)\le \mathcal{U}_{\text{marg}}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{p(y\mid\theta,d)}{q_m(y\mid d)}\right] \approx \hat\mu_{\text{marg}}(d) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_n,d)}{q_m(y_n\mid d)},$$
+> $$
+> \mathrm{EIG}(d)\le \mathcal{U}_{\text{marg}}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{p(y\mid\theta,d)}{q_m(y\mid d)}\right] \approx \hat\mu_{\text{marg}}(d) := \frac1N\sum_{n=1}^N \log\frac{p(y_n\mid\theta_n,d)}{q_m(y_n\mid d)},
+> $$
 > with $y_n,\theta_n\overset{\text{i.i.d.}}{\sim} p(y,\theta\mid d)$. Train $q_m(y\mid d,\phi)$ by stochastic gradient descent to **minimize** $\mathcal{U}_{\text{marg}}$.
 ^def-mu-marg
 

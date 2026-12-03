@@ -46,7 +46,9 @@ The paper's statistical argument rests on a deliberately minimal economic model 
 > - $\beta(c)$: per-person sales effect, a **continuous concave** function of $c$. Consumer heterogeneity can be added as a mean-zero multiplicative parameter on $\beta$ and integrated out, leaving a representative consumer.
 > - $m$: gross margin. Gross profit per person is $\beta(c)\,m$; net profit is $\beta(c)\,m-c$.
 > - Return on investment:
-> $$\text{ROI}(c)=\frac{\beta(c)\,m-c}{c}.$$
+> $$
+> \text{ROI}(c)=\frac{\beta(c)\,m-c}{c}.
+> $$
 ^def-lr-roi
 
 Footnote 7 justifies concavity with evidence from Lewis (2010) and Sahni (2013) and notes it could be weakened to "concave in the region of current spending", i.e. returns are neither infinite nor locally convex. See [[Shape (Saturation) Effects]] for the MMM analogue.
@@ -74,9 +76,13 @@ The natural design to trace $\beta(c)$ is a multi-cell experiment with exogenous
 
 > [!theorem] Marginal profit and the variance of marginal ROI (§III.D, p. 1966, fn. 22)
 > For two spend levels $0<c_1<c_2$, the marginal profit of moving from $c_1$ to $c_2$ is
-> $$\big(\beta(c_2)m-c_2\big)-\big(\beta(c_1)m-c_1\big)=m\big(\beta(c_2)-\beta(c_1)\big)-(c_2-c_1).$$
+> $$
+> \big(\beta(c_2)m-c_2\big)-\big(\beta(c_1)m-c_1\big)=m\big(\beta(c_2)-\beta(c_1)\big)-(c_2-c_1).
+> $$
 > With $\Delta c=c_2-c_1$ acting as the effective cost per exposed user,
-> $$\operatorname{Var}\big(\text{ROI}(\Delta c)\big)=\left(\frac{m}{\Delta c}\right)^{2}\operatorname{Var}\big(\hat\beta(c_2)-\hat\beta(c_1)\big).$$
+> $$
+> \operatorname{Var}\big(\text{ROI}(\Delta c)\big)=\left(\frac{m}{\Delta c}\right)^{2}\operatorname{Var}\big(\hat\beta(c_2)-\hat\beta(c_1)\big).
+> $$
 ^thm-lr-marginal-roi-variance
 
 Two things make this hard:

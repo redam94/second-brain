@@ -8,7 +8,7 @@ tags:
   - topic/silicon-samples
 date_ingested: 2026-09-18
 folder: "Agent-Based Modeling/LLM-Powered Agents"
-parent: "[[Agent-Based Modeling/_Index|Agent-Based Modeling]]"
+parent: "[[Research/Agent-Based Modeling/_Index|Agent-Based Modeling]]"
 ---
 
 # LLM-Powered Agents - Index

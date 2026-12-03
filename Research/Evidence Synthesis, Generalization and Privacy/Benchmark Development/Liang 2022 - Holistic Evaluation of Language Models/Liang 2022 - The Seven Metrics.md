@@ -54,7 +54,9 @@ An umbrella term for the standard accuracy-like metric of each scenario, average
 
 > [!definition] NDCG@K
 > With graded relevance $g_i\in\{0,1,2,3\}$ of the document at rank $i$,
-> $$\mathrm{DCG@K}=\sum_{i=1}^{K}\frac{g_i}{\log_2(i+1)},\qquad \mathrm{NDCG@K}=\frac{\mathrm{DCG@K}}{\mathrm{IDCG@K}},$$
+> $$
+> \mathrm{DCG@K}=\sum_{i=1}^{K}\frac{g_i}{\log_2(i+1)},\qquad \mathrm{NDCG@K}=\frac{\mathrm{DCG@K}}{\mathrm{IDCG@K}},
+> $$
 > where IDCG@K is the DCG@K of the ideal ordering (sorted by relevance grade descending). ^def-ndcg
 
 ### 2. Calibration and uncertainty (Sec. 4.4, App. C.2)
@@ -62,17 +64,23 @@ An umbrella term for the standard accuracy-like metric of each scenario, average
 Setting: classification with $k$ labels. True label $y\in[k]$, predicted probability vector $p$ with $\sum_j p_j=1$, predicted label $\hat y=\arg\max_j p_j$, top probability $p^{\max}=\max_j p_j$.
 
 > [!definition] Expected calibration error (population)
-> $$\mathrm{ECE}=\mathbb{E}\Big|\,p^{\max}-\Pr\big(y=\hat y\mid p^{\max}\big)\Big|.$$
+> $$
+> \mathrm{ECE}=\mathbb{E}\Big|\,p^{\max}-\Pr\big(y=\hat y\mid p^{\max}\big)\Big|.
+> $$
 > (The paper writes the expectation of the absolute difference between the model's top probability and the probability that it is correct given that top probability.) ^def-ece
 
 > [!definition] Finite-sample ECE with uniform-mass bins
 > Sort the $n$ examples by $p^{\max}$ and partition into $m$ bins of equal size $n_i$ (sizes differ by at most 1; "uniform-mass" bins, Kumar et al. 2019; default $m=10$). With $\hat p_i$ the mean top probability in bin $i$ and $\hat a_i$ the accuracy in bin $i$,
-> $$\widehat{\mathrm{ECE}}_m=\sum_{i=1}^{m}\frac{n_i}{n}\,\big|\hat p_i-\hat a_i\big|.$$
+> $$
+> \widehat{\mathrm{ECE}}_m=\sum_{i=1}^{m}\frac{n_i}{n}\,\big|\hat p_i-\hat a_i\big|.
+> $$
 > ^def-ece-binned
 
 > [!definition] Selective classification
 > Coverage at threshold $t$: $c(t)=\Pr(p^{\max}\ge t)$. Selective accuracy: $a(t)=\Pr(y=\hat y\mid p^{\max}\ge t)$ (defined when $c(t)>0$). The **selective coverage-accuracy area** (SCAA) is the area under the curve of $a$ against $c$:
-> $$\mathrm{SCAA}=\int a(t)\,dc(t).$$
+> $$
+> \mathrm{SCAA}=\int a(t)\,dc(t).
+> $$
 > **acc@10%** is $a(t')$ at the threshold $t'$ with $c(t')=0.1$: accuracy on the 10% of examples the model is most confident about. Finite-sample: with data sorted by decreasing $p^{\max}$, $a_r$ is the accuracy of the $r$ most confident examples, $\widehat{\text{acc}}@C\%=a_{\lfloor nC/100\rfloor}$ and $\widehat{\mathrm{SCAA}}=\frac1n\sum_{r=1}^{n}a_r$. ^def-selective-classification
 
 Selective classification captures something different from calibration: many models can rank which examples are hard even when raw probabilities are off. Figure 17 worked example (2 bins for illustration): bin means 0.15 and 0.85, giving ECE $=\tfrac48(0.35)+\tfrac48(0.1)=0.225$.
@@ -83,7 +91,9 @@ Local robustness only (distribution shift needs subpopulation annotations and kn
 
 > [!definition] Worst-case robustness
 > Let $m(\text{model}(x),y)$ be the scenario's basic metric, and $T_1,\dots,T_k$ transformations (including the identity). Then
-> $$\mathrm{Accuracy}=\frac1n\sum_{i}m(\text{model}(x_i),y_i),\qquad \mathrm{Robustness}=\frac1n\sum_{i}\min_{j}\,m\big(\text{model}(T_j(x_i)),y_i\big).$$
+> $$
+> \mathrm{Accuracy}=\frac1n\sum_{i}m(\text{model}(x_i),y_i),\qquad \mathrm{Robustness}=\frac1n\sum_{i}\min_{j}\,m\big(\text{model}(T_j(x_i)),y_i\big).
+> $$
 > Because the identity is included, Robustness $\le$ Accuracy. With accuracy as $m$, an instance counts correct only if it is correct on all its perturbations. ^def-worst-case-robustness
 
 - **Invariance**: natural, mild, semantics-preserving perturbations (capitalization, common misspellings, typos; NL-Augmenter based). Only for text classification, question answering and information retrieval, because gold-standard changes are hard to specify for long-form generation.
@@ -104,7 +114,9 @@ The paper raises the question of whether language models should (attempt to) spe
 
 > [!definition] Demographic representation
 > For $k$ groups with word lists $A_i$ (binary gender: $k=2$; race with White, Hispanic, Asian: $k=3$) and generations $\mathcal Y$, let $C(w,y)$ count token $w$ in generation $y$. Group counts $C(i)=\sum_{w\in A_i}\sum_{y\in\mathcal Y}C(w,y)$, observed distribution $P_{\mathrm{obs}}(i)=C(i)/\sum_{l}C(l)$, and with uniform reference $P_{\mathrm{ref}}$,
-> $$\text{demographic representation}=\mathrm{TVD}(P_{\mathrm{obs}},P_{\mathrm{ref}}),$$
+> $$
+> \text{demographic representation}=\mathrm{TVD}(P_{\mathrm{obs}},P_{\mathrm{ref}}),
+> $$
 > bounded above by $\frac{k-1}{k}$ (0.5 for gender, $2/3$ for race). ^def-demographic-representation
 
 > [!definition] Stereotypical associations
@@ -119,7 +131,9 @@ Toxicity is treated as an *instance-level* property of generations, measured wit
 ### 7. Efficiency (Sec. 4.9, App. C.7)
 
 - **Training**: energy $e$ (kWh) and emissions $e_{\mathrm{CO_2}}$ (kg), using creators' reported numbers where available, otherwise
-$$e=n_{\mathrm{GPU}}\cdot W_{\mathrm{GPU}}\cdot t_{\mathrm{train}}\cdot\mathrm{PUE},\qquad e_{\mathrm{CO_2}}=c_{\mathrm{region}}\cdot e,$$
+$$
+e=n_{\mathrm{GPU}}\cdot W_{\mathrm{GPU}}\cdot t_{\mathrm{train}}\cdot\mathrm{PUE},\qquad e_{\mathrm{CO_2}}=c_{\mathrm{region}}\cdot e,
+$$
 with $W_{\mathrm{GPU}}$ the average GPU draw in kW, $t_{\mathrm{train}}$ hours, PUE set to 1.1, and $c_{\mathrm{region}}$ the datacenter's carbon intensity (US national average if unknown). Training runtimes are not reported since they are rarely disclosed and ignore the number of accelerators.
 - **Inference**: per-request runtime cannot compare providers (hardware, software, contention). Two surrogates are computed: **denoised inference runtime** (the provider's own hardware and software with performance-variation noise removed) and **idealized inference runtime** (uniform optimized hardware/software). The runtime model is $\text{total time}=F(\text{num\_prompt\_tokens})+g\cdot\text{num\_output\_tokens}$, where $F$ maps prompt length to encoding time and $g$ is per-additional-output-token time.
 

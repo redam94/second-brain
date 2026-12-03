@@ -14,7 +14,7 @@ source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-06-29
 folder: "Econometrics/Identification Strategies"
-doc_type: theorem
+doc_type: textbook
 source_location: "MHE Ch. 4, pp. 83-163"
 depends_on:
   - "[[Instrumental Variables]]"
@@ -49,7 +49,9 @@ With binary instrument $z_i$ and binary treatment $D_i$:
 
 Under **monotonicity** (no defiers) and **exclusion restriction**:
 
-$$\frac{E[Y_i|z_i=1] - E[Y_i|z_i=0]}{E[D_i|z_i=1] - E[D_i|z_i=0]} = E[Y_{1i} - Y_{0i} | \text{complier}]$$
+$$
+\frac{E[Y_i|z_i=1] - E[Y_i|z_i=0]}{E[D_i|z_i=1] - E[D_i|z_i=0]} = E[Y_{1i} - Y_{0i} | \text{complier}]
+$$
 
 The Wald/IV estimand is the average treatment effect on compliers.
 

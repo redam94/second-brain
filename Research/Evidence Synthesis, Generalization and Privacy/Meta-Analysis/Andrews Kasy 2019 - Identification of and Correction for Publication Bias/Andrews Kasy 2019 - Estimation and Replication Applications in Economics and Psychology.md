@@ -46,7 +46,9 @@ The empirical specification common to all applications and the two replication-b
 
 > [!theorem] Replication specification (economics)
 > $|\Theta^*|\sim\Gamma(\kappa,\lambda)$ (shape $\kappa$, scale $\lambda$; nests $\chi^2$ and exponential) and
-> $$p(Z)\propto\begin{cases}\bar p&|Z|<1.96\\1&|Z|\ge1.96.\end{cases}$$
+> $$
+> p(Z)\propto\begin{cases}\bar p&|Z|<1.96\\1&|Z|\ge1.96.\end{cases}
+> $$
 > $\bar p$ is the publication probability of an insignificant result relative to a significant one.
 
 ^def-spec-econ
@@ -72,7 +74,9 @@ The empirical specification common to all applications and the two replication-b
 
 > [!theorem] Replication specification (psychology)
 > $|\Theta^*|\sim\Gamma(\kappa,\lambda)$ and
-> $$p(Z)\propto\begin{cases}\bar p_1&|Z|<1.64\\\bar p_2&1.64\le|Z|<1.96\\1&|Z|\ge1.96.\end{cases}$$
+> $$
+> p(Z)\propto\begin{cases}\bar p_1&|Z|<1.64\\\bar p_2&1.64\le|Z|<1.96\\1&|Z|\ge1.96.\end{cases}
+> $$
 > ^def-spec-psych
 
 > [!example] Table 2 - Selection estimates, psychology lab experiments (robust SE in parentheses)

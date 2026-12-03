@@ -13,7 +13,7 @@ source: "[[raw/BayesWorkflow.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-04-13
 folder: "Bayesian Statistics/Workflow"
-doc_type: concept
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Fitting and Validating Computation]]"
@@ -34,7 +34,7 @@ expanded_by:
 ---
 
 > [!info] Expanded in the 2026 textbook
-> The 2020 paper's computational troubleshooting section becomes the 16 notes of [[Computational Workflow/_Index|Computational Workflow]] in [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]], plus four dedicated case studies.
+> The 2020 paper's computational troubleshooting section becomes the 16 notes of [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]] in [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf|Gelman, Vehtari & McElreath (2026), *Bayesian Workflow*]], plus four dedicated case studies.
 >
 > **Closest book counterparts:**
 > - [[Failure Modes and Steps Forward]] — the catalogue of pathologies and their fixes
@@ -105,7 +105,9 @@ HMC works best when the posterior geometry is smooth and well-conditioned. [[Hie
 
 When difficult geometry arises from parameter interactions (e.g., the funnel between group-level scale $\phi$ and individual means $\theta$), we can marginalize:
 
-$$p(\phi|y) = \int_\theta p(\phi, \theta|y)\,d\theta$$
+$$
+p(\phi|y) = \int_\theta p(\phi, \theta|y)\,d\theta
+$$
 
 This is especially effective for Gaussian process models and latent Gaussian models.
 

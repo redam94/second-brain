@@ -46,7 +46,9 @@ aliases:
 
 > [!proof]- Proof (p. 30)
 > Fix a respondent. $\Pr[\text{Response}=\text{Yes}\mid\text{Truth}=\text{Yes}]=3/4$: the outcome is "Yes" if the first coin is tails (probability $1/2$) or if the first and second both come up heads (probability $1/4$). $\Pr[\text{Response}=\text{Yes}\mid\text{Truth}=\text{No}]=1/4$ (first heads, second tails). Similarly for "No". Hence
-> $$\frac{\Pr[\text{Yes}\mid\text{Yes}]}{\Pr[\text{Yes}\mid\text{No}]}=\frac{3/4}{1/4}=3=\frac{\Pr[\text{No}\mid\text{No}]}{\Pr[\text{No}\mid\text{Yes}]}.$$
+> $$
+> \frac{\Pr[\text{Yes}\mid\text{Yes}]}{\Pr[\text{Yes}\mid\text{No}]}=\frac{3/4}{1/4}=3=\frac{\Pr[\text{No}\mid\text{No}]}{\Pr[\text{No}\mid\text{Yes}]}.
+> $$
 > The two possible responses exhaust the output space, and the ratios are $3$ and $1/3$ in the other direction, so $\ln3$ bounds the privacy loss.
 
 > [!example] Estimating the true fraction (p. 15-16)
@@ -56,7 +58,9 @@ aliases:
 ### Generalising the coin biases (derived, not in the book)
 
 Let the first coin show "random" with probability $\lambda$ and the second coin show Yes with probability $1/2$. Then $\Pr[\text{Yes}\mid\text{Yes}]=1-\lambda/2$ and $\Pr[\text{Yes}\mid\text{No}]=\lambda/2$, giving
-$$\varepsilon=\ln\frac{2-\lambda}{\lambda},\qquad\lambda=\frac{2}{e^{\varepsilon}+1},\qquad\hat p=\frac{\bar y-\lambda/2}{1-\lambda}.$$
+$$
+\varepsilon=\ln\frac{2-\lambda}{\lambda},\qquad\lambda=\frac{2}{e^{\varepsilon}+1},\qquad\hat p=\frac{\bar y-\lambda/2}{1-\lambda}.
+$$
 The book's $\lambda=1/2$ gives $\varepsilon=\ln3$. The variance of $\hat p$ is $\frac{m(1-m)}{n(1-\lambda)^2}$ with $m=\lambda/2+(1-\lambda)p$. This is the same family as the $\varepsilon$-parameterised randomised response of [[Dwork 2006 - Differential Privacy Definition and Basic Examples]], whose estimator has conditional standard deviation $\sqrt n\,e^{\varepsilon/2}/(e^{\varepsilon}-1)$ for the count.
 
 ## Examples

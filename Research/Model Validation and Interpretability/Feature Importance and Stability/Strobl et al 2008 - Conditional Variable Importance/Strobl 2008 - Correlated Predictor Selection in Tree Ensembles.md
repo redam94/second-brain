@@ -56,7 +56,9 @@ The authors leave this property alone on purpose. Local search keeps trees compu
 
 > [!example] Simulation design, Strobl et al. 2008 §2.1
 > **Data-generating process.**
-> $$y_i = \beta_1 x_{i,1} + \cdots + \beta_{12} x_{i,12} + \varepsilon_i, \qquad \varepsilon_i \overset{iid}{\sim} N(0, 0.5)$$
+> $$
+> y_i = \beta_1 x_{i,1} + \cdots + \beta_{12} x_{i,12} + \varepsilon_i, \qquad \varepsilon_i \overset{iid}{\sim} N(0, 0.5)
+> $$
 > The paper writes the error as $N(0, 0.5)$ and does not say whether 0.5 is the variance or the standard deviation.
 >
 > **Predictors.** $X_1,\dots,X_{12} \sim N(0, \Sigma)$ with unit variances $\sigma_{jj}=1$. The first four are **block-correlated**, $\sigma_{jj'} = 0.9$ for $j \ne j' \le 4$. All other covariances are 0.

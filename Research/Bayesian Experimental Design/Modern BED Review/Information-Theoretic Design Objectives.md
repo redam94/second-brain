@@ -40,7 +40,9 @@ The EIG ([[Expected Information Gain]], Eqs. 1–3 of the review) is the expecte
 ### The frequentist alternative: Fisher information
 
 Classical design most commonly maximizes a functional of the **Fisher information matrix**:
-$$\mathrm{FIM}(\theta,\xi) = \mathbb{E}_{p(y\mid\theta,\xi)}\!\left[\frac{\partial\log p(y\mid\theta,\xi)}{\partial\theta}\frac{\partial\log p(y\mid\theta,\xi)}{\partial\theta}^{\!\top}\right].$$
+$$
+\mathrm{FIM}(\theta,\xi) = \mathbb{E}_{p(y\mid\theta,\xi)}\!\left[\frac{\partial\log p(y\mid\theta,\xi)}{\partial\theta}\frac{\partial\log p(y\mid\theta,\xi)}{\partial\theta}^{\!\top}\right].
+$$
 
 > [!example] Why the FIM is awkward for design (Rainforth 2023 §2.3)
 > **Flaw 1 — it's a matrix.** To optimize you need a scalar summary — its trace or determinant — giving the classical **alphabetic optimality criteria** (A-, D-, E-optimality). Unlike the EIG, these summaries don't fully reflect gains in the joint distribution and can vary with the model's parameterization.
@@ -59,11 +61,11 @@ EIG-based BED is **only as good as the underlying model** $p(\theta), p(y\mid\th
 ## Connections
 
 - **Specializes to** Bayesian active learning, Bayesian optimization, and adaptive design optimization for particular choices of target $\theta$ and utility $U$.
-- **Generalizes / replaces** classical alphabetic-optimality and FIM-based design — the frequentist counterpart in [[Research Methodology/Experimental Design/_Index|experimental design]].
+- **Generalizes / replaces** classical alphabetic-optimality and FIM-based design — the frequentist counterpart in [[Research/Research Methodology/Experimental Design/_Index|experimental design]].
 - **Contrasts with** expected-Fisher-information design, which is itself recoverable as a special case of the general Bayesian utility framework (Chaloner & Verdinelli).
 
 ## See Also
 - [[Expected Information Gain]] — the objective itself, in full
 - [[Bayesian Experimental Design - Overview]] — how the EIG sits across the three ingested papers
 - [[Open Challenges and Future Directions]] — the model-misspecification caveat
-- [[Research Methodology/Experimental Design/_Index|Experimental Design (frequentist)]] — power, Type S/M, the classical view
+- [[Research/Research Methodology/Experimental Design/_Index|Experimental Design (frequentist)]] — power, Type S/M, the classical view

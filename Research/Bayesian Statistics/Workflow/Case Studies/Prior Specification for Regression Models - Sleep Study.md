@@ -65,7 +65,9 @@ aliases:
 ### Step 1 — priors for a simple linear model, reasoned from scale
 
 > [!definition] Understanding the scale of each parameter first (Ch. 17.1, p. 276)
-> $$y_n \sim \text{normal}(\mu_n, \sigma), \qquad \mu_n = b_0 + b_1 x_n$$
+> $$
+> y_n \sim \text{normal}(\mu_n, \sigma), \qquad \mu_n = b_0 + b_1 x_n
+> $$
 > | Parameter | Meaning | Scale |
 > |---|---|---|
 > | $b_0$ | "**the predicted average response when the predictor is zero**" | **milliseconds** |
@@ -104,7 +106,9 @@ aliases:
 > are traditionally scaled to be normally distributed with population mean 100 and sd 15 … **Hence, the
 > intercept $b_0$ describing the expected response value when all predictors are zero is often nonsensical as
 > well.**"
-> $$x_n^c = x_n - \bar{x}, \qquad \mu_n = b_0^c + b_1 x_n^c, \qquad b_0 = b_0^c - b_1\bar{x}$$
+> $$
+> x_n^c = x_n - \bar{x}, \qquad \mu_n = b_0^c + b_1 x_n^c, \qquad b_0 = b_0^c - b_1\bar{x}
+> $$
 > "**This can make prior specification easier and also increase computational efficiency, an example of the
 > folk theorem of statistical computing.**" (`brms` does this by default; `class=Intercept` always refers to
 > the centered intercept.)
@@ -154,7 +158,9 @@ aliases:
 >
 > **Non-centered by default:** "**When using Hamiltonian Monte Carlo specifically, it is typically (unless the
 > likelihood is very informative) preferable to use the non-centered parameterization**":
-> $$b_{0j} = b_0 + \tau_0 z_{0j}, \qquad z_{0j} \sim \text{normal}(0,1)$$
+> $$
+> b_{0j} = b_0 + \tau_0 z_{0j}, \qquad z_{0j} \sim \text{normal}(0,1)
+> $$
 >
 > **Effect on inference:** the overall intercept mean barely moves (268 → 268) "**because each person has the
 > same number of observations**," but "**the uncertainty in the overall intercept has now increased**": the
@@ -162,7 +168,9 @@ aliases:
 
 > [!definition] The two-dimensional case and LKJ in $d$ dimensions (Figure 17.5)
 > Adding varying slopes requires a joint prior on $(b_{0j}, b_{1j})$:
-> $$\Sigma = \text{Diag}(\tau_0,\tau_1)\, C\, \text{Diag}(\tau_0,\tau_1), \qquad C = \begin{pmatrix} 1 & \rho_{12} \\ \rho_{12} & 1\end{pmatrix}$$
+> $$
+> \Sigma = \text{Diag}(\tau_0,\tau_1)\, C\, \text{Diag}(\tau_0,\tau_1), \qquad C = \begin{pmatrix} 1 & \rho_{12} \\ \rho_{12} & 1\end{pmatrix}
+> $$
 > with the non-centered form
 > $(\tilde{b}_{0j}, \tilde{b}_{1j})^t = \text{Diag}(\tau_0,\tau_1)\, L\, (z_{0j}, z_{1j})^t$ where $C = LL^T$.
 >
@@ -201,7 +209,9 @@ Days $11.26 \pm 2.03$.
 
 > [!warning] The 300-orders-of-magnitude failure (Figure 17.8, Ch. 17.3, p. 285)
 > Moving to a **lognormal** model to guarantee positive predictions:
-> $$y_n \sim \text{lognormal}(\mu_n, \sigma), \qquad \mu_n = b_0 + b_1 x_n$$
+> $$
+> y_n \sim \text{lognormal}(\mu_n, \sigma), \qquad \mu_n = b_0 + b_1 x_n
+> $$
 >
 > "**Having put so much thought into the priors on the linear model above, it would be tempting to just reuse
 > the same hyperparameters.**" Reusing $b_0 \sim \text{normal}(250,100)$, $b_1 \sim \text{normal}(0,20)$,
@@ -229,7 +239,9 @@ Days $11.26 \pm 2.03$.
 >
 > Worked for $b_0$: the 2.5% and 97.5% quantiles of $\text{normal}(250,100)$ are $q_{2.5} \approx 50$ and
 > $q_{97.5} \approx 450$, which log to $3.9$ and $6.1$. Then
-> $$\text{mean} = \frac{6.1+3.9}{2} = 5, \qquad \text{sd} = \frac{6.1-3.9}{4} = 0.55$$
+> $$
+> \text{mean} = \frac{6.1+3.9}{2} = 5, \qquad \text{sd} = \frac{6.1-3.9}{4} = 0.55
+> $$
 >
 > > **"This is similar in the mean to our ad hoc $\text{normal}(5.5, 4.6)$ prior, but very different in the
 > > standard deviation. A standard deviation of 0.55 might look small and potentially very informative but
@@ -237,7 +249,9 @@ Days $11.26 \pm 2.03$.
 >
 > **The final log-scale priors**, after "playing around with these values a bit until the mean prior predictive
 > values make sense":
-> $$b_0 \sim \text{normal}(5,\ 0.55), \qquad b_1 \sim \text{normal}(0,\ 0.2), \qquad \sigma \sim \text{exponential}(3)$$
+> $$
+> b_0 \sim \text{normal}(5,\ 0.55), \qquad b_1 \sim \text{normal}(0,\ 0.2), \qquad \sigma \sim \text{exponential}(3)
+> $$
 > "**which was admittedly a lot of effort for just three parameters.**"
 ^def-quantile-matching
 

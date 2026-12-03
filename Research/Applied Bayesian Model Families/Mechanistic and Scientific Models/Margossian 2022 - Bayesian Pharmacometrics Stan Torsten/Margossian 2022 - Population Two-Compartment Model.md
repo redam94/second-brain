@@ -36,14 +36,20 @@ A population (nonlinear mixed-effects, NLME) model captures between-patient hete
 
 > [!definition] Population model (Sec. 3.1)
 > For patient $j$ with weight-normalized parameters $\vartheta_j=(CL_{norm,j},Q_{norm,j},V_{cent,norm,j},V_{peri,norm,j},k_{a,j})$:
-> $$\vartheta_{pop}\sim p(\vartheta_{pop}),\quad\Omega\sim p(\Omega),\quad\sigma\sim p(\sigma),$$
-> $$\vartheta_j\mid\vartheta_{pop},\Omega\sim\text{logNormal}(\log\vartheta_{pop},\Omega),\qquad y_{ji}\mid c_{ji},\sigma\sim\text{logNormal}(\log c_{ji},\sigma),$$
+> $$
+> \vartheta_{pop}\sim p(\vartheta_{pop}),\quad\Omega\sim p(\Omega),\quad\sigma\sim p(\sigma),
+> $$
+> $$
+> \vartheta_j\mid\vartheta_{pop},\Omega\sim\text{logNormal}(\log\vartheta_{pop},\Omega),\qquad y_{ji}\mid c_{ji},\sigma\sim\text{logNormal}(\log c_{ji},\sigma),
+> $$
 > with $\Omega$ initially diagonal. Individual parameters after **allometric scaling** (reference weight 70 kg): $CL_j=CL_{norm,j}(w_j/70)^{0.75}$, $Q_j=Q_{norm,j}(w_j/70)^{0.75}$, $V_{cent,j}=V_{cent,norm,j}\,w_j/70$, $V_{peri,j}=V_{peri,norm,j}\,w_j/70$; $k_{a,j}$ is not scaled. Likelihood as before, computed per patient.
 ^def-population-pk
 
 > [!definition] Flip-flop constraint
 > In a model with first-order absorption, $k_a$ and the dominant elimination rate are exchangeable in the concentration curve ('flip-flop'), causing a bimodal, non-identified posterior. The Stan code constrains the population absorption rate to be above the larger eigenvalue of the disposition system,
-> $$k_{a,pop}>\lambda_1=\tfrac12\Big[(k_{10}+k_{12}+k_{21})+\sqrt{(k_{10}+k_{12}+k_{21})^2-4k_{10}k_{21}}\Big],$$
+> $$
+> k_{a,pop}>\lambda_1=\tfrac12\Big[(k_{10}+k_{12}+k_{21})+\sqrt{(k_{10}+k_{12}+k_{21})^2-4k_{10}k_{21}}\Big],
+> $$
 > computed from the population values; the declaration illustrates that bounds may be expressions of other parameters.
 ^def-flip-flop-constraint
 

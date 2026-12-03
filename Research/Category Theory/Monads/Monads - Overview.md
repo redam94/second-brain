@@ -32,7 +32,9 @@ aliases:
 ## Overview
 
 Riehl's Chapter 5 develops the theory in six movements, all organized around one slogan: *a monad is the part of an adjunction that survives when you forget the "other" category.* Consider an adjunction
-$$\mathsf{C} \underset{U}{\overset{F}{\rightleftarrows}} \mathsf{D}, \qquad \eta\colon \mathrm{id}_\mathsf{C} \Rightarrow UF, \quad \epsilon\colon FU \Rightarrow \mathrm{id}_\mathsf{D}.$$
+$$
+\mathsf{C} \underset{U}{\overset{F}{\rightleftarrows}} \mathsf{D}, \qquad \eta\colon \mathrm{id}_\mathsf{C} \Rightarrow UF, \quad \epsilon\colon FU \Rightarrow \mathrm{id}_\mathsf{D}.
+$$
 Viewed from $\mathsf{C}$ ("home"), in ignorance of $\mathsf{D}$ ("abroad"), what remains visible is the endofunctor $UF\colon \mathsf{C}\to\mathsf{C}$, the unit $\eta$, and a whiskered version $U\epsilon F$ of the counit. This triple of data is a **monad on $\mathsf{C}$**.
 
 The remarkable converse — that the category $\mathsf{D}$ can often be *reconstructed* from the monad on $\mathsf{C}$ — is the heart of the chapter. When it can, objects of $\mathsf{D}$ are represented as **algebras** for the monad, and a monad is "a syntactic presentation of algebraic structure that is potentially borne by objects in the category on which it acts."

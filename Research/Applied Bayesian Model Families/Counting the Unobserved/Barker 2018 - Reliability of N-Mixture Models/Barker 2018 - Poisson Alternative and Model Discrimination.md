@@ -33,7 +33,9 @@ Section 3 shows that what identifies $N$ and $p$ separately in N-mixtures is the
 ### Single site, Poisson counts (Eq. 3-4)
 > [!theorem] Identifiability fails under Poisson sampling
 > Binomial: $n_j\mid N\overset{iid}{\sim}\text{Binomial}(N,p)$ gives $[n_1,\dots,n_J\mid N,p]=\prod_j\binom{N}{n_j}p^{n_j}(1-p)^{N-n_j}$, identifiable provided $p_1=\dots=p_J$ and binomial variation holds (Eq. 3). Poisson: $n_j\sim\text{Poisson}(Np)$ gives, with $t=\sum n_j$,
-> $$[n_1..n_J\mid N,p]=\frac{t!}{\prod_j n_j!}\left(\frac1J\right)^{t}\times\frac{e^{-JNp}(JNp)^t}{t!}.\tag{4}$$
+> $$
+> [n_1..n_J\mid N,p]=\frac{t!}{\prod_j n_j!}\left(\frac1J\right)^{t}\times\frac{e^{-JNp}(JNp)^t}{t!}.\tag{4}
+> $$
 > The first factor does not involve $N$ or $p$ (the $n_j$ given $t$ are ancillary), and the second depends on $(N,p)$ only through $\lambda=Np$. So only $\lambda$ is estimable. Replication in space or time cannot repair this.
 ^thm-nmixture-poisson-nonid
 
@@ -42,7 +44,9 @@ Contrast: in capture-recapture, modelling counts as Poisson does not make abunda
 The Poisson is the limit of the binomial as $N\to\infty$, $p\to0$ with $Np=\lambda$ fixed. For sparse data (small $E[n_j]$) the two are near indistinguishable, which also explains the instability of the binomial fit when the sample mean and variance are close (Dennis et al. 2015). N-mixtures were designed for sparse data, so the Poisson alternative is plausible exactly where they are used.
 
 ### Site-level Poisson model (Eq. 6)
-$$[\{n_{ij}\}\mid\{\lambda_i\}]=\prod_{i=1}^{I}\prod_{j=1}^{J}\frac{e^{-\lambda_i}\lambda_i^{n_{ij}}}{n_{ij}!}.$$
+$$
+[\{n_{ij}\}\mid\{\lambda_i\}]=\prod_{i=1}^{I}\prod_{j=1}^{J}\frac{e^{-\lambda_i}\lambda_i^{n_{ij}}}{n_{ij}!}.
+$$
 Same marginal mean=variance as the N-mixture marginal (Eq. 5), but covariances among counts at the same site are zero here and non-zero in the N-mixture; and conditional on $N_i$ the N-mixture allows variance below the mean while the Poisson does not. Under constant $p$, $\lambda_i/\lambda_h$ estimates relative abundance. The hierarchical model on $N_i$ is needed in N-mixtures *for identifiability*; the ability to separate $N_i$ from $p$ rests entirely on the covariance structure it induces.
 
 ### Discrimination by counterexample (Sec. 3.1)

@@ -51,7 +51,9 @@ The paper gives two routes (p.3):
 > "The metric of interest is based on a learned relationship between the goal and the metric which is approximately accurate in the initial region. Selection pressure moves the metric away from the region in which the relationship is most accurate so that the relationship collapses."
 >
 > **Simple model, eq. (2):**
-> $$M = G(s_i) + G'(s_i) \tag{2}$$
+> $$
+> M = G(s_i) + G'(s_i) \tag{2}
+> $$
 > **Notation.** $s$ is a state in the state space $S$, and $G(s)\to\mathbb{R}$ and $M(s)\to\mathbb{R}$ are the goal and proxy maps defined in the formal setup ("Varieties of Goodhart-like Phenomena", p.2; see [[Manheim Garrabrant - Goodhart Setup with Regulator, Goal and Proxy]]). The paper explains neither the subscript $i$ nor $G'$. Reading $s_i$ as an index over individual states, i.e. the (observed or selected) states $s_1,s_2,\dots$ at which the metric is evaluated, makes eq. (2) a pointwise statement: at each state the metric equals the goal plus a state-specific discrepancy. This reading is the vault's, not the paper's. $G'$ is likewise undefined. From context, it is a state-dependent discrepancy: the part of the goal-proxy relationship that the learned model leaves out. It is negligible in the observed region and grows away from it. (It is not a derivative, despite the prime.)
 ^def-model-insufficiency
 
@@ -68,7 +70,9 @@ Key points from the text (p.3):
 > "The proxy M may be related to G differently in different regions. Even if the correct relationship is learned for the observed region, in the region where the proxy takes an extreme value the relationship to the goal may be fundamentally different. Selection on the basis of the proxy moves into such a region."
 >
 > **Simple model, eq. (3):**
-> $$G=\begin{cases} M + x, & M\le a\\ M+y, & M>a\end{cases} \tag{3}$$
+> $$
+> G=\begin{cases} M + x, & M\le a\\ M+y, & M>a\end{cases} \tag{3}
+> $$
 > where $a$ is the regime boundary, and $x$ and $y$ are region-specific offsets (or, more generally, region-specific error processes).
 ^def-regime-change
 

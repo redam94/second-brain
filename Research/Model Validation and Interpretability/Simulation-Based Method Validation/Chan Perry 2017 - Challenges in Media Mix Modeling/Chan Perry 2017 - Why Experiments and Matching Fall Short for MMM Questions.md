@@ -126,7 +126,9 @@ The causal ROAS over the periods is $E(y_t^1 - y_t^0)$ (p.3). Only one of $y_t^1
 (the fundamental problem; see [[Potential Outcomes Framework]]).
 
 > [!definition] Naive on/off contrast = effect on treated periods + selection bias (§2.2, p.3)
-> $$E(y_t\mid x_t=1)-E(y_t\mid x_t=0)=\underbrace{\left[E(y^1_t\mid x_t=1)-E(y^0_t\mid x_t=1)\right]}_{\text{causal effect during treated periods}}+\underbrace{\left[E(y^0_t\mid x_t=1)-E(y^0_t\mid x_t=0)\right]}_{\text{selection bias}}$$
+> $$
+> E(y_t\mid x_t=1)-E(y_t\mid x_t=0)=\underbrace{\left[E(y^1_t\mid x_t=1)-E(y^0_t\mid x_t=1)\right]}_{\text{causal effect during treated periods}}+\underbrace{\left[E(y^0_t\mid x_t=1)-E(y^0_t\mid x_t=0)\right]}_{\text{selection bias}}
+> $$
 > The first bracket compares sales in the on-periods with the sales those *same* periods would have had with the channel
 > off. The second bracket is **selection bias**: in a randomized experiment its expected value is zero by design. The
 > paper uses the term for "any biases in the treatment selection mechanism that are also correlated with the outcome
@@ -149,7 +151,9 @@ ad channels as controls is what makes the overlap requirement below so hard to m
 on-periods for one channel rarely have off-period twins with the same spend in every other channel.
 
 > [!definition] Matching estimator (§2.2, Eq. 1, pp.3-4)
-> $$E(y^1_t-y^0_t\mid x_t=1)=\sum_{z\mid x_t=1}\Big[E(y_t\mid x_t=1,z)-E(y_t\mid x_t=0,z)\Big]\times P(z_t=z\mid x_t=1)\qquad(1)$$
+> $$
+> E(y^1_t-y^0_t\mid x_t=1)=\sum_{z\mid x_t=1}\Big[E(y_t\mid x_t=1,z)-E(y_t\mid x_t=0,z)\Big]\times P(z_t=z\mid x_t=1)\qquad(1)
+> $$
 > Within each control configuration $z$ observed during on-periods, compare on- and off-period sales; then average the
 > within-cell differences with weights equal to how often each $z$ occurs among on-periods. This estimates the effect on
 > the treated periods.

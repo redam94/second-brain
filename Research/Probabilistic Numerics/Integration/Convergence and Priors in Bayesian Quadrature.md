@@ -59,9 +59,13 @@ The algebraic form of the estimation rule (hence its *rate*) is hard to change a
 
 > [!theorem] Conjugate scale inference and Student-t marginal on F
 > The posterior on the inverse scale, accumulated from Kalman residuals, is
-> $$ p(\theta^{-2}\mid Y_{1:N}) = \mathcal G\!\Big(\theta^{-2};\ \alpha_0+\tfrac N2,\ \beta_0+\tfrac12\sum_{i=1}^N\frac{(y_i-H\bar P_i^- H^\top)^2\ \text{-residuals}}{H\bar P_i^- H^\top}\Big) =: \mathcal G(\theta^{-2};\alpha_N,\beta_N). $$
+> $$
+> p(\theta^{-2}\mid Y_{1:N}) = \mathcal G\!\Big(\theta^{-2};\ \alpha_0+\tfrac N2,\ \beta_0+\tfrac12\sum_{i=1}^N\frac{(y_i-H\bar P_i^- H^\top)^2\ \text{-residuals}}{H\bar P_i^- H^\top}\Big) =: \mathcal G(\theta^{-2};\alpha_N,\beta_N).
+> $$
 > Marginalising $\theta$ gives a **Student-t** posterior on the integral:
-> $$ p(F\mid Y_{1:N}) = \int \mathcal N(F;\mu_{F\mid Y},\theta\sigma_F^2)\,\mathcal G(\theta^{-2};\alpha_N,\beta_N)\,\mathrm d\theta^{-2} = \mathrm{St}\!\Big(F;\ \mu_{F\mid Y},\ \tfrac{\alpha_N}{\beta_N\sigma_F^2},\ 2\alpha_N\Big), $$
+> $$
+> p(F\mid Y_{1:N}) = \int \mathcal N(F;\mu_{F\mid Y},\theta\sigma_F^2)\,\mathcal G(\theta^{-2};\alpha_N,\beta_N)\,\mathrm d\theta^{-2} = \mathrm{St}\!\Big(F;\ \mu_{F\mid Y},\ \tfrac{\alpha_N}{\beta_N\sigma_F^2},\ 2\alpha_N\Big),
+> $$
 > with variance $\frac{\beta_N}{\alpha_N-1}\sigma_F^2 = \frac{\beta_0+\tfrac N2\theta_{\mathrm{ML}}^2}{\alpha_0+\tfrac N2-1}\sigma_F^2$. This estimated variance **does depend on the values $Y$** (unlike the raw $\mathfrak v$), and can be computed at linear cost by accumulating a running sum of the squared local residuals $(f(x_i)-Hm_i^-)^2$.
 > ^thm-student-t
 
@@ -70,9 +74,13 @@ This is the "empirical Bayes" upgrade promised in Ch. 8: the Wiener error estima
 ### A model-fit statistic for detecting mis-calibration
 
 Even $\theta$-adaptation can fail if the *shape* $\tilde k$ (the order $q$) mismatches the integrand. A cheap diagnostic detects this. With unit scale $\theta=1$, the log marginal likelihood of the model $\mathcal M$ is
-$$ \log p(Y\mid\mathcal M)=-\tfrac12\sum_{i=1}^N\frac{(y_i-Hm_i^-)^2}{H\bar P_i^-H^\top}-\tfrac12\log|H\bar P_i^-H^\top|+\text{const}. \tag{11.14}$$
+$$
+\log p(Y\mid\mathcal M)=-\tfrac12\sum_{i=1}^N\frac{(y_i-Hm_i^-)^2}{H\bar P_i^-H^\top}-\tfrac12\log|H\bar P_i^-H^\top|+\text{const}. \tag{11.14}
+$$
 Comparing the observed log-likelihood to its prior-predicted expectation yields the **expected log-ratio / model-fit statistic**
-$$ r(Y,\mathcal M):=\int\log\frac{p(\tilde Y\mid\mathcal M)}{p(Y\mid\mathcal M)}\,p(\tilde Y\mid\mathcal M)\,\mathrm d\tilde Y = -\tfrac12\Big(N-\sum_i\frac{(y_i-Hm_i^-)^2}{H\bar P_i^-H^\top}\Big)=\sum_i\frac{z_i^2}{2s_i^2}-\frac N2 = \beta_N-\beta_0-\tfrac N2, \tag{11.15}$$
+$$
+r(Y,\mathcal M):=\int\log\frac{p(\tilde Y\mid\mathcal M)}{p(Y\mid\mathcal M)}\,p(\tilde Y\mid\mathcal M)\,\mathrm d\tilde Y = -\tfrac12\Big(N-\sum_i\frac{(y_i-Hm_i^-)^2}{H\bar P_i^-H^\top}\Big)=\sum_i\frac{z_i^2}{2s_i^2}-\frac N2 = \beta_N-\beta_0-\tfrac N2, \tag{11.15}
+$$
 a trivial transform of the sufficient statistic $\beta_N$ already collected by the filter (Algorithm 11.2), so it costs *nothing extra*.
 
 > [!definition] Interpreting the model-fit statistic $r$

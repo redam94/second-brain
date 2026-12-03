@@ -44,7 +44,9 @@ Choices of $\pi$: Gnedin (Eq. 21) $\pi(m)=\gamma(1-\gamma)_{m-1}/m!$, $\gamma\in
 
 > [!definition] Normalised generalised gamma (NGG) process
 > $\sigma\in(0,1)$, $\beta>0$:
-> $$V_{n,k}=\frac{e^\beta\sigma^{k-1}}{\Gamma(n)}\sum_{i=0}^{n-1}\binom{n-1}i(-1)^i\beta^{i/\sigma}\Gamma\big(k-\tfrac i\sigma;\beta\big),$$
+> $$
+> V_{n,k}=\frac{e^\beta\sigma^{k-1}}{\Gamma(n)}\sum_{i=0}^{n-1}\binom{n-1}i(-1)^i\beta^{i/\sigma}\Gamma\big(k-\tfrac i\sigma;\beta\big),
+> $$
 > with $\Gamma(x;a)=\int_a^\infty s^{x-1}e^{-s}ds$ (Eq. 25). $\sigma\to0$ gives the DP; $\sigma=1/2$ the normalised inverse Gaussian process (closed form finite-dimensional laws); $\beta=0$ the normalised $\sigma$-stable process. NGG is the only NRMI that is also Gibbs-type (Lijoi, Prunster, Walker 2008).
 
 ^def-ngg

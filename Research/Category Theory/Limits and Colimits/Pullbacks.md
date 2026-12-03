@@ -36,7 +36,9 @@ The pullback is the categorical version of the set-theoretic construction $\{(x,
 > [!definition] Definition 5.1.16: Pullback (Fibred Product)
 > A **pullback** of $f: Y \to Z$ and $g: X \to Z$ is an object $P$ with maps $p_1: P \to X$ and $p_2: P \to Y$ such that $f \circ p_1 = g \circ p_2$ (the square commutes), and universal with this property: for any $Q$ with $q_1: Q \to X$ and $q_2: Q \to Y$ with $fq_1 = gq_2$, there is a unique $u: Q \to P$ with $p_1 \circ u = q_1$ and $p_2 \circ u = q_2$.
 >
-> $$\begin{array}{ccc} P & \xrightarrow{p_2} & Y \\ p_1 \downarrow & & \downarrow f \\ X & \xrightarrow{g} & Z \end{array}$$
+> $$
+> \begin{array}{ccc} P & \xrightarrow{p_2} & Y \\ p_1 \downarrow & & \downarrow f \\ X & \xrightarrow{g} & Z \end{array}
+> $$
 >
 > We write $P = X \times_Z Y$ (the **fibred product** of $X$ and $Y$ over $Z$).
 ^pullback-def
@@ -57,7 +59,9 @@ A diagram of this shape is a **pullback square** or **cartesian square**.
 
 > [!theorem] Lemma 5.1.32: Monos and Pullback Squares (BCT, Ch. 5.1)
 > A map $f: X \to Y$ is a **monomorphism** if and only if the following is a pullback square:
-> $$\begin{array}{ccc} X & \xrightarrow{1_X} & X \\ 1_X \downarrow & & \downarrow f \\ X & \xrightarrow{f} & Y \end{array}$$
+> $$
+> \begin{array}{ccc} X & \xrightarrow{1_X} & X \\ 1_X \downarrow & & \downarrow f \\ X & \xrightarrow{f} & Y \end{array}
+> $$
 > i.e., if and only if the diagonal $X \to X \times_Y X$ is an isomorphism.
 ^mono-pullback
 
@@ -72,7 +76,9 @@ The pullback is the limit of the diagram $X \xrightarrow{g} Z \xleftarrow{f} Y$ 
 > [!definition] Definition: Pushout
 > Dually, the **pushout** of $f: Z \to Y$ and $g: Z \to X$ is an object $Q$ with maps $i_1: X \to Q$ and $i_2: Y \to Q$ such that $i_1 \circ g = i_2 \circ f$, universal with this property.
 >
-> $$\begin{array}{ccc} Z & \xrightarrow{f} & Y \\ g \downarrow & & \downarrow i_2 \\ X & \xrightarrow{i_1} & Q \end{array}$$
+> $$
+> \begin{array}{ccc} Z & \xrightarrow{f} & Y \\ g \downarrow & & \downarrow i_2 \\ X & \xrightarrow{i_1} & Q \end{array}
+> $$
 >
 > In **Set**: $Q = (X \sqcup Y) / \sim$ where $g(z) \sim f(z)$ for all $z \in Z$.
 ^pushout-def

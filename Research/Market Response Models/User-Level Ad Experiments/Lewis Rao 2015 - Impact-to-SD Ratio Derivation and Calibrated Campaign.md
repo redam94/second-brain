@@ -49,18 +49,32 @@ Individual sales volatility has three components: (i) purchase probability, (ii)
 
 > [!definition] Definition: Experimental estimator (eqs. 1-5, pp. 1948-1949)
 > Let $y_i$ be sales of individual $i$, $x_i\in\{0,1\}$ exposure (each exposed person gets the same campaign, so $c$ is suppressed). Exposed group $E$, unexposed group $U$, with $N_E=N_U=N$ and $\sigma_E=\sigma_U=\sigma$ (the best case for design).
-> $$(1)\quad y_i=\beta x_i+\epsilon_i$$
-> $$(2)\quad \bar y_E=\frac1{N_E}\sum_{i\in E}y_i,\qquad \bar y_U=\frac1{N_U}\sum_{i\in U}y_i$$
-> $$(3)\quad \hat\sigma_E^2=\frac1{N_E-1}\sum_{i\in E}(y_i-\bar y_E)^2,\qquad \hat\sigma_U^2=\frac1{N_U-1}\sum_{i\in U}(y_i-\bar y_U)^2$$
-> $$(4)\quad \Delta\bar y=\bar y_E-\bar y_U$$
-> $$(5)\quad \hat\sigma_{\Delta\bar y}=\sqrt{\frac{\hat\sigma_E^2}{N_E}+\frac{\hat\sigma_U^2}{N_U}}=\sqrt{\frac2N}\,\hat\sigma$$
+> $$
+> (1)\quad y_i=\beta x_i+\epsilon_i
+> $$
+> $$
+> (2)\quad \bar y_E=\frac1{N_E}\sum_{i\in E}y_i,\qquad \bar y_U=\frac1{N_U}\sum_{i\in U}y_i
+> $$
+> $$
+> (3)\quad \hat\sigma_E^2=\frac1{N_E-1}\sum_{i\in E}(y_i-\bar y_E)^2,\qquad \hat\sigma_U^2=\frac1{N_U-1}\sum_{i\in U}(y_i-\bar y_U)^2
+> $$
+> $$
+> (4)\quad \Delta\bar y=\bar y_E-\bar y_U
+> $$
+> $$
+> (5)\quad \hat\sigma_{\Delta\bar y}=\sqrt{\frac{\hat\sigma_E^2}{N_E}+\frac{\hat\sigma_U^2}{N_U}}=\sqrt{\frac2N}\,\hat\sigma
+> $$
 > $\hat\beta$ converts to ROI by multiplying by margin, subtracting per-person cost and dividing by cost. In an observational study one would also condition on covariates $W$ and a functional form (possibly individual fixed effects), writing $y\mid W$; even in an experiment, predetermined covariates such as pre-campaign sales improve power. All results then hold with $R^2$ replaced by the **partial** $R^2$ of the treatment (Lovell 2008, i.e. Frisch-Waugh-Lovell algebra; see [[Regression and the CEF]]).
 ^def-lr-estimator
 
 > [!theorem] Proposition: $R^2$ and $t$ in terms of the impact-to-standard-deviation ratio (eqs. 6-7, p. 1950)
 > Under the equal-size, equal-variance design,
-> $$(6)\quad R^2=\frac{\sum_{i\in U}(\bar y_U-\bar y)^2+\sum_{i\in E}(\bar y_E-\bar y)^2}{\sum_i (y_i-\bar y)^2}=\frac{2N\left(\tfrac12\Delta\bar y\right)^2}{2N\hat\sigma^2}=\frac14\left(\frac{\Delta\bar y}{\hat\sigma}\right)^2,$$
-> $$(7)\quad t_{\Delta\bar y}=\frac{\Delta\bar y}{\hat\sigma_{\Delta\bar y}}=\sqrt{\frac N2}\left(\frac{\Delta\bar y}{\hat\sigma}\right).$$
+> $$
+> (6)\quad R^2=\frac{\sum_{i\in U}(\bar y_U-\bar y)^2+\sum_{i\in E}(\bar y_E-\bar y)^2}{\sum_i (y_i-\bar y)^2}=\frac{2N\left(\tfrac12\Delta\bar y\right)^2}{2N\hat\sigma^2}=\frac14\left(\frac{\Delta\bar y}{\hat\sigma}\right)^2,
+> $$
+> $$
+> (7)\quad t_{\Delta\bar y}=\frac{\Delta\bar y}{\hat\sigma_{\Delta\bar y}}=\sqrt{\frac N2}\left(\frac{\Delta\bar y}{\hat\sigma}\right).
+> $$
 > The ratio $\Delta\bar y/\hat\sigma$ is the **impact-to-standard-deviation ratio**, also known as Cohen's $d$ (fn. 9).
 >
 > **Proof sketch.** With equal arms the grand mean is $\bar y=(\bar y_E+\bar y_U)/2$, so each group mean sits $\tfrac12\Delta\bar y$ from it; the explained sum of squares is $2N\cdot(\tfrac12\Delta\bar y)^2$. The total sum of squares is approximately $2N\hat\sigma^2$ because the treatment explains a negligible share. Eq. (7) follows by dividing (4) by (5). Combining, $t^2=2N R^2$: for fixed $N$, power is a function of $R^2$ alone.

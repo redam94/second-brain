@@ -39,7 +39,9 @@ The paper "states and proves two theorems that permit us to decide algorithmical
 
 > [!theorem] Theorem 2
 > Let $D$ be the selection diagram characterizing $\Pi$ and $\Pi^*$, and $S$ the set of selection variables in $D$. The strata-specific causal effect $P^*(y\mid do(x),z)$ is **transportable** from $\Pi$ to $\Pi^*$ if $Z$ d-separates $Y$ from $S$ in the $X$-manipulated version of $D$, that is,
-> $$(Y\perp S\mid Z,X)_{D_{\overline X}}.$$
+> $$
+> (Y\perp S\mid Z,X)_{D_{\overline X}}.
+> $$
 ^thm-2
 
 > [!proof]- Proof
@@ -52,7 +54,9 @@ The paper "states and proves two theorems that permit us to decide algorithmical
 
 > [!theorem] Corollary 1 (average effect and the reweighting formula)
 > The average causal effect $P^*(y\mid do(x))$ is transportable from $\Pi$ to $\Pi^*$ if there exists a set $Z$ of **observed pre-treatment covariates that is S-admissible**. Moreover, the transport formula is the weighting of Eq. (3.1):
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z).$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z).
+> $$
 ^cor-1
 
 > [!example] Example 7
@@ -80,11 +84,15 @@ For treatment-dependent $Z$ (Fig. 4c) the d-separation criterion alone is insuff
 > *Condition 1* entails transportability by definition.
 >
 > *Condition 2.* If it holds,
-> $$\begin{aligned}P^*(y\mid do(x))&=P(y\mid do(x),s^*)&&(5.1)\\&=\sum_z P(y\mid do(x),z,s^*)\,P(z\mid do(x),s^*)&&(5.2)\\&=\sum_z P(y\mid do(x),z)\,P^*(z\mid do(x)).&&(5.3)\end{aligned}$$
+> $$
+> \begin{aligned}P^*(y\mid do(x))&=P(y\mid do(x),s^*)&&(5.1)\\&=\sum_z P(y\mid do(x),z,s^*)\,P(z\mid do(x),s^*)&&(5.2)\\&=\sum_z P(y\mid do(x),z)\,P^*(z\mid do(x)).&&(5.3)\end{aligned}
+> $$
 > The last step uses S-admissibility of $Z$ (first factor loses $s$ by Rule 1) and the definition of the $S$-node (second factor becomes a $P^*$ quantity). The transportability of $P(z\mid do(x))$ should reduce $P^*(z\mid do(x))$ to a star-free expression and so renders $P^*(y\mid do(x))$ transportable.
 >
 > *Condition 3.* If it holds,
-> $$\begin{aligned}P^*(y\mid do(x))&=P(y\mid do(x),s^*)&&(5.4)\\&=\sum_w P(y\mid do(x),w,s)\,P(w\mid do(x),s)&&(5.5)\\&=\sum_w P(y\mid w,s)\,P^*(w\mid do(x))&&(5.6)\ \text{(by Rule 3 of do-calculus)}\\&=\sum_w P^*(y\mid w)\,P^*(w\mid do(x)).&&(5.7)\end{aligned}$$
+> $$
+> \begin{aligned}P^*(y\mid do(x))&=P(y\mid do(x),s^*)&&(5.4)\\&=\sum_w P(y\mid do(x),w,s)\,P(w\mid do(x),s)&&(5.5)\\&=\sum_w P(y\mid w,s)\,P^*(w\mid do(x))&&(5.6)\ \text{(by Rule 3 of do-calculus)}\\&=\sum_w P^*(y\mid w)\,P^*(w\mid do(x)).&&(5.7)\end{aligned}
+> $$
 > Transportability of $P^*(w\mid do(x))$ should reduce $P(w\mid do(x),s)$ to a star-free expression and renders $P^*(y\mid do(x))$ transportable. This proves Theorem 3. $\blacksquare$
 ^proof-thm-3
 
@@ -98,19 +106,25 @@ For treatment-dependent $Z$ (Fig. 4c) the d-separation criterion alone is insuff
 
 > [!example] Example 8 (surrogate endpoint, Fig. 4c; proves Eq. 3.4)
 > Goal: $P^*(y\mid do(x))$ in the new population created by changes in how $Z$ responds to $X$. Condition 2 of Theorem 3 is satisfied: $Z$ is S-admissible because $(S\perp Y\mid X,Z)_{D_{\overline X}}$, hence $P^*(y\mid do(x),z)=P(y\mid do(x),z)$; and $P^*(z\mid do(x))$ is trivially transportable because $X$ and $Z$ are unconfounded, so $P^*(z\mid do(x))=P^*(z\mid x)$. Substituting into (5.3):
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad(5.8),$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\,P^*(z\mid x)\qquad(5.8),
+> $$
 > which proves Eq. (3.4).
 ^example-8
 
 > [!example] Example 9 (Fig. 6d; needs both conditions iteratively)
 > To satisfy condition 2: $Z$ is S-admissible, and we need $P^*(z\mid do(x))$ to be transportable. To show this, invoke condition 3: $W$ d-separates $X$ from $Z$ in $D$. It remains to confirm the transportability of $P^*(w\mid do(x))$, which holds because the empty set is S-admissible relative to $W$, since $(W\perp S)$. Hence by Theorem 2 (replacing $Y$ with $W$), $P^*(w\mid do(x))$ is transportable, which bestows transportability on $P^*(y\mid do(x))$. The final formula (derived formally in [[Pearl 2014 - Appendix Derivations of Transport Formulas]]) is
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P(w\mid do(x))\,P^*(z\mid w)\qquad(5.9).$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P(w\mid do(x))\,P^*(z\mid w)\qquad(5.9).
+> $$
 > The first two factors are estimable in the experimental study, the third from observational studies on the target. The joint effect $P(y,w,z\mid do(x))$ need **not** be estimated in the experiment: the decomposition reduces measurement cost and sampling variability. A similar analysis proves transportability in Fig. 6(e) (Pearl and Bareinboim 2011). The model of Fig. 6(f) does **not** allow transportability of $P^*(y\mid do(x))$: there is no S-admissible set and condition 3 does not apply.
 ^example-9
 
 > [!example] Example 10 (Fig. 7; several iterations)
 > A more intricate selection diagram requires several iterations of Theorem 3. The transport formula (derived in the Appendix) is
-> $$P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\sum_t P(w\mid do(x),t)\,P^*(t)\qquad(5.10).$$
+> $$
+> P^*(y\mid do(x))=\sum_z P(y\mid do(x),z)\sum_w P^*(z\mid w)\sum_t P(w\mid do(x),t)\,P^*(t)\qquad(5.10).
+> $$
 > The formula guides which measurements are needed in both studies: variables $U$ and $V$ need not be measured; the $W$-specific causal effects need not be estimated in the experimental study; only the conditional probabilities $P^*(z\mid w)$ and $P^*(t)$ need be estimated in the target. (A referee suggested a simplification of this formula.)
 ^example-10
 

@@ -41,7 +41,9 @@ Having seen that every adjunction induces a monad ([[Adjunctions Induce Monads]]
 
 > [!definition] Split coequalizer (Definition 5.4.4)
 > A **split coequalizer** consists of maps
-> $$x \underset{g}{\overset{f}{\rightrightarrows}} y \xrightarrow{\ h\ } z, \qquad \text{with sections } t\colon y\to x,\ s\colon z\to y,$$
+> $$
+> x \underset{g}{\overset{f}{\rightrightarrows}} y \xrightarrow{\ h\ } z, \qquad \text{with sections } t\colon y\to x,\ s\colon z\to y,
+> $$
 > satisfying $\;hf = hg,\quad hs = \mathrm{id}_z,\quad gt = \mathrm{id}_y,\quad ft = sh.$ The condition $hf=hg$ makes $h$ a **fork** under the pair $f,g$. ^def-splitcoeq
 
 > [!theorem] Split coequalizers are absolute (Lemma 5.4.6)
@@ -55,7 +57,9 @@ Having seen that every adjunction induces a monad ([[Adjunctions Induce Monads]]
 
 > [!note] Every algebra is a coequalizer of free algebras (Proposition 5.4.2)
 > For a monad $(T,\eta,\mu)$ and a $T$-algebra $(A,a\colon TA\to A)$, the diagram
-> $$(T^2A,\mu_{TA}) \underset{\mu_A}{\overset{Ta}{\rightrightarrows}} (TA,\mu_A) \xrightarrow{\ a\ } (A,a)$$
+> $$
+> (T^2A,\mu_{TA}) \underset{\mu_A}{\overset{Ta}{\rightrightarrows}} (TA,\mu_A) \xrightarrow{\ a\ } (A,a)
+> $$
 > is a **coequalizer in $\mathsf{C}^T$** — the "canonical presentation" of an algebra as a quotient of *free* algebras (generalizing presentation by generators and relations). Its underlying fork in $\mathsf{C}$ is the split coequalizer $T^2A\rightrightarrows TA\to A$ of Example 5.4.7 (with splittings $\eta_{TA},\eta_A$). The monadic forgetful functor $U^T\colon\mathsf{C}^T\to\mathsf{C}$ **strictly creates coequalizers of $U^T$-split pairs** (Proposition 5.4.9). ^note-presentation
 
 > [!theorem] Beck's Monadicity Theorem (Theorem 5.5.1)

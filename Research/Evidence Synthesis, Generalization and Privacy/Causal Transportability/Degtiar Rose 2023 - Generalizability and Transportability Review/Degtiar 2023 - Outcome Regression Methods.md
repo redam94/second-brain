@@ -38,7 +38,9 @@ Outcome regressions "have not been as extensively developed for generalizability
 
 > [!definition] Outcome-regression (standardization) estimator
 > Fit $\hat E(Y\mid S=1,A=a,X)$ in the study and predict counterfactual outcomes for the target sample:
-> $$\hat E(Y^a)=\frac1n\sum_{i=1}^n\hat E(Y_i\mid S_i=1,A_i=a,X_i).$$
+> $$
+> \hat E(Y^a)=\frac1n\sum_{i=1}^n\hat E(Y_i\mid S_i=1,A_i=a,X_i).
+> $$
 > If the target sample is not a simple random sample of the target population, use a weighted average with sampling weights (Kim et al. 2018).
 ^def-outcome-regression
 

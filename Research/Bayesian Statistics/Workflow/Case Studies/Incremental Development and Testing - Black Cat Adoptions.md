@@ -83,7 +83,9 @@ aliases:
 
 > [!example] A recursive simulator, written the long way on purpose (Ch. 22.2, p. 342)
 > With a constant daily adoption probability $p_k$ depending on colour $k$, waiting times are geometric:
-> $$p(d \mid p_k) = p_k (1-p_k)^{d-1} \tag{22.1}$$
+> $$
+> p(d \mid p_k) = p_k (1-p_k)^{d-1} \tag{22.1}
+> $$
 > "**the cat waits $d-1$ days, so there are $d-1$ failures, each with probability $1-p_k$. And then on the
 > happy final day of adoption, the probability is $p_k$.**"
 >
@@ -164,7 +166,9 @@ aliases:
 
 > [!definition] Coding 1 — marginalize analytically (Eq. 22.2)
 > The probability a cat of colour $k$ is **still unadopted** by day $d$:
-> $$p(d \mid p, k) = (1-p_k)^d$$
+> $$
+> p(d \mid p, k) = (1-p_k)^d
+> $$
 > ```stan
 > if (adopted[i]==1) {
 >   target += log((1-P)^(days[i]-1) * P);
@@ -259,7 +263,9 @@ aliases:
 > "**Another approach is to use the kind of event, observed adoption or censored, as a binary outcome variable
 > … You can think of this as the number of adoptions observed for an individual cat in the observed
 > duration.**"
-> $$y_i \sim \text{Poisson}(\lambda_i d_i)$$
+> $$
+> y_i \sim \text{Poisson}(\lambda_i d_i)
+> $$
 > ```stan
 > parameters {
 >   vector<lower=0>[2] lambda;
@@ -274,8 +280,12 @@ aliases:
 > **Why it is exactly equivalent** — two probability facts: "**the geometric distribution is a discrete version
 > of the exponential distribution**," and "**the Poisson distribution is intimately related to the exponential
 > distribution through the assumption of a constant rate.**"
-> $$\text{adopted:}\quad \lambda e^{-\lambda d} \quad\text{vs.}\quad \frac{\lambda^1 e^{-\lambda d}}{1!} = \lambda e^{-\lambda d}$$
-> $$\text{censored:}\quad e^{-\lambda d} \quad\text{vs.}\quad \frac{\lambda^0 e^{-\lambda d}}{0!} = e^{-\lambda d}$$
+> $$
+> \text{adopted:}\quad \lambda e^{-\lambda d} \quad\text{vs.}\quad \frac{\lambda^1 e^{-\lambda d}}{1!} = \lambda e^{-\lambda d}
+> $$
+> $$
+> \text{censored:}\quad e^{-\lambda d} \quad\text{vs.}\quad \frac{\lambda^0 e^{-\lambda d}}{0!} = e^{-\lambda d}
+> $$
 >
 > "**So the probability expressions really are identical, in the ideal world of mathematics at least. Inside
 > the computer, the different versions impose different tradeoffs. And inside a person's head, the different

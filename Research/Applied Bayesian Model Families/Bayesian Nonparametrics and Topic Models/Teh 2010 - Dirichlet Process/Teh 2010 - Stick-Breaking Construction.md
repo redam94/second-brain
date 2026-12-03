@@ -29,7 +29,9 @@ aliases:
 ## Main Content
 
 > [!theorem] Stick-breaking representation (Sethuraman 1994; Teh Eq. 13)
-> $$\beta_k\overset{iid}{\sim}\text{Beta}(1,\alpha),\quad\theta_k^*\overset{iid}{\sim}H,\quad\pi_k=\beta_k\prod_{l=1}^{k-1}(1-\beta_l),\quad G=\sum_{k=1}^\infty\pi_k\delta_{\theta_k^*}.$$
+> $$
+> \beta_k\overset{iid}{\sim}\text{Beta}(1,\alpha),\quad\theta_k^*\overset{iid}{\sim}H,\quad\pi_k=\beta_k\prod_{l=1}^{k-1}(1-\beta_l),\quad G=\sum_{k=1}^\infty\pi_k\delta_{\theta_k^*}.
+> $$
 > Then $G\sim\text{DP}(\alpha,H)$. The law of $\pi$ is $\text{GEM}(\alpha)$ (Griffiths-Engen-McCloskey).
 
 ^thm-stick-breaking

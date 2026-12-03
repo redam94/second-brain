@@ -97,7 +97,9 @@ Inferences are still summarized by simulations, which "represent a sort of **pse
 - **Causal inference:** the same structure, but interested in **differences of counterfactuals** — for binary treatment $z$, the causal effect for a new item is $\tilde y^1 - \tilde y^0$.
 
 > [!definition] Population average treatment effect (PATE)
-> $$\text{PATE}^s = \frac{1}{\tilde N}\sum_{i=1}^{\tilde N}\left(\mathrm{E}(y \mid x = \tilde x_i, z = 1, \theta^s) - \mathrm{E}(y \mid x = \tilde x_i, z = 0, \theta^s)\right) \tag{A.1}$$
+> $$
+> \text{PATE}^s = \frac{1}{\tilde N}\sum_{i=1}^{\tilde N}\left(\mathrm{E}(y \mid x = \tilde x_i, z = 1, \theta^s) - \mathrm{E}(y \mid x = \tilde x_i, z = 0, \theta^s)\right) \tag{A.1}
+> $$
 > where $\tilde x_i$, $i = 1,\ldots,\tilde N$, are predictor values in a population assumed large enough that only the *expected* outcome matters. **The $S$ posterior draws $\theta^s$ propagate to $S$ values of $\text{PATE}^s$**, taken as draws from the posterior distribution of the treatment effect. This assumes the measurement and data-collection process allows causal identification; the focus here is on the challenges of **generalization** within that context.
 ^def-pate-appendix
 

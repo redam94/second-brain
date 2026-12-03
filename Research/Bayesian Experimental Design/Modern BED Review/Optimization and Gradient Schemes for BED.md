@@ -46,7 +46,9 @@ All can be extremely slow (many EIG estimations per optimization), scale poorly 
 
 > [!example] The unified stochastic-gradient bound (Rainforth 2023, Eq. 15 = Foster 2020)
 > Stochastic gradients side-step EIG approximation by directly leveraging small-sample estimates of $\nabla_\xi\mathrm{EIG}$. Foster et al. (2020) introduced a unified approach that simultaneously maximizes a variational **lower** bound and the design. The crucial adjustment that turns the NMC *upper* bound into a usable *lower* bound for ascent is including the outer sample $\theta_0$ in the contrastive denominator (this is [[Prior Contrastive Estimation (PCE)|PCE]] / [[Adaptive Contrastive Estimation (ACE)|ACE]]):
-> $$\mathrm{EIG}_\theta(\xi) \ge \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{M+1}\sum_{m=0}^{M}\frac{p(y\mid\theta_m,\xi)p(\theta_m)}{q(\theta_m\mid y,\xi)}}\right], \qquad \theta_0,y\sim p(\theta)p(y\mid\theta,\xi),\ \theta_m\sim q(\theta_m\mid y,\xi).$$
+> $$
+> \mathrm{EIG}_\theta(\xi) \ge \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{M+1}\sum_{m=0}^{M}\frac{p(y\mid\theta_m,\xi)p(\theta_m)}{q(\theta_m\mid y,\xi)}}\right], \qquad \theta_0,y\sim p(\theta)p(y\mid\theta,\xi),\ \theta_m\sim q(\theta_m\mid y,\xi).
+> $$
 > Tight when $q$ matches the true posterior; tightness controlled by $M$; usable in conjunction with the NMC *upper* bound to bound the true EIG from both sides.
 ^ex-unified-sga
 

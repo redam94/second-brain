@@ -90,7 +90,9 @@ What the readings show:
 
 > [!definition] Definition: Tree prediction as a weighted average; potential nearest neighbours (eq. (3), p. 9)
 > A tree's prediction at $x$ is
-> $$\hat f(x)=\sum_{i=1}^N w_iy_i,\qquad w_i=\begin{cases}1/|L(x)|,& x_i\in L(x)\\0,&\text{otherwise,}\end{cases}$$
+> $$
+> \hat f(x)=\sum_{i=1}^N w_iy_i,\qquad w_i=\begin{cases}1/|L(x)|,& x_i\in L(x)\\0,&\text{otherwise,}\end{cases}
+> $$
 > where $L(x)$ is the set of training observations in the same leaf as $x$. (The source prints the condition as "$x\in L(x)$"; it means observation $i$ is in $x$'s leaf.) The training observations that can receive non-zero weight across possible trees are the **potential nearest neighbours (pNN)** of $x$.
 ^def-pnn
 

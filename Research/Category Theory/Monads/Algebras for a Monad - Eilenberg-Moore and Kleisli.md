@@ -50,9 +50,13 @@ aliases:
 
 > [!theorem] Eilenberg–Moore adjunction $F^T\dashv U^T$ (Lemma 5.2.9)
 > For any monad $(T,\eta,\mu)$ on $\mathsf{C}$ there is an adjunction
-> $$\mathsf{C} \underset{U^T}{\overset{F^T}{\rightleftarrows}} \mathsf{C}^T$$
+> $$
+> \mathsf{C} \underset{U^T}{\overset{F^T}{\rightleftarrows}} \mathsf{C}^T
+> $$
 > whose **underlying monad is $(T,\eta,\mu)$**. Here $U^T$ is the **forgetful** functor $(A,a)\mapsto A$ and $F^T$ is the free functor; note $U^TF^T = T$. The unit is $\eta\colon\mathrm{id}_\mathsf{C}\Rightarrow T$, and the counit $\epsilon\colon F^TU^T\Rightarrow\mathrm{id}_{\mathsf{C}^T}$ has components given by the **algebra structure map itself**:
-> $$\epsilon_{(A,a)} := \big(\,(TA,\mu_A)\xrightarrow{\ a\ }(A,a)\,\big).$$
+> $$
+> \epsilon_{(A,a)} := \big(\,(TA,\mu_A)\xrightarrow{\ a\ }(A,a)\,\big).
+> $$
 > In particular $U^T\epsilon F^T = \mu$, so the monad underlying $F^T\dashv U^T$ is exactly $(T,\eta,\mu)$. ^thm-emadj
 
 > [!definition] Kleisli category $\mathsf{C}_T$ (Definition 5.2.10)
@@ -61,7 +65,9 @@ aliases:
 > - **morphisms** $A\rightsquigarrow B$ = morphisms $A\to TB$ in $\mathsf{C}$.
 >
 > The **identity** on $A$ is $\eta_A\colon A\to TA$. The **composite** of $f\colon A\to TB$ with $g\colon B\to TC$ is the *Kleisli composite*
-> $$A \xrightarrow{\ f\ } TB \xrightarrow{\ Tg\ } T^2C \xrightarrow{\ \mu_C\ } TC.$$
+> $$
+> A \xrightarrow{\ f\ } TB \xrightarrow{\ Tg\ } T^2C \xrightarrow{\ \mu_C\ } TC.
+> $$
 > (Associativity and unitality of this composition are the monad laws.) ^def-kleisli
 
 > [!theorem] Kleisli adjunction $F_T\dashv U_T$ (Lemma 5.2.12)
@@ -69,7 +75,9 @@ aliases:
 
 > [!theorem] Universal property: Kleisli initial, Eilenberg–Moore terminal (Proposition 5.2.13)
 > Let $\mathsf{Adj}_T$ be the category of adjunctions $F\dashv U\colon\mathsf{C}\rightleftarrows\mathsf{D}$ that induce the monad $(T,\eta,\mu)$ on $\mathsf{C}$ (morphisms = functors commuting with both adjoints). Then the **Kleisli adjunction is initial** and the **Eilenberg–Moore adjunction is terminal**: for any $F\dashv U$ inducing $T$ there exist unique functors
-> $$\mathsf{C}_T \xrightarrow{\ J\ } \mathsf{D} \xrightarrow{\ K\ } \mathsf{C}^T$$
+> $$
+> \mathsf{C}_T \xrightarrow{\ J\ } \mathsf{D} \xrightarrow{\ K\ } \mathsf{C}^T
+> $$
 > commuting with the left and right adjoints. ^thm-universal
 
 > [!theorem] The comparison functor (Lemma 5.2.14)

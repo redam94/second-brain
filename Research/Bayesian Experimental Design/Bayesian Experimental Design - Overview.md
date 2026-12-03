@@ -54,20 +54,20 @@ The EIG ([[Expected Information Gain]]) cannot be evaluated directly because bot
 
 ### Folder map
 
-- **[[Bayesian Experimental Design/Foundations/_Index|Foundations]]** — the shared conceptual core: [[Lindley's Information Measure]], [[Expected Information Gain]], [[Nested Estimation and Nested Monte Carlo]], [[Sequential and Adaptive BED]].
-- **[[Variational EIG Estimators/_Index|Variational EIG Estimators]]** — Foster 2019: the posterior, marginal, VNMC, and implicit-likelihood estimators.
-- **[[Gradient-Based Unified BOED/_Index|Gradient-Based Unified BOED]]** — Foster 2020: BA, ACE, PCE, likelihood-free ACE, and high-dimensional applications.
-- **[[Modern BED Review/_Index|Modern BED Review]]** — Rainforth 2023: objectives, the computational revolution, optimization, policies, and open challenges.
+- **[[Research/Bayesian Experimental Design/Foundations/_Index|Foundations]]** — the shared conceptual core: [[Lindley's Information Measure]], [[Expected Information Gain]], [[Nested Estimation and Nested Monte Carlo]], [[Sequential and Adaptive BED]].
+- **[[Research/Bayesian Experimental Design/Variational EIG Estimators/_Index|Variational EIG Estimators]]** — Foster 2019: the posterior, marginal, VNMC, and implicit-likelihood estimators.
+- **[[Research/Bayesian Experimental Design/Gradient-Based Unified BOED/_Index|Gradient-Based Unified BOED]]** — Foster 2020: BA, ACE, PCE, likelihood-free ACE, and high-dimensional applications.
+- **[[Research/Bayesian Experimental Design/Modern BED Review/_Index|Modern BED Review]]** — Rainforth 2023: objectives, the computational revolution, optimization, policies, and open challenges.
 
 ## Connections
 
 - **Generalizes / formalizes** classical experimental design (Fisher information, alphabetic A/D/E-optimality) within a coherent Bayesian decision-theoretic framework — see [[Information-Theoretic Design Objectives]].
 - **Special cases** include Bayesian **active learning** (BALD), Bayesian optimization, and adaptive design optimization in cognitive science.
 - **Builds on** mutual-information estimation from representation learning (InfoNCE, MINE, Barber–Agakov) — the variational EIG bounds are MI bounds repurposed for design.
-- **Contrasts with** frequentist [[Research Methodology/Experimental Design/_Index|experimental design]] (power analysis, Type S/M errors) which fixes a design before data and reasons about long-run error rates rather than information.
+- **Contrasts with** frequentist [[Research/Research Methodology/Experimental Design/_Index|experimental design]] (power analysis, Type S/M errors) which fixes a design before data and reasons about long-run error rates rather than information.
 
 ## See Also
 - [[Expected Information Gain]] — the objective every method optimizes
 - [[Decision Analysis]] — EIG as the expected utility of an experiment under a KL/log-score utility
 - [[Approximation Methods]] — variational inference, the engine behind fast EIG estimation
-- [[Research Methodology/Experimental Design/_Index|Experimental Design (frequentist)]] — the classical counterpart
+- [[Research/Research Methodology/Experimental Design/_Index|Experimental Design (frequentist)]] — the classical counterpart

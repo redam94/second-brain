@@ -80,7 +80,9 @@ This is the shrinkage logic of [[Hierarchical Models]]: when the per-campaign li
 > **The printed symbol.** Checked against the page image of p. 1968: the journal prints $\Delta\mu(M)$ (a capital delta followed by $\mu(M)$) over $2\sqrt{2M}$. It is not a text-extraction error. The main text does not define $\Delta\mu(M)$; the derivation is in the Online Appendix, which is not in the raw file. The natural reading is the treatment-minus-control difference in mean outcomes among the top $M$ users, i.e. the average ad effect in the tested group.
 >
 > **Reconstruction (my derivation, not the paper's).** Split the top $M$ users into two arms of $M/2$ with common outcome s.d. $\sigma$. Then $t(M)=\Delta\mu(M)\big/\big(\sigma\sqrt{4/M}\big)\propto\sqrt{M/2}\;\Delta\mu(M)$. Differentiating,
-> $$\frac{d}{dM}\Big[\sqrt{M/2}\,\Delta\mu(M)\Big]=\underbrace{\frac{\Delta\mu(M)}{2\sqrt{2M}}}_{\text{gain from more users}}+\underbrace{\sqrt{M/2}\;\Delta\mu'(M)}_{\text{loss from weaker targets}}.$$
+> $$
+> \frac{d}{dM}\Big[\sqrt{M/2}\,\Delta\mu(M)\Big]=\underbrace{\frac{\Delta\mu(M)}{2\sqrt{2M}}}_{\text{gain from more users}}+\underbrace{\sqrt{M/2}\;\Delta\mu'(M)}_{\text{loss from weaker targets}}.
+> $$
 > The first term is exactly the printed expression. So the printed condition compares the sample-size gain with the "decay" term $\sqrt{M/2}\,|\Delta\mu'(M)|$, which is the drop in the average effect put on the same $\sqrt{M/2}$ scale. Dividing both terms by $\sqrt{M/2}$ gives the equivalent form $-\Delta\mu'(M)<\Delta\mu(M)/(2M)$. Write $\delta(M)$ for the effect on the $M$-th (marginal) user. Then $\Delta\mu'(M)=(\delta(M)-\Delta\mu(M))/M$, so the condition is also $\delta(M)>\tfrac12\Delta\mu(M)$: **widening the test improves power as long as the next user's effect is more than half the current average effect.** The printed form and the simplified form agree once "decay" is read on the $t$-statistic scale. Because the appendix is unavailable, this reconciliation is an interpretation, not a quotation.
 ^thm-lr-targeting-M
 

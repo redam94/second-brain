@@ -30,7 +30,9 @@ aliases:
 > [!definition] Time-dependent sensitivity, specificity and AUC (Sec. 5.3)
 > With longitudinal data up to $t$ and horizon $\Delta t$, call subject $j$ a *case* if $\pi_j(t+\Delta t\mid t)\le c$ and a *control* otherwise.
 > Sensitivity $=P\{\pi_j\le c\mid T_j^*\in(t,t+\Delta t]\}$; specificity $=P\{\pi_j>c\mid T_j^*>t+\Delta t\}$. For pairs $(i,j)$, $i$ with event in the window and $j$ event-free:
-> $$\text{AUC}(t,\Delta t)=P\{\pi_i(t+\Delta t\mid t)<\pi_j(t+\Delta t\mid t)\mid T_i^*\in(t,t+\Delta t],\ T_j^*>t+\Delta t\}.$$
+> $$
+> \text{AUC}(t,\Delta t)=P\{\pi_i(t+\Delta t\mid t)<\pi_j(t+\Delta t\mid t)\mid T_i^*\in(t,t+\Delta t],\ T_j^*>t+\Delta t\}.
+> $$
 ^def-auc
 
 > [!definition] Estimators with censoring

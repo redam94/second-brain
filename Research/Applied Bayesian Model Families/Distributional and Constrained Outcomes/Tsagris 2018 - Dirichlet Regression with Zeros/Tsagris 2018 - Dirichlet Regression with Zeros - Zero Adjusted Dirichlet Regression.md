@@ -34,20 +34,28 @@ Existing strategies: (i) imputation of rounded zeros (Palarea-Albaladejo and Mar
 
 > [!definition] Zero-pattern mixture (Eqs. 5-6)
 > Let $G$ index the non-zero components and $\theta_b=P[G=g_b]$, $\sum_{b=1}^B\theta_b=1$, over $B$ populations (subsets of non-zero components). Then
-> $$f_{\mathbf Y}(\mathbf y)=\sum_{b=1}^Bf_{\mathbf Y,G}(\mathbf y,g_b)=f_{b^*}(\mathbf y_{b^*})\,\theta_{b^*},$$
+> $$
+> f_{\mathbf Y}(\mathbf y)=\sum_{b=1}^Bf_{\mathbf Y,G}(\mathbf y,g_b)=f_{b^*}(\mathbf y_{b^*})\,\theta_{b^*},
+> $$
 > where $b^*$ is the pattern of $\mathbf y$ and $\mathbf y_{b^*}$ its $D_{b^*}$ non-zero components, with $\mathbf Y_{b^*}\sim\text{Dir}(\phi_{b^*},\mathbf a^*_{b^*})$.
 ^def-zero-mixture
 
 > [!theorem] Full-pattern log-likelihood (Eq. 7) and MLE of $\theta$
-> $$\ell=\sum_{b}\Big[n_b\log\theta_b+n_b\log\Gamma(\phi_b)-\sum_{j\in S_b}\sum_{i=1}^{D_b}\log\Gamma(\phi_ba_{bij}^*)+\sum_{j\in S_b}\sum_{i=1}^{D_b}(\phi_ba_{bij}^*-1)\log y_{bij}\Big],$$
+> $$
+> \ell=\sum_{b}\Big[n_b\log\theta_b+n_b\log\Gamma(\phi_b)-\sum_{j\in S_b}\sum_{i=1}^{D_b}\log\Gamma(\phi_ba_{bij}^*)+\sum_{j\in S_b}\sum_{i=1}^{D_b}(\phi_ba_{bij}^*-1)\log y_{bij}\Big],
+> $$
 > $S_b$ = observations with pattern $b$. The MLE is $\hat\theta_b=n_b/n$; the rest decouples into $B$ separate Dirichlet regressions. In practice many patterns have few observations, so estimation is unreliable.
 ^thm-zero-loglik
 
 > [!definition] ZADR with shared parameters (Eq. 8)
 > Following Bear and Billheimer (2015), assume the regression coefficients (and $\phi$) are the same across patterns: $\mathbf Y_b\sim\text{Dir}(\phi,Q_b\mathbf a^*)$ with a common $\mathbf a^*$ from Eq. (1). The selection matrix $Q_b$ picks the non-zero positions, e.g. for $D=4$ with zeros in positions 1 and 3:
-> $$Q_1=\begin{pmatrix}0&1&0&0\\0&0&0&1\end{pmatrix}.$$
+> $$
+> Q_1=\begin{pmatrix}0&1&0&0\\0&0&0&1\end{pmatrix}.
+> $$
 > With $Q_b\mathbf a^*[i]$ the $i$-th element of $Q_b\mathbf a^*$:
-> $$\ell=n\log\Gamma(\phi)+\sum_bn_b\log\theta_b-\sum_b\sum_{j\in S_b}\sum_{i=1}^{D_b}\log\Gamma(\phi\,Q_b\mathbf a^*_j[i])+\sum_b\sum_{j\in S_b}\sum_{i=1}^{D_b}(\phi\,Q_b\mathbf a^*_j[i]-1)\log y_{bij}.$$
+> $$
+> \ell=n\log\Gamma(\phi)+\sum_bn_b\log\theta_b-\sum_b\sum_{j\in S_b}\sum_{i=1}^{D_b}\log\Gamma(\phi\,Q_b\mathbf a^*_j[i])+\sum_b\sum_{j\in S_b}\sum_{i=1}^{D_b}(\phi\,Q_b\mathbf a^*_j[i]-1)\log y_{bij}.
+> $$
 > This is called **simple ZADR**. Replacing $\phi$ by $\phi_j^*=e^{\mathbf x_j^\top\boldsymbol\gamma}$ (Eq. 9) gives the full **ZADR** with covariate-dependent precision; the models are compared by likelihood-ratio test.
 ^def-zadr
 

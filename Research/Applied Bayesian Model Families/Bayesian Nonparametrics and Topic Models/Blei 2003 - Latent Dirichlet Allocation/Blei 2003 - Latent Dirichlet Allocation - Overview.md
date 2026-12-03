@@ -63,4 +63,4 @@ The paper's own non-text demonstration is collaborative filtering (users as docu
 [[Hierarchical Models]] (LDA is a conditionally independent hierarchical model), [[Variational Inference - Overview]], [[Mean-Field Family and Coordinate Ascent VI (CAVI)]], [[Monsters and Mixtures]], [[Teh 2010 - Dirichlet Process - Overview]] (the DP picks the number of components; LDA fixes $k$).
 
 ## See Also
-[[Bayesian Nonparametrics and Topic Models/Blei 2003 - Latent Dirichlet Allocation/_Index|Blei 2003 index]]
+[[Research/Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Blei 2003 - Latent Dirichlet Allocation/_Index|Blei 2003 index]]

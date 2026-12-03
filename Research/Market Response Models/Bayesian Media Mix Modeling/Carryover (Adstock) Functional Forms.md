@@ -56,23 +56,31 @@ Some media build effect immediately (peak at exposure); others (e.g. brand TV) t
 ## Main Content
 
 > [!definition] Adstock transformation (finite-window, normalized)
-> $$ \text{adstock}(x_{t-L+1,m},\dots,x_{t,m};\,w_m,L) = \frac{\sum_{l=0}^{L-1} w_m(l)\,x_{t-l,m}}{\sum_{l=0}^{L-1} w_m(l)}, $$
+> $$
+> \text{adstock}(x_{t-L+1,m},\dots,x_{t,m};\,w_m,L) = \frac{\sum_{l=0}^{L-1} w_m(l)\,x_{t-l,m}}{\sum_{l=0}^{L-1} w_m(l)},
+> $$
 > where $x_{t,m}$ is spend of channel $m$ at week $t$, $w_m(\cdot) \ge 0$ is a weight function, $L$ is the maximum carryover duration (common across media for simplicity). The denominator **normalizes** the weights so adstock is a proper weighted average (preserving the spend scale). A large $L$ approximates an infinite window. (Eq. 1)
 ^adstock-eq
 
 > [!definition] Geometric decay weights
-> $$ w^{g}_m(l;\alpha_m) = \alpha_m^{\,l}, \qquad l = 0,\dots,L-1, \quad 0 < \alpha_m < 1. $$
+> $$
+> w^{g}_m(l;\alpha_m) = \alpha_m^{\,l}, \qquad l = 0,\dots,L-1, \quad 0 < \alpha_m < 1.
+> $$
 > $\alpha_m$ is the **retention rate** of the ad effect from one period to the next. The effect peaks at the same period as the exposure ($l=0$) and decays geometrically. This is the discrete geometric distributed lag — the marketing analog of the **Koyck lag** (see [[Carryover Effects and Distributed Lags]]). (Eq. 2)
 ^geometric-decay
 
 > [!definition] Delayed (peak) adstock weights
-> $$ w^{d}_m(l;\alpha_m,\theta_m) = \alpha_m^{\,(l-\theta_m)^2}, \qquad l = 0,\dots,L-1, \quad 0 < \alpha_m < 1, \quad 0 \le \theta_m \le L-1. $$
+> $$
+> w^{d}_m(l;\alpha_m,\theta_m) = \alpha_m^{\,(l-\theta_m)^2}, \qquad l = 0,\dots,L-1, \quad 0 < \alpha_m < 1, \quad 0 \le \theta_m \le L-1.
+> $$
 > $\theta_m$ is the **delay of the peak effect**: the weight is maximized at lag $l=\theta_m$ rather than at $l=0$. The form is proportional to a normal density with mean $\theta_m$ and variance $-1/(2\log\alpha_m)$ — equivalently the **radial (Gaussian) kernel** used in local regression (Friedman, Hastie & Tibshirani 2009, p. 212). Other delayed forms (e.g. negative-binomial density, Hanssens et al. 2003) work too. (Eq. 3)
 ^delayed-adstock
 
 > [!warning] Delayed adstock does **not** nest geometric adstock
 > Some summaries say that setting $\theta_m=0$ in Eq. 3 gives Eq. 2. It does not:
-> $$ w^d_m(l;\alpha_m,0)=\alpha_m^{\,l^2}\neq\alpha_m^{\,l}=w^g_m(l;\alpha_m). $$
+> $$
+> w^d_m(l;\alpha_m,0)=\alpha_m^{\,l^2}\neq\alpha_m^{\,l}=w^g_m(l;\alpha_m).
+> $$
 > With zero delay, the delayed kernel is a **half-Gaussian** in $l$: it peaks at $l=0$ but falls off like $e^{-c\,l^2}$, much faster than the exponential decay $e^{-c\,l}$ of the geometric form. For $\alpha=0.8$ the lag-2 weight is $0.8^4\approx0.41$ against $0.8^2=0.64$, and the lag-3 weight is $0.8^9\approx0.13$ against $0.512$. The two families share the parameter $\alpha_m$ but are **non-nested** specifications. In Sec. 8 the shampoo Models III/IV (geometric) are separate model forms compared by BIC, not restricted versions of Models I/II (delayed) with the delay fixed at 0. Read $\alpha_m$ differently in each: in Eq. 2 it is a one-period retention rate, while in Eq. 3 it sets the kernel width (variance $-1/(2\log\alpha_m)$). See also [[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation#^code-map]] for the code change needed to fit the geometric form.
 ^not-nested
 

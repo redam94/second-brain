@@ -35,7 +35,9 @@ Plain greedy adds the single best next sensor. For a monotone submodular $F$ wit
 
 > [!definition] Greedy marginal gain (Eq. 6)
 > With $\bar A=V\setminus(A\cup\{y\})$,
-> $$MI(A\cup y)-MI(A)=H(y\mid A)-H(y\mid\bar A).$$
+> $$
+> MI(A\cup y)-MI(A)=H(y\mid A)-H(y\mid\bar A).
+> $$
 > By Eq. (5) maximising this is maximising the ratio $\delta_y=\dfrac{\sigma_y^2-\Sigma_{yA}\Sigma_{AA}^{-1}\Sigma_{Ay}}{\sigma_y^2-\Sigma_{y\bar A}\Sigma_{\bar A\bar A}^{-1}\Sigma_{\bar Ay}}$. Entropy keeps only the numerator; the denominator forces a "central" $y$ whose variance is small given everything not selected.
 ^def-greedy-gain
 
@@ -53,7 +55,9 @@ Plain greedy adds the single best next sensor. For a monotone submodular $F$ wit
 
 > [!theorem] Theorem 4 (Nemhauser, Wolsey, Fisher, 1978)
 > For monotone submodular $F$ over a finite $V$ with $F(\emptyset)=0$, greedy picks $A_G$ with $|A_G|=k$ and
-> $$F(A_G)\ge\Big(1-\big(\tfrac{k-1}{k}\big)^k\Big)\text{OPT}\ge(1-1/e)\,\text{OPT}.$$
+> $$
+> F(A_G)\ge\Big(1-\big(\tfrac{k-1}{k}\big)^k\Big)\text{OPT}\ge(1-1/e)\,\text{OPT}.
+> $$
 ^thm-nemhauser
 
 > [!theorem] Lemma 5 (approximate monotonicity)
@@ -64,13 +68,17 @@ Plain greedy adds the single best next sensor. For a monotone submodular $F$ wit
 
 > [!theorem] Corollary 6 (Lipschitz kernels)
 > If $K$ is Lipschitz with constant $L$, the required mesh width is
-> $$\delta\le\frac{\varepsilon\sigma^6}{4kLM(\sigma^2+2k^2M+6k^2\sigma^2)},\qquad M=\max_xK(x,x),\ \varepsilon<\min(M,1).$$
+> $$
+> \delta\le\frac{\varepsilon\sigma^6}{4kLM(\sigma^2+2k^2M+6k^2\sigma^2)},\qquad M=\max_xK(x,x),\ \varepsilon<\min(M,1).
+> $$
 > A polynomial discretisation suffices; the bound is worst-case (sensors arbitrarily close) and loose for spread-out placements.
 ^thm-lipschitz-mesh
 
 > [!theorem] Theorem 7 (main guarantee)
 > Under the assumptions of Lemma 5, Algorithm 1 selects $A$ with $|A|=k$ and
-> $$MI(A)\ge(1-1/e)\,(\text{OPT}-k\varepsilon).$$
+> $$
+> MI(A)\ge(1-1/e)\,(\text{OPT}-k\varepsilon).
+> $$
 > It also gives an upper bound on OPT usable to judge other heuristics.
 ^thm-krause-main
 

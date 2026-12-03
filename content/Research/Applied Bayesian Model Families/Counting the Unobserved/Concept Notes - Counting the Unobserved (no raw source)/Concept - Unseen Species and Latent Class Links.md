@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature: Good 1953; Chao 1984, 1987; Da
 source_location: "n/a (synthesis; links PyMC examples E30 and E69 to this cluster)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Counting the Unobserved/Concept Notes - Counting the Unobserved (no raw source)"
-doc_type: concept
+doc_type: paper
 depends_on:
   - "[[Concept - Closed-Population Capture-Recapture and Otis Models]]"
   - "[[Concept - Latent Class and Dirichlet Process Models for Multiple Systems Estimation]]"

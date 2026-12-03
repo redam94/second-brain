@@ -43,4 +43,4 @@ concept_count: 6
 [[raw/Hoff 2002 - Latent Space Approaches to Social Network Analysis.pdf]] (scanned author-site copy; read page by page).
 
 ## See Also
-[[Social Network Models]] | [[Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]]
+[[Social Network Models]] | [[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes/_Index|Reinhart 2018 - Self-Exciting Spatio-Temporal Point Processes]]

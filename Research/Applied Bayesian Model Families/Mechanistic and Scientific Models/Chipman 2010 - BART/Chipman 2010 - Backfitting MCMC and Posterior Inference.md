@@ -38,9 +38,13 @@ The posterior $p((T_1,M_1),\dots,(T_m,M_m),\sigma\mid y)$ (eq. 9) lives on an en
 
 > [!theorem] Backfitting reduction (eqs. 10-16)
 > Let $T_{(j)},M_{(j)}$ denote all trees except the $j$th. The Gibbs sampler draws, for $j=1,\dots,m$, $(T_j,M_j)\mid T_{(j)},M_{(j)},\sigma,y$, then $\sigma\mid T_{1:m},M_{1:m},y$. Because the conditional depends on $(T_{(j)},M_{(j)},y)$ only through
-> $$R_j\equiv y-\sum_{k\neq j}g(x;T_k,M_k),\tag{12}$$
+> $$
+> R_j\equiv y-\sum_{k\neq j}g(x;T_k,M_k),\tag{12}
+> $$
 > the draw is equivalent to $(T_j,M_j)\mid R_j,\sigma$ (eq. 13), the posterior of the single-tree model $R_j=g(x;T_j,M_j)+\varepsilon$ with $R_j$ playing the role of data. With the conjugate leaf prior,
-> $$p(T_j\mid R_j,\sigma)\propto p(T_j)\int p(R_j\mid M_j,T_j,\sigma)\,p(M_j\mid T_j,\sigma)\,dM_j$$
+> $$
+> p(T_j\mid R_j,\sigma)\propto p(T_j)\int p(R_j\mid M_j,T_j,\sigma)\,p(M_j\mid T_j,\sigma)\,dM_j
+> $$
 > is available in closed form up to a constant (eq. 14), so the draw splits into $T_j\mid R_j,\sigma$ (eq. 15, Metropolis-Hastings) and $M_j\mid T_j,R_j,\sigma$ (eq. 16, independent normals). The $\sigma$ draw is a standard inverse-gamma draw.
 ^thm-bart-backfitting
 

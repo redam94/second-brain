@@ -55,7 +55,9 @@ aliases:
 
 > [!definition] Definition: Distribution-weighted additive projection (Hooker 2007) (§6, p. 16)
 > Choose functions $f_1(x_1)$ and $f_{-1}(x_{-1})$ to minimize
-> $$\int\big(f(x)-f_1(x_1)-f_{-1}(x_{-1})\big)^2\,p(x)\,dx,$$
+> $$
+> \int\big(f(x)-f_1(x_1)-f_{-1}(x_{-1})\big)^2\,p(x)\,dx,
+> $$
 > where $p(x)$ approximates the **joint** feature distribution and $f_{-1}$ is an unknown function of all features except $x_1$. The fitted $f_1$ plays the role of a partial dependence function, but it is weighted by where the data actually are. It is the generalized version of the functional ANOVA in eq. (1) ([[Permute-and-Predict Extrapolation in Variable Importance#^def-fanova]]).
 ^def-gen-fanova
 
@@ -72,7 +74,9 @@ aliases:
 
 > [!definition] Definition: Additive model of the one-dimensional terms of eq. (1) (§6, p. 18; formal statement is the vault's rendering)
 > The source describes this option in words: a GAM "that includes only one-dimensional functions in the right hand side of (1)". Written out, the functional ANOVA (1) is $f(x)=f_0+\sum_{j=1}^pf_j(x_j)+\sum_{i<j}f_{ij}(x_i,x_j)+\dots$, and the additive model keeps only the first two parts:
-> $$g(x)=g_0+\sum_{j=1}^p g_j(x_j),$$
+> $$
+> g(x)=g_0+\sum_{j=1}^p g_j(x_j),
+> $$
 > with each $g_j$ a smooth univariate function (e.g. a penalized spline, Wood 2006), centred for identifiability, e.g. $\sum_i g_j(x_{ij})=0$. There are two ways to fit it:
 > - **To the data**: $\hat g=\arg\min_{g\text{ additive}}\sum_{i=1}^N\big(y_i-g(x_i)\big)^2+\sum_j\lambda_j\,\mathrm{Pen}(g_j)$.
 > - **As model distillation** of a black box $f$: $\hat g=\arg\min_{g\text{ additive}}\sum_{i=1}^N\big(f(x_i)-g(x_i)\big)^2+\sum_j\lambda_j\,\mathrm{Pen}(g_j)$. The black box's predictions at the observed $x_i$ are the response.

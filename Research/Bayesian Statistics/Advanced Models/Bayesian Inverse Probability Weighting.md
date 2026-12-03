@@ -65,7 +65,9 @@ This note documents the frequentist IPW workflow, the conceptual problem with Ba
 
 > [!definition] Inverse Probability of Treatment Weights (IPTW)
 > For a binary treatment $T \in \{0, 1\}$ with propensity score $e(X) = P(T=1 \mid X)$, estimated as $\hat{e}(X)$:
-> $$\text{IPTW}_i = \frac{T_i}{\hat{e}(X_i)} + \frac{1 - T_i}{1 - \hat{e}(X_i)}$$
+> $$
+> \text{IPTW}_i = \frac{T_i}{\hat{e}(X_i)} + \frac{1 - T_i}{1 - \hat{e}(X_i)}
+> $$
 >
 > Using these weights in an outcome model creates **pseudo-populations**: treated and control groups with matched covariate distributions across the confounders $X$, as if randomized.
 ^def-iptw
@@ -113,12 +115,16 @@ The weights rescale the sample to make treated and untreated groups comparable. 
 ## Why Bayesian IPW is Hard
 
 > [!definition] Average Treatment Effect (ATE)
-> $$\Delta_{\text{ATE}} = E\!\left[ E(Y_i \mid T_i=1, X_i) - E(Y_i \mid T_i=0, X_i) \right]$$
+> $$
+> \Delta_{\text{ATE}} = E\!\left[ E(Y_i \mid T_i=1, X_i) - E(Y_i \mid T_i=0, X_i) \right]
+> $$
 > The estimand $f(\Delta \mid \mathbf{T}, \mathbf{X}, \mathbf{Y})$ depends on treatment $T$, covariates $X$, and outcome $Y$.
 ^def-ate
 
 A correct Bayesian model for this estimand would use:
-$$P[\Delta \mid (\mathbf{T}, \mathbf{X}, \mathbf{Y})] \propto P[(\mathbf{T}, \mathbf{X}, \mathbf{Y}) \mid \Delta] \times P[\Delta]$$
+$$
+P[\Delta \mid (\mathbf{T}, \mathbf{X}, \mathbf{Y})] \propto P[(\mathbf{T}, \mathbf{X}, \mathbf{Y}) \mid \Delta] \times P[\Delta]
+$$
 
 **The weights are nowhere in this expression.** IPTWs would conceptually appear in the likelihood, but they are not part of the data-generating process.
 
@@ -137,7 +143,9 @@ $$P[\Delta \mid (\mathbf{T}, \mathbf{X}, \mathbf{Y})] \propto P[(\mathbf{T}, \ma
 Liao & Zigler (2020) treat the propensity score as a latent parameter $\nu$ and, instead of using a single set of weights, marginalize over its posterior distribution:
 
 > [!theorem] Liao-Zigler Marginalization
-> $$\underbrace{f(\Delta \mid \mathbf{T}, \mathbf{X}, \mathbf{Y})}_{\text{ATE without } \nu} = \int_\nu \underbrace{f(\Delta \mid \mathbf{T}, \mathbf{X}, \mathbf{Y}, \nu)}_{\text{outcome model given } \nu} \underbrace{f(\nu \mid \mathbf{T}, \mathbf{X})}_{\text{Bayesian treatment model}} \, d\nu$$
+> $$
+> \underbrace{f(\Delta \mid \mathbf{T}, \mathbf{X}, \mathbf{Y})}_{\text{ATE without } \nu} = \int_\nu \underbrace{f(\Delta \mid \mathbf{T}, \mathbf{X}, \mathbf{Y}, \nu)}_{\text{outcome model given } \nu} \underbrace{f(\nu \mid \mathbf{T}, \mathbf{X})}_{\text{Bayesian treatment model}} \, d\nu
+> $$
 > The propensity score $\nu$ is estimated Bayesianly in the treatment model, then integrated out to produce a $\nu$-free ATE.
 ^thm-liao-zigler
 
@@ -231,8 +239,12 @@ rubin_se(outcome_models$ate, outcome_models$ate_se)
 
 > [!definition] Rubin's Rules
 > When combining results from $K$ models fitted to slightly different datasets (or draws), the combined ATE and standard error are:
-> $$\bar{\Delta} = \frac{1}{K}\sum_{k=1}^K \hat{\Delta}_k$$
-> $$\text{SE}_\text{combined} = \sqrt{\underbrace{\frac{1}{K}\sum_{k=1}^K \hat{\sigma}_k^2}_\text{avg within-draw variance} + \underbrace{\text{Var}(\hat{\Delta}_k)}_\text{between-draw variance}}$$
+> $$
+> \bar{\Delta} = \frac{1}{K}\sum_{k=1}^K \hat{\Delta}_k
+> $$
+> $$
+> \text{SE}_\text{combined} = \sqrt{\underbrace{\frac{1}{K}\sum_{k=1}^K \hat{\sigma}_k^2}_\text{avg within-draw variance} + \underbrace{\text{Var}(\hat{\Delta}_k)}_\text{between-draw variance}}
+> $$
 >
 > The between-draw variance captures the uncertainty from the treatment model. Simply averaging SEs is incorrect; Rubin's rules give the proper pooled SE.
 ^def-rubin-rules

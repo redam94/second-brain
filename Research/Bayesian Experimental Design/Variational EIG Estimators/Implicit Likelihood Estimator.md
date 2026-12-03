@@ -37,13 +37,17 @@ The posterior, marginal, and VNMC estimators all assume the likelihood $p(y\mid\
 
 > [!definition] Definition: Implicit-likelihood estimator (Foster 2019, Eq. 12)
 > Using a marginal approximation $q_m(y\mid d)$ and a likelihood approximation $q_\ell(y\mid\theta,d)$:
-> $$\mathrm{EIG}(d)\approx \mathcal{I}_{m+\ell}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_\ell(y\mid\theta,d)}{q_m(y\mid d)}\right] \approx \hat\mu_{m+\ell}(d) := \frac1N\sum_{n=1}^N \log\frac{q_\ell(y_n\mid\theta_n,d)}{q_m(y_n\mid d)}.$$
+> $$
+> \mathrm{EIG}(d)\approx \mathcal{I}_{m+\ell}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_\ell(y\mid\theta,d)}{q_m(y\mid d)}\right] \approx \hat\mu_{m+\ell}(d) := \frac1N\sum_{n=1}^N \log\frac{q_\ell(y_n\mid\theta_n,d)}{q_m(y_n\mid d)}.
+> $$
 > This is **not** a bound on the EIG (unlike the other three estimators).
 ^def-mu-ml
 
 > [!theorem] Lemma 2 — EIG estimation error bound (Foster 2019)
 > For any valid $q_m(y\mid d)$ and $q_\ell(y\mid\theta,d)$, the EIG estimation error is bounded:
-> $$\left|\mathcal{I}_{m+\ell}(d) - \mathrm{EIG}(d)\right| \le -\mathbb{E}_{p(y,\theta\mid d)}\!\left[\log q_m(y\mid d) + \log q_\ell(y\mid\theta,d)\right] + C,$$
+> $$
+> \left|\mathcal{I}_{m+\ell}(d) - \mathrm{EIG}(d)\right| \le -\mathbb{E}_{p(y,\theta\mid d)}\!\left[\log q_m(y\mid d) + \log q_\ell(y\mid\theta,d)\right] + C,
+> $$
 > where $C = -\mathrm{H}[p(y\mid d)] - \mathbb{E}_{p(\theta)}[\mathrm{H}[p(y\mid\theta,d)]]$ does **not** depend on $q_m$ or $q_\ell$. The RHS is $0$ **iff** $q_m=p(y\mid d)$ and $q_\ell=p(y\mid\theta,d)$ for almost all $y,\theta$.
 ^lemma2-ml
 

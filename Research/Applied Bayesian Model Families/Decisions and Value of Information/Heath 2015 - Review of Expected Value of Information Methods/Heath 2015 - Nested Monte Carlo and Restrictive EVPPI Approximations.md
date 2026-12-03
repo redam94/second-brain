@@ -33,7 +33,9 @@ Section 3 opens with the observation that EVPPI is rarely available analytically
 
 > [!definition] Two-step (nested) Monte Carlo EVPPI
 > Draw $S_{\text{outer}}$ values $\phi^s$. For each, draw $S_{\text{inner}}$ values $\psi\mid\phi^s$ and average $NB_t(\phi^s,\psi)$ to estimate $\mathbb{E}_{\psi\mid\phi^s}[NB_t]$. Then
-> $$\widehat{\text{EVPPI}}=\frac1{S_{\text{outer}}}\sum_s\max_t\widehat{\mathbb{E}}_{\psi\mid\phi^s}[NB_t]-\max_t\widehat{\mathbb{E}}_\theta[NB_t].$$
+> $$
+> \widehat{\text{EVPPI}}=\frac1{S_{\text{outer}}}\sum_s\max_t\widehat{\mathbb{E}}_{\psi\mid\phi^s}[NB_t]-\max_t\widehat{\mathbb{E}}_\theta[NB_t].
+> $$
 > Brennan et al. (2007) formalised this. It needs a conditional sampler for $\psi\mid\phi$ (in a Bayesian model, another MCMC run per outer draw) and is biased upward at finite inner size because $\max$ of noisy means exceeds the mean of the max.
 ^def-two-step-mc
 

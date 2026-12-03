@@ -73,5 +73,5 @@ Greedy mutual-information versus greedy entropy on a 1-D grid is worked, with ru
 - Base model: [[Gaussian Process Regression]]; scalable fields: [[Hilbert Space Gaussian Processes]].
 
 ## See Also
-- [[Krause 2008 - Near-Optimal Sensor Placements in Gaussian Processes/_Index|Index for this source]]
+- [[Research/Applied Bayesian Model Families/Decisions and Value of Information/Krause 2008 - Near-Optimal Sensor Placements in Gaussian Processes/_Index|Index for this source]]
 - [[Value of Information Concept Note - Kriging with Known Measurement Error and EVSI for Monitor Siting]]

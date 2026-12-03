@@ -98,7 +98,9 @@ that total and direct effects coincide. In the general case the estimand is part
 > $y_{n_1}(b)$, and $N_2$ datasets $D_{n_2}(b')$ with $x_{n_2}(b')$ and $y_{n_2}(b')$.
 >
 > **Estimator.**
-> $$\hat\theta=\frac{1}{N_1N_2}\sum_{n_1=1}^{N_1}\sum_{n_2=1}^{N_2}\frac{y_{n_1}(b)-y_{n_2}(b')}{x_{n_1}(b)-x_{n_2}(b')} .$$
+> $$
+> \hat\theta=\frac{1}{N_1N_2}\sum_{n_1=1}^{N_1}\sum_{n_2=1}^{N_2}\frac{y_{n_1}(b)-y_{n_2}(b')}{x_{n_1}(b)-x_{n_2}(b')} .
+> $$
 >
 > **Claim.** By the law of large numbers $\hat\theta\to\theta$ (true ROAS), and a margin of error can be computed from
 > the empirical variability. More variable scenarios need larger samples (p.22).

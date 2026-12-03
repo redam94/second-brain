@@ -40,8 +40,12 @@ aliases:
 ^def-dirichlet-density
 
 > [!theorem] Joint, document and corpus likelihood (Eqs. 2-3)
-> $$p(\theta,\mathbf z,\mathbf w\mid\alpha,\beta)=p(\theta\mid\alpha)\prod_{n=1}^Np(z_n\mid\theta)p(w_n\mid z_n,\beta),$$
-> $$p(\mathbf w\mid\alpha,\beta)=\int p(\theta\mid\alpha)\Big(\prod_{n=1}^N\sum_{z_n}p(z_n\mid\theta)p(w_n\mid z_n,\beta)\Big)d\theta,\quad p(D\mid\alpha,\beta)=\prod_{d=1}^M p(\mathbf w_d\mid\alpha,\beta).$$
+> $$
+> p(\theta,\mathbf z,\mathbf w\mid\alpha,\beta)=p(\theta\mid\alpha)\prod_{n=1}^Np(z_n\mid\theta)p(w_n\mid z_n,\beta),
+> $$
+> $$
+> p(\mathbf w\mid\alpha,\beta)=\int p(\theta\mid\alpha)\Big(\prod_{n=1}^N\sum_{z_n}p(z_n\mid\theta)p(w_n\mid z_n,\beta)\Big)d\theta,\quad p(D\mid\alpha,\beta)=\prod_{d=1}^M p(\mathbf w_d\mid\alpha,\beta).
+> $$
 
 ^thm-lda-likelihood
 

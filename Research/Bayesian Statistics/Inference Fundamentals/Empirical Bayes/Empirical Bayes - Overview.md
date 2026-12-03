@@ -47,9 +47,13 @@ Although the connection was not immediately recognized, both were halves of one 
 
 > [!definition] Bayes rule and the marginal density
 > An unknown parameter vector $\boldsymbol{\mu}$ with prior density $g(\boldsymbol{\mu})$ gives rise to observable data $\boldsymbol{z}$ via density $f_{\boldsymbol{\mu}}(\boldsymbol{z})$:
-> $$\boldsymbol{\mu} \sim g(\cdot) \quad \text{and} \quad \boldsymbol{z}\mid\boldsymbol{\mu} \sim f_{\boldsymbol{\mu}}(\boldsymbol{z}).$$
+> $$
+> \boldsymbol{\mu} \sim g(\cdot) \quad \text{and} \quad \boldsymbol{z}\mid\boldsymbol{\mu} \sim f_{\boldsymbol{\mu}}(\boldsymbol{z}).
+> $$
 > The posterior is $g(\boldsymbol{\mu}\mid\boldsymbol{z}) = g(\boldsymbol{\mu})\,f_{\boldsymbol{\mu}}(\boldsymbol{z})/f(\boldsymbol{z})$, where the **marginal distribution** of $\boldsymbol{z}$ is
-> $$f(\boldsymbol{z}) = \int g(\boldsymbol{\mu})\,f_{\boldsymbol{\mu}}(\boldsymbol{z})\,d\boldsymbol{\mu}.$$
+> $$
+> f(\boldsymbol{z}) = \int g(\boldsymbol{\mu})\,f_{\boldsymbol{\mu}}(\boldsymbol{z})\,d\boldsymbol{\mu}.
+> $$
 > **EB's central move:** the marginal $f(\boldsymbol{z})$ is observable from the data, so it can be used to recover features of the prior $g$ without that prior ever being specified.
 
 ^bayes-marginal
@@ -65,7 +69,9 @@ The two-groups / marginal-density view underlies both branches: Robbins recovers
 
 > [!example] Baseball batting averages (Efron's Table 1.1)
 > Batting averages $z_i$ for **18 major league players** early in the 1970 season are used to predict their true season-long averages $\mu_i$ (computed over ~370 later at-bats). Using the James-Stein estimates (with grand average $\bar{z} = 0.265$), the ratio of total prediction errors was
-> $$\frac{\sum_{1}^{18}(\hat\mu_i^{(JS)}-\mu_i)^2}{\sum_{1}^{18}(\hat\mu_i^{(MLE)}-\mu_i)^2} = 0.28,$$
+> $$
+> \frac{\sum_{1}^{18}(\hat\mu_i^{(JS)}-\mu_i)^2}{\sum_{1}^{18}(\hat\mu_i^{(MLE)}-\mu_i)^2} = 0.28,
+> $$
 > a roughly **3.5x improvement** for the empirical Bayes estimates. The full worked numbers are in [[James-Stein Estimator]] and [[Stein's Paradox and Risk Dominance]].
 
 > [!example] Kidney function and age (Efron's Figure 1.2)

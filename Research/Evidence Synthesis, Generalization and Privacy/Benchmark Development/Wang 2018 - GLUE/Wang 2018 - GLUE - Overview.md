@@ -89,6 +89,6 @@ aliases:
 
 ## See Also
 
-- [[Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
 - [[Deng 2009 - ImageNet - Overview]]
 - [[Liang 2022 - HELM - Overview]]

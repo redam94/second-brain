@@ -45,4 +45,4 @@ concept_count: 6
 
 ## See Also
 - [[Factor Analysis and PPCA]], [[Forecast Evaluation and Backtesting]]
-- [[Concept Notes - Life Tables and Replication Forecasting/_Index|Concept notes]] - life tables and counterfactual mortality path
+- [[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Concept Notes - Life Tables and Replication Forecasting/_Index|Concept notes]] - life tables and counterfactual mortality path

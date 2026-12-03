@@ -62,7 +62,9 @@ Agents compute a utility $U_i$ from four components (quality, promotion, WOM, pr
 2. **Stochastic decision**: $\text{logit}(U_i) \geq \tau_i$ where $\tau_i$ is a random draw
 
 > [!definition] Definition: Logit Purchase Rule (Karakaya et al. 2011)
-> $$\text{if } U_i > \alpha \text{ and } \text{logit}(U_i) \geq \tau_i, \text{ consumer } i \text{ purchases the product}$$
+> $$
+> \text{if } U_i > \alpha \text{ and } \text{logit}(U_i) \geq \tau_i, \text{ consumer } i \text{ purchases the product}
+> $$
 > where $\text{logit}(u) = \frac{1}{1 + e^{k(\alpha - u)}}$, $k$ is a smoothing constant, and $\alpha$ is the buying threshold.
 ^def-logit-purchase
 
@@ -74,7 +76,9 @@ See [[Logit Purchase Decision Model]] for full details.
 
 In the product adoption model, each agent $k$ adopts with a probability given by the rate of the master equation — the probability of becoming one is equal to $V(\hat{\rho}_k)$ per time unit:
 
-$$P(\text{adopt}_k) = V(\hat{\rho}_k) = \frac{(1 + \theta^d)\hat{\rho}_k^d}{\hat{\rho}_k^d + \theta^d}$$
+$$
+P(\text{adopt}_k) = V(\hat{\rho}_k) = \frac{(1 + \theta^d)\hat{\rho}_k^d}{\hat{\rho}_k^d + \theta^d}
+$$
 
 This is the simplest architecture: a direct mapping from local information (fraction of adopting neighbors) to adoption probability.
 

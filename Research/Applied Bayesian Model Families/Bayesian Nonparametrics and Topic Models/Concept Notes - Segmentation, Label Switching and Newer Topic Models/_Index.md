@@ -9,7 +9,6 @@ source: "concept note, no raw source"
 source_location: "Index"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models"
-doc_type: concept
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 5

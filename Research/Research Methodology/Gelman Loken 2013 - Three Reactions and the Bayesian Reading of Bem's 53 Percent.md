@@ -71,7 +71,9 @@ Having given up the significance claim, "one can take a Bayesian, or approximate
 > **Paper's statement (pp. 12-13).** With a flat prior on the true hit probability $\theta$ ("equally likely to be anywhere between 0 and 1") or, more generally, a locally flat prior, the posterior gives $\Pr(\theta>0.5\mid y) > 0.99$. "This is one interpretation of the one-sided p-value of 0.01" (Greenland & Poole 2013).
 >
 > **Reproducing it (vault derivation).** Treat the session-level mean as approximately normal: $\hat\theta = 53.1\%$, and $\text{SE} = (53.1-50)/2.51 \approx 1.235$ percentage points. Under a flat prior the posterior is $\theta\mid y \sim N(53.1,\,1.235^2)$, so
-> $$\Pr(\theta>50\mid y)=\Phi\!\left(\tfrac{3.1}{1.235}\right)=\Phi(2.51)\approx 0.994 = 1-p_{\text{one-sided}}.$$
+> $$
+> \Pr(\theta>50\mid y)=\Phi\!\left(\tfrac{3.1}{1.235}\right)=\Phi(2.51)\approx 0.994 = 1-p_{\text{one-sided}}.
+> $$
 > The flat-prior posterior tail probability equals one minus the one-sided p-value. This is the Greenland-Poole correspondence.
 ^ex-gl-bem-flat
 

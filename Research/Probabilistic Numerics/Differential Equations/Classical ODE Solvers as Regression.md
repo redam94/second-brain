@@ -39,33 +39,45 @@ This note substantiates the thesis that **classical solvers are posterior means 
 ### The flow map and forward extrapolation
 
 Any estimate $\hat{x}(t) \approx x(t)$ comes with a derivative estimate
-$$ y_t := f(\hat{x}(t)) \stackrel{\hat{x}(t)\approx x(t)}{\approx} f(x(t)) \stackrel{\text{ODE}}{=} x'(t), \tag{37.1} $$
+$$
+y_t := f(\hat{x}(t)) \stackrel{\hat{x}(t)\approx x(t)}{\approx} f(x(t)) \stackrel{\text{ODE}}{=} x'(t), \tag{37.1}
+$$
 which supports a local linearisation $\hat{x}(t+h) = \hat{x}(t) + h\,y_t$ (Euler's method). Symbols: $\hat{x}(t)$ numerical estimate; $y_t$ the derivative estimate from evaluating $f$; $h$ the step size.
 
 After the first step a solver follows a *new* IVP with the same $f$ but initial value $x(t) = \hat{x}(t)$, motivating the **flow map**
-$$ \Phi_t(a) := a + \int_0^t f(x(s))\,ds, \tag{37.2} $$
+$$
+\Phi_t(a) := a + \int_0^t f(x(s))\,ds, \tag{37.2}
+$$
 where $x(t) = \Phi_t(a)$ solves the IVP with $x(0) = a$. Standard solvers extrapolate $t \to t+h$ by approximating $\Phi_h(\hat{x}(t))$ as cheaply and precisely as possible.
 
 ### Order conditions = matching Taylor summands of the flow
 
 > [!definition] Taylor series of the flow (Eq. 37.3–37.4)
-> $$ \Phi_h(\hat{x}(t)) = \sum_{i=0}^{\infty} \frac{h^i}{i!} f^{\langle i\rangle}(\hat{x}(t)), $$
+> $$
+> \Phi_h(\hat{x}(t)) = \sum_{i=0}^{\infty} \frac{h^i}{i!} f^{\langle i\rangle}(\hat{x}(t)),
+> $$
 > where the **iterated coefficients** are recursively defined by $f^{\langle 0\rangle}(a) := a$, $f^{\langle 1\rangle}(a) := f(a)$, and
-> $$ f^{\langle i\rangle}(a) := \big[\nabla_x f^{\langle i-1\rangle} \odot f\big](a), $$
+> $$
+> f^{\langle i\rangle}(a) := \big[\nabla_x f^{\langle i-1\rangle} \odot f\big](a),
+> $$
 > with $\odot$ the elementwise product. Crucially $\tfrac{\partial^i}{\partial t^i}\Phi_t(\hat x(t))|_{t=0} = f^{\langle i\rangle}(\hat x(t))$, i.e. the $i$-th Taylor summand is the $i$-th total time-derivative of the flow. ^def-flow-taylor
 
 > [!theorem] Order of a classical solver (§37)
 > A solver that matches the first $p \in \mathbb{N}$ summands of Eq. (37.3) has **local convergence rate** $\mathcal{O}(h^{p+1})$ and, after $N = T/h \in \mathcal{O}(1/h)$ steps, **global rate** $\mathcal{O}(h^{p})$; it is called a **$p$th-order method**. ^thm-order
 >
 > A $p$th-order single-step solver (e.g. $p$th-order Runge–Kutta) matches the first $p$ derivatives $\{f^{\langle i\rangle}(\hat{x}(t)); i=1,\dots,p\}$ of $\Phi_h(\hat{x}(t))$ at $h=0$, i.e. it **locally performs Hermite interpolation** of $\Phi_h(\hat x(t))$ with data
-> $$ \Big\{ \Phi_0(\hat{x}(t)) \stackrel{!}{=} \hat{x}(t), \quad \tfrac{\partial^i}{\partial t^i}\Phi_t(\hat{x}(t))\big|_{t=0} \stackrel{!}{=} f^{\langle i\rangle}(\hat{x}(t)); \; i = 1,\dots,p \Big\}. \tag{37.5}$$
+> $$
+> \Big\{ \Phi_0(\hat{x}(t)) \stackrel{!}{=} \hat{x}(t), \quad \tfrac{\partial^i}{\partial t^i}\Phi_t(\hat{x}(t))\big|_{t=0} \stackrel{!}{=} f^{\langle i\rangle}(\hat{x}(t)); \; i = 1,\dots,p \Big\}. \tag{37.5}
+> $$
 
 Single-step methods collect additional Taylor information at sub-steps of $[t, t+h]$; multistep methods reuse information $\{y_{t-h}, y_{t-2h}, \dots\}$ from previous steps. Both build a better polynomial extrapolation of $\Phi$; Nordsieck (1962) already observed that *all* such methods are equivalent to finding an approximating polynomial.
 
 ### Uncertainty-unawareness: the false data assignment
 
 Because $\hat{x}(t) \approx x(t)$, classical solvers **pretend** the flow-map data (37.5) relate to the *true* solution rather than to the estimate $\hat{x}(t)$. Removing the flow map $\Phi$ gives the data set actually used:
-$$ \big\{ x(t) \stackrel{!}{=} \hat{x}(t), \quad x^{(i)}(t) \stackrel{!}{=} f^{\langle i\rangle}(\hat{x}(t)); \; i = 1,\dots,p \big\}. \tag{37.6}$$
+$$
+\big\{ x(t) \stackrel{!}{=} \hat{x}(t), \quad x^{(i)}(t) \stackrel{!}{=} f^{\langle i\rangle}(\hat{x}(t)); \; i = 1,\dots,p \big\}. \tag{37.6}
+$$
 Falsely treating the current estimate $\hat{x}(t)$ as the true $x(t)$ (rather than re-conditioning on the exact solution) is the property called **uncertainty-unawareness** — a defining trait of classical numerics (Kersting 2020). It is overly optimistic: iterating Hermite interpolation on the true (but inaccessible) data would give a strictly more accurate regression, numerically demonstrated for RK4 in Fig. 37.2.
 
 ### The regression formulation
@@ -75,7 +87,9 @@ Two observations unify single-step and multistep methods:
 2. Even the higher-derivative data $f^{\langle i\rangle}$ are artificial constructs built from the single principle (37.1); a regression method that aggregates $x'$ information at least as skillfully can treat any evaluation $f(\hat{x}(t))$ as data on $x'(t)$.
 
 Discarding the artificial higher-derivative bookkeeping, on a discretisation $0 = t_0 < \dots < t_N = T$, **approximating $x$ is nothing but a regression on**
-$$ \big\{ x(0) \stackrel{!}{=} x_0, \quad x'(t_n) \stackrel{!}{=} f(\hat{x}(t_n)); \; n = 0,\dots,N \big\}. \tag{37.7}$$
+$$
+\big\{ x(0) \stackrel{!}{=} x_0, \quad x'(t_n) \stackrel{!}{=} f(\hat{x}(t_n)); \; n = 0,\dots,N \big\}. \tag{37.7}
+$$
 The apparent circularity (needing $\hat{x}(t_n)$ to define the regression whose goal is $\hat{x}(t_n)$) is resolved because Gauss–Markov regression proceeds **sequentially in time**: at each $t_n$ a predictive mean conditioned on the preceding steps is available. The global regression (37.7) is revealed to the solver one step at a time, as a time series. Performing Bayesian regression on a state-space model realising (37.7) yields the **ODE filters and smoothers**.
 
 ### Classical vs probabilistic: what changes

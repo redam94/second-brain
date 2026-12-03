@@ -35,18 +35,24 @@ Section 2.1 argued for minimising first-order autocorrelation of $((\theta-\math
 
 > [!definition] ChEES (eq. 7)
 > With $\theta\sim p$, $r\sim\mathcal N(0,I)$ at equilibrium and $(\theta',r')=\text{leapfrog}_{\epsilon,L}(\theta,r)$:
-> $$\text{ChEES}\triangleq\tfrac14\,\mathbb E\Big[\big(\|\theta'-\mathbb E[\theta]\|^2-\|\theta-\mathbb E[\theta]\|^2\big)^2\Big].$$
+> $$
+> \text{ChEES}\triangleq\tfrac14\,\mathbb E\Big[\big(\|\theta'-\mathbb E[\theta]\|^2-\|\theta-\mathbb E[\theta]\|^2\big)^2\Big].
+> $$
 > Centring gives shift invariance; dependence only on squared norms gives rotation invariance.
 ^def-chees
 
 > [!theorem] ChEES decomposition (eqs 8-9)
 > Take $\mathbb E[\theta]=0$, $\mathbb E[\theta_i\theta_j]=0$ for $i\ne j$, and $\sigma_\cdot^2=\sum_d\sigma_d^2$. Then
-> $$\text{ChEES}=\tfrac12\mathbb E[(\|\theta\|^2-\sigma_\cdot^2)^2]-\tfrac12\mathbb E[(\|\theta'\|^2-\sigma_\cdot^2)(\|\theta\|^2-\sigma_\cdot^2)].$$
+> $$
+> \text{ChEES}=\tfrac12\mathbb E[(\|\theta\|^2-\sigma_\cdot^2)^2]-\tfrac12\mathbb E[(\|\theta'\|^2-\sigma_\cdot^2)(\|\theta\|^2-\sigma_\cdot^2)].
+> $$
 > The first term is constant in $T$. The second equals $\sum_i(\mathbb E[\theta_i^4]-\sigma_i^4)\,\rho_i+\sum_{i,j\ne i}\mathbb E[((\theta_i')^2-\sigma_i^2)(\theta_j^2-\sigma_j^2)]$ where $\rho_i$ is the first-order autocorrelation of $\theta_i^2$. The cross terms are small if dimensions are approximately independent after rotation. The weights $\mathbb E[\theta_i^4]-\sigma_i^4$ (the variance of $\theta_i^2$) are generally proportional to $\sigma_i^4$, so the criterion **aggressively weights high-variance directions**, as desired.
 ^thm-chees-decomposition
 
 > [!theorem] Gradient with respect to $T$ (eq. 10)
-> $$\frac{d}{dT}\int_0^1\mathbb E_r\!\Big[\tfrac14\big(\|\theta'(uT,\theta,r)-\mathbb E\theta\|^2-\|\theta-\mathbb E\theta\|^2\big)^2\Big]du=\int_0^1u\,\mathbb E_r\!\Big[\big(\|\theta'(uT)-\mathbb E\theta\|^2-\|\theta-\mathbb E\theta\|^2\big)\,(\theta'(uT)-\mathbb E\theta)^\top r'(uT)\Big]du.$$
+> $$
+> \frac{d}{dT}\int_0^1\mathbb E_r\!\Big[\tfrac14\big(\|\theta'(uT,\theta,r)-\mathbb E\theta\|^2-\|\theta-\mathbb E\theta\|^2\big)^2\Big]du=\int_0^1u\,\mathbb E_r\!\Big[\big(\|\theta'(uT)-\mathbb E\theta\|^2-\|\theta-\mathbb E\theta\|^2\big)\,(\theta'(uT)-\mathbb E\theta)^\top r'(uT)\Big]du.
+> $$
 > *Sketch.* Differentiate $\theta'(uT)$ along Hamilton's equations: $\partial\theta'/\partial t=r'$. The integral over $u$ is the Monte Carlo average over the uniform jitter $t=uT$.
 ^thm-chees-gradient
 
@@ -59,7 +65,9 @@ For $n=1..N$:
 2. Propose $\tilde\theta^{(m)},\tilde r^{(m)}=\text{leapfrog}_{\epsilon_{n-1},\lceil t_n/\epsilon_{n-1}\rceil}(\theta^{(m)}_{n-1},r^{(m)})$.
 3. Accept with $\alpha_n^{(m)}=\min\{1,\exp(\mathcal L(\tilde\theta)-\mathcal L(\theta_{n-1}))\,\mathcal N(\tilde r;0,I)/\mathcal N(r;0,I)\}$.
 4. If $n<N_{\text{warmup}}$: compute the harmonic-mean acceptance $\bar\alpha=\big((1/M)\sum_m1/\alpha^{(m)}\big)^{-1}$ and update $\epsilon_n$ by dual averaging toward $\bar\alpha=0.651$; estimate means $\hat{\tilde\theta}=\frac1M\sum\tilde\theta^{(m)}$, $\hat\theta=\frac1M\sum\theta_{n-1}^{(m)}$; compute per-chain gradient estimates
-   $$\hat g^{(m)}=t_n\big(\|\tilde\theta^{(m)}-\hat{\tilde\theta}\|^2-\|\theta^{(m)}_{n-1}-\hat\theta\|^2\big)(\tilde\theta^{(m)}-\hat{\tilde\theta})^\top\tilde r^{(m)},$$
+   $$
+   \hat g^{(m)}=t_n\big(\|\tilde\theta^{(m)}-\hat{\tilde\theta}\|^2-\|\theta^{(m)}_{n-1}-\hat\theta\|^2\big)(\tilde\theta^{(m)}-\hat{\tilde\theta})^\top\tilde r^{(m)},
+   $$
    combine $\hat g=\sum_m\alpha^{(m)}\hat g^{(m)}/\sum_m\alpha^{(m)}$, update $\log T_n$ with Adam, and set $\bar\epsilon\leftarrow0.9\bar\epsilon+0.1\epsilon_n$, $\bar T\leftarrow0.9\bar T+0.1T_n$.
 5. At $n=N_{\text{warmup}}$ freeze $\epsilon_{n:N}=\bar\epsilon$, $T_{n:N}=\bar T$.
 

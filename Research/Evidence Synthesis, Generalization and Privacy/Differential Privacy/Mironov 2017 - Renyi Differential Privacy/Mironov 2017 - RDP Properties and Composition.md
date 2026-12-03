@@ -36,12 +36,16 @@ Section III verifies, one by one, that the relaxed definition preserves the desi
 ### Bad-outcomes guarantee
 
 For pure DP, if some outputs $S$ are labelled "bad", their probability changes by at most a factor $e^{\varepsilon}$ whether or not a person's record is included. For $(\alpha,\varepsilon)$-RDP the bound is the probability-preservation inequality (Proposition 10, [[Mironov 2017 - Appendix Renyi Divergence Properties]]):
-$$e^{-\varepsilon}\Pr[f(D')\in S]^{\alpha/(\alpha-1)}\ \le\ \Pr[f(D)\in S]\ \le\ \big(e^{\varepsilon}\Pr[f(D')\in S]\big)^{(\alpha-1)/\alpha}.$$
+$$
+e^{-\varepsilon}\Pr[f(D')\in S]^{\alpha/(\alpha-1)}\ \le\ \Pr[f(D)\in S]\ \le\ \big(e^{\varepsilon}\Pr[f(D')\in S]\big)^{(\alpha-1)/\alpha}.
+$$
 
 ### Robustness to auxiliary information (Bayes factor)
 
 For pure DP, with any prior $p(D)$ and observation $X$, the posterior odds satisfy $\frac{p(D\mid X)}{p(D'\mid X)}\le e^{\varepsilon}\frac{p(D)}{p(D')}$. For RDP, define $R(D,D')=\frac{p(D'\mid X)}{p(D\mid X)}$ where $X\sim f(D)$; $R_{\text{post}}/R_{\text{prior}}=\frac{p(X\mid D')}{p(X\mid D)}$, and
-$$\mathbb E_{f(D)}\Big[\Big(\frac{R_{\text{post}}(D,D')}{R_{\text{prior}}(D,D')}\Big)^{\alpha}\Big]=\exp\big[(\alpha-1)D_\alpha(f(D')\Vert f(D))\big]\le e^{(\alpha-1)\varepsilon}.$$
+$$
+\mathbb E_{f(D)}\Big[\Big(\frac{R_{\text{post}}(D,D')}{R_{\text{prior}}(D,D')}\Big)^{\alpha}\Big]=\exp\big[(\alpha-1)D_\alpha(f(D')\Vert f(D))\big]\le e^{(\alpha-1)\varepsilon}.
+$$
 Taking logs and Jensen: $\mathbb E_{f(D)}[\log R_{\text{post}}-\log R_{\text{prior}}]\le D_\alpha(f(D)\Vert f(D'))\le\varepsilon$ (it equals $D_1$, and uses monotonicity). Compare with pure DP, which gives $|\log R_{\text{post}}-\log R_{\text{prior}}|\le\varepsilon$ **everywhere**, not just in expectation.
 
 > [!theorem] Post-processing
@@ -53,7 +57,9 @@ Taking logs and Jensen: $\mathbb E_{f(D)}[\log R_{\text{post}}-\log R_{\text{pri
 ^thm-rdp-composition
 
 *Proof.* Write $X,Y,Z$ for the distributions of $f(D)$, $g(X,D)$ and the joint $h(D)$, and $X',Y',Z'$ for the same under $D'$.
-$$e^{(\alpha-1)D_\alpha(h(D)\Vert h(D'))}=\iint Z^\alpha Z'^{1-\alpha}=\int X(x)^\alpha X'(x)^{1-\alpha}\Big[\int Y(x,y)^\alpha Y'(x,y)^{1-\alpha}dy\Big]dx\le e^{(\alpha-1)\varepsilon_2}\int X^\alpha X'^{1-\alpha}\le e^{(\alpha-1)(\varepsilon_1+\varepsilon_2)}.$$
+$$
+e^{(\alpha-1)D_\alpha(h(D)\Vert h(D'))}=\iint Z^\alpha Z'^{1-\alpha}=\int X(x)^\alpha X'(x)^{1-\alpha}\Big[\int Y(x,y)^\alpha Y'(x,y)^{1-\alpha}dy\Big]dx\le e^{(\alpha-1)\varepsilon_2}\int X^\alpha X'^{1-\alpha}\le e^{(\alpha-1)(\varepsilon_1+\varepsilon_2)}.
+$$
 The guarantee holds whether releases are coordinated or not, or computed over the same or different versions of the data. This yields a well-defined notion of a per-individual **privacy budget**: a finite resource consumed with each release. For RDP the budget is a *curve* parameterized by $\alpha$.
 
 > [!definition] $c$-stable transformation and group privacy

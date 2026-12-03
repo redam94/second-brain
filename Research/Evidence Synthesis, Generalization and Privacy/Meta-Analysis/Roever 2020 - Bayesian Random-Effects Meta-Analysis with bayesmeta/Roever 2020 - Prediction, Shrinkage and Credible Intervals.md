@@ -33,14 +33,20 @@ These are the outputs that turn a meta-analysis into decision inputs: where will
 
 > [!theorem] Predictive distribution of a new study (Sec. 2.7, Eq. 27)
 > For a uniform or normal effect prior and a given $\tau$, $\theta_{k+1}\mid\tau,\vec y,\vec\sigma$ is normal with
-> $$E[\theta_{k+1}\mid\tau,\vec y,\vec\sigma]=\hat\mu(\tau),\qquad\text{Var}(\theta_{k+1}\mid\tau,\vec y,\vec\sigma)=\hat\sigma^2(\tau)+\tau^2 .$$
+> $$
+> E[\theta_{k+1}\mid\tau,\vec y,\vec\sigma]=\hat\mu(\tau),\qquad\text{Var}(\theta_{k+1}\mid\tau,\vec y,\vec\sigma)=\hat\sigma^2(\tau)+\tau^2 .
+> $$
 > The unconditional predictive is the mixture over $p(\tau\mid y)$. Because the conditional means of $\mu\mid\tau$ and $\theta_{k+1}\mid\tau$ coincide and the latter variance is at least as large, the $\tau$-grid built for $\mu$ is valid for prediction.
 ^thm-predictive-distribution
 
 > [!theorem] Shrinkage estimates of study effects (Sec. 2.8, Eq. 28-29)
 > Given $\tau$, $\theta_j\mid\tau,\vec y,\vec\sigma$ is normal with
-> $$E[\theta_j\mid\tau,\vec y,\vec\sigma]=\frac{\frac1{\sigma_j^2}y_j+\frac1{\tau^2}\hat\mu(\tau)}{\frac1{\sigma_j^2}+\frac1{\tau^2}},$$
-> $$\text{Var}(\theta_j\mid\tau,\vec y,\vec\sigma)=\frac{1}{\frac1{\sigma_j^2}+\frac1{\tau^2}}+\left(\frac{\frac1{\tau^2}}{\frac1{\sigma_j^2}+\frac1{\tau^2}}\right)^2\hat\sigma^2(\tau)$$
+> $$
+> E[\theta_j\mid\tau,\vec y,\vec\sigma]=\frac{\frac1{\sigma_j^2}y_j+\frac1{\tau^2}\hat\mu(\tau)}{\frac1{\sigma_j^2}+\frac1{\tau^2}},
+> $$
+> $$
+> \text{Var}(\theta_j\mid\tau,\vec y,\vec\sigma)=\frac{1}{\frac1{\sigma_j^2}+\frac1{\tau^2}}+\left(\frac{\frac1{\tau^2}}{\frac1{\sigma_j^2}+\frac1{\tau^2}}\right)^2\hat\sigma^2(\tau)
+> $$
 > (Gelman et al. 2014 Sec. 5.5). The mean is a precision-weighted average of the study's own estimate and the common mean; as $\tau\to0$ it tends to $\hat\mu$, as $\tau\to\infty$ to $y_j$. The variance has two parts: posterior uncertainty about $\theta_j$ given $\mu$, plus propagated uncertainty about $\mu$. Marginal posteriors integrate over $\tau$.
 ^thm-shrinkage
 

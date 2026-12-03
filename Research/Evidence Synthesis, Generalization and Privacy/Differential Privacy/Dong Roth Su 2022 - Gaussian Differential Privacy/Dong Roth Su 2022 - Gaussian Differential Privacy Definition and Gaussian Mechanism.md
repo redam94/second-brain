@@ -33,7 +33,9 @@ GDP is the privacy analogue of the Gaussian distribution among probability distr
 ## Main Content
 
 > [!definition] Gaussian trade-off function
-> $$G_\mu\triangleq T\big(\mathcal N(0,1),\mathcal N(\mu,1)\big),\qquad G_\mu(\alpha)=\Phi\big(\Phi^{-1}(1-\alpha)-\mu\big),\quad\mu\ge0,$$
+> $$
+> G_\mu\triangleq T\big(\mathcal N(0,1),\mathcal N(\mu,1)\big),\qquad G_\mu(\alpha)=\Phi\big(\Phi^{-1}(1-\alpha)-\mu\big),\quad\mu\ge0,
+> $$
 > where $\Phi$ is the standard normal CDF. $G_\mu$ is decreasing in $\mu$: $G_\mu\le G_{\mu'}$ if $\mu\ge\mu'$. (Eq. 6 is proved in Appendix A via the Neyman-Pearson test: reject when the single observation exceeds a threshold.)
 ^def-gaussian-tradeoff
 
@@ -50,7 +52,9 @@ Interpretation: telling neighbors apart from the output is at least as hard as t
 *Proof.* $M(S),M(S')$ are normal with means $\theta(S),\theta(S')$ and common variance $\sigma^2=\text{sens}(\theta)^2/\mu^2$, so $T(M(S),M(S'))=T(\mathcal N(\theta(S),\sigma^2),\mathcal N(\theta(S'),\sigma^2))=G_{|\theta(S)-\theta(S')|/\sigma}\ge G_\mu$ because $|\theta(S)-\theta(S')|/\sigma\le\text{sens}(\theta)/\sigma=\mu$.
 
 **Tightness.** GDP gives the tightest possible bound for the Gaussian mechanism:
-$$G_\mu(\alpha)=\inf_{\text{neighboring }S,S'}T\big(M(S),M(S')\big)(\alpha),$$
+$$
+G_\mu(\alpha)=\inf_{\text{neighboring }S,S'}T\big(M(S),M(S')\big)(\alpha),
+$$
 with the infimum (asymptotically) achieved at neighbors with $|\theta(S)-\theta(S')|=\text{sens}(\theta)$ irrespective of $\alpha$. The right-hand side need not be convex in general (so not a trade-off function), but for the Gaussian this works because of log-concavity of the Gaussian (Proposition A.3).
 
 The parameterization is such that the noise multiplier is $\sigma_{\text{mult}}=1/\mu$ (noise standard deviation = sensitivity $\times\ 1/\mu$).

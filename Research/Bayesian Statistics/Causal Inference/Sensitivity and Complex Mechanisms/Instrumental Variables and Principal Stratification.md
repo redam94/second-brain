@@ -75,9 +75,13 @@ Under monotonicity, only compliers, always-takers, and never-takers exist ($U_i 
 
 > [!definition] Definition: Complier Average Causal Effect (CACE)
 > The average treatment effect for **compliers** only:
-> $$\tau_{\text{co}} \equiv \mathbb{E}[Y_i(1) - Y_i(0) \mid U_i = \text{co}]$$
+> $$
+> \tau_{\text{co}} \equiv \mathbb{E}[Y_i(1) - Y_i(0) \mid U_i = \text{co}]
+> $$
 > Under monotonicity, this equals:
-> $$\tau_{\text{co}} = \frac{\mathbb{E}[Y_i \mid Z_i = 1] - \mathbb{E}[Y_i \mid Z_i = 0]}{\mathbb{E}[W_i \mid Z_i = 1] - \mathbb{E}[W_i \mid Z_i = 0]}$$
+> $$
+> \tau_{\text{co}} = \frac{\mathbb{E}[Y_i \mid Z_i = 1] - \mathbb{E}[Y_i \mid Z_i = 0]}{\mathbb{E}[W_i \mid Z_i = 1] - \mathbb{E}[W_i \mid Z_i = 0]}
+> $$
 > which is exactly the probability limit of the [[Frequentist Causal Estimation|two-stage least squares (2SLS) estimator]].
 ^def-cace
 
@@ -96,7 +100,9 @@ For each unit $i$, six quantities are now associated: $\{Y_i^{\text{obs}}, W_i^{
 - $W_i^{\text{mis}} = W_i(1-Z_i)$ — missing treatment
 
 The full-data joint distribution is:
-$$\Pr(\theta) \prod_{i=1}^{N} \Pr(Y_i(0), Y_i(1) \mid U_i, X_i; \theta_Y) \cdot \Pr(U_i \mid X_i; \theta_U) \cdot \Pr(Z_i = 1 \mid X_i; \theta_Z)$$
+$$
+\Pr(\theta) \prod_{i=1}^{N} \Pr(Y_i(0), Y_i(1) \mid U_i, X_i; \theta_Y) \cdot \Pr(U_i \mid X_i; \theta_U) \cdot \Pr(Z_i = 1 \mid X_i; \theta_Z)
+$$
 
 Under unconfoundedness, $\theta_Z$ is ignorable.
 

@@ -36,7 +36,9 @@ This view is not merely aesthetic. It directly motivates *adaptive* algorithms w
 ## Main Content
 > [!definition] Probabilistic numerical agent
 > A **numerical agent** is an entity that takes actions to achieve a goal. It (i) receives *evaluations* $y$ (integrand values, gradients, matrix–vector products) from the computational source; (ii) maintains a probabilistic belief — a posterior $p(x\mid y)$ over the intractable solution $x$ (see [[Computation as Probabilistic Inference]]); and (iii) selects the next **action** $a$ (which node/point/step to evaluate) as the one minimising an **expected loss**
-> $$ a^\star = \arg\min_{a}\; \mathbb{E}_{p(\,\cdot\,\mid y)}\big[\,\ell(a)\,\big], $$
+> $$
+> a^\star = \arg\min_{a}\; \mathbb{E}_{p(\,\cdot\,\mid y)}\big[\,\ell(a)\,\big],
+> $$
 > where $\ell$ scores outcomes (e.g. residual error, or the negative *information value* of the evaluation minus its computational cost). The way the agent later *combines* collected numbers into an estimate is interpreted as a posterior expectation; the *rule for choosing* those numbers arises from the same probabilistic model via decision theory. A classical numerical method can thus be read as an **autonomous agent acting consistently with its internal probabilistic beliefs**.
 ^def-numerical-agent
 

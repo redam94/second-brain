@@ -34,7 +34,9 @@ Existing vault coverage (do not repeat): [[Andrews Kasy 2019 - Identification of
 
 > [!definition] Publication filter (step selection; Hedges 1992; Andrews and Kasy 2019)
 > A study with test statistic $z$ is published with probability $w(z)=1$ if $|z|>c$ ($c=1.96$) and $w(z)=p<1$ otherwise. If the unfiltered $z$ density is $m(z)$, the published density is
-> $$ f_{\text{pub}}(z)=\frac{w(z)\,m(z)}{Z},\qquad Z=\int w(u)\,m(u)\,du=P_m(|z|>c)+p\,P_m(|z|\le c).$$
+> $$
+> f_{\text{pub}}(z)=\frac{w(z)\,m(z)}{Z},\qquad Z=\int w(u)\,m(u)\,du=P_m(|z|>c)+p\,P_m(|z|\le c).
+> $$
 ^def-filter
 
 > [!definition] Null/real mixture with effects integrated out
@@ -43,7 +45,9 @@ Existing vault coverage (do not repeat): [[Andrews Kasy 2019 - Identification of
 
 > [!theorem] Forecast of a replication
 > Given a published $z$ and population parameters, filtering does **not** change the posterior of $\theta$ for that study (the filter acts on the study as a whole): $P(\text{real}\mid z)=\dfrac{(1-\pi_0)N(z;0,1+\tau^2)}{m(z)}$ and, if real, $\theta\mid z\sim N\big(\frac{\tau^2}{1+\tau^2}z,\ \frac{\tau^2}{1+\tau^2}\big)$. A replication with the same standard error yields $z_{\text{rep}}\mid\theta\sim N(\theta,1)$, not filtered. Hence
-> $$P(|z_{\text{rep}}|>c\mid z)=P(\text{real}\mid z)\,P\big(|N(\mu_z,1+v)|>c\big)+P(\text{null}\mid z)\cdot 2\bar\Phi(c),\quad \mu_z=\tfrac{\tau^2}{1+\tau^2}z,\ v=\tfrac{\tau^2}{1+\tau^2}.$$
+> $$
+> P(|z_{\text{rep}}|>c\mid z)=P(\text{real}\mid z)\,P\big(|N(\mu_z,1+v)|>c\big)+P(\text{null}\mid z)\cdot 2\bar\Phi(c),\quad \mu_z=\tfrac{\tau^2}{1+\tau^2}z,\ v=\tfrac{\tau^2}{1+\tau^2}.
+> $$
 > **The filter matters for estimating $(\pi_0,\tau)$** from published $z$'s: ignoring it makes the estimates too optimistic (too few nulls, effects too large). A replication prediction is only as good as those estimates ("a forecast that has to earn trust": check calibration against held-out replications).
 ^thm-forecast
 

@@ -53,7 +53,9 @@ The paper only names the estimators and cites sources (Sec. 2.4, 3.3); closed-fo
 
 > [!definition] Cochran's $Q$ (Hedges and Olkin 1985)
 > With fixed-effects weights $w_i=1/v_i$ and $\hat\mu_{FE}=\sum w_iy_i/\sum w_i$,
-> $$Q=\sum_{i=1}^k w_i\,(y_i-\hat\mu_{FE})^2 .$$
+> $$
+> Q=\sum_{i=1}^k w_i\,(y_i-\hat\mu_{FE})^2 .
+> $$
 > Under $H_0:\tau^2=0$, $Q\sim\chi^2_{k-1}$. For mixed models the analogue $Q_E=\sum w_i(y_i-x_i^\top\hat\beta_{FE})^2\sim\chi^2_{k-p}$ tests **residual** heterogeneity (reported as $Q_E$). The paper prefers the $Q$-test over a (boundary-adjusted) likelihood-ratio test for $\tau^2=0$ because it controls Type I error better (Viechtbauer 2007b).
 ^def-cochran-q
 
@@ -61,7 +63,9 @@ The paper only names the estimators and cites sources (Sec. 2.4, 3.3); closed-fo
 
 > [!theorem] DerSimonian-Laird (1986) method-of-moments estimator
 > Let $w_i=1/v_i$ and $Q$ as above. Then $E[Q]=(k-1)+\tau^2\left(\sum w_i-\frac{\sum w_i^2}{\sum w_i}\right)$, so equating $Q$ to its expectation gives
-> $$\hat\tau^2_{DL}=\max\!\left(0,\;\frac{Q-(k-1)}{\sum w_i-\sum w_i^2/\sum w_i}\right).$$
+> $$
+> \hat\tau^2_{DL}=\max\!\left(0,\;\frac{Q-(k-1)}{\sum w_i-\sum w_i^2/\sum w_i}\right).
+> $$
 > *Proof sketch.* With $\theta_i$ random, $y_i\sim N(\mu,v_i+\tau^2)$ and $\hat\mu_{FE}$ has variance $\sum w_i^2(v_i+\tau^2)/(\sum w_i)^2$. Using $E\sum w_i(y_i-\hat\mu_{FE})^2=\sum w_i\text{Var}(y_i)-\sum w_i\,\text{Var}(\hat\mu_{FE})$ gives $\sum w_i(v_i+\tau^2)-\sum w_i^2(v_i+\tau^2)/\sum w_i=k+\tau^2\sum w_i-1-\tau^2\sum w_i^2/\sum w_i$. $\square$
 ^thm-dersimonian-laird
 
@@ -71,9 +75,13 @@ The random-effects mean is then $\hat\mu=\sum w_i^*y_i/\sum w_i^*$ with $w_i^*=1
 
 > [!definition] $H^2$, $I^2$ (Higgins and Thompson 2002)
 > Let the *typical* within-study variance be
-> $$s^2=\frac{(k-1)\sum w_i}{(\sum w_i)^2-\sum w_i^2}.$$
+> $$
+> s^2=\frac{(k-1)\sum w_i}{(\sum w_i)^2-\sum w_i^2}.
+> $$
 > Population-level definitions (used by metafor with $\hat\tau^2$ plugged in):
-> $$H^2=\frac{\tau^2+s^2}{s^2},\qquad I^2=\frac{\tau^2}{\tau^2+s^2}=\frac{H^2-1}{H^2}.$$
+> $$
+> H^2=\frac{\tau^2+s^2}{s^2},\qquad I^2=\frac{\tau^2}{\tau^2+s^2}=\frac{H^2-1}{H^2}.
+> $$
 > The $Q$-based sample versions are $H^2=Q/(k-1)$ and $I^2=\max\{0,(Q-(k-1))/Q\}$. $I^2$ is the share of total variability in the $y_i$ attributable to heterogeneity; $\tau^2=0\Rightarrow I^2=0\%$ and $H^2=1$.
 ^def-higgins-thompson
 

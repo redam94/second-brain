@@ -47,7 +47,9 @@ For a job-training or lift regression, compute $RV$ and $R^2_{Y\sim D|X}$ first,
 
 ### Bayesian version: a prior over confounder strength
 Treat $(R^2_{Y\sim Z|D,X},R^2_{D\sim Z|X})=(a,b)$ as unknown sensitivity parameters with priors, and $\tau$ as
-$$\tau=\tau_{res}-\text{sign}\cdot\sqrt{\tfrac{a\,b}{1-b}}\;\sqrt{df}\;\text{se}_{res}.$$
+$$
+\tau=\tau_{res}-\text{sign}\cdot\sqrt{\tfrac{a\,b}{1-b}}\;\sqrt{df}\;\text{se}_{res}.
+$$
 Given a posterior $\tau_{res}\sim N(\hat\tau_{res},\text{se}_{res}^2)$ (or a full Bayesian regression's posterior), the induced posterior for $\tau$ is a *prior-dependent* sensitivity analysis. Because $(a,b)$ are not identified by the data, their posterior equals their prior; only the *resulting* distribution of $\tau$ changes. This is the logic (and the honesty requirement) of the "unidentified parameters" discussion in [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]].
 
 ```python

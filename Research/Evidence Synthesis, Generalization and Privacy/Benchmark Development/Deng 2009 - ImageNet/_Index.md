@@ -46,6 +46,6 @@ concept_count: 9
 
 ## See Also
 
-- [[Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
-- [[Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Wang 2018 - GLUE/_Index|Index: Wang 2018 - GLUE]]
+- [[Research/Evidence Synthesis, Generalization and Privacy/Benchmark Development/Liang 2022 - Holistic Evaluation of Language Models/_Index|Index: Liang 2022 - Holistic Evaluation of Language Models]]
 - [[Experimental Benchmarks for Observational Ad Measurement]]

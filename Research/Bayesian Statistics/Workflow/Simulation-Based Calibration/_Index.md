@@ -3,7 +3,7 @@ title: "Index: Simulation-Based Calibration"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 1
 ---
@@ -49,5 +49,5 @@ concept_count: 1
 
 ## See Also
 - [[Simulation-Based Calibration Checking in Model Development Workflow]] — Chapter 31, the worked case study
-- [[Computational Workflow/_Index|Computational Workflow]] — convergence diagnostics, which SBC complements
+- [[Research/Bayesian Statistics/Workflow/Computational Workflow/_Index|Computational Workflow]] — convergence diagnostics, which SBC complements
 - [[Designing Simulated-Data Experiments]] — the broader family of simulated-data checks

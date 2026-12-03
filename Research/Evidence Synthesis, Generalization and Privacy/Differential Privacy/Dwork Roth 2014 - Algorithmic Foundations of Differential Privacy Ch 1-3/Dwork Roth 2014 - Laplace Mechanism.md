@@ -35,7 +35,9 @@ Numeric queries "are one of the most fundamental types of database queries". How
 
 > [!definition] Definition 3.1 - $\ell_1$-sensitivity (p. 31)
 > The $\ell_1$-sensitivity of $f:\mathbb{N}^{|\mathcal{X}|}\to\mathbb{R}^k$ is
-> $$\Delta f=\max_{x,y\in\mathbb{N}^{|\mathcal{X}|},\ \|x-y\|_1=1}\|f(x)-f(y)\|_1.$$
+> $$
+> \Delta f=\max_{x,y\in\mathbb{N}^{|\mathcal{X}|},\ \|x-y\|_1=1}\|f(x)-f(y)\|_1.
+> $$
 ^def-l1-sensitivity-dr
 
 > [!definition] Definition 3.2 - Laplace distribution (p. 31)
@@ -52,7 +54,9 @@ Numeric queries "are one of the most fundamental types of database queries". How
 
 > [!proof]- Proof (p. 32)
 > Let $x,y$ with $\|x-y\|_1\le1$ and let $p_x,p_y$ be the densities of $\mathcal{M}_L(x,f,\varepsilon)$ and $\mathcal{M}_L(y,f,\varepsilon)$. At an arbitrary point $z\in\mathbb{R}^k$:
-> $$\frac{p_x(z)}{p_y(z)}=\prod_{i=1}^k\frac{\exp(-\varepsilon|f(x)_i-z_i|/\Delta f)}{\exp(-\varepsilon|f(y)_i-z_i|/\Delta f)}=\prod_{i=1}^k\exp\!\Big(\frac{\varepsilon(|f(y)_i-z_i|-|f(x)_i-z_i|)}{\Delta f}\Big)\le\prod_{i=1}^k\exp\!\Big(\frac{\varepsilon|f(x)_i-f(y)_i|}{\Delta f}\Big)=\exp\!\Big(\frac{\varepsilon\|f(x)-f(y)\|_1}{\Delta f}\Big)\le\exp(\varepsilon).$$
+> $$
+> \frac{p_x(z)}{p_y(z)}=\prod_{i=1}^k\frac{\exp(-\varepsilon|f(x)_i-z_i|/\Delta f)}{\exp(-\varepsilon|f(y)_i-z_i|/\Delta f)}=\prod_{i=1}^k\exp\!\Big(\frac{\varepsilon(|f(y)_i-z_i|-|f(x)_i-z_i|)}{\Delta f}\Big)\le\prod_{i=1}^k\exp\!\Big(\frac{\varepsilon|f(x)_i-f(y)_i|}{\Delta f}\Big)=\exp\!\Big(\frac{\varepsilon\|f(x)-f(y)\|_1}{\Delta f}\Big)\le\exp(\varepsilon).
+> $$
 > The first inequality is the triangle inequality, the last is the definition of $\Delta f$. The bound $p_x(z)/p_y(z)\ge\exp(-\varepsilon)$ follows by symmetry.
 
 Footnote (p. 31): Gaussian noise with variance calibrated to $\Delta f\ln(1/\delta)/\varepsilon$ achieves $(\varepsilon,\delta)$-DP (Appendix A), but the Laplace mechanism is cleaner and the two behave similarly under composition (Thm. 3.20).
@@ -73,7 +77,9 @@ Footnote (p. 31): Gaussian noise with variance calibrated to $\Delta f\ln(1/\del
 
 > [!theorem] Theorem 3.8 - Accuracy of the Laplace mechanism (p. 34)
 > Let $f:\mathbb{N}^{|\mathcal{X}|}\to\mathbb{R}^k$ and $y=\mathcal{M}_L(x,f(\cdot),\varepsilon)$. Then for all $\delta\in(0,1]$:
-> $$\Pr\!\left[\|f(x)-y\|_\infty\ge\ln\!\Big(\frac k\delta\Big)\cdot\frac{\Delta f}{\varepsilon}\right]\le\delta.$$
+> $$
+> \Pr\!\left[\|f(x)-y\|_\infty\ge\ln\!\Big(\frac k\delta\Big)\cdot\frac{\Delta f}{\varepsilon}\right]\le\delta.
+> $$
 ^thm-laplace-accuracy
 
 > [!proof]- Proof (p. 34)

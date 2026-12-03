@@ -54,7 +54,9 @@ print(run(False), run(True))   # about 0.26 vs about 0.99: hogwild is badly bias
 
 > [!theorem] Appendix E: expected negative Hessian equals expected score outer product (eq. 10)
 > Let $p$ be twice differentiable almost everywhere and continuous, with $p(\theta_i\mid\theta_{\setminus i})\to0$ as $|\theta_i|\to\infty$ for each $i$. Then
-> $$-\int p(\theta)\nabla^2\log p(\theta)\,d\theta=\int p(\theta)\Big(\frac{\partial\log p}{\partial\theta}\Big)^{\!\top}\frac{\partial\log p}{\partial\theta}\,d\theta.$$
+> $$
+> -\int p(\theta)\nabla^2\log p(\theta)\,d\theta=\int p(\theta)\Big(\frac{\partial\log p}{\partial\theta}\Big)^{\!\top}\frac{\partial\log p}{\partial\theta}\,d\theta.
+> $$
 > *Proof.* Since $\nabla^2p=\frac{\partial}{\partial\theta}\big(p\,\nabla\log p\big)=p\big[(\partial\log p/\partial\theta)^\top(\partial\log p/\partial\theta)+\nabla^2\log p\big]$ (eq. 11), it suffices to show $\int\nabla^2_{\theta_i,\theta_j}p\,d\theta=0$ for all $i,j$. For $i\ne j$: write $\int\nabla_{\theta_i}\nabla_{\theta_j}p\,d\theta=\int p(\theta_{\setminus i,j})\int\nabla_{\theta_i}p(\theta_i\mid\theta_{\setminus i,j})\Big[\int_{-\infty}^\infty\nabla_{\theta_j}p(\theta_j\mid\theta_{\setminus j})d\theta_j\Big]\dots=0$, because $\int_{-\infty}^\infty\nabla_{\theta_j}p(\theta_j\mid\theta_{\setminus j})d\theta_j=0$ by the fundamental theorem of calculus and the vanishing boundary condition. For $i=j$: $\int\nabla_{\theta_i}\nabla_{\theta_i}p\,d\theta=\int p(\theta_{\setminus i})\int_{-\infty}^\infty\nabla_{\theta_i}\nabla_{\theta_i}p(\theta_i\mid\theta_{\setminus i})d\theta_id\theta_{\setminus i}=0$ because the first derivative also vanishes at $\pm\infty$. $\square$
 ^thm-hessian-identity
 

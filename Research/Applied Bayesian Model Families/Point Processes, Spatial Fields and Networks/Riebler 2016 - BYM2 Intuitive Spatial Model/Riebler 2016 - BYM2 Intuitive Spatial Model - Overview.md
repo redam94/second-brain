@@ -13,7 +13,7 @@ doc_type: paper
 depends_on:
   - "[[Riebler 2016 - Classical Disease Mapping Models Besag BYM Leroux Dean]]"
 used_by:
-  - "[[Riebler 2016 - BYM2 Intuitive Spatial Model/_Index|Riebler 2016 - BYM2 Intuitive Spatial Model]]"
+  - "[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Riebler 2016 - BYM2 Intuitive Spatial Model/_Index|Riebler 2016 - BYM2 Intuitive Spatial Model]]"
 aliases:
   - "Riebler et al 2016"
   - "BYM2 paper"
@@ -55,4 +55,4 @@ Worked scaling-factor and PC-prior code in [[Riebler 2016 - Scaling and the BYM2
 - Related field-based route: [[Simpson 2016 - Going Off Grid - Overview]] (continuous Matern fields) and [[Hilbert Space Gaussian Processes]].
 
 ## See Also
-[[Riebler 2016 - BYM2 Intuitive Spatial Model/_Index|Riebler 2016 - BYM2 Intuitive Spatial Model]]
+[[Research/Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Riebler 2016 - BYM2 Intuitive Spatial Model/_Index|Riebler 2016 - BYM2 Intuitive Spatial Model]]

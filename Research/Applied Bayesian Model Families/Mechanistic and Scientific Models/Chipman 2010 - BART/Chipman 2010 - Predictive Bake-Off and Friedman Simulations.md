@@ -71,7 +71,9 @@ Share of splits with RRMSE > 1.5: random forests 16.2%, neural net 9.0%, boostin
 
 > [!example] Friedman test function (eqs. 26-27)
 > $x_1,\dots,x_p\sim\text{iid Uniform}(0,1)$,
-> $$y=10\sin(\pi x_1x_2)+20(x_3-0.5)^2+10x_4+5x_5+\varepsilon,\quad\varepsilon\sim N(0,1).$$
+> $$
+> y=10\sin(\pi x_1x_2)+20(x_3-0.5)^2+10x_4+5x_5+\varepsilon,\quad\varepsilon\sim N(0,1).
+> $$
 > Only $x_1..x_5$ matter; $x_6..x_p$ are pure noise. The function mixes an interaction, a quadratic and two linear terms.
 ^ex-bart-friedman
 

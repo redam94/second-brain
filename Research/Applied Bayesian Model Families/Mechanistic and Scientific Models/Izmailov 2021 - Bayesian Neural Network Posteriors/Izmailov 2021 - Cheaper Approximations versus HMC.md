@@ -47,7 +47,9 @@ Section 9 asks how faithful scalable methods are, measured against the HMC predi
 
 > [!definition] Agreement and total variation against HMC
 > For HMC predictive $\hat p$ and another method's $p$ on $n$ test points:
-> $$\text{agreement}=\frac1n\sum_{i=1}^n\mathbb I\big[\arg\max_j\hat p(j\mid x_i)=\arg\max_jp(j\mid x_i)\big],\qquad \text{TV}=\frac1n\sum_{i=1}^n\tfrac12\sum_j\big|\hat p(j\mid x_i)-p(j\mid x_i)\big|.$$
+> $$
+> \text{agreement}=\frac1n\sum_{i=1}^n\mathbb I\big[\arg\max_j\hat p(j\mid x_i)=\arg\max_jp(j\mid x_i)\big],\qquad \text{TV}=\frac1n\sum_{i=1}^n\tfrac12\sum_j\big|\hat p(j\mid x_i)-p(j\mid x_i)\big|.
+> $$
 > Agreement (higher is better) measures matching of top-1 predictions; TV (lower is better) measures the distance between predictive probabilities across classes. As a reference, HMC's own value is computed as one chain vs the ensemble of the other two.
 ^def-agreement-tv
 

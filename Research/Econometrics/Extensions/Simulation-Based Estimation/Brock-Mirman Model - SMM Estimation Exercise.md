@@ -45,34 +45,50 @@ The Brock-Mirman (1972) stochastic growth model is characterised by six equation
 > [!definition] Definition: Brock-Mirman (1972) Structural System
 >
 > **Euler equation (consumption):**
-> $$(c_t)^{-1} - \beta \, E[r_{t+1}(c_{t+1})^{-1}] = 0 \tag{BM.1}$$
+> $$
+> (c_t)^{-1} - \beta \, E[r_{t+1}(c_{t+1})^{-1}] = 0 \tag{BM.1}
+> $$
 >
 > **Budget constraint:**
-> $$c_t + k_{t+1} - w_t - r_t k_t = 0 \tag{BM.2}$$
+> $$
+> c_t + k_{t+1} - w_t - r_t k_t = 0 \tag{BM.2}
+> $$
 >
 > **Wage (labour FOC):**
-> $$w_t - (1 - \alpha) e^{z_t} (k_t)^\alpha = 0 \tag{BM.3}$$
+> $$
+> w_t - (1 - \alpha) e^{z_t} (k_t)^\alpha = 0 \tag{BM.3}
+> $$
 >
 > **Return on capital (capital FOC):**
-> $$r_t - \alpha e^{z_t} (k_t)^{\alpha-1} = 0 \tag{BM.4}$$
+> $$
+> r_t - \alpha e^{z_t} (k_t)^{\alpha-1} = 0 \tag{BM.4}
+> $$
 >
 > **TFP process (AR(1)):**
-> $$z_t = \rho z_{t-1} + (1-\rho)\mu + \varepsilon_t, \quad \varepsilon_t \sim N(0, \sigma^2) \tag{BM.5}$$
+> $$
+> z_t = \rho z_{t-1} + (1-\rho)\mu + \varepsilon_t, \quad \varepsilon_t \sim N(0, \sigma^2) \tag{BM.5}
+> $$
 >
 > **Output:**
-> $$y_t = e^{z_t}(k_t)^\alpha \tag{BM.6}$$
+> $$
+> y_t = e^{z_t}(k_t)^\alpha \tag{BM.6}
+> $$
 ^def-bm-system
 
 **Variables:** $c_t$ = consumption; $k_{t+1}$ = savings/investment (= next period's capital, full depreciation assumed); $w_t$ = wage; $r_t$ = return on capital; $z_t$ = log TFP (latent); $y_t$ = GDP.
 
 **Parameters and constraints:**
-$$\alpha, \beta \in (0,1), \quad \mu, \sigma > 0, \quad \rho \in (-1, 1)$$
+$$
+\alpha, \beta \in (0,1), \quad \mu, \sigma > 0, \quad \rho \in (-1, 1)
+$$
 
 ## Analytical Policy Function
 
 > [!theorem] Theorem: Brock-Mirman Policy Function
 > The household's optimal savings decision has the closed-form solution:
-> $$k_{t+1} = \alpha \beta \, e^{z_t} (k_t)^\alpha \tag{BM.7}$$
+> $$
+> k_{t+1} = \alpha \beta \, e^{z_t} (k_t)^\alpha \tag{BM.7}
+> $$
 > This eliminates the need to numerically solve the Euler equation at each guess of $\theta$ during SMM estimation.
 ^thm-bm-policy
 
@@ -83,9 +99,13 @@ Given parameters $\theta = (\alpha, \rho, \mu, \sigma)$ with $\beta = 0.99$ fixe
 1. **Initialise:** Set $z_0 = \mu$, $k_1 = \overline{k}$ (sample mean of $k_t$ from data). These are fixed across all simulations.
 2. **Draw uniform shocks once:** Sample $u_{s,t} \sim U(0,1)$ for $s = 1,\ldots,S$ and $t = 1,\ldots,T$. **Never re-draw inside the optimizer.** See [[Practical Issues in Simulation Estimation]] for the common random numbers principle.
 3. **Generate $\varepsilon_{s,t}$:** Convert uniform draws via inverse normal CDF:
-   $$\varepsilon_{s,t} = \sigma \cdot \Phi^{-1}(u_{s,t})$$
+   $$
+   \varepsilon_{s,t} = \sigma \cdot \Phi^{-1}(u_{s,t})
+   $$
 4. **Simulate $z_{s,t}$** using (BM.5) recursively:
-   $$z_{s,t} = \rho z_{s,t-1} + (1-\rho)\mu + \varepsilon_{s,t}$$
+   $$
+   z_{s,t} = \rho z_{s,t-1} + (1-\rho)\mu + \varepsilon_{s,t}
+   $$
 5. **Simulate $k_{s,t+1}$** using the policy function (BM.7).
 6. **Simulate $w_{s,t}$, $r_{s,t}$** from (BM.3)–(BM.4).
 7. **Simulate $c_{s,t}$** from the budget constraint (BM.2).
@@ -102,7 +122,9 @@ Given parameters $\theta = (\alpha, \rho, \mu, \sigma)$ with $\beta = 0.99$ fixe
 > **Parameters to estimate:** $\hat{\theta} = (\hat{\alpha}, \hat{\rho}, \hat{\mu}, \hat{\sigma})$
 >
 > **Estimation bounds:**
-> $$\alpha \in [0.01,\, 0.99], \quad \rho \in [-0.99,\, 0.99], \quad \mu \in [5,\, 14], \quad \sigma \in [0.01,\, 1.1]$$
+> $$
+> \alpha \in [0.01,\, 0.99], \quad \rho \in [-0.99,\, 0.99], \quad \mu \in [5,\, 14], \quad \sigma \in [0.01,\, 1.1]
+> $$
 >
 > **Six moments to match** ($R = 6 > K = 4$, so the model is overidentified):
 >

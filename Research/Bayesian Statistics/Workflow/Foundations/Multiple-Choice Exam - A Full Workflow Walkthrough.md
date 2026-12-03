@@ -68,7 +68,9 @@ responses (here $JK$, but in general different if not all students take all ques
 
 ### Model 1 — logistic regression, one item at a time
 
-$$\Pr(y_j = 1) = \text{logit}^{-1}(a + b x_j)$$
+$$
+\Pr(y_j = 1) = \text{logit}^{-1}(a + b x_j)
+$$
 
 where $y_j$ indicates whether student $j$ got a particular item correct and $x_j$ is student $j$'s
 **total score on the entire exam** (theoretically 0-24; observed range 11-23).
@@ -92,7 +94,9 @@ model {
 >
 > **The mechanism.** All students got these items correct, so the intercept $a$ can be arbitrarily
 > large and still fit the data. The unnormalized posterior has infinite integral:
-> $$\iint p(y|a,b)\, p(a,b)\, da\, db = \infty$$
+> $$
+> \iint p(y|a,b)\, p(a,b)\, da\, db = \infty
+> $$
 > "When applied to this unnormalizable density function, Stan's Hamiltonian Monte Carlo **drifts to
 > infinity**."
 >
@@ -108,7 +112,9 @@ is definitionally near-impossible. In Figure 4.2 the posterior mean for $a$ is a
 odds scale — $1.7 \times 10^{-5}$ on the probability scale.
 
 > [!definition] Standardizing the predictor (Ch. 4.2, p. 39)
-> $$x_j^{adj} = \frac{x_j - m}{s}$$
+> $$
+> x_j^{adj} = \frac{x_j - m}{s}
+> $$
 > where $m$ and $s$ are the mean and standard deviation of $x$ in the data. Fitting
 > $\Pr(y_j = 1) = \text{logit}^{-1}(a + b x_j^{adj})$:
 > - **$a$** = the logit probability that an **average student** gets the item correct;
@@ -117,7 +123,9 @@ odds scale — $1.7 \times 10^{-5}$ on the probability scale.
 ^def-standardize
 
 > [!example] Justifying $\text{normal}(0,5)$ by projection (Eq. 4.1, p. 40)
-> $$a \sim \text{normal}(0,5), \qquad b \sim \text{normal}(0,5)$$
+> $$
+> a \sim \text{normal}(0,5), \qquad b \sim \text{normal}(0,5)
+> $$
 > - **$a$:** the probability an average student answers correctly lies roughly in
 >   $(\text{logit}^{-1}(-5), \text{logit}^{-1}(5)) = (0.007,\, 0.993)$.
 > - **$b$:** if an average student has a 50% chance, the prior puts $b$ roughly in $(-5,5)$, implying
@@ -200,7 +208,9 @@ statement with:
 y ~ bernoulli(0.25 + 0.75*inv_logit(a + b*x_adj));
 ```
 
-$$\Pr(y_j = 1) = 0.25 + 0.75\,\text{logit}^{-1}(a + b x_j^{adj})$$
+$$
+\Pr(y_j = 1) = 0.25 + 0.75\,\text{logit}^{-1}(a + b x_j^{adj})
+$$
 
 "We like this example because it is easy to understand, easy to write mathematically, and easy to code,
 **even though it is not included in standard generalized linear modeling packages.**"
@@ -218,16 +228,24 @@ $$\Pr(y_j = 1) = 0.25 + 0.75\,\text{logit}^{-1}(a + b x_j^{adj})$$
 
 ### Model 5 — multilevel over items
 
-$$a_k \sim \text{normal}(\mu_a, \sigma_a), \qquad b_k \sim \text{normal}(\mu_b, \sigma_b), \quad k=1,\dots,K \tag{4.2}$$
+$$
+a_k \sim \text{normal}(\mu_a, \sigma_a), \qquad b_k \sim \text{normal}(\mu_b, \sigma_b), \quad k=1,\dots,K \tag{4.2}
+$$
 
 with hyperpriors
 
-$$\mu_a \sim \text{normal}(\mu_{\mu_a}, \sigma_{\mu_a}),\quad \mu_b \sim \text{normal}(\mu_{\mu_b}, \sigma_{\mu_b})$$
-$$\sigma_a \sim \text{exponential}(1/\mu_{\sigma_a}),\quad \sigma_b \sim \text{exponential}(1/\mu_{\sigma_b}) \tag{4.3}$$
+$$
+\mu_a \sim \text{normal}(\mu_{\mu_a}, \sigma_{\mu_a}),\quad \mu_b \sim \text{normal}(\mu_{\mu_b}, \sigma_{\mu_b})
+$$
+$$
+\sigma_a \sim \text{exponential}(1/\mu_{\sigma_a}),\quad \sigma_b \sim \text{exponential}(1/\mu_{\sigma_b}) \tag{4.3}
+$$
 
 and settings
 
-$$\mu_{\mu_a}=0,\ \sigma_{\mu_a}=5,\ \mu_{\mu_b}=0,\ \sigma_{\mu_b}=5,\ \mu_{\sigma_a}=5,\ \mu_{\sigma_b}=5 \tag{4.4}$$
+$$
+\mu_{\mu_a}=0,\ \sigma_{\mu_a}=5,\ \mu_{\mu_b}=0,\ \sigma_{\mu_b}=5,\ \mu_{\sigma_a}=5,\ \mu_{\sigma_b}=5 \tag{4.4}
+$$
 
 > [!important] How the hyperpriors are reasoned about
 > - **$\mu_a \sim \text{normal}(0,5)$** roughly constrains the average probability of a correct
@@ -330,7 +348,9 @@ model {
 
 ### Model 6 — allowing correlation between intercepts and slopes
 
-$$\begin{pmatrix} a_k \\ b_k \end{pmatrix} \sim \text{MVN}\!\left( \begin{pmatrix} \mu_a \\ \mu_b \end{pmatrix}, \begin{pmatrix} \sigma_a^2 & \rho_{ab}\sigma_a\sigma_b \\ \rho_{ab}\sigma_a\sigma_b & \sigma_b^2 \end{pmatrix} \right)$$
+$$
+\begin{pmatrix} a_k \\ b_k \end{pmatrix} \sim \text{MVN}\!\left( \begin{pmatrix} \mu_a \\ \mu_b \end{pmatrix}, \begin{pmatrix} \sigma_a^2 & \rho_{ab}\sigma_a\sigma_b \\ \rho_{ab}\sigma_a\sigma_b & \sigma_b^2 \end{pmatrix} \right)
+$$
 
 > [!important] Why model the correlation matrix rather than the covariance matrix
 > "We could parameterize this simply by the correlation $\rho_{ab}$, but **in preparation for
@@ -411,7 +431,9 @@ Figure 4.7. A negative result honestly reported.
 > [!definition] The item-response model (Eq. 4.5, Ch. 4.3, p. 49)
 > Replace each student's predictor $x_j$ with a **latent ability parameter** $\alpha_j$, and rewrite in
 > ability-minus-difficulty rather than slope-intercept form:
-> $$\Pr(y_i = 1) = 0.25 + 0.75\,\text{logit}^{-1}\!\left(\alpha_{j[i]} - \beta_{k[i]}\right), \quad i = 1,\dots,N$$
+> $$
+> \Pr(y_i = 1) = 0.25 + 0.75\,\text{logit}^{-1}\!\left(\alpha_{j[i]} - \beta_{k[i]}\right), \quad i = 1,\dots,N
+> $$
 > where $i$ indexes a *try*, $j[i]$ and $k[i]$ are the student and item for that try, $\alpha_j$ is the
 > **ability** of student $j$, and $\beta_k$ the **difficulty** of item $k$.
 ^def-irt
@@ -434,9 +456,13 @@ Figure 4.7. A negative result honestly reported.
 > items symmetrically.**"
 >
 > **The fix used:** identify the model through the prior, giving abilities mean zero:
-> $$\alpha_j \sim \text{normal}(0, \sigma_\alpha), \quad j = 1,\dots,J \tag{4.6}$$
+> $$
+> \alpha_j \sim \text{normal}(0, \sigma_\alpha), \quad j = 1,\dots,J \tag{4.6}
+> $$
 > which frees the item difficulties to take an unconstrained prior:
-> $$\beta_k \sim \text{normal}(\mu_\beta, \sigma_\beta), \quad k = 1,\dots,K \tag{4.7}$$
+> $$
+> \beta_k \sim \text{normal}(\mu_\beta, \sigma_\beta), \quad k = 1,\dots,K \tag{4.7}
+> $$
 > now interpretable as **difficulties relative to an average student** in the hypothetical population
 > from which the class is drawn.
 ^wrn-additive-aliasing
@@ -444,7 +470,9 @@ Figure 4.7. A negative result honestly reported.
 Hyperpriors (Eq. 4.8), with $\mu_{\mu_\beta}=0$, $\sigma_{\mu_\beta}=5$, $\mu_{\sigma_\alpha}=5$,
 $\mu_{\sigma_\beta}=5$:
 
-$$\mu_\beta \sim \text{normal}(\mu_{\mu_\beta}, \sigma_{\mu_\beta}), \quad \sigma_\alpha \sim \text{exponential}(1/\mu_{\sigma_\alpha}), \quad \sigma_\beta \sim \text{exponential}(1/\mu_{\sigma_\beta})$$
+$$
+\mu_\beta \sim \text{normal}(\mu_{\mu_\beta}, \sigma_{\mu_\beta}), \quad \sigma_\alpha \sim \text{exponential}(1/\mu_{\sigma_\alpha}), \quad \sigma_\beta \sim \text{exponential}(1/\mu_{\sigma_\beta})
+$$
 
 These encode three statements, each phrased **in terms of knowing the correct answer rather than
 responding correctly**, because the model also accounts for guessing:
@@ -479,7 +507,9 @@ Model 7 assumes **constant discrimination**, "which runs counter to the original
 these data."
 
 > [!definition] Item-response model with discrimination (Eq. 4.9, Ch. 4.3, p. 52)
-> $$\Pr(y_i = 1) = 0.25 + 0.75\,\text{logit}^{-1}\!\left(\gamma_{k[i]}\left(\alpha_{j[i]} - \beta_{k[i]}\right)\right)$$
+> $$
+> \Pr(y_i = 1) = 0.25 + 0.75\,\text{logit}^{-1}\!\left(\gamma_{k[i]}\left(\alpha_{j[i]} - \beta_{k[i]}\right)\right)
+> $$
 >
 > **Reading $\gamma_k$:**
 > - $\gamma_k$ **large** → probability of a correct answer depends strongly on ability;
@@ -489,7 +519,9 @@ these data."
 ^def-irt-discrimination
 
 Hierarchical priors (Eq. 4.10):
-$$\alpha_j \sim \text{normal}(0, \sigma_\alpha), \quad \beta_k \sim \text{normal}(\mu_\beta, \sigma_\beta), \quad \gamma_k \sim \text{normal}(1, \sigma_\gamma)$$
+$$
+\alpha_j \sim \text{normal}(0, \sigma_\alpha), \quad \beta_k \sim \text{normal}(\mu_\beta, \sigma_\beta), \quad \gamma_k \sim \text{normal}(1, \sigma_\gamma)
+$$
 
 > [!warning] Multiplicative aliasing (Ch. 4.3, p. 52)
 > "The introduction of $\gamma$ into (4.9) introduces a **multiplicative aliasing**: if all the
@@ -640,7 +672,9 @@ infinity.
 
 > [!example] Break #2 — the guessing model on well-behaved simulated data (Figure 4.16, Ch. 4.5, p. 58)
 > **Setup.** Fit
-> $$\Pr(y=1) = 0.25 + 0.75\,\text{logit}^{-1}(a + bx) \tag{4.12}$$
+> $$
+> \Pr(y=1) = 0.25 + 0.75\,\text{logit}^{-1}(a + bx) \tag{4.12}
+> $$
 > to $n = 32$ points with $x \sim \text{Uniform}(10,20)$ (roughly the range of real exam scores) and
 > **true** $a = -6$, $b = 0.4$. Then a student scoring $x = 15$ is as likely to know the answer as not
 > ($-6 + 0.4 \cdot 15 = 0$), with the probability of knowing going to 12% at $x=10$ and 88% at $x=20$ —

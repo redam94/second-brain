@@ -37,14 +37,20 @@ Assume $Z\perp X$, or equivalently work with the part of $Z$ not linearly explai
 
 > [!definition] Relative-strength parameters (Eq. 21; "type iii" bound used in the main text)
 > For an observed covariate $X_j$ with remaining covariates $X_{-j}$:
-> $$k_D:=\frac{R^2_{D\sim Z|X_{-j}}}{R^2_{D\sim X_j|X_{-j}}},\qquad k_Y:=\frac{R^2_{Y\sim Z|X_{-j},D}}{R^2_{Y\sim X_j|X_{-j},D}}.$$
+> $$
+> k_D:=\frac{R^2_{D\sim Z|X_{-j}}}{R^2_{D\sim X_j|X_{-j}}},\qquad k_Y:=\frac{R^2_{Y\sim Z|X_{-j},D}}{R^2_{Y\sim X_j|X_{-j},D}}.
+> $$
 > $k_D\le1$ is the claim that omitting $Z$ would hurt the treatment regression's fit no more than omitting $X_j$.
 ^def-kd-ky
 
 > [!theorem] Bounds on the sensitivity parameters (Eq. 22)
 > Write $R^2_{x}:=R^2_{D\sim X_j|X_{-j}}$ and $f^2_x:=R^2_x/(1-R^2_x)$. Then
-> $$R^2_{D\sim Z|X}=k_D\,f^2_{D\sim X_j|X_{-j}}\quad(\text{feasible only if }k_Df^2_{D\sim X_j|X_{-j}}<1),$$
-> $$R^2_{Y\sim Z|D,X}\le\eta^2\,f^2_{Y\sim X_j|X_{-j},D},\qquad \eta=\frac{\sqrt{k_Y}+\sqrt{r_{ZX}}}{\sqrt{1-r_{ZX}}},\qquad r_{ZX}:=R^2_{Z\sim X_j|X_{-j},D}=\frac{k_D\,R_x^4}{(1-k_DR_x^2)(1-R_x^2)}.$$
+> $$
+> R^2_{D\sim Z|X}=k_D\,f^2_{D\sim X_j|X_{-j}}\quad(\text{feasible only if }k_Df^2_{D\sim X_j|X_{-j}}<1),
+> $$
+> $$
+> R^2_{Y\sim Z|D,X}\le\eta^2\,f^2_{Y\sim X_j|X_{-j},D},\qquad \eta=\frac{\sqrt{k_Y}+\sqrt{r_{ZX}}}{\sqrt{1-r_{ZX}}},\qquad r_{ZX}:=R^2_{Z\sim X_j|X_{-j},D}=\frac{k_D\,R_x^4}{(1-k_DR_x^2)(1-R_x^2)}.
+> $$
 > The bounds are **tight**: some confounder attains equality. Because $\eta^2\ge k_Y$, ignoring the second term (informal benchmarking) understates the confounder's outcome association.
 ^thm-formal-bounds
 

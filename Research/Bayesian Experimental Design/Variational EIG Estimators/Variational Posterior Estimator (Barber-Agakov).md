@@ -38,20 +38,26 @@ The posterior form of the EIG ([[Expected Information Gain]]) needs the intracta
 
 > [!definition] Definition: Variational posterior estimator (Foster 2019, Eqs. 6–7)
 > Define the lower bound and its Monte Carlo estimator:
-> $$\mathrm{EIG}(d)\ge \mathcal{L}_{\text{post}}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_p(\theta\mid y,d)}{p(\theta)}\right] \approx \hat\mu_{\text{post}}(d) := \frac1N\sum_{n=1}^N \log\frac{q_p(\theta_n\mid y_n,d)}{p(\theta_n)},$$
+> $$
+> \mathrm{EIG}(d)\ge \mathcal{L}_{\text{post}}(d) := \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_p(\theta\mid y,d)}{p(\theta)}\right] \approx \hat\mu_{\text{post}}(d) := \frac1N\sum_{n=1}^N \log\frac{q_p(\theta_n\mid y_n,d)}{p(\theta_n)},
+> $$
 > with $y_n,\theta_n\overset{\text{i.i.d.}}{\sim} p(y,\theta\mid d)$ (sample $\theta\sim p(\theta)$ then $y\sim p(y\mid\theta,d)$).
 ^def-mu-post
 
 > [!theorem] Lower-bound property and tightness (Foster 2019, Appendix A)
 > $\mathcal{L}_{\text{post}}(d)$ is a **lower bound** on the EIG, $\mathrm{EIG}(d)\ge\mathcal{L}_{\text{post}}(d)$, with equality **iff** $q_p(\theta\mid y,d)=p(\theta\mid y,d)$ for almost all $y$. The gap is the expected KL divergence from the true posterior to the approximation:
-> $$\mathrm{EIG}(d) - \mathcal{L}_{\text{post}}(d) = \mathbb{E}_{p(y\mid d)}\!\left[\mathrm{KL}\!\left(p(\theta\mid y,d)\,\|\,q_p(\theta\mid y,d)\right)\right]\ge 0.$$
+> $$
+> \mathrm{EIG}(d) - \mathcal{L}_{\text{post}}(d) = \mathbb{E}_{p(y\mid d)}\!\left[\mathrm{KL}\!\left(p(\theta\mid y,d)\,\|\,q_p(\theta\mid y,d)\right)\right]\ge 0.
+> $$
 > This is the **Barber–Agakov (2003)** bound, originally for mutual information over noisy channels; the connection to experiment design had not previously been made.
 ^thm-ba-bound
 
 ### Training the variational parameters
 
 Optimize $\phi$ by maximizing the bound — no reparameterization needed because $p(y,\theta\mid d)$ does not depend on $\phi$ (Foster 2019, Eq. 8):
-$$\phi^\* = \arg\max_\phi \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_p(\theta\mid y,d,\phi)}{p(\theta)}\right], \qquad \nabla_\phi\mathcal{L}_{\text{post}} \approx \frac1S\sum_{i=1}^S \nabla_\phi\log q_p(\theta_i\mid y_i,d,\phi).$$
+$$
+\phi^\* = \arg\max_\phi \mathbb{E}_{p(y,\theta\mid d)}\!\left[\log\frac{q_p(\theta\mid y,d,\phi)}{p(\theta)}\right], \qquad \nabla_\phi\mathcal{L}_{\text{post}} \approx \frac1S\sum_{i=1}^S \nabla_\phi\log q_p(\theta_i\mid y_i,d,\phi).
+$$
 Maximizing $\mathcal{L}_{\text{post}}$ is equivalent to minimizing the expected *forward* KL $\mathbb{E}_{p(y\mid d)}[\mathrm{KL}(p(\theta\mid y,d)\,\|\,q_p)]$ — i.e. learning an amortized proposal by moment-matching the true posterior.
 
 ### When to use it

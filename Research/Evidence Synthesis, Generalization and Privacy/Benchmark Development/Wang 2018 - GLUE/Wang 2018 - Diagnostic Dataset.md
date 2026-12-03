@@ -66,7 +66,9 @@ The categories "are not based on any particular linguistic theory" but on issues
 ### Evaluation: $R_3$
 
 Because the class distribution is unbalanced, evaluation uses **$R_3$** (Gorodkin 2004), the $K$-category generalization of the Matthews correlation coefficient. For $K$ classes with confusion matrix $C$ (rows gold, columns predicted),
-$$R_K=\frac{c\,s-\sum_k p_k t_k}{\sqrt{\big(s^2-\sum_k p_k^2\big)\big(s^2-\sum_k t_k^2\big)}},$$
+$$
+R_K=\frac{c\,s-\sum_k p_k t_k}{\sqrt{\big(s^2-\sum_k p_k^2\big)\big(s^2-\sum_k t_k^2\big)}},
+$$
 where $c=\sum_k C_{kk}$ is the number of correct predictions, $s=\sum_{k,l}C_{kl}$ the total, $p_k$ the number of times class $k$ was predicted and $t_k$ the number of times it truly occurred. For $K=2$ it reduces to MCC. (The formula is Gorodkin's; the paper cites it without writing it out.)
 
 > [!definition] Artifact audit

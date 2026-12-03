@@ -51,7 +51,9 @@ All Baum-Welch reestimation preserves zeros: a parameter initialised to zero sta
 
 > [!theorem] Explicit duration HMM (eqs 64-83; Fig. 9)
 > A standard HMM has $p_i(d)=(a_{ii})^{d-1}(1-a_{ii})$, geometric, inappropriate for many physical signals. In the variable-duration HMM, self-transitions are set to zero and each state draws a duration $d\sim p_i(d)$ (truncated at maximum $D$), emits $d$ observations, then transitions $a_{q_1q_2}$ with $a_{ii}=0$. Forward variable (eq. 65): $\alpha_t(i)=P(O_1..O_t,S_i\text{ ends at }t\mid\lambda)$, with
-> $$\alpha_t(j)=\sum_{i=1}^N\sum_{d=1}^D\alpha_{t-d}(i)\,a_{ij}\,p_j(d)\prod_{s=t-d+1}^tb_j(O_s)\quad(\text{eq. 68}).$$
+> $$
+> \alpha_t(j)=\sum_{i=1}^N\sum_{d=1}^D\alpha_{t-d}(i)\,a_{ij}\,p_j(d)\prod_{s=t-d+1}^tb_j(O_s)\quad(\text{eq. 68}).
+> $$
 > Costs: about $D$ times the storage and $D^2/2$ times the computation of a standard HMM (for $D=25$, a factor of about 300 in compute); many extra parameters; fewer transitions in a finite sample to estimate $p_i(d)$. Parametric alternatives: Gaussian $p_i(d)=\mathcal N(d,\mu_i,\sigma_i^2)$ (eq. 82) or Gamma $p_i(d)=\eta_i^{\nu_i}d^{\nu_i-1}e^{-\eta_id}/\Gamma(\nu_i)$ (eq. 83, mean $\nu_i\eta_i^{-1}$, variance $\nu_i\eta_i^{-2}$). Reestimation formulas (78)-(81) use extra variables $\alpha^*_t(i)$ (state begins at $t+1$), $\beta_t(i)$, $\beta^*_t(i)$ (eqs 71-77).
 ^thm-explicit-duration
 

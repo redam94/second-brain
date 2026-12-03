@@ -8,7 +8,6 @@ tags:
 source: "[[raw/Conlon Gortmaker 2020 - Best Practices BLP Demand Estimation (PyBLP).pdf]]"
 date_ingested: 2026-06-28
 folder: "Econometrics/Extensions/BLP Demand Estimation"
-doc_type: paper
 aliases:
   - BLP Demand Estimation Index
   - PyBLP Index

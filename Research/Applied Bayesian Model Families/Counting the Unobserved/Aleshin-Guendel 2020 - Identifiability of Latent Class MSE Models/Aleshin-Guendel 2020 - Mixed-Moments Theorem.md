@@ -32,7 +32,9 @@ The theorem converts Definition 1 (a statement about probabilities) into an alge
 
 > [!theorem] Lemma 1 (cell probabilities are mixtures of moments)
 > For $h\in H^*$,
-> $$\pi_{Q,h}=\sum_{h'\in H^*}c_{h,h'}\,m_{Q,h'},\quad c_{h,h'}=(-1)^{\sum_k h'_k-h_k}\prod_{k=1}^{K}I(h_k\le h'_k),\quad m_{Q,h'}=E_Q\Big(\prod_{k=1}^{K}\lambda_k^{h'_k}\Big).$$
+> $$
+> \pi_{Q,h}=\sum_{h'\in H^*}c_{h,h'}\,m_{Q,h'},\quad c_{h,h'}=(-1)^{\sum_k h'_k-h_k}\prod_{k=1}^{K}I(h_k\le h'_k),\quad m_{Q,h'}=E_Q\Big(\prod_{k=1}^{K}\lambda_k^{h'_k}\Big).
+> $$
 > *Proof.* By the multibinomial theorem $\prod_k\lambda_k^{h_k}(1-\lambda_k)^{1-h_k}=\sum_{h'\in H^*}c_{h,h'}\prod_k\lambda_k^{h'_k}$ (the empty-product term cancels for $h\ne0$). Take expectations under $Q$.
 ^thm-lemma1-moments
 

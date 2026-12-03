@@ -43,18 +43,28 @@ This note collects the empirical results: the Monte Carlo validation, the equide
 
 > [!definition] Data and marginal models (Sec. 4, Table 7)
 > All 100 S&P 100 constituents as of Dec 2010; April 2008-Dec 2010, $T=696$ trade days (window set by Philip Morris's April-2008 addition). Marginals filtered by **AR(1)-GJR-GARCH** with lagged market return:
-> $$ r_{it} = \phi_{0i} + \phi_{1i} r_{i,t-1} + \phi_{mi} r_{m,t-1} + \varepsilon_{it} $$
-> $$ \sigma_{it}^2 = \omega_i + \beta_i\sigma_{i,t-1}^2 + \alpha_i\varepsilon_{i,t-1}^2 + \gamma_i\varepsilon_{i,t-1}^2\mathbf{1}\{\varepsilon_{i,t-1}\le 0\} + \alpha_{mi}\varepsilon_{m,t-1}^2 + \gamma_{mi}\varepsilon_{m,t-1}^2\mathbf{1}\{\varepsilon_{m,t-1}\le 0\} $$
+> $$
+> r_{it} = \phi_{0i} + \phi_{1i} r_{i,t-1} + \phi_{mi} r_{m,t-1} + \varepsilon_{it}
+> $$
+> $$
+> \sigma_{it}^2 = \omega_i + \beta_i\sigma_{i,t-1}^2 + \alpha_i\varepsilon_{i,t-1}^2 + \gamma_i\varepsilon_{i,t-1}^2\mathbf{1}\{\varepsilon_{i,t-1}\le 0\} + \alpha_{mi}\varepsilon_{m,t-1}^2 + \gamma_{mi}\varepsilon_{m,t-1}^2\mathbf{1}\{\varepsilon_{m,t-1}\le 0\}
+> $$
 > GJR-GARCH preferred by BIC; leverage parameter $\gamma_i > 0$ for 97/100 stocks. Marginals estimated nonparametrically (EDF) given heterogeneous skewness/kurtosis. Summary dependence over 4950 pairs: linear and rank correlation both $\approx 0.42$-$0.44$; rank correlation IQR 0.37-0.50 (mild heterogeneity); 1% tail dependence $\approx 0.06$; the $\tau_{0.90}-\tau_{0.10}$ difference is **negative for >75% of pairs** — strong evidence of asymmetric dependence.
 ^def-data
 
 > [!definition] Systemic-risk measures (Sec. 4.3)
 > **Marginal Expected Shortfall** (Brownlees & Engle 2011): expected return on stock $i$ given the market return is below a low threshold,
-> $$ MES_{it} = -E_{t-1}[r_{it}\mid r_{mt} < C] $$
+> $$
+> MES_{it} = -E_{t-1}[r_{it}\mid r_{mt} < C]
+> $$
 > The factor copula (full model for all 100 stocks) also enables a **multi-stock variant $kES$** — expected return on $i$ given that more than $k$ stocks have crashed:
-> $$ kES_{it} = -E_{t-1}\!\left[r_{it}\,\middle|\,\Big(\sum_{j=1}^N \mathbf{1}\{r_{jt}<C\}\Big) > k\right] $$
+> $$
+> kES_{it} = -E_{t-1}\!\left[r_{it}\,\middle|\,\Big(\sum_{j=1}^N \mathbf{1}\{r_{jt}<C\}\Big) > k\right]
+> $$
 > Models are ranked by MSE/relative-MSE against realized returns on crisis days:
-> $$ MSE_i = \frac{1}{T}\sum_{t=1}^T (r_{it}-MES_{it})^2\,\mathbf{1}\{r_{mt}<C\}, \qquad RelMSE_i = \frac{1}{T}\sum_{t=1}^T \Big(\frac{r_{it}-MES_{it}}{MES_{it}}\Big)^2\mathbf{1}\{r_{mt}<C\} $$
+> $$
+> MSE_i = \frac{1}{T}\sum_{t=1}^T (r_{it}-MES_{it})^2\,\mathbf{1}\{r_{mt}<C\}, \qquad RelMSE_i = \frac{1}{T}\sum_{t=1}^T \Big(\frac{r_{it}-MES_{it}}{MES_{it}}\Big)^2\mathbf{1}\{r_{mt}<C\}
+> $$
 > Unlike CAPM/Brownlees-Engle (which need only a bivariate model and use the market index to flag crises), the factor copula uses crashes in *individual* stocks as turmoil flags.
 ^def-systemic
 
@@ -84,4 +94,4 @@ This note collects the empirical results: the Monte Carlo validation, the equide
 - [[SMM Copula Simulation and Application]] — companion-paper note on related copula simulation/application results.
 - [[Copula Estimation]] — Bayesian Gaussian copula via PyMC; the simpler bivariate alternative to the high-dimensional factor copula approach here
 - [[Dependence Measures for Copulas]] — rank correlations, tail dependence coefficients, and quantile dependence measures that this note reports empirically
-- [[Econometrics/_Index|Econometrics]] — parent section index
+- [[Research/Econometrics/_Index|Econometrics]] — parent section index

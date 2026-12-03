@@ -80,7 +80,9 @@ Transportability fits as follows: data come from two sources (experimental from 
 
 Each function is a *mechanism* (assumed invariant unless intervened on). Absence of a variable from the arguments of $f_i$ encodes the assumption that nature ignores it. Example, Fig. 2(a):
 
-$$z=f_Z(u_Z),\qquad x=f_X(z,u_X),\qquad y=f_Y(x,u_Y)\qquad(2.1)$$
+$$
+z=f_Z(u_Z),\qquad x=f_X(z,u_X),\qquad y=f_Y(x,u_Y)\qquad(2.1)
+$$
 
 with $U_Z,U_X,U_Y$ jointly independent but otherwise arbitrary. Dependence between exogenous variables is drawn as a **bidirected arrow** (footnote 4: absence of bidirected arrows implies marginal independences among the exogenous variables, i.e. the bidirected edges form an I-map of $P(U)$). The absence of $Z$ from $f_Y$ says that varying $Z$ leaves $Y$ unchanged as long as $U_Y$ and $X$ are held constant.
 
@@ -90,11 +92,15 @@ A **fully specified** model fixes $P(U)$ and $F$ and entails exactly one $P(V)$.
 
 The operator $do(x)$ simulates a physical intervention by deleting the equation for $X$ and replacing it with the constant $X=x$, leaving the rest of the model unchanged (Haavelmo; Strotz and Wold). For model (2.1) and $do(x_0)$:
 
-$$z=f_Z(u_Z),\qquad x=x_0,\qquad y=f_Y(x,u_Y)\qquad(2.2)$$
+$$
+z=f_Z(u_Z),\qquad x=x_0,\qquad y=f_Y(x,u_Y)\qquad(2.2)
+$$
 
 shown as Fig. 2(b). The post-intervention distribution $P(z,y\mid do(x_0))$ differs from the pre-intervention $P(x,y,z)$.
 
-$$P_M(y\mid do(x))=P_{M_x}(y)\qquad(2.3)$$
+$$
+P_M(y\mid do(x))=P_{M_x}(y)\qquad(2.3)
+$$
 
 Footnote 5: $P(z,y\mid do(x_0))$ equals the joint probability of $(Z,Y)$ under a randomized experiment with $X=x_0$ for all units. Footnote 6: in potential outcomes, $P(y\mid do(x),z)=P(Y_x=y\mid Z_x=z)$; counterfactuals $Y_x(u)=Y_{M_x}(u)$ are not needed in this paper.
 
@@ -102,7 +108,9 @@ Footnote 5: $P(z,y\mid do(x_0))$ equals the joint probability of $(Z,Y)$ under a
 
 > [!definition] Definition 2 (Identifiability)
 > A causal query $Q(M)$ is identifiable, given assumptions $A$, if for any two fully specified models $M_1,M_2$ satisfying $A$,
-> $$P(M_1)=P(M_2)\;\Rightarrow\;Q(M_1)=Q(M_2).\qquad(2.4)$$
+> $$
+> P(M_1)=P(M_2)\;\Rightarrow\;Q(M_1)=Q(M_2).\qquad(2.4)
+> $$
 > In words: assumptions in $A$ constrain the variability of unspecified functional details so that equality of observational distributions entails equality of the query.
 ^def-identifiability
 
@@ -120,11 +128,17 @@ Notation: for disjoint node sets $X,Y,Z,W$ in a causal DAG $G$: $G_{\overline X}
 
 > [!theorem] Do-calculus (Pearl 1995), valid for every interventional distribution compatible with $G$
 > **Rule 1** (insertion/deletion of observations):
-> $$P(y\mid do(x),z,w)=P(y\mid do(x),w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X}}\qquad(2.5)$$
+> $$
+> P(y\mid do(x),z,w)=P(y\mid do(x),w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X}}\qquad(2.5)
+> $$
 > **Rule 2** (action/observation exchange):
-> $$P(y\mid do(x),do(z),w)=P(y\mid do(x),z,w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X\,\underline Z}}\qquad(2.6)$$
+> $$
+> P(y\mid do(x),do(z),w)=P(y\mid do(x),z,w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X\,\underline Z}}\qquad(2.6)
+> $$
 > **Rule 3** (insertion/deletion of actions):
-> $$P(y\mid do(x),do(z),w)=P(y\mid do(x),w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X\,\overline{Z(W)}}}\qquad(2.7)$$
+> $$
+> P(y\mid do(x),do(z),w)=P(y\mid do(x),w)\quad\text{if }(Y\perp Z\mid X,W)_{G_{\overline X\,\overline{Z(W)}}}\qquad(2.7)
+> $$
 > where $Z(W)$ is the set of $Z$-nodes that are not ancestors of any $W$-node in $G_{\overline X}$.
 ^thm-do-calculus-rules
 

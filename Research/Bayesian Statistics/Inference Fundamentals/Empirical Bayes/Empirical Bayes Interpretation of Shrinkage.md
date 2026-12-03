@@ -46,16 +46,22 @@ Both readings describe the same shrinkage. The EB reading is the bridge to moder
 
 > [!definition] Parametric empirical Bayes: estimate the hyperparameter
 > Under $\mu_i \sim \mathcal{N}(M,A)$, $z_i\mid\mu_i \sim \mathcal{N}(\mu_i,\sigma_0^2)$, the Bayes posterior mean (eqs. 1.32-1.34) is
-> $$\hat\mu_i^{(Bayes)} = M + B(z_i - M), \qquad B = \frac{A}{A+\sigma_0^2}.$$
+> $$
+> \hat\mu_i^{(Bayes)} = M + B(z_i - M), \qquad B = \frac{A}{A+\sigma_0^2}.
+> $$
 > The hyperparameters $(M, A)$ are unknown, so we **estimate them from the marginal** $z_i \sim \mathcal{N}(M, A+\sigma_0^2)$: $\hat M = \bar z$ and the shrinkage factor from $E\{(N-3)\sigma_0^2/S\} = 1 - B$. Plugging in gives the EB estimator (eq. 1.35)
-> $$\hat\mu_i^{(JS)} = \bar z + \left(1 - \frac{(N-3)\sigma_0^2}{S}\right)(z_i - \bar z).$$
+> $$
+> \hat\mu_i^{(JS)} = \bar z + \left(1 - \frac{(N-3)\sigma_0^2}{S}\right)(z_i - \bar z).
+> $$
 > The shrinkage factor is **learned**, not specified — this is the essence of parametric EB.
 
 ^parametric-eb
 
 > [!definition] Shrinkage toward a regression line (borrowing strength via covariates)
 > The prior mean can itself depend on covariates: $\mu_i \overset{ind}{\sim} \mathcal{N}(M_0 + M_1\cdot\text{age}_i,\, A)$ (eq. 1.38). The EB estimate (eq. 1.39) then shrinks toward the **fitted regression line** $\hat\mu_i^{(reg)} = \hat M_0 + \hat M_1\cdot\text{age}_i$:
-> $$\hat\mu_i^{(JS)} = \hat\mu_i^{(reg)} + \left(1 - \frac{(N-4)\sigma_0^2}{S}\right)(z_i - \hat\mu_i^{(reg)}), \qquad S = \sum(z_i - \hat\mu_i^{(reg)})^2.$$
+> $$
+> \hat\mu_i^{(JS)} = \hat\mu_i^{(reg)} + \left(1 - \frac{(N-4)\sigma_0^2}{S}\right)(z_i - \hat\mu_i^{(reg)}), \qquad S = \sum(z_i - \hat\mu_i^{(reg)})^2.
+> $$
 > Tukey's phrase **"borrowing strength"** captures this: each case is improved by the experience of all the others, here channeled through a regression fit. This is the conceptual ancestor of random-effects regression.
 
 ^reg-shrinkage

@@ -33,18 +33,24 @@ The original paper (Yang, Wang and He 2016, *Posterior inference in Bayesian qua
 
 > [!theorem] Asymptotic posterior (Eq. 1; Yang et al. 2016; Sriram 2015 for $\sigma=1$)
 > With flat (improper) priors on $\beta(\tau)$ and fixed $\sigma$,
-> $$p_n(\beta(\tau)\mid\mathcal D)\xrightarrow{d}N\!\left(\hat\beta(\tau),\ \frac{\sigma D_1^{-1}}{n}\right),\qquad D_1=\lim_{n\to\infty}\frac1n\sum_{i=1}^nf_\text{ALD}(y_i\mid\mu_{0i},\sigma,\tau)\,x_ix_i',$$
+> $$
+> p_n(\beta(\tau)\mid\mathcal D)\xrightarrow{d}N\!\left(\hat\beta(\tau),\ \frac{\sigma D_1^{-1}}{n}\right),\qquad D_1=\lim_{n\to\infty}\frac1n\sum_{i=1}^nf_\text{ALD}(y_i\mid\mu_{0i},\sigma,\tau)\,x_ix_i',
+> $$
 > where $\mu_{0i}=x_i'\beta_0(\tau)$ is evaluated at the true parameter. Sriram (2015, Remark 4) extends this to arbitrary fixed $\sigma$ and arbitrary proper priors.
 ^thm-al-posterior
 
 > [!theorem] Frequentist sampling distribution (Eq. 2; Koenker 2005, p. 74)
-> $$\sqrt n\left(\hat\beta(\tau)-\beta_0\right)\xrightarrow{d}N\!\left(0,\ \tau(1-\tau)D_1^{-1}D_0D_1^{-1}\right),\qquad D_0=\lim\frac1n\sum x_ix_i'.$$
+> $$
+> \sqrt n\left(\hat\beta(\tau)-\beta_0\right)\xrightarrow{d}N\!\left(0,\ \tau(1-\tau)D_1^{-1}D_0D_1^{-1}\right),\qquad D_0=\lim\frac1n\sum x_ix_i'.
+> $$
 > (The paper prints the same symbols $D_1,D_0$ in Eqs. 1 and 2. In Koenker's (2005) standard result, $D_1$ is built from the *true* conditional density of $y$ at the $\tau$-th quantile; treat the identification of the two matrices as the paper's, not independently verified here.)
 ^thm-sandwich
 
 > [!definition] Adjusted covariance (Eq. 3)
 > Substitute $\frac n\sigma\hat\Sigma(\sigma)$ for $D_1^{-1}$-type factors (from Eq. 1) and the finite-sample $n^{-1}\sum x_ix_i'$ for $D_0$ in the sandwich:
-> $$\hat\Sigma_\text{adj}(\sigma)=\frac{\tau(1-\tau)}{\sigma^2}\,\hat\Sigma(\sigma)\left(\sum_{i=1}^nx_ix_i'\right)\hat\Sigma(\sigma),$$
+> $$
+> \hat\Sigma_\text{adj}(\sigma)=\frac{\tau(1-\tau)}{\sigma^2}\,\hat\Sigma(\sigma)\left(\sum_{i=1}^nx_ix_i'\right)\hat\Sigma(\sigma),
+> $$
 > with $\hat\Sigma(\sigma)$ the posterior covariance from the AL posterior with the given $\sigma$. Credible intervals use $\hat\Sigma_\text{adj}$ instead of $\hat\Sigma$. Because $\hat\Sigma\propto\sigma$, $\hat\Sigma_\text{adj}$ is asymptotically free of $\sigma$.
 ^def-sandwich-adjust
 

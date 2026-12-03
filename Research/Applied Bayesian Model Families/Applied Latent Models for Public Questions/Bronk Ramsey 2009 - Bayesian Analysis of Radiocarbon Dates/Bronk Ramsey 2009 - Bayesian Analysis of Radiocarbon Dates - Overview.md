@@ -64,4 +64,4 @@ The five detail notes follow the paper. Calibration first (single event), then p
 > The span-prior problem is the same trap as using flat priors on many exchangeable effects: the implied prior on a derived quantity (here the span, elsewhere total lift or max of effects) can be wildly informative. The paper's check of running the model with *no data* to see what the prior alone does is a good prior-predictive habit ([[Prior Predictive Checking]]).
 
 ## See Also
-[[Bronk Ramsey 2009 - Bayesian Analysis of Radiocarbon Dates/_Index]]
+[[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Bronk Ramsey 2009 - Bayesian Analysis of Radiocarbon Dates/_Index]]

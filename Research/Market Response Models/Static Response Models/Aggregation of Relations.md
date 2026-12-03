@@ -8,12 +8,13 @@ tags:
   - topic/market-response
   - topic/aggregation
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 source: "Hanssens, Parsons & Schultz (2001) Ch. 3"
 chapter: "3"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 3, Sec. 3.3, pp. 129-137"
 depends_on:
   - "[[Functional Forms in Marketing]]"
@@ -40,7 +41,9 @@ used_by:
 > [!theorem] Exact Aggregation (Linear Case)
 > For the linear model $Q_i = \beta_0 + \beta_1 X_i + \epsilon_i$, summing over $N$ individuals:
 >
-> $$Q = N\beta_0 + \beta_1 \sum_i X_i + \sum_i \epsilon_i = N\beta_0 + \beta_1 N\bar{X} + N\bar{\epsilon}$$
+> $$
+> Q = N\beta_0 + \beta_1 \sum_i X_i + \sum_i \epsilon_i = N\beta_0 + \beta_1 N\bar{X} + N\bar{\epsilon}
+> $$
 >
 > The aggregate OLS on $\bar{Q}$ and $\bar{X}$ recovers the same $\beta_1$. **Exact aggregation holds for linear models.**
 > ^thm-exact-agg
@@ -51,7 +54,9 @@ For **nonlinear** forms (log-log, logistic, etc.), exact aggregation fails excep
 
 For a nonlinear function $f(X)$, a second-order Taylor expansion around the mean $\bar{X}$ gives:
 
-$$E[f(X)] \approx f(\bar{X}) + \frac{1}{2} f''(\bar{X}) \cdot \text{Var}(X)$$
+$$
+E[f(X)] \approx f(\bar{X}) + \frac{1}{2} f''(\bar{X}) \cdot \text{Var}(X)
+$$
 
 The **correction term** $\frac{1}{2} f''(\bar{X}) \cdot \text{Var}(X)$ is:
 - Zero for linear $f$ (exact aggregation)
@@ -70,7 +75,9 @@ The **correction term** $\frac{1}{2} f''(\bar{X}) \cdot \text{Var}(X)$ is:
 
 When $\beta_i$ varies across individuals (heterogeneous response), the aggregate model picks up an average effect. The **random coefficients model** (see [[Functional Forms in Marketing]]) explicitly models this heterogeneity:
 
-$$Q_{it} = \beta_{0i} + \beta_{1i} X_{it} + \epsilon_{it}$$
+$$
+Q_{it} = \beta_{0i} + \beta_{1i} X_{it} + \epsilon_{it}
+$$
 
 where $\beta_{ji} \sim (\bar\beta_j, \sigma^2_\beta)$. The aggregate-level regression recovers $\bar\beta_j$ but conceals the distribution of individual effects, which matters for targeted marketing decisions.
 

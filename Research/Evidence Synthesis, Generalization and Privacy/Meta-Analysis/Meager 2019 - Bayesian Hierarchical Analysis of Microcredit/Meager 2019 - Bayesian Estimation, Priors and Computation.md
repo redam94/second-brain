@@ -46,7 +46,9 @@ Section II.B (reasons for Bayesian inference and prior choices, eq. 5) and Appen
 
 > [!definition] Priors for model (2)
 > Decompose $V=\text{diag}(\theta)\,\Omega\,\text{diag}(\theta)$ into a correlation matrix $\Omega$ and scale vector $\theta$ (Gelman and Hill 2007):
-> $$\begin{pmatrix}\mu\\\tau\end{pmatrix}\sim N\!\left(\begin{pmatrix}0\\0\end{pmatrix},\begin{pmatrix}1000^2&0\\0&1000^2\end{pmatrix}\right),\quad\sigma_{y_k}\sim U[0,100000]\;\forall k,\quad\theta\sim\text{Cauchy}(0,10),\quad\Omega\sim\text{LKJcorr}(3).$$
+> $$
+> \begin{pmatrix}\mu\\\tau\end{pmatrix}\sim N\!\left(\begin{pmatrix}0\\0\end{pmatrix},\begin{pmatrix}1000^2&0\\0&1000^2\end{pmatrix}\right),\quad\sigma_{y_k}\sim U[0,100000]\;\forall k,\quad\theta\sim\text{Cauchy}(0,10),\quad\Omega\sim\text{LKJcorr}(3).
+> $$
 > The half-Cauchy$(0,10)$ on $\theta$ (a Cauchy truncated to positive values on the scale parameters) lets scale vary widely; LKJ with concentration 3 favours correlations near zero (concentration 1 is uniform over correlation matrices). Remaining priors are diffuse with variance at least five times the variation in the data, reflecting diversity of beliefs. Less flexible models (Rubin, independent version) use weakly informative priors of similar strength.
 
 ^def-prior-eq5
@@ -57,7 +59,9 @@ Even before an RCT researchers can be confident $\tau$ is not of order US\$1 tri
 
 > [!definition] Posterior and sampler
 > The posterior of the basic full-data model is proportional to the likelihood (2) times the prior (5):
-> $$p(\tau,\mu,\tau_1,\tau_2,\dots\mid Y)\propto\prod_{i=1}^N\prod_{k=1}^K N\big(y_{ik}\mid\mu_k+\tau_kT_{ik},\sigma_{y_k}^2\big)\times\prod_{k=1}^KN\big((\mu_k,\tau_k)\mid(\mu,\tau),V\big)\times N\big((\mu,\tau)\mid(0,0),I_2\big)\times\text{Cauchy}(0,10)\times\text{LKJcorr}(3).\tag{A1}$$
+> $$
+> p(\tau,\mu,\tau_1,\tau_2,\dots\mid Y)\propto\prod_{i=1}^N\prod_{k=1}^K N\big(y_{ik}\mid\mu_k+\tau_kT_{ik},\sigma_{y_k}^2\big)\times\prod_{k=1}^KN\big((\mu_k,\tau_k)\mid(\mu,\tau),V\big)\times N\big((\mu,\tau)\mid(0,0),I_2\big)\times\text{Cauchy}(0,10)\times\text{LKJcorr}(3).\tag{A1}
+> $$
 > (As printed, the prior on $(\mu,\tau)$ is written $N((\mu,\tau)|(0,0),I_2)$ in (A1) and with variance $1000^2$ in eq. 5; I reproduce both as printed.) This is not a known distribution and is characterised by MCMC. Maximum likelihood (Empirical Bayes) systematically underestimates lower-level uncertainty by conditioning on a single value of the hyperparameters; full Bayesian inference estimates the joint posterior, giving accurate marginals; proper priors guarantee a proper posterior. Even incorrectly centred, sufficiently diffuse priors can lower MSE by reducing variance at the cost of bias.
 
 ^def-posterior-a1

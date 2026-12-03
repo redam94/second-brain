@@ -35,22 +35,30 @@ The original [[The Horseshoe Prior]] leaves large coefficients unregularized —
 ## Main Content
 
 > [!definition] Regularized horseshoe prior
-> $$\beta_j \mid \lambda_j, \tau, c \sim \mathrm{N}\!\left(0,\ \tau^2\tilde\lambda_j^2\right), \qquad \tilde\lambda_j^2 = \frac{c^2\lambda_j^2}{c^2 + \tau^2\lambda_j^2}, \qquad \lambda_j \sim \mathrm{C}^{+}(0,1),$$
+> $$
+> \beta_j \mid \lambda_j, \tau, c \sim \mathrm{N}\!\left(0,\ \tau^2\tilde\lambda_j^2\right), \qquad \tilde\lambda_j^2 = \frac{c^2\lambda_j^2}{c^2 + \tau^2\lambda_j^2}, \qquad \lambda_j \sim \mathrm{C}^{+}(0,1),
+> $$
 > with slab scale $c>0$. Limits: when $\tau^2\lambda_j^2\ll c^2$ (small coefficient), $\tilde\lambda_j^2\to\lambda_j^2$ → original horseshoe; when $\tau^2\lambda_j^2\gg c^2$ (large coefficient), $\tilde\lambda_j^2\to c^2/\tau^2$ → prior $\to\mathrm{N}(0,c^2)$. As $c\to\infty$ the original horseshoe is recovered. ^reg-hs-def
 
 > [!theorem] Product-of-factors interpretation
 > The conditional prior factorizes as
-> $$p(\beta_j\mid\lambda_j,\tau,c) \propto \mathrm{N}\!\left(0,\tau^2\lambda_j^2\right)\,\mathrm{N}\!\left(0,c^2\right) \propto \mathrm{N}\!\left(0,\tau^2\tilde\lambda_j^2\right).$$
+> $$
+> p(\beta_j\mid\lambda_j,\tau,c) \propto \mathrm{N}\!\left(0,\tau^2\lambda_j^2\right)\,\mathrm{N}\!\left(0,c^2\right) \propto \mathrm{N}\!\left(0,\tau^2\tilde\lambda_j^2\right).
+> $$
 > The prior behaves (roughly) as the narrower of the two factors: the horseshoe $\mathrm{N}(0,\tau^2\lambda_j^2)$ shrinks small signals, while the Gaussian slab $\mathrm{N}(0,c^2)$ "soft-truncates" the extreme horseshoe tails, controlling the magnitude of the largest $\beta_j$. ^factorization
 
 > [!theorem] Regularized shrinkage factor and effective model size
 > The regularized horseshoe shifts the left mode of the $\kappa_j$ density from $0$ to $b_j=\big(1+n\sigma^{-2}s_j^2 c^2\big)^{-1}$ (the horseshoe on $(0,1)$ becomes one on $(b_j,1)$). The shrinkage factor satisfies $\tilde\kappa_j \approx (1-b_j)\kappa_j + b_j$, so $1-\tilde\kappa_j=(1-b_j)(1-\kappa_j)$. With $s_j^2=1$ and $b=\big(1+n\sigma^{-2}c^2\big)^{-1}$,
-> $$\bar m_\text{eff} = (1-b)\,m_\text{eff},$$
+> $$
+> \bar m_\text{eff} = (1-b)\,m_\text{eff},
+> $$
 > where $m_\text{eff}$ is the original horseshoe's effective nonzeros. Effective complexity is thus always **smaller** than the pure horseshoe's, because even far-from-zero coefficients are still touched by the slab. The $\tau_0$ formula from [[Choosing the Global Scale and Effective Nonzeros]] still applies, with $p_0$ read as the prior guess for the number of coefficients far from zero. ^reg-kappa
 
 > [!definition] Slab prior and exact-horseshoe variant
 > Rather than fixing $c$, place a prior on $c^2$:
-> $$c^2 \sim \text{Inv-Gamma}(\alpha,\beta), \qquad \alpha=\nu/2,\quad \beta=\nu s^2/2,$$
+> $$
+> c^2 \sim \text{Inv-Gamma}(\alpha,\beta), \qquad \alpha=\nu/2,\quad \beta=\nu s^2/2,
+> $$
 > which makes the slab a Student-$t_\nu(0,s^2)$ for the far-from-zero coefficients — a good weakly-informative default whose light left tail avoids over-shrinking already-large coefficients. To retain the *exact* horseshoe shape (rather than the close approximation above) one can instead use $\tilde\lambda_j^2 = \dfrac{c^2\lambda_j^2}{\frac{\sigma^2}{n s_j^2} + c^2 + \tau^2\lambda_j^2}$; the simpler form $(2.8)$ is preferred in practice since $\tfrac{\sigma^2}{n s_j^2}$ is usually negligible vs. $c^2$. ^slab-prior
 
 **Why it fixes weak-likelihood / separation problems.** Capping the prior variance at $c^2$ prevents the largest coefficients from running to infinity when the likelihood is flat, so posterior means stay finite and well-behaved — exactly the regime where the original horseshoe (and Cauchy prior) fail. This also supersedes the earlier "hierarchical shrinkage" idea (raising the local degrees of freedom $\nu>1$), which reduces sparsity and is no longer recommended.

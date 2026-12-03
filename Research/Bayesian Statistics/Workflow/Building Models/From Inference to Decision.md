@@ -50,7 +50,9 @@ aliases:
 > With prior $\theta \sim \text{normal}(0, \sigma_0)$ — "you have no reason to believe the effect is
 > positive or negative, but **small effects are more likely than large effects**, and $\sigma_0$ represents
 > the scale of effects that might be expected":
-> $$\theta \mid y \sim \text{normal}\!\left(\frac{\frac{1}{s^2}\hat\theta}{\frac{1}{s^2} + \frac{1}{\sigma_0^2}},\; \sqrt{\frac{1}{\frac{1}{s^2} + \frac{1}{\sigma_0^2}}}\right)$$
+> $$
+> \theta \mid y \sim \text{normal}\!\left(\frac{\frac{1}{s^2}\hat\theta}{\frac{1}{s^2} + \frac{1}{\sigma_0^2}},\; \sqrt{\frac{1}{\frac{1}{s^2} + \frac{1}{\sigma_0^2}}}\right)
+> $$
 >
 > **Two calibrations of $\sigma_0$ offered:**
 > - **A/B test of a small marketing innovation**, outcome = log spending, mature industry:
@@ -74,7 +76,9 @@ aliases:
 >
 > With a moderately informative $\theta \sim \text{normal}(0, 0.1)$, the posterior probability that
 > $\theta > 0$ is
-> $$\Phi(1/\sqrt{2}) = 0.76$$
+> $$
+> \Phi(1/\sqrt{2}) = 0.76
+> $$
 > "**Including this prior decreases the posterior odds of a positive effect from 5:1 to 3:1.**"
 >
 > The point is not that 84% is high — it is that **the significance framework maps this to "no effect,"
@@ -91,7 +95,9 @@ aliases:
 > **The A/B example.** Treatment A is the status quo, B a marketing idea, $\theta$ the relative dollars
 > gained per potential customer under B. The idea applies to $b$ potential customers and costs $c$ to
 > implement. Go with B if the expected net gain is positive:
-> $$b\,E(\theta|y) - c > 0 \quad \Longleftrightarrow \quad E(\theta|y) > c/b$$
+> $$
+> b\,E(\theta|y) - c > 0 \quad \Longleftrightarrow \quad E(\theta|y) > c/b
+> $$
 >
 > **The three assumptions this rule requires, stated explicitly:**
 > 1. **Stakes are small enough for expected monetary value.** "If your company is making many small
@@ -202,7 +208,9 @@ aliases:
 >    gives a natural three-way partition of the parameter space.
 >
 > **Analysis 1 — flat prior** (reproducing the classical analysis):
-> $$\theta \mid y \sim \text{normal}(21.3,\ 12.6)$$
+> $$
+> \theta \mid y \sim \text{normal}(21.3,\ 12.6)
+> $$
 >
 > | Region | Posterior probability |
 > |---|---|
@@ -215,7 +223,9 @@ aliases:
 >
 > **Analysis 2 — the Cochrane meta-analytic prior** (van Zwet and Gelman 2022; see
 > [[Constructing Priors for Effect Sizes]]):
-> $$\theta/s \sim 0.42\,\text{normal}(0, 1.5) + 0.58\,\text{normal}(0, 3.5)$$
+> $$
+> \theta/s \sim 0.42\,\text{normal}(0, 1.5) + 0.58\,\text{normal}(0, 3.5)
+> $$
 > "If we assume that **the standard error provides no additional information about the effect size**, we
 > can combine the prior with the normal likelihood to yield a normal-mixture posterior, **although the
 > weights will no longer be 0.42 and 0.58. Rather than working out the algebra, we simply combine the

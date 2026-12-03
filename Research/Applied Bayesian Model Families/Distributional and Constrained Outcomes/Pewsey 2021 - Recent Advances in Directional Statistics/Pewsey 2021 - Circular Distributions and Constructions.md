@@ -36,7 +36,9 @@ Directions on $S^1$ are angles $\theta\in[0,2\pi)$ or unit vectors $\mathbf x=(\
 ## Main Content
 
 > [!definition] Von Mises (Eq. 2)
-> $$f_\Theta(\theta;\mu,\kappa)=\frac{1}{2\pi I_0(\kappa)}\exp\{\kappa\cos(\theta-\mu)\},$$
+> $$
+> f_\Theta(\theta;\mu,\kappa)=\frac{1}{2\pi I_0(\kappa)}\exp\{\kappa\cos(\theta-\mu)\},
+> $$
 > $\mu\in[0,2\pi)$ mean direction, $\kappa>0$ concentration, $I_\nu$ modified Bessel function of the first kind. Derivable using five constructions (Mardia and Jupp 1999, Sec. 3.5.4). Trigonometric moments $\varphi_k=E e^{ik\Theta}=A_k(\kappa)e^{ik\mu}$ with $A_1(\kappa)=I_1(\kappa)/I_0(\kappa)$ (standard result) the mean resultant length $\rho$.
 ^def-vonmises
 

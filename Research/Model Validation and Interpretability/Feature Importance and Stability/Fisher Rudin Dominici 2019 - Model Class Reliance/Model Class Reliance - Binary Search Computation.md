@@ -37,7 +37,9 @@ aliases:
 ## Overview
 
 The bound is stated on the **absolute** loss scale $\epsilon_{\text{abs}}$; set $\epsilon_{\text{abs}}=\hat e_{\text{orig}}(f_{\text{ref}})+\epsilon$. The output is a pair of functions $b_-,b_+$ with
-$$b_-(\epsilon_{\text{abs}})\le\widehat{MR}(f)\le b_+(\epsilon_{\text{abs}})\quad\text{for all }\{f,\epsilon_{\text{abs}}:\hat e_{\text{orig}}(f)\le\epsilon_{\text{abs}},\ f\in\mathcal F,\ \epsilon_{\text{abs}}>0\}.$$
+$$
+b_-(\epsilon_{\text{abs}})\le\widehat{MR}(f)\le b_+(\epsilon_{\text{abs}})\quad\text{for all }\{f,\epsilon_{\text{abs}}:\hat e_{\text{orig}}(f)\le\epsilon_{\text{abs}},\ f\in\mathcal F,\ \epsilon_{\text{abs}}>0\}.
+$$
 The binary search tightens them at the $\epsilon_{\text{abs}}$ of interest. Throughout, $0<\min_{f\in\mathcal F}\hat e_{\text{orig}}(f)$, so MR is finite. Almost everything holds with $\hat e_{\text{divide}}$ in place of $\hat e_{\text{switch}}$. The App C preamble (p. 67) states this explicitly: every App C proof is unchanged with $\hat e_{\text{divide}}$ in the definitions of $\hat h_{\pm,\gamma}$, $\hat g_{\pm,\gamma}$ and $\widehat{MR}$, **except C.3** (Proposition 11).
 
 **Preamble identities (App C, pp. 67-68)** used by all proofs below:
@@ -70,7 +72,9 @@ Full App C derivations are in [[Model Class Reliance - Appendix C Proofs of the 
 
 > [!theorem] Lemma 9: Lower bound for $\widehat{MR}$ (p. 20, Eq 6.1)
 > If $\gamma\in\mathbb R$ satisfies $\hat h_{-,\gamma}(\hat g_{-,\gamma})\ge0$, then
-> $$\frac{\hat h_{-,\gamma}(\hat g_{-,\gamma})}{\epsilon_{\text{abs}}}-\gamma\ \le\ \widehat{MR}(f)\qquad(6.1)$$
+> $$
+> \frac{\hat h_{-,\gamma}(\hat g_{-,\gamma})}{\epsilon_{\text{abs}}}-\gamma\ \le\ \widehat{MR}(f)\qquad(6.1)
+> $$
 > for all $f\in\mathcal F$ with $\hat e_{\text{orig}}(f)\le\epsilon_{\text{abs}}$. Also $-\gamma\le\widehat{MR}(f)$ for all $f\in\mathcal F$. If $f=\hat g_{-,\gamma}$ and at least one inequality in Condition 8 holds with equality, then (6.1) holds with equality.
 >
 > **Proof (App C.1).** Since $\hat h\ge0$ and $\hat e_{\text{orig}}(f)\le\epsilon_{\text{abs}}$: $\hat h(\hat g)/\epsilon_{\text{abs}}\le\hat h(\hat g)/\hat e_{\text{orig}}(f)$. Optimality gives $\gamma\hat e_{\text{orig}}(f)+\hat e_{\text{switch}}(f)\ge\hat h(\hat g)$. Dividing by $\hat e_{\text{orig}}(f)$ gives $\gamma+\widehat{MR}(f)\ge\hat h(\hat g)/\hat e_{\text{orig}}(f)\ge\hat h(\hat g)/\epsilon_{\text{abs}}$. Equality: if $\hat h(\hat g)=0$ then $\gamma=-\widehat{MR}(\hat g)$; if $\hat e_{\text{orig}}(\hat g)=\epsilon_{\text{abs}}$ the two sides coincide algebraically.
@@ -108,7 +112,9 @@ Full App C derivations are in [[Model Class Reliance - Appendix C Proofs of the 
 ^fig-5
 
 **Reweighting identity (Eq 6.2, p. 22).** For $\gamma\ge0$, minimizing $\hat h_{-,\gamma}$ is a weighted empirical risk minimization over the $n^2$ "expanded" rows:
-$$\hat h_{-,\gamma}(f)=\sum_{i=1}^n\sum_{j=1}^n w_\gamma(i,j)\,L\{f,(\mathbf y_{[i]},\mathbf X_{1[j,\cdot]},\mathbf X_{2[i,\cdot]})\},\qquad w_\gamma(i,j)=\frac{\gamma\,\mathbb 1(i=j)}{n}+\frac{\mathbb 1(i\ne j)}{n(n-1)}\ge0.$$
+$$
+\hat h_{-,\gamma}(f)=\sum_{i=1}^n\sum_{j=1}^n w_\gamma(i,j)\,L\{f,(\mathbf y_{[i]},\mathbf X_{1[j,\cdot]},\mathbf X_{2[i,\cdot]})\},\qquad w_\gamma(i,j)=\frac{\gamma\,\mathbb 1(i=j)}{n}+\frac{\mathbb 1(i\ne j)}{n(n-1)}\ge0.
+$$
 
 > [!theorem] Proposition 11: Nonnegative weights suffice for the lower-bound search (pp. 22-23)
 > Assume:
@@ -133,7 +139,9 @@ $$\hat h_{-,\gamma}(f)=\sum_{i=1}^n\sum_{j=1}^n w_\gamma(i,j)\,L\{f,(\mathbf y_{
 
 > [!theorem] Lemma 13: Upper bound for $\widehat{MR}$ (p. 24, Eqs 6.4-6.5)
 > If $\gamma\le0$ and $\hat h_{+,\gamma}(\hat g_{+,\gamma})\ge0$, then for all $f\in\mathcal F$ with $\hat e_{\text{orig}}(f)\le\epsilon_{\text{abs}}$:
-> $$\widehat{MR}(f)\le\Big\{\frac{\hat h_{+,\gamma}(\hat g_{+,\gamma})}{\epsilon_{\text{abs}}}-1\Big\}\gamma^{-1},\qquad(6.4)$$
+> $$
+> \widehat{MR}(f)\le\Big\{\frac{\hat h_{+,\gamma}(\hat g_{+,\gamma})}{\epsilon_{\text{abs}}}-1\Big\}\gamma^{-1},\qquad(6.4)
+> $$
 > and globally $\widehat{MR}(f)\le|\gamma^{-1}|$ for all $f\in\mathcal F$ (6.5). Equality in (6.4) holds at $f=\hat g_{+,\gamma}$ if at least one inequality of Condition 12 is tight.
 >
 > **Proof idea (App C.4).** As for Lemma 9: $\hat e_{\text{orig}}(f)+\gamma\hat e_{\text{switch}}(f)\ge\hat h(\hat g)\ge\hat h(\hat g)\,\hat e_{\text{orig}}(f)/\epsilon_{\text{abs}}$. Divide by $\gamma\,\hat e_{\text{orig}}(f)<0$, which flips the inequality. **Equality (C.4.2):** if $\hat h_{+,\gamma}(\hat g_{+,\gamma})=0$ then $-\gamma^{-1}=\widehat{MR}(\hat g_{+,\gamma})$, which is the right side of (6.4); if $\hat e_{\text{orig}}(\hat g_{+,\gamma})=\epsilon_{\text{abs}}$ the right side reduces to $\{1+\gamma\widehat{MR}(\hat g_{+,\gamma})-1\}\gamma^{-1}$. Details: [[Model Class Reliance - Appendix C Proofs of the Binary Search Lemmas#^proof-lemma13-p2]].
@@ -180,7 +188,9 @@ $$\hat h_{-,\gamma}(f)=\sum_{i=1}^n\sum_{j=1}^n w_\gamma(i,j)\,L\{f,(\mathbf y_{
 ### Convex model classes: DC programming (§6.3, p. 25)
 
 For $f_\theta$ with $\theta\in\Theta\subseteq\mathbb R^d$ and $L$ convex in $\theta$, the lemmas need only a **lower bound** on $\min\hat h_{\pm,\gamma}$, not the exact minimum. The subproblems are either convex or **difference-of-convex (DC) programs**:
-$$\min_{\{\theta:c_{DC}(\theta)\le k,\ \theta\in\Theta\}}g_{DC}(\theta)-h_{DC}(\theta),\qquad g_{DC},h_{DC},c_{DC}\text{ convex}.$$
+$$
+\min_{\{\theta:c_{DC}(\theta)\le k,\ \theta\in\Theta\}}g_{DC}(\theta)-h_{DC}(\theta),\qquad g_{DC},h_{DC},c_{DC}\text{ convex}.
+$$
 
 > [!algorithm] Algorithm: Simplex branch-and-bound lower bound for a DC program (§6.3; Horst & Thoai 1999)
 > 1. Partition $\Theta$ into simplexes.

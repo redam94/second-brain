@@ -32,7 +32,9 @@ Implementation: MEADS and ChEES-HMC in JAX on the FunMC API; NUTS from TensorFlo
 
 > [!definition] Transient-bias metric (eq. 8)
 > For statistic $f$ (here $f(\theta_d)=\theta_d^2$, sensitive to both mean and variance errors), estimate $\mathbb E[f(\theta_{t,d})]$ by averaging across 32 repetitions and 128 chains ($4096$ draws, giving squared error of order $\sigma_{f,d}^2/4096$), take $\mathbb E[f(\theta_{\infty,d})]$ from the last 100 NUTS samples over all chains and runs, and report
-> $$\text{bias}^2_{f,t}=\max_d\big(\hat f_{t,d}-\mathbb E[f(\theta_{\infty,d})]\big)^2/\sigma^2_{f,d}.$$
+> $$
+> \text{bias}^2_{f,t}=\max_d\big(\hat f_{t,d}-\mathbb E[f(\theta_{\infty,d})]\big)^2/\sigma^2_{f,d}.
+> $$
 > "Low bias" means $\le0.01$ (a hundredth of posterior variance; harmless for total ESS of about 100); "very low" means $\le0.002$ (ESS of about 500).
 ^def-bias-metric
 

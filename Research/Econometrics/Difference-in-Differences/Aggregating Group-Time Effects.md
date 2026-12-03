@@ -30,36 +30,50 @@ aliases:
 ## Overview
 
 With many groups and periods, the raw $ATT(g,t)$'s are hard to digest. The general aggregation is
-$$ \theta = \sum_{g\in\mathcal{G}}\sum_{t=2}^{\mathcal{T}} w(g,t)\,ATT(g,t), \tag{3.1}$$
+$$
+\theta = \sum_{g\in\mathcal{G}}\sum_{t=2}^{\mathcal{T}} w(g,t)\,ATT(g,t), \tag{3.1}
+$$
 where $w(g,t)$ are known/estimable weights chosen to answer a specific question. The section (which assumes $\delta=0$, no anticipation, and a never-treated group available for clarity) contrasts these with the static/dynamic TWFE specs whose weights can be negative (Goodman-Bacon 2019; even leads-and-lags event-study TWFE is contaminated per Sun & Abraham 2020). Let **event time** $e = t - g$ = periods since adoption.
 
 ## Main Content
 
 > [!definition] Event-study / dynamic aggregation (by length of exposure)
 > Average effect $e$ periods after adoption, across cohorts observed at that exposure:
-> $$ \theta_{es}(e) = \sum_{g\in\mathcal{G}} \mathbf{1}\{g+e\le\mathcal{T}\}\,P(G=g\mid G+e\le\mathcal{T})\,ATT(g,g+e). \tag{3.4}$$
+> $$
+> \theta_{es}(e) = \sum_{g\in\mathcal{G}} \mathbf{1}\{g+e\le\mathcal{T}\}\,P(G=g\mid G+e\le\mathcal{T})\,ATT(g,g+e). \tag{3.4}
+> $$
 > $e=0$ is the "on-impact" effect. This is the proper target for event-study plots, **without** the dynamic-TWFE pitfalls of $\beta_e$. **Caveat:** comparing $\theta_{es}(e)$ across $e$ mixes the true dynamic effect with two undesirable terms from **compositional change** — different cohorts enter at different $e$ (decomposition 3.5). The fix is the **balanced** version
-> $$ \theta_{es}^{bal}(e;e') = \sum_{g\in\mathcal{G}} \mathbf{1}\{g+e'\le\mathcal{T}\}\,ATT(g,g+e)\,P(G=g\mid G+e'\le\mathcal{T}), \tag{3.6}$$
+> $$
+> \theta_{es}^{bal}(e;e') = \sum_{g\in\mathcal{G}} \mathbf{1}\{g+e'\le\mathcal{T}\}\,ATT(g,g+e)\,P(G=g\mid G+e'\le\mathcal{T}), \tag{3.6}
+> $$
 > which fixes the set of cohorts observed for at least $e'$ periods, eliminating composition effects at the cost of fewer groups (a robustness/efficiency trade-off). Resembles the common practice of only reporting event-study coefficients for non-compositionally-changing periods (Remark 8).
 > ^event-study
 
 > [!definition] Group-specific aggregation
 > Average post-treatment effect for cohort $\tilde g$ across all its post periods:
-> $$ \theta_{sel}(\tilde g) = \frac{1}{\mathcal{T} - \tilde g + 1}\sum_{t=\tilde g}^{\mathcal{T}} ATT(\tilde g, t). \tag{3.7}$$
+> $$
+> \theta_{sel}(\tilde g) = \frac{1}{\mathcal{T} - \tilde g + 1}\sum_{t=\tilde g}^{\mathcal{T}} ATT(\tilde g, t). \tag{3.7}
+> $$
 > Answers: do earlier-treated groups have larger/smaller effects than later-treated ones? Building block for the recommended overall parameter.
 > ^group-specific
 
 > [!definition] Calendar-time aggregation
 > Average effect in calendar period $t$ across cohorts already treated by $t$:
-> $$ \theta_c(\tilde t) = \sum_{g\in\mathcal{G}} \mathbf{1}\{\tilde t\ge g\}\,P(G=g\mid G\le\tilde t)\,ATT(g,\tilde t). \tag{3.8}$$
+> $$
+> \theta_c(\tilde t) = \sum_{g\in\mathcal{G}} \mathbf{1}\{\tilde t\ge g\}\,P(G=g\mid G\le\tilde t)\,ATT(g,\tilde t). \tag{3.8}
+> $$
 > Cumulative version $\theta_c^{cumu}(\tilde t) = \sum_{t=2}^{\tilde t}\theta_c(t)$ (3.9) gives the cumulative effect among units treated by $\tilde t$ — useful for business-cycle heterogeneity or e.g. cumulative COVID cases averted by shelter-in-place.
 > ^calendar-time
 
 > [!definition] Overall treatment-effect parameters
 > **Simple weighted average** (by group size):
-> $$ \theta_W^O = \frac{1}{\kappa}\sum_{g\in\mathcal{G}}\sum_{t=2}^{\mathcal{T}} \mathbf{1}\{t\ge g\}\,ATT(g,t)\,P(G=g\mid G\le\mathcal{T}), \tag{3.10}$$
+> $$
+> \theta_W^O = \frac{1}{\kappa}\sum_{g\in\mathcal{G}}\sum_{t=2}^{\mathcal{T}} \mathbf{1}\{t\ge g\}\,ATT(g,t)\,P(G=g\mid G\le\mathcal{T}), \tag{3.10}
+> $$
 > $\kappa = \sum_g\sum_t \mathbf{1}\{t\ge g\}P(G=g\mid G\le\mathcal{T})$. Positive weights → cannot be negative when all effects positive (unlike TWFE $\beta$). Drawback: over-weights long-treated groups. **Recommended overall ATT** averages group effects first, then over groups:
-> $$ \theta_{sel}^O = \sum_{g\in\mathcal{G}} \theta_{sel}(g)\,P(G=g\mid G\le\mathcal{T}). \tag{3.11}$$
+> $$
+> \theta_{sel}^O = \sum_{g\in\mathcal{G}} \theta_{sel}(g)\,P(G=g\mid G\le\mathcal{T}). \tag{3.11}
+> $$
 > $\theta_{sel}^O$ is the average effect experienced by all units that ever participated — the natural multi-period analogue of the canonical 2x2 ATT. Overall event-study/calendar versions: $\theta_{es}^O = \frac{1}{\mathcal{T}-1}\sum_{e=0}^{\mathcal{T}-2}\theta_{es}(e)$ and $\theta_c^O = \frac{1}{\mathcal{T}-1}\sum_{t=2}^{\mathcal{T}}\theta_c(t)$ (3.12); balanced local version $\theta_{es}^{O,bal}(e') = \frac{1}{e'+1}\sum_{e=0}^{e'}\theta_{es}^{bal}(e,e')$ (3.13).
 > ^overall
 

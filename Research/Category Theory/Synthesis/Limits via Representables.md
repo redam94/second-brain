@@ -40,7 +40,9 @@ Recall that a cone over $D: \mathcal{I} \to \mathcal{A}$ with vertex $A$ is a na
 
 > [!theorem] Proposition 6.1.1: Cones are Representable (BCT, Ch. 6.1)
 > There is a natural isomorphism
-> $$\mathrm{Cone}(A, D) \cong [\mathcal{I}, \mathcal{A}](\Delta A, D)$$
+> $$
+> \mathrm{Cone}(A, D) \cong [\mathcal{I}, \mathcal{A}](\Delta A, D)
+> $$
 > So the functor $\mathrm{Cone}(-,D): \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$, $A \mapsto \mathrm{Cone}(A,D)$, is the functor $[\mathcal{I},\mathcal{A}](\Delta -, D)$.
 ^cones-representable
 
@@ -60,7 +62,9 @@ A **limit** of $D$ is a representation of $\mathrm{Cone}(-,D)$: an object $L \in
 > If $\mathcal{A}$ has all limits of shape $\mathcal{I}$, then the limit construction is a functor $\lim: [\mathcal{I}, \mathcal{A}] \to \mathcal{A}$ that is **right adjoint** to the diagonal functor $\Delta: \mathcal{A} \to [\mathcal{I}, \mathcal{A}]$.
 >
 > The adjunction bijection is:
-> $$[\mathcal{I}, \mathcal{A}](D, \Delta A) \cong \mathcal{A}(A, \lim D)$$
+> $$
+> [\mathcal{I}, \mathcal{A}](D, \Delta A) \cong \mathcal{A}(A, \lim D)
+> $$
 > Wait — actually this is for limits: $[\mathcal{I},\mathcal{A}](\Delta A, D) \cong \mathcal{A}(A, \lim D)$, so $\Delta \dashv \lim$.
 ^lim-adjoint
 
@@ -77,7 +81,9 @@ Dually, $\mathrm{colim} \dashv \Delta$: the diagonal is right adjoint to the col
 
 > [!example] Example: Limits Commute with Limits (BCT, Prop. 6.2.8)
 > For any diagram shape $\mathcal{I}$ and $\mathcal{J}$ and any diagram $D: \mathcal{I} \times \mathcal{J} \to \mathcal{A}$:
-> $$\lim_{I \in \mathcal{I}} \lim_{J \in \mathcal{J}} D(I,J) \cong \lim_{J \in \mathcal{J}} \lim_{I \in \mathcal{I}} D(I,J) \cong \lim_{\mathcal{I} \times \mathcal{J}} D$$
+> $$
+> \lim_{I \in \mathcal{I}} \lim_{J \in \mathcal{J}} D(I,J) \cong \lim_{J \in \mathcal{J}} \lim_{I \in \mathcal{I}} D(I,J) \cong \lim_{\mathcal{I} \times \mathcal{J}} D
+> $$
 > whenever the relevant limits exist.
 
 ## Connections

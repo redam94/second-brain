@@ -9,7 +9,6 @@ source: "[[raw/De Blasi et al 2015 - Are Gibbs-Type Priors the Most Natural Gene
 source_location: "Index"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/De Blasi 2015 - Gibbs-Type Priors"
-doc_type: paper
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 7

@@ -34,13 +34,17 @@ aliases:
 
 > [!theorem] Lee-Carter is a restricted RWD (Eqs. 14-17)
 > The Lee-Carter system $m_t=\bar m+\beta\gamma_t+\epsilon_t$, $\gamma_t=\gamma_{t-1}+\theta+\xi_t$ implies $m_t=m_{t-1}+\theta\beta+(\beta\xi_t+\epsilon_t-\epsilon_{t-1})$. With the normalisation $\theta=\|\psi\|$, $\beta=\psi/\|\psi\|$ one has $\theta\beta=\psi$ and
-> $$ \Sigma_{LC}=\sigma_{rw}^2\frac{\psi\psi'}{\|\psi\|^2}+2\sigma^2 I. $$
+> $$
+> \Sigma_{LC}=\sigma_{rw}^2\frac{\psi\psi'}{\|\psi\|^2}+2\sigma^2 I.
+> $$
 > So shocks are of only two kinds: age-uncorrelated ($2\sigma^2I$) and perfectly age-correlated ($\beta\xi_t$), with the correlated shock's relative size across ages equal to the relative decline rate $\beta_a$. Lee-Carter is thus a RWD with an uninformative prior on $\psi$ but a point mass on $\Sigma$ given $\psi$: $P(\psi,\Sigma)\propto\delta\big(\Sigma-\sigma_{rw}^2\psi\psi'/\|\psi\|^2-2\sigma^2I\big)$. Also equivalent to a random walk with stochastic drift $\psi_t=\tfrac{\psi}{\|\psi\|}(\|\psi\|+\xi_t)$ of fixed direction (cf. local linear trend).
 ^thm-lc-rwd
 
 > [!theorem] Bias asymmetry
 > (i) Data from Lee-Carter: both the RWD and Lee-Carter estimators of $\psi$ are unbiased; Lee-Carter is more efficient. (ii) Data from RWD with arbitrary $\Sigma$: the RWD estimator is unbiased; Lee-Carter is biased in general. Reason: the difference form $m_t-m_{t-1}=(\gamma_t-\gamma_{t-1})\beta+\epsilon_t-\epsilon_{t-1}$ shows $\hat\beta$ is the leading eigenvector of $C=\frac1T\sum_t(m_t-m_{t-1})(m_t-m_{t-1})'$, and under RWD
-> $$ C=\psi\psi'+\Sigma+Z,\qquad \mathbb E[Z]=0\quad\text{(Eq. 19)}.$$
+> $$
+> C=\psi\psi'+\Sigma+Z,\qquad \mathbb E[Z]=0\quad\text{(Eq. 19)}.
+> $$
 > For $\hat\beta\to\psi/\|\psi\|$ the leading eigenvector of $\psi\psi'+\Sigma$ must be $\psi/\|\psi\|$, which fails unless $\Sigma$ is spherical ($\propto I$) or its first principal component happens to align with the drift.
 >
 > *Intuition (Fig. 2).* With two ages and noise 20 times larger vertically than horizontally, the principal component is "fooled" into the high-variance direction, so the forecast takes off in the wrong direction.

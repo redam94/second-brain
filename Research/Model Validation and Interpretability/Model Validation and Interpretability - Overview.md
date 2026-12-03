@@ -7,7 +7,7 @@ tags:
   - topic/marketing-measurement
   - type/overview
   - doc/synthesis
-source: "Synthesis of the 25 sources in the 2026-10-13 run (21 in [[Model Validation and Interpretability/_Index|Model Validation and Interpretability]] raw/, plus Blake et al. 2015, Jin et al. 2017, Gordon et al. 2019, Lewis & Rao 2015 and Gelman & Loken 2013 elsewhere in Research/)"
+source: "Synthesis of the 25 sources in the 2026-10-13 run (21 in [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]] raw/, plus Blake et al. 2015, Jin et al. 2017, Gordon et al. 2019, Lewis & Rao 2015 and Gelman & Loken 2013 elsewhere in Research/)"
 source_location: "Cross-source synthesis; each claim points to the source note that holds the page-level citation"
 date_ingested: 2026-10-13
 folder: "Model Validation and Interpretability"
@@ -386,6 +386,6 @@ print(naive_wins / R)   # about 0.72
 
 ## See Also
 
-- [[Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — routing index for the six clusters
-- [[Overfitting and False Discovery/_Index|Overfitting and False Discovery]] · [[Feature Importance and Stability/_Index|Feature Importance and Stability]] · [[Explanations, Causality and Proxies/_Index|Explanations, Causality and Proxies]] · [[Time Series Validation/_Index|Time Series Validation]] · [[Simulation-Based Method Validation/_Index|Simulation-Based Method Validation]] · [[Model Risk Governance/_Index|Model Risk Governance]]
-- [[User-Level Ad Experiments/_Index|User-Level Ad Experiments]] · [[Bayesian Media Mix Modeling/_Index|Bayesian Media Mix Modeling]] · [[Research Methodology/_Index|Research Methodology]]
+- [[Research/Model Validation and Interpretability/_Index|Model Validation and Interpretability]] — routing index for the six clusters
+- [[Research/Model Validation and Interpretability/Overfitting and False Discovery/_Index|Overfitting and False Discovery]] · [[Research/Model Validation and Interpretability/Feature Importance and Stability/_Index|Feature Importance and Stability]] · [[Research/Model Validation and Interpretability/Explanations, Causality and Proxies/_Index|Explanations, Causality and Proxies]] · [[Research/Model Validation and Interpretability/Time Series Validation/_Index|Time Series Validation]] · [[Research/Model Validation and Interpretability/Simulation-Based Method Validation/_Index|Simulation-Based Method Validation]] · [[Research/Model Validation and Interpretability/Model Risk Governance/_Index|Model Risk Governance]]
+- [[Research/Market Response Models/User-Level Ad Experiments/_Index|User-Level Ad Experiments]] · [[Research/Market Response Models/Bayesian Media Mix Modeling/_Index|Bayesian Media Mix Modeling]] · [[Research/Research Methodology/_Index|Research Methodology]]

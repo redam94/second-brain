@@ -47,7 +47,9 @@ The paper models an interaction between a database access protocol $\mathcal{M}$
 
 > [!definition] Definition 2.1 - $\varepsilon$-differential privacy (non-interactive; p. 23)
 > A randomized function $\mathcal{M}:\mathbb{N}^{D}\times\Omega\to O$ is **$\varepsilon$-differentially private** if for all neighbouring datasets $x,x'$ and for all measurable events $S\subseteq O$,
-> $$\Pr(\mathcal{M}(x)\in S)\le e^{\varepsilon}\Pr(\mathcal{M}(x')\in S).\tag{1}$$
+> $$
+> \Pr(\mathcal{M}(x)\in S)\le e^{\varepsilon}\Pr(\mathcal{M}(x')\in S).\tag{1}
+> $$
 > The probability is over the coin flips of $\mathcal{M}$. $\varepsilon$ is a bound on the **privacy loss** and is "a parameter chosen by policy".
 ^def-eps-dp
 
@@ -60,7 +62,9 @@ Consequences the paper states (pp. 24-25):
 
 > [!definition] Definition 2.3 - $\varepsilon$-DP for interactive mechanisms (p. 27)
 > An interactive mechanism $\mathcal{M}$ is $\varepsilon$-differentially private if for all neighbouring $x,x'$, **all adversaries $\mathcal{A}$**, and all measurable sets $S$ of views,
-> $$\Pr(\mathrm{View}_{\mathcal{M},\mathcal{A}}(x)\in S)\le e^{\varepsilon}\Pr(\mathrm{View}_{\mathcal{M},\mathcal{A}}(x')\in S).\tag{2}$$
+> $$
+> \Pr(\mathrm{View}_{\mathcal{M},\mathcal{A}}(x)\in S)\le e^{\varepsilon}\Pr(\mathrm{View}_{\mathcal{M},\mathcal{A}}(x')\in S).\tag{2}
+> $$
 > Usually one does not need this: designing each round as a non-interactive $\varepsilon_i$-DP mechanism and using the composition lemma suffices.
 ^def-eps-dp-interactive
 

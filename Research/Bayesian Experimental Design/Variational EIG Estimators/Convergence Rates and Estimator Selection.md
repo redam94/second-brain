@@ -30,14 +30,18 @@ aliases:
 ## Overview
 
 Foster 2019 §4 breaks the total error of a variational EIG estimator $\hat\mu(d,\phi_K)$ into three terms via the triangle inequality, where $\mathcal{B}(d,\phi)$ is the bound (e.g. $\mathcal{L}_{\text{post}}$, $\mathcal{U}_{\text{marg}}$, $\mathcal{U}_{\text{VNMC}}$) and $\phi^\*$ its optimal parameters:
-$$\underbrace{\|\hat\mu(d,\phi_K)-\mathrm{EIG}(d)\|_2}_{\text{total error}} \le \underbrace{\|\hat\mu(d,\phi_K)-\mathcal{B}(d,\phi_K)\|_2}_{\text{I: MC variance}} + \underbrace{\|\mathcal{B}(d,\phi_K)-\mathcal{B}(d,\phi^\*)\|_2}_{\text{II: optimization}} + \underbrace{|\mathcal{B}(d,\phi^\*)-\mathrm{EIG}(d)|}_{\text{III: family gap}}.$$
+$$
+\underbrace{\|\hat\mu(d,\phi_K)-\mathrm{EIG}(d)\|_2}_{\text{total error}} \le \underbrace{\|\hat\mu(d,\phi_K)-\mathcal{B}(d,\phi_K)\|_2}_{\text{I: MC variance}} + \underbrace{\|\mathcal{B}(d,\phi_K)-\mathcal{B}(d,\phi^\*)\|_2}_{\text{II: optimization}} + \underbrace{|\mathcal{B}(d,\phi^\*)-\mathrm{EIG}(d)|}_{\text{III: family gap}}.
+$$
 Term I shrinks as $N^{-1/2}$ (LLN); term II shrinks as $K^{-1/2}$ (stochastic optimization); term III is a *constant* removable only by enlarging the variational family (or, for VNMC, by increasing $L$).
 
 ## Main Content
 
 > [!theorem] Theorem 1 — $\mathcal{O}(T^{-1/2})$ convergence (Foster 2019, §4)
 > Let $\mathcal{X}$ be a measurable space, $\Phi$ a convex subset of a finite-dimensional inner-product space, $X_1,X_2,\dots\overset{\text{i.i.d.}}{\sim}\mathcal{X}$, and $f:\mathcal{X}\times\Phi\to\mathbb{R}$ measurable. For $\mu(\phi):=\mathbb{E}[f(X_1,\phi)]$ and $\hat\mu_N(\phi):=\frac1N\sum_n f(X_n,\phi)$, if $\sup_{\phi\in\Phi}\|f(X_1,\phi)\|_2<\infty$ then $\sup_\phi\|\hat\mu_N(\phi)-\mu(\phi)\|_2=\mathcal{O}(N^{-1/2})$. If additionally $\phi^\*$ is the unique minimizer and (Assumption 1) holds, then after $K$ steps of Polyak–Ruppert-averaged SGD, $\|\mu(\phi_K)-\mu(\phi^\*)\|_2=\mathcal{O}(K^{-1/2})$, so
-> $$\|\hat\mu_N(\phi_K)-\mu(\phi^\*)\|_2 = \mathcal{O}(N^{-1/2}+K^{-1/2}) = \mathcal{O}(T^{-1/2}) \quad\text{if } N\propto K.$$
+> $$
+> \|\hat\mu_N(\phi_K)-\mu(\phi^\*)\|_2 = \mathcal{O}(N^{-1/2}+K^{-1/2}) = \mathcal{O}(T^{-1/2}) \quad\text{if } N\propto K.
+> $$
 > Applies directly to $\hat\mu_{\text{marg}}$, $-\hat\mu_{\text{post}}$, and $\hat\mu_{\text{VNMC}}$ (with $M=L$); via Lemma 2 to $\hat\mu_{m+\ell}$. **Total cost $T=\mathcal{O}(N+K)$**, versus NMC's $T=\mathcal{O}(NM)$.
 ^thm1-convergence
 

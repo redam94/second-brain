@@ -10,12 +10,13 @@ tags:
   - topic/hypothesis-testing
   - topic/specification
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-10-13
 source: "Hanssens, Parsons & Schultz (2001) Ch. 5"
 chapter: "5"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 5, Sec. 5.2, pp. 201-224"
 depends_on:
   - "[[Parameter Estimation in Market Response]]"
@@ -35,13 +36,17 @@ used_by:
 > [!theorem] F-Test for Model Significance
 > Tests whether all slope coefficients are jointly zero:
 >
-> $$F = \frac{(\text{TSS} - \text{RSS})/k}{\text{RSS}/(T - k - 1)} \sim F(k,\ T-k-1) \tag{Eq 5.35}$$
+> $$
+> F = \frac{(\text{TSS} - \text{RSS})/k}{\text{RSS}/(T - k - 1)} \sim F(k,\ T-k-1) \tag{Eq 5.35}
+> $$
 >
 > Reject $H_0: \beta_1 = \cdots = \beta_k = 0$ when $F > F_{\alpha}(k, T-k-1)$.
 > ^thm-f-test
 
 > [!theorem] t-Test for Individual Coefficients
-> $$t = \frac{\hat\beta_j}{\text{se}(\hat\beta_j)} \sim t(T - k - 1) \tag{Eq 5.37}$$
+> $$
+> t = \frac{\hat\beta_j}{\text{se}(\hat\beta_j)} \sim t(T - k - 1) \tag{Eq 5.37}
+> $$
 >
 > Under $H_0: \beta_j = 0$. Two-sided $|t| > t_{\alpha/2}$ implies rejection. For advertising elasticities, use one-sided test ($H_1: \beta_j > 0$).
 > ^thm-t-test
@@ -76,7 +81,9 @@ Errors 1, 4, and 7 cause **inconsistency**; errors 2, 5, 6 cause **inefficiency*
 
 When theory imposes restrictions (e.g., homogeneity, adding-up conditions in share models), **restricted OLS** imposes these as linear constraints $\mathbf{R}\boldsymbol{\beta} = \mathbf{r}$:
 
-$$\hat{\boldsymbol{\beta}}_{\text{RLS}} = \hat{\boldsymbol{\beta}}_{\text{OLS}} - (\mathbf{X}'\mathbf{X})^{-1}\mathbf{R}'[\mathbf{R}(\mathbf{X}'\mathbf{X})^{-1}\mathbf{R}']^{-1}(\mathbf{R}\hat{\boldsymbol{\beta}}_{\text{OLS}} - \mathbf{r})$$
+$$
+\hat{\boldsymbol{\beta}}_{\text{RLS}} = \hat{\boldsymbol{\beta}}_{\text{OLS}} - (\mathbf{X}'\mathbf{X})^{-1}\mathbf{R}'[\mathbf{R}(\mathbf{X}'\mathbf{X})^{-1}\mathbf{R}']^{-1}(\mathbf{R}\hat{\boldsymbol{\beta}}_{\text{OLS}} - \mathbf{r})
+$$
 
 The restrictions can be tested via an **F-test** on the incremental RSS from imposing them.
 
@@ -89,7 +96,9 @@ The restrictions can be tested via an **F-test** on the incremental RSS from imp
 
 The **Durbin-Watson (DW)** statistic tests AR(1) residual autocorrelation:
 
-$$d = \frac{\sum_{t=2}^T (\hat u_t - \hat u_{t-1})^2}{\sum_{t=1}^T \hat u_t^2} \approx 2(1 - \hat\rho)$$
+$$
+d = \frac{\sum_{t=2}^T (\hat u_t - \hat u_{t-1})^2}{\sum_{t=1}^T \hat u_t^2} \approx 2(1 - \hat\rho)
+$$
 
 $d \approx 2$: no autocorrelation; $d < 2$: positive AR; $d > 2$: negative AR.
 
@@ -99,7 +108,9 @@ For higher-order autocorrelation or models with lagged dependent variables: use 
 
 To test linear vs. log-linear form, the **Box-Cox transformation** (Eq 5 in Ch.5 context):
 
-$$Q^{(\lambda)} = \frac{Q^\lambda - 1}{\lambda}$$
+$$
+Q^{(\lambda)} = \frac{Q^\lambda - 1}{\lambda}
+$$
 
 MLE over $\lambda$ with $\lambda = 1$ (linear) or $\lambda \to 0$ (log-linear). Confidence interval on $\hat\lambda$ indicates whether the data prefer linear or log transformation.
 

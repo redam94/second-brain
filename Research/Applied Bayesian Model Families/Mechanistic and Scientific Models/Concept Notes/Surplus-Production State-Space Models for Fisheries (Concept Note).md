@@ -35,7 +35,9 @@ The deterministic skeleton is the logistic (Schaefer) model. Fitting only to the
 ## Main Content
 
 > [!definition] Schaefer state-space surplus-production model
-> $$B_{t+1}=\Big[B_t+rB_t\Big(1-\tfrac{B_t}{K}\Big)-C_t\Big]e^{\eta_t},\quad\eta_t\sim N(0,\sigma_p^2),\qquad I_t=qB_te^{\varepsilon_t},\quad\varepsilon_t\sim N(0,\sigma_o^2).$$
+> $$
+> B_{t+1}=\Big[B_t+rB_t\Big(1-\tfrac{B_t}{K}\Big)-C_t\Big]e^{\eta_t},\quad\eta_t\sim N(0,\sigma_p^2),\qquad I_t=qB_te^{\varepsilon_t},\quad\varepsilon_t\sim N(0,\sigma_o^2).
+> $$
 > $r$ intrinsic growth rate; $K$ carrying capacity; $C_t$ catch; $q$ catchability; $\sigma_p,\sigma_o$ process and observation sd. Reference points: $\text{MSY}=rK/4$ at $B_{MSY}=K/2$ and $F_{MSY}=r/2$. Pella-Tomlinson generalises the surplus function with a shape parameter $m$ ($B_{MSY}/K$ becomes $m^{-1/(m-1)}$).
 ^def-schaefer-ssm
 

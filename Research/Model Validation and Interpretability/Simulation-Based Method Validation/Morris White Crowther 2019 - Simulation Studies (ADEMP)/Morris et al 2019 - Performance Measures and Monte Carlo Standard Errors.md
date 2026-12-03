@@ -145,7 +145,9 @@ This is the same idea as MCMC Monte Carlo error ([[Effective Sample Size and Mon
 
 > [!definition] Bias-eliminated coverage (§5.2, p.16)
 > Coverage of the confidence intervals for $\bar\theta$ instead of $\theta$:
-> $$\widehat{\text{B-E Cover}}=\frac{1}{n_{\text{sim}}}\sum_{i=1}^{n_{\text{sim}}}1(\hat\theta_{\text{low},i}\le\bar\theta\le\hat\theta_{\text{upp},i}).$$
+> $$
+> \widehat{\text{B-E Cover}}=\frac{1}{n_{\text{sim}}}\sum_{i=1}^{n_{\text{sim}}}1(\hat\theta_{\text{low},i}\le\bar\theta\le\hat\theta_{\text{upp},i}).
+> $$
 > It decomposes poor coverage into the part due to bias (eliminated) and the part due to incorrect interval width (remaining). "We emphasise that bias-eliminated coverage should not be regarded as a performance measure in its own right. It is to be used for understanding how coverage performance is influenced by bias vs. width of confidence intervals." For the Figure 1 methods, it would be equal for all three.
 ^def-bias-eliminated-coverage
 

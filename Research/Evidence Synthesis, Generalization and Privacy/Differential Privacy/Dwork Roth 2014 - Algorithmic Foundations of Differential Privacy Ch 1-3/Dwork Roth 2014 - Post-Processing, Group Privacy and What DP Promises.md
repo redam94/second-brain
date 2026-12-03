@@ -38,7 +38,9 @@ These are the first structural properties derived from Definition 2.4. Together 
 
 > [!proof]- Proof (p. 19)
 > For deterministic $f$: fix neighbours $x,y$ and an event $S\subseteq R'$; let $T=\{r\in R:f(r)\in S\}$. Then
-> $$\Pr[f(\mathcal{M}(x))\in S]=\Pr[\mathcal{M}(x)\in T]\le\exp(\varepsilon)\Pr[\mathcal{M}(y)\in T]+\delta=\exp(\varepsilon)\Pr[f(\mathcal{M}(y))\in S]+\delta.$$
+> $$
+> \Pr[f(\mathcal{M}(x))\in S]=\Pr[\mathcal{M}(x)\in T]\le\exp(\varepsilon)\Pr[\mathcal{M}(y)\in T]+\delta=\exp(\varepsilon)\Pr[f(\mathcal{M}(y))\in S]+\delta.
+> $$
 > A randomized mapping is a convex combination of deterministic functions, and a convex combination of $(\varepsilon,\delta)$-DP mechanisms is $(\varepsilon,\delta)$-DP.
 
 "A data analyst, without additional knowledge about the private database, cannot compute a function of the output of a private algorithm $\mathcal{M}$ and make it less differentially private... simply by sitting in a corner and thinking about the output." (The proviso: no further access to the data.)
@@ -60,7 +62,9 @@ Proof idea: chain $k$ single-record changes; each multiplies by at most $e^{\var
 
 > [!theorem] Utility-theoretic guarantee (p. 21)
 > Let individual $i$ have a utility function $u_i:A\to\mathbb{R}_{\ge0}$ over future events $A$; let $x$ contain $i$'s data and $y$ be identical but without it ($\|x-y\|_1=1$); let $f:\mathrm{Range}(\mathcal{M})\to\Delta(A)$ be the arbitrary function giving the distribution over future events conditioned on the output. If $\mathcal{M}$ is $\varepsilon$-DP then
-> $$\exp(-\varepsilon)\,\mathbb{E}_{a\sim f(\mathcal{M}(y))}[u_i(a)]\ \le\ \mathbb{E}_{a\sim f(\mathcal{M}(x))}[u_i(a)]\ \le\ \exp(\varepsilon)\,\mathbb{E}_{a\sim f(\mathcal{M}(y))}[u_i(a)].$$
+> $$
+> \exp(-\varepsilon)\,\mathbb{E}_{a\sim f(\mathcal{M}(y))}[u_i(a)]\ \le\ \mathbb{E}_{a\sim f(\mathcal{M}(x))}[u_i(a)]\ \le\ \exp(\varepsilon)\,\mathbb{E}_{a\sim f(\mathcal{M}(y))}[u_i(a)].
+> $$
 ^thm-utility-guarantee
 
 > [!proof]- Proof (p. 21)

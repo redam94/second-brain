@@ -38,19 +38,25 @@ Resampling-based SEs (bootstrap, jackknife) are standard in frequentist quantile
 ^def-weights
 
 > [!theorem] Linear approximation of the resampled posterior mean (Eqs. 4-5; Giordano et al. 2018, Thm. 1; Efron 2015)
-> $$E(\theta\mid D,\mathbf w)\approx E(\theta\mid D,\mathbf 1_n)+\frac{dE(\theta\mid D,\mathbf w)}{d\mathbf w'}\Big|_{\mathbf w=\mathbf 1_n}(\mathbf w-\mathbf 1_n)=E(\theta\mid D,\mathbf 1_n)+\mathrm{cov}_{\theta\mid D}[\theta,\ell(D\mid\theta)]\,(\mathbf w-\mathbf 1_n),$$
+> $$
+> E(\theta\mid D,\mathbf w)\approx E(\theta\mid D,\mathbf 1_n)+\frac{dE(\theta\mid D,\mathbf w)}{d\mathbf w'}\Big|_{\mathbf w=\mathbf 1_n}(\mathbf w-\mathbf 1_n)=E(\theta\mid D,\mathbf 1_n)+\mathrm{cov}_{\theta\mid D}[\theta,\ell(D\mid\theta)]\,(\mathbf w-\mathbf 1_n),
+> $$
 > where $\ell(D\mid\theta)$ is the $n$-vector of unit log-likelihood contributions. The matrix of derivatives equals the posterior covariance of $\theta$ with each $\ell_i$; estimate it by the empirical covariance across MCMC draws.
 ^thm-ij-linear
 
 > [!definition] IJ variance estimator
 > Empirical influence of unit $i$: $I_i=\dfrac{dE(\theta\mid D,\mathbf w)}{dw_i}\Big|_{\mathbf w=\mathbf 1}\cdot n=n\,\mathrm{cov}_{\theta\mid D}[\theta,\ell_i(D\mid\theta)]$. Then
-> $$\hat V^\text{IJ}=\frac{1}{n(n-1)}\sum_{i=1}^n(I_i-\bar I)(I_i-\bar I)',$$
+> $$
+> \hat V^\text{IJ}=\frac{1}{n(n-1)}\sum_{i=1}^n(I_i-\bar I)(I_i-\bar I)',
+> $$
 > $\bar I$ the mean influence. The "standard error" is the square root of the diagonal; intervals use a normal approximation about the posterior mean.
 ^def-ij
 
 > [!definition] Clustered IJ
 > With $J$ clusters and $n$ units, cluster $j$ influence $I_j^{(cl)}=J\sum_{i\in j}I_i/n=J\,\mathrm{cov}_{\theta\mid D}[\theta,\ell_j^{(cl)}(D\mid\theta)]$ with $\ell_j^{(cl)}=\sum_{i\in j}\ell_i$, and
-> $$\hat V^\text{IJ}_{(cl)}=\frac{1}{J(J-1)}\sum_{j=1}^J(I_j^{(cl)}-\bar I^{(cl)})(I_j^{(cl)}-\bar I^{(cl)})'.$$
+> $$
+> \hat V^\text{IJ}_{(cl)}=\frac{1}{J(J-1)}\sum_{j=1}^J(I_j^{(cl)}-\bar I^{(cl)})(I_j^{(cl)}-\bar I^{(cl)})'.
+> $$
 > Justified by resampling entire clusters. Targets the *marginal* quantile (ignore clustering for point estimation, correct only the SE, as in Hagemann 2017's cluster-robust bootstrap); regression coefficients in cluster-specific random/fixed-effects quantile models (Koenker and Hallock 2004; Geraci and Bottai 2007, 2014; Reich et al. 2010) have no meaningful marginal interpretation.
 ^def-ij-cluster
 

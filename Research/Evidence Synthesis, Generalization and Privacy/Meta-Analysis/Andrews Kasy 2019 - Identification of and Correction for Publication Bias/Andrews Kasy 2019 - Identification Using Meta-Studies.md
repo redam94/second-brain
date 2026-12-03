@@ -31,16 +31,22 @@ This note covers Section 3.2: the meta-study DGP, the conditional density of the
 
 > [!definition] Definition 3 - Meta-study data generating process
 > $(\sigma_i^*,\Theta_i^*,X_i^*,D_i)$ are jointly i.i.d. with
-> $$\sigma_i^*\sim\mu_\sigma,\quad\Theta_i^*|\sigma_i^*\sim\mu_\Theta,\quad X_i^*|\Theta_i^*,\sigma_i^*\sim N(\Theta_i^*,\sigma_i^{*2}),\quad D_i|X_i^*,\Theta_i^*,\sigma_i^*\sim\text{Bernoulli}\big(p(X_i^*/\sigma_i^*)\big).$$
+> $$
+> \sigma_i^*\sim\mu_\sigma,\quad\Theta_i^*|\sigma_i^*\sim\mu_\Theta,\quad X_i^*|\Theta_i^*,\sigma_i^*\sim N(\Theta_i^*,\sigma_i^{*2}),\quad D_i|X_i^*,\Theta_i^*,\sigma_i^*\sim\text{Bernoulli}\big(p(X_i^*/\sigma_i^*)\big).
+> $$
 > Observed: i.i.d. draws $(X_j,\sigma_j)=(X^*_{I_j},\sigma^*_{I_j})$. Write $Z_i^*=X_i^*/\sigma_i^*$ and $Z_j=X_j/\sigma_j$. **Key identifying assumption:** $\Theta^*$ is statistically independent of $\sigma^*$ (studies with larger samples do not have systematically different estimands); publication depends on the z-statistic alone.
 
 ^def-metastudy-dgp
 
 > [!theorem] Lemma 3 - Meta-study density
 > In Definition 3 the conditional density of $Z$ given $\sigma$ is
-> $$f_{Z|\sigma}(z|\sigma)=\frac{p(z)}{E[p(Z^*)\mid\sigma]}\int\varphi\!\Big(z-\frac\theta\sigma\Big)d\mu_\Theta(\theta).$$
+> $$
+> f_{Z|\sigma}(z|\sigma)=\frac{p(z)}{E[p(Z^*)\mid\sigma]}\int\varphi\!\Big(z-\frac\theta\sigma\Big)d\mu_\Theta(\theta).
+> $$
 > Consequently for $\sigma_2>\sigma_1$
-> $$\frac{f_{Z|\sigma}(z|\sigma_2)}{f_{Z|\sigma}(z|\sigma_1)}=\frac{E[p(Z^*)|\sigma=\sigma_1]}{E[p(Z^*)|\sigma=\sigma_2]}\cdot\frac{\int\varphi(z-\theta/\sigma_2)d\mu_\Theta}{\int\varphi(z-\theta/\sigma_1)d\mu_\Theta},$$
+> $$
+> \frac{f_{Z|\sigma}(z|\sigma_2)}{f_{Z|\sigma}(z|\sigma_1)}=\frac{E[p(Z^*)|\sigma=\sigma_1]}{E[p(Z^*)|\sigma=\sigma_2]}\cdot\frac{\int\varphi(z-\theta/\sigma_2)d\mu_\Theta}{\int\varphi(z-\theta/\sigma_1)d\mu_\Theta},
+> $$
 > where the first factor does not depend on $z$.
 
 ^thm-lemma3

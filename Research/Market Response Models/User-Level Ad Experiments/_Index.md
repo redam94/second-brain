@@ -10,7 +10,7 @@ date_ingested: 2026-09-18
 date_updated: 2026-10-13
 concept_count: 28
 folder: "Market Response Models/User-Level Ad Experiments"
-parent: "[[Market Response Models/_Index|Market Response Models]]"
+parent: "[[Research/Market Response Models/_Index|Market Response Models]]"
 ---
 
 # User-Level Ad Experiments - Index
@@ -30,7 +30,7 @@ parent: "[[Market Response Models/_Index|Market Response Models]]"
 > - Need the ITT-to-ATT formula itself? → [[From ITT to Treatment-on-the-Treated in Ad Experiments#^thm-itt-att|ATT = ITT / exposure rate]]
 > - Need the **full Gordon et al. (2019) paper map**: 15 Facebook RCTs vs six observational estimators, tables, figures and sensitivity analysis? → [[Gordon et al 2019 - Facebook RCTs vs Observational Ad Measurement - Overview]]
 > - Need the **full Lewis & Rao (2015) paper map**: 25 Yahoo experiments, Tables I-III, impact-to-SD derivation, persuasion games? → [[Lewis Rao 2015 - Unfavorable Economics of Ad Measurement - Overview]]
-> - Need the **eBay paid-search geo experiment**, brand-keyword substitution, or the -63% ROI vs OLS +4,173%? → [[Paid Search Field Experiment (Blake et al 2015)/_Index|Paid Search Field Experiment (Blake et al 2015)]], starting at [[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]
+> - Need the **eBay paid-search geo experiment**, brand-keyword substitution, or the -63% ROI vs OLS +4,173%? → [[Research/Market Response Models/User-Level Ad Experiments/Paid Search Field Experiment (Blake et al 2015)/_Index|Paid Search Field Experiment (Blake et al 2015)]], starting at [[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]
 
 ## Concept Map
 
@@ -86,7 +86,7 @@ parent: "[[Market Response Models/_Index|Market Response Models]]"
 
 ## Sub-folders
 
-- [[Paid Search Field Experiment (Blake et al 2015)/_Index|Paid Search Field Experiment (Blake et al 2015)]] — COVERS: eBay brand-keyword shutdowns (99.5% traffic retained), the 68-of-210-DMA non-brand geo experiment with DiD, OLS 0.885 vs IV 0.002 elasticities, heterogeneity by user frequency and recency, ROI derivation (-63%), working paper vs Econometrica differences (10 notes).
+- [[Research/Market Response Models/User-Level Ad Experiments/Paid Search Field Experiment (Blake et al 2015)/_Index|Paid Search Field Experiment (Blake et al 2015)]] — COVERS: eBay brand-keyword shutdowns (99.5% traffic retained), the 68-of-210-DMA non-brand geo experiment with DiD, OLS 0.885 vs IV 0.002 elasticities, heterogeneity by user frequency and recency, ROI derivation (-63%), working paper vs Econometrica differences (10 notes).
 
 ## External / Cross-Folder Links
 

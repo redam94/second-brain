@@ -40,7 +40,9 @@ Section 5.3 and 5.4, with Tables 3-4 and Figs 9-10, plus the meta-regression che
 
 > [!theorem] Meta-study specification (minimum wage)
 > $\Theta^*\sim\bar\theta+t(\tilde\nu)\cdot\tilde\tau$ (location-scale t, since signs are not normalised) and publication depends on the **sign** as well as significance:
-> $$p(X/\sigma)\propto\begin{cases}\bar p_1&X/\sigma<-1.96\\\bar p_2&-1.96\le X/\sigma<0\\\bar p_3&0\le X/\sigma<1.96\\1&X/\sigma\ge1.96.\end{cases}$$
+> $$
+> p(X/\sigma)\propto\begin{cases}\bar p_1&X/\sigma<-1.96\\\bar p_2&-1.96\le X/\sigma<0\\\bar p_3&0\le X/\sigma<1.96\\1&X/\sigma\ge1.96.\end{cases}
+> $$
 > ^def-spec-minwage
 
 > [!example] Table 3 - Meta-study estimates, minimum wage (SE clustered by study)

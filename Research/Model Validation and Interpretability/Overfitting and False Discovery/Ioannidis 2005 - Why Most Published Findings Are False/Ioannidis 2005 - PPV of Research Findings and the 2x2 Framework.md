@@ -32,7 +32,9 @@ aliases:
 
 > [!summary]
 > Ioannidis treats a significance test as a diagnostic test applied to the pool of relationships probed in a field. With pre-study odds $R$ (true : null among tested relationships), power $1-\beta$ and Type I rate $\alpha$, the expected $2\times2$ table (Table 1) gives the post-study probability that a significant finding is true:
-> $$\text{PPV}=\frac{(1-\beta)R}{R-\beta R+\alpha}.$$
+> $$
+> \text{PPV}=\frac{(1-\beta)R}{R-\beta R+\alpha}.
+> $$
 > In odds form, post-study odds = $R\cdot(1-\beta)/\alpha$. A finding is more likely true than false iff $(1-\beta)R>\alpha$, which is $(1-\beta)R>0.05$ at the conventional threshold. With 80% power you need $R>1/16$, i.e. at least one true relationship per 16 nulls probed.
 
 ## Overview
@@ -68,9 +70,13 @@ Expected counts when $c$ relationships are probed:
 | Total | $cR/(R+1)$ | $c/(R+1)$ | $c$ |
 
 > [!theorem] PPV of a single study without bias (p. 0697)
-> $$\text{PPV}=\frac{(1-\beta)R}{R-\beta R+\alpha}=\frac{(1-\beta)R}{(1-\beta)R+\alpha}.$$
+> $$
+> \text{PPV}=\frac{(1-\beta)R}{R-\beta R+\alpha}=\frac{(1-\beta)R}{(1-\beta)R+\alpha}.
+> $$
 > A research finding is more likely true than false ($\text{PPV}>1/2$) if and only if
-> $$(1-\beta)R>\alpha ,$$
+> $$
+> (1-\beta)R>\alpha ,
+> $$
 > which with the near-universal $\alpha=0.05$ reads $(1-\beta)R>0.05$.
 >
 > **Proof.** PPV is the Yes-row ratio of Table 1: true positives $c(1-\beta)R/(R+1)$ over all positives $c(R+\alpha-\beta R)/(R+1)$. The factors $c$ and $(R+1)$ cancel. $\text{PPV}>1/2$ iff true positives exceed false positives, i.e. $(1-\beta)R>\alpha$. $\square$

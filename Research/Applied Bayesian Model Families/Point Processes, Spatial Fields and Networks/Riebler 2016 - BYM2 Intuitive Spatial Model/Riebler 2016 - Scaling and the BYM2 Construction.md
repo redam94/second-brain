@@ -31,7 +31,9 @@ Graph-dependence example (Fig. 1): with $\tau_b=1$, $\sigma^2_{GV}\approx0.29$ f
 ## Main Content
 
 > [!definition] Generalised variance and scaling (eq. 6)
-> $$\sigma^2_{GV}(u)=\exp\Big(\frac1n\sum_{i=1}^n\log\big(\tau_b^{-1}[Q^-]_{ii}\big)\Big).$$
+> $$
+> \sigma^2_{GV}(u)=\exp\Big(\frac1n\sum_{i=1}^n\log\big(\tau_b^{-1}[Q^-]_{ii}\big)\Big).
+> $$
 > Scaled structure matrix $Q^\star=\sigma^2_{GV}(\tau_b{=}1)\cdot Q$ so that the geometric mean of $[Q^{\star-}]_{ii}$ equals 1.
 
 ^def-generalised-variance
@@ -39,14 +41,18 @@ Graph-dependence example (Fig. 1): with $\tau_b=1$, $\sigma^2_{GV}\approx0.29$ f
 Computation: avoid dense generalised inverse; for null space $V$ (e.g. $V=\mathbf 1$) add small $\epsilon$ to the diagonal and use the conditional-on-constraints marginal variances $\mathrm{Diag}(\mathrm{Var}(b\mid V^\top b=0))$ with sparse algebra (Rue & Held 2005, Sec. 3.2). INLA: `inla.scale.model(Q, constr=list(A=matrix(1,1,n), e=0))`. Scaling also matters for hypothesis testing on IGMRFs. The Leroux model cannot be scaled because the scale depends on $\phi$.
 
 > [!definition] BYM2 model (eq. 7-8)
-> $$b=\frac1{\sqrt{\tau_b}}\Big(\sqrt{1-\phi}\,v+\sqrt\phi\,u^\star\Big),\ v\sim N(0,I),\ u^\star\sim N(0,Q^{\star-}),\quad \mathrm{Var}(b)=\tau_b^{-1}\big((1-\phi)I+\phi Q^{\star-}\big).$$
+> $$
+> b=\frac1{\sqrt{\tau_b}}\Big(\sqrt{1-\phi}\,v+\sqrt\phi\,u^\star\Big),\ v\sim N(0,I),\ u^\star\sim N(0,Q^{\star-}),\quad \mathrm{Var}(b)=\tau_b^{-1}\big((1-\phi)I+\phi Q^{\star-}\big).
+> $$
 > $\phi\in[0,1]$ is the proportion of marginal variance explained by the structured effect; $\phi=0$ pure overdispersion, $\phi=1$ Besag. Marginal variances are approximately $(1-\phi)/\tau_b+\phi/\tau_b=1/\tau_b$ (approximate because $Q^{\star-}$ equalises variances only in geometric mean).
 
 ^def-bym2
 
 > [!definition] Sparsity-preserving augmented parameterisation (Sec. 3.4)
 > The covariance in (8) contains $Q^{\star-}$, so its inverse is dense. Let $w=(w_1,w_2)$ with $w_2=u^\star$, $w_1=b$: $w_1\mid w_2\sim N\big(\sqrt{\phi/\tau_b}\,w_2,\ \frac{1-\phi}{\tau_b}I\big)$. Then $w$ has precision
-> $$\begin{pmatrix}\frac{\tau_b}{1-\phi}I&-\frac{\sqrt{\phi\tau_b}}{1-\phi}I\\-\frac{\sqrt{\phi\tau_b}}{1-\phi}I&Q^\star+\frac{\phi}{1-\phi}I\end{pmatrix},$$
+> $$
+> \begin{pmatrix}\frac{\tau_b}{1-\phi}I&-\frac{\sqrt{\phi\tau_b}}{1-\phi}I\\-\frac{\sqrt{\phi\tau_b}}{1-\phi}I&Q^\star+\frac{\phi}{1-\phi}I\end{pmatrix},
+> $$
 > sparse; $w_1$ has the correct marginal and $w_2$ is the structured component.
 
 ^def-sparse-bym2

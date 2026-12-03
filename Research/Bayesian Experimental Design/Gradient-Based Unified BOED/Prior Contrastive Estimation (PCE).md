@@ -36,20 +36,26 @@ ACE's inference network $q_\phi(\theta\mid y)$ must be learned, adding parameter
 
 > [!definition] Definition: PCE lower bound (Foster 2020, Eq. 12)
 > With $\theta_0\sim p(\theta)$, $y\sim p(y\mid\theta_0,\xi)$, and contrastive samples $\theta_{1:L}\sim p(\theta)$ drawn from the **prior**:
-> $$I_{PCE}(\xi,L) := \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^{L} p(y\mid\theta_\ell,\xi)}\right],$$
+> $$
+> I_{PCE}(\xi,L) := \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^{L} p(y\mid\theta_\ell,\xi)}\right],
+> $$
 > expectation over $p(\theta_0)\,p(y\mid\theta_0,\xi)\,p(\theta_{1:L})$. This is the $q_\phi=p(\theta)$ special case of ACE, so it **inherits Theorem 1**: it is a valid lower bound, monotone in $L$, and tight as $L\to\infty$ (but only case-2 tightness — no "perfect network" route).
 ^def-pce
 
 > [!example] Connection to InfoNCE (Foster 2020, Eq. 13)
 > The InfoNCE / information-noise-contrastive-estimation bound from representation learning (van den Oord et al. 2018) is, for data $x_k$, representations $z_k$, and critic $f_\psi(x,z)\ge 0$:
-> $$\mathrm{MI}(x;z)\ge \mathbb{E}\!\left[\frac1K\sum_{k=1}^K \log\frac{f_\psi(x_k,z_k)}{\frac1K\sum_{\ell=1}^K f_\psi(x_\ell,z_k)}\right].$$
+> $$
+> \mathrm{MI}(x;z)\ge \mathbb{E}\!\left[\frac1K\sum_{k=1}^K \log\frac{f_\psi(x_k,z_k)}{\frac1K\sum_{\ell=1}^K f_\psi(x_\ell,z_k)}\right].
+> $$
 > Writing $\theta$ for $x$ and $y$ for $z$, PCE is the case where the *optimal critic* $p(z\mid x)=p(y\mid\theta,\xi)$ is known (it is the likelihood) — so PCE is the experimental-design instance of InfoNCE with a known critic.
 ^ex-infonce
 
 ### Unnormalized prior densities
 
 A practical bonus: PCE (and ACE) only need the prior **up to proportionality**. If $p(\theta)=A\cdot\gamma(\theta)$ with $A$ independent of $(\xi,\phi,y)$ and $\gamma$ an unnormalized density, then (Foster 2020, Eq. 15)
-$$I(\xi)\ge \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^L \frac{\gamma(\theta_\ell)p(y\mid\theta_\ell,\xi)}{q_\phi(\theta_\ell\mid y)}}\right] - \log A,$$
+$$
+I(\xi)\ge \mathbb{E}\!\left[\log\frac{p(y\mid\theta_0,\xi)}{\frac{1}{L+1}\sum_{\ell=0}^L \frac{\gamma(\theta_\ell)p(y\mid\theta_\ell,\xi)}{q_\phi(\theta_\ell\mid y)}}\right] - \log A,
+$$
 and the derivatives of $\log A$ vanish. This matters in **iterated** design, where the prior at step $t$ is the previous posterior $p(\theta\mid y_{1:t-1},\xi_{1:t-1})$, known only up to its normalizing constant.
 
 ### When to prefer PCE vs ACE

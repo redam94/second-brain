@@ -67,7 +67,9 @@ The answer differs by row. The third is the safest, the first is conditional on 
 > [!theorem] Silicon sampling corrects skewed marginals ([[Silicon Samples and Algorithmic Fidelity]], Argyle et al. Sec. 4; notation generalised here from the note's GPT3 / ANES subscripts to LM / survey)
 > The model represents $P(V,B_{\text{LM}})=P(V\mid B_{\text{LM}})\,P(B_{\text{LM}})$, where $P(B_{\text{LM}})$ is the distribution of people who write online. Silicon sampling draws backstories from a representative frame:
 >
-> $$\hat P(V)=\sum_b P_{\text{LM}}(V\mid B=b)\,P_{\text{survey}}(B=b).$$
+> $$
+> \hat P(V)=\sum_b P_{\text{LM}}(V\mid B=b)\,P_{\text{survey}}(B=b).
+> $$
 >
 > "As long as GPT-3 models the conditional distribution $P(V\mid B)$ well, we can explore patterns in any designated population."
 

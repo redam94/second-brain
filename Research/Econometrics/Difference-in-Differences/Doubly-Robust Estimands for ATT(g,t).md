@@ -37,22 +37,34 @@ CS's identification results are **constructive**: each estimand is a population 
 ## Main Content
 
 Define the population outcome regressions for the comparison groups:
-$$ m_{g,t,\delta}^{nev}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, C=1], \qquad m_{g,t,\delta}^{ny}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, D_{t+\delta}=0, G_g=0]. $$
+$$
+m_{g,t,\delta}^{nev}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, C=1], \qquad m_{g,t,\delta}^{ny}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, D_{t+\delta}=0, G_g=0].
+$$
 
 > [!definition] The three estimands (never-treated comparison)
 > Let the change be the "long difference" $Y_t - Y_{g-\delta-1}$. Then:
-> $$ ATT_{or}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\frac{G_g}{\mathbb{E}[G_g]}\big(Y_t - Y_{g-\delta-1} - m_{g,t,\delta}^{nev}(X)\big)\right] \tag{2.3}$$
-> $$ ATT_{ipw}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\left(\frac{G_g}{\mathbb{E}[G_g]} - \frac{\frac{p_g(X)C}{1-p_g(X)}}{\mathbb{E}\!\left[\frac{p_g(X)C}{1-p_g(X)}\right]}\right)(Y_t - Y_{g-\delta-1})\right] \tag{2.2}$$
-> $$ ATT_{dr}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\left(\frac{G_g}{\mathbb{E}[G_g]} - \frac{\frac{p_g(X)C}{1-p_g(X)}}{\mathbb{E}\!\left[\frac{p_g(X)C}{1-p_g(X)}\right]}\right)\big(Y_t - Y_{g-\delta-1} - m_{g,t,\delta}^{nev}(X)\big)\right] \tag{2.4}$$
+> $$
+> ATT_{or}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\frac{G_g}{\mathbb{E}[G_g]}\big(Y_t - Y_{g-\delta-1} - m_{g,t,\delta}^{nev}(X)\big)\right] \tag{2.3}
+> $$
+> $$
+> ATT_{ipw}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\left(\frac{G_g}{\mathbb{E}[G_g]} - \frac{\frac{p_g(X)C}{1-p_g(X)}}{\mathbb{E}\!\left[\frac{p_g(X)C}{1-p_g(X)}\right]}\right)(Y_t - Y_{g-\delta-1})\right] \tag{2.2}
+> $$
+> $$
+> ATT_{dr}^{nev}(g,t;\delta) = \mathbb{E}\!\left[\left(\frac{G_g}{\mathbb{E}[G_g]} - \frac{\frac{p_g(X)C}{1-p_g(X)}}{\mathbb{E}\!\left[\frac{p_g(X)C}{1-p_g(X)}\right]}\right)\big(Y_t - Y_{g-\delta-1} - m_{g,t,\delta}^{nev}(X)\big)\right] \tag{2.4}
+> $$
 > The not-yet-treated analogues (2.5)–(2.7) replace $\frac{p_g(X)C}{1-p_g(X)}$ with $\frac{p_{g,t+\delta}(X)(1-D_{t+\delta})(1-G_g)}{1-p_{g,t+\delta}(X)}$ and use $m_{g,t,\delta}^{ny}$.
 > ^estimands
 
 > [!theorem] Theorem 1 — Nonparametric identification of $ATT(g,t)$
 > Let Assumptions 1, 2, 3, 6 hold.
 > **(i)** If Assumption 4 (never-treated) holds, then for all $g \in \mathcal{G}_\delta$, $t \in \{2,\dots,\mathcal{T}-\delta\}$ with $t \ge g-\delta$,
-> $$ ATT(g,t) = ATT_{ipw}^{nev}(g,t;\delta) = ATT_{or}^{nev}(g,t;\delta) = ATT_{dr}^{nev}(g,t;\delta). $$
+> $$
+> ATT(g,t) = ATT_{ipw}^{nev}(g,t;\delta) = ATT_{or}^{nev}(g,t;\delta) = ATT_{dr}^{nev}(g,t;\delta).
+> $$
 > **(ii)** If Assumption 5 (not-yet-treated) holds, then for all $g \in \mathcal{G}_\delta$, $t\in\{2,\dots,\mathcal{T}-\delta\}$ with $g-\delta \le t < \bar g -\delta$,
-> $$ ATT(g,t) = ATT_{ipw}^{ny}(g,t;\delta) = ATT_{or}^{ny}(g,t;\delta) = ATT_{dr}^{ny}(g,t;\delta). $$
+> $$
+> ATT(g,t) = ATT_{ipw}^{ny}(g,t;\delta) = ATT_{or}^{ny}(g,t;\delta) = ATT_{dr}^{ny}(g,t;\delta).
+> $$
 > Here $\mathcal{G}_\delta = \mathcal{G}\cap\{2+\delta, 3+\delta,\dots,\mathcal{T}\}$ (drops early-treated groups when anticipation is allowed). The three estimands are identical *as identification targets*, but generally **differ** as estimators once nuisance functions are fitted (Remark 5).
 > ^theorem-1
 
@@ -63,7 +75,9 @@ $$ m_{g,t,\delta}^{nev}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, C=1], \qquad
 
 > [!definition] Unconditional collapse (no role for covariates)
 > When Assumptions 3–5 hold unconditionally on $X$, (2.2)–(2.4) collapse to the intuitive 2x2-style contrast
-> $$ ATT_{unc}^{nev}(g,t;\delta) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid G_g=1] - \mathbb{E}[Y_t - Y_{g-\delta-1}\mid C=1], \tag{2.8}$$
+> $$
+> ATT_{unc}^{nev}(g,t;\delta) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid G_g=1] - \mathbb{E}[Y_t - Y_{g-\delta-1}\mid C=1], \tag{2.8}
+> $$
 > and (2.5)–(2.7) collapse to $ATT_{unc}^{ny}(g,t;\delta) = \mathbb{E}[Y_t-Y_{g-\delta-1}\mid G_g=1] - \mathbb{E}[Y_t-Y_{g-\delta-1}\mid D_{t+\delta}=0]$. (2.9)
 > ^unconditional
 
@@ -73,7 +87,9 @@ $$ m_{g,t,\delta}^{nev}(X) = \mathbb{E}[Y_t - Y_{g-\delta-1}\mid X, C=1], \qquad
 
 > [!definition] Doubly-robust plug-in estimators (Sec. 4)
 > The feasible DR estimators are Hájek-type (weights sum to one, improving finite-sample behavior):
-> $$ \widehat{ATT}_{dr}^{nev}(g,t;\delta) = \mathbb{E}_n\!\left[(\hat w_g^{treat} - \hat w_g^{comp,nev})\big(Y_t - Y_{g-\delta-1} - \hat m_{g,t,\delta}^{nev}(X;\hat\beta_{g,t,\delta}^{nev})\big)\right] \tag{4.1}$$
+> $$
+> \widehat{ATT}_{dr}^{nev}(g,t;\delta) = \mathbb{E}_n\!\left[(\hat w_g^{treat} - \hat w_g^{comp,nev})\big(Y_t - Y_{g-\delta-1} - \hat m_{g,t,\delta}^{nev}(X;\hat\beta_{g,t,\delta}^{nev})\big)\right] \tag{4.1}
+> $$
 > with $\hat w_g^{treat} = \frac{G_g}{\mathbb{E}_n[G_g]}$ and $\hat w_g^{comp,nev} = \frac{\hat p_g(X;\hat\pi_g)C / (1-\hat p_g(X;\hat\pi_g))}{\mathbb{E}_n[\hat p_g(X;\hat\pi_g)C/(1-\hat p_g(X;\hat\pi_g))]}$, where $\hat p_g$ is a fitted (e.g. logit) propensity score and $\hat m_{g,t,\delta}^{nev}$ a fitted (e.g. OLS) outcome regression. Estimation is two-step: (1) fit nuisances per $(g,t)$; (2) plug into the sample analogue. The not-yet-treated version (4.2) is symmetric.
 > ^dr-estimators
 

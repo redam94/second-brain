@@ -38,7 +38,9 @@ Sequential-sampling models (SSMs) are of two classes: **diffusion models** (rela
 
 > [!theorem] Wiener first-passage density (Wald 1947; Feller 1968)
 > For the lower boundary, the density of first passage at decision time $x>0$ is
-> $$ f(x\mid v,a,z)=\frac{\pi}{a^{2}}\exp\!\Big(-v a z-\frac{v^{2}x}{2}\Big)\sum_{k=1}^{\infty}k\,\exp\!\Big(-\frac{k^{2}\pi^{2}x}{2a^{2}}\Big)\sin(k\pi z). $$
+> $$
+> f(x\mid v,a,z)=\frac{\pi}{a^{2}}\exp\!\Big(-v a z-\frac{v^{2}x}{2}\Big)\sum_{k=1}^{\infty}k\,\exp\!\Big(-\frac{k^{2}\pi^{2}x}{2a^{2}}\Big)\sin(k\pi z).
+> $$
 > The upper-boundary density follows by the substitution $v\to -v,\ z\to 1-z$. The two densities integrate to $1$ jointly; the lower one integrates to $P(\text{lower})=\dfrac{e^{-2vaz}-e^{-2va}}{1-e^{-2va}}$.
 >
 > *Proof sketch.* Solve the Fokker-Planck equation on $(0,a)$ with absorbing boundaries by separation of variables (eigenfunctions $\sin(k\pi y/a)$, decay rates $k^2\pi^2/2a^2$), remove drift through the Girsanov factor $\exp(-v(y-x_0)-v^2x/2)$, and take the flux at the boundary. The series converges quickly for large $x$ but slowly for small $x$.
@@ -56,7 +58,9 @@ The printed formula is garbled in text extraction of the PDF; the form above is 
 
 > [!theorem] Speed-accuracy closed forms (standard results, background beyond the paper)
 > With $z=\tfrac12$ and unit diffusion, the probability of the upper (correct) response and the mean decision time are
-> $$ P(\text{correct})=\frac{1}{1+e^{-va}},\qquad \mathbb E[T_{\text{dec}}]=\frac{a}{2v}\tanh\!\Big(\frac{va}{2}\Big). $$
+> $$
+> P(\text{correct})=\frac{1}{1+e^{-va}},\qquad \mathbb E[T_{\text{dec}}]=\frac{a}{2v}\tanh\!\Big(\frac{va}{2}\Big).
+> $$
 > Increasing $a$ raises accuracy toward 1 and lengthens decisions roughly linearly in $a$; lowering $a$ gives fast, error-prone responses. A speed-versus-accuracy *instruction* is therefore captured mainly by a change in $a$ with $v$ and $t$ roughly unchanged. These formulas are not stated in the Wiecki paper.
 ^thm-sat
 

@@ -171,7 +171,9 @@ aliases:
 >
 > **2. Correlated predictors → QR decomposition.** For $E(y) = X\beta$, decompose $X = QR$ with $Q$
 > orthogonal and $R$ upper-triangular, then reparameterize as
-> $$E(y) = Q\theta, \qquad \theta = R\beta$$
+> $$
+> E(y) = Q\theta, \qquad \theta = R\beta
+> $$
 > "**Since $Q$ is orthogonal, $\theta$ will tend to be uncorrelated. Finally, since $R$ is easy to invert, we
 > can recover the parameters on the original scale, $\beta = R^{-1}\theta$.**"
 >
@@ -198,7 +200,9 @@ aliases:
 > which can then have a strong posterior dependence with $b$.**"
 >
 > Replace $m$ and $a$ with $\gamma = E(y|x=0)$ and $\eta = -a/b$ (the $x$ coordinate of the inflection point):
-> $$E(y) = \gamma\,\frac{\text{logit}^{-1}\big(b(x - \eta)\big)}{\text{logit}^{-1}(-b\eta)}$$
+> $$
+> E(y) = \gamma\,\frac{\text{logit}^{-1}\big(b(x - \eta)\big)}{\text{logit}^{-1}(-b\eta)}
+> $$
 > "**which looks more complicated than the original function but has the advantage that $\gamma$ will be well
 > identified (as it corresponds to the prediction in the range of the data), and one can put a prior on
 > $\eta$ that suppresses locations far from the observed range of $x$**" (Mangiola, McCoy, Modrák, et al.
@@ -217,7 +221,9 @@ aliases:
 > is well behaved.**
 >
 > **Hence, we can efficiently use MCMC to sample from the marginal posterior,**
-> $$p(\phi \mid y) = \int_\Theta p(\phi, \theta \mid y)\, d\theta$$
+> $$
+> p(\phi \mid y) = \int_\Theta p(\phi, \theta \mid y)\, d\theta
+> $$
 > **and then recover posterior draws for $\theta$ by doing exact sampling from the conditional distribution
 > $p(\theta|\phi,y)$, at a small computational cost.**"
 >
@@ -247,7 +253,9 @@ aliases:
 > [!example] The sum of two declining exponentials (Figure 12.14, Ch. 12.4, pp. 231-232)
 > **The model** — "a well-known ill-conditioned problem in numerical analysis [that] also arises in
 > applications such as pharmacology" (Jacquez 1972):
-> $$y_i = \left(a_1 e^{-b_1 x_i} + a_2 e^{-b_2 x_i}\right) e^{\epsilon_i}, \qquad \epsilon_i \sim \text{normal}(0,\sigma) \tag{12.2}$$
+> $$
+> y_i = \left(a_1 e^{-b_1 x_i} + a_2 e^{-b_2 x_i}\right) e^{\epsilon_i}, \qquad \epsilon_i \sim \text{normal}(0,\sigma) \tag{12.2}
+> $$
 > with $a_1, a_2, \sigma > 0$ and $b_1, b_2 > 0$ **ordered $b_1 < b_2$** "so as to uniquely define the two
 > model components."
 >

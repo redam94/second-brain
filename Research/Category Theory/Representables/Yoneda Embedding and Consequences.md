@@ -40,7 +40,9 @@ The Yoneda lemma has immediate powerful consequences. The most fundamental is th
 
 > [!definition] Definition: Yoneda Embedding
 > For a locally small category $\mathcal{A}$, the **Yoneda embedding** is the functor
-> $$H^\bullet: \mathcal{A} \to [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}], \quad A \mapsto H_A = \mathcal{A}(-,A)$$
+> $$
+> H^\bullet: \mathcal{A} \to [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}], \quad A \mapsto H_A = \mathcal{A}(-,A)
+> $$
 >
 > On morphisms: for $f: A \to B$, the natural transformation $H^\bullet(f) = f_*: H_A \Rightarrow H_B$ has components $(f_*)_C: \mathcal{A}(C,A) \to \mathcal{A}(C,B)$, $g \mapsto f \circ g$ (postcomposition by $f$).
 ^yoneda-embedding
@@ -49,8 +51,12 @@ The Yoneda lemma has immediate powerful consequences. The most fundamental is th
 
 > [!theorem] Corollary 4.3.7: Yoneda Embedding is Fully Faithful (BCT, Ch. 4.3)
 > The Yoneda embedding $H^\bullet: \mathcal{A} \to [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}]$ is **fully faithful**: for all $A, B \in \mathcal{A}$,
-> $$\mathcal{A}(A, B) \xrightarrow{\sim} [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, H_B)$$
-> $$f \mapsto f_*$$
+> $$
+> \mathcal{A}(A, B) \xrightarrow{\sim} [\mathcal{A}^{\mathrm{op}}, \mathbf{Set}](H_A, H_B)
+> $$
+> $$
+> f \mapsto f_*
+> $$
 > is a bijection (natural in $A$ and $B$).
 ^yoneda-ff
 
@@ -82,7 +88,9 @@ The Yoneda lemma has immediate powerful consequences. The most fundamental is th
 
 > [!theorem] Proposition 6.2.2: Representables Preserve Limits (BCT, Ch. 6.2)
 > For any $A \in \mathcal{A}$ and diagram $D: \mathcal{I} \to \mathcal{A}$:
-> $$\mathcal{A}(A, \lim D) \cong \lim_{I \in \mathcal{I}} \mathcal{A}(A, DI)$$
+> $$
+> \mathcal{A}(A, \lim D) \cong \lim_{I \in \mathcal{I}} \mathcal{A}(A, DI)
+> $$
 > i.e., $H^A = \mathcal{A}(A,-)$ sends limits in $\mathcal{A}$ to limits in **Set**.
 >
 > Equivalently: the Yoneda embedding $H^\bullet$ preserves limits.
@@ -93,7 +101,9 @@ This follows from the Yoneda lemma and the fact that cones into $D$ with vertex 
 ### The Contravariant Yoneda Embedding
 
 Dually, the **contravariant Yoneda embedding**
-$$H_\bullet: \mathcal{A}^{\mathrm{op}} \to [\mathcal{A}, \mathbf{Set}], \quad A \mapsto H^A = \mathcal{A}(A,-)$$
+$$
+H_\bullet: \mathcal{A}^{\mathrm{op}} \to [\mathcal{A}, \mathbf{Set}], \quad A \mapsto H^A = \mathcal{A}(A,-)
+$$
 is also fully faithful, and preserves limits (= colimits in $\mathcal{A}$).
 
 ## Connections

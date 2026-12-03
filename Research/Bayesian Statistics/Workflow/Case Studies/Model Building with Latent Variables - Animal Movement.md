@@ -68,7 +68,9 @@ minimum distance "**so as to not affect their natural movements**," recording po
 ### The model
 
 > [!definition] Discrete-time, finite-state HMM (Ch. 26.2, pp. 402-403)
-> $$y_t \mid z_t \sim f(y_t \mid \theta_{z_t}), \qquad z_t \mid z_{t-1} \sim \text{categorical}(\omega_{z_{t-1}}), \qquad z_1 \sim \text{categorical}(\delta)$$
+> $$
+> y_t \mid z_t \sim f(y_t \mid \theta_{z_t}), \qquad z_t \mid z_{t-1} \sim \text{categorical}(\omega_{z_{t-1}}), \qquad z_1 \sim \text{categorical}(\delta)
+> $$
 >
 > "**In its most basic form, an HMM is a time series model where the distribution that generates the data at
 > each point in time depends on a latent state generated according to a first-order Markov chain.**"
@@ -87,8 +89,12 @@ minimum distance "**so as to not affect their natural movements**," recording po
 > **contemporaneous conditional independence** ($f(s_t, a_t|z_t) = f(s_t|z_t) f(a_t|z_t)$); the latter is
 > adopted.
 >
-> $$a_t \mid z_t \sim \text{von Mises}(\tau_{z_t}, \kappa_{z_t})$$
-> $$s_t \mid z_t \sim p_{z_t}\,\mathbb{I}(s_t = 0) + (1-p_{z_t})\,\text{gamma}(\mu_{z_t}, \sigma_{z_t})$$
+> $$
+> a_t \mid z_t \sim \text{von Mises}(\tau_{z_t}, \kappa_{z_t})
+> $$
+> $$
+> s_t \mid z_t \sim p_{z_t}\,\mathbb{I}(s_t = 0) + (1-p_{z_t})\,\text{gamma}(\mu_{z_t}, \sigma_{z_t})
+> $$
 >
 > **Three modeling details worth noting:**
 > - **Gamma in mean-sd parameterization**, recovering $\alpha = \mu^2/\sigma^2$, $\beta = \mu/\sigma^2$: "**we
@@ -107,15 +113,23 @@ minimum distance "**so as to not affect their natural movements**," recording po
 >
 > The likelihood as a matrix product, with $\omega$ the $K\times K$ transition matrix and
 > $P(y_t) = \text{diag}(f(y_t|\theta_{z_t=1}), \dots, f(y_t|\theta_{z_t=K}))$:
-> $$\mathcal{L}(\theta|y) = \delta^\top P(y_1)\,\omega P(y_2)\cdots \omega P(y_T)\,\mathbf{1}$$
+> $$
+> \mathcal{L}(\theta|y) = \delta^\top P(y_1)\,\omega P(y_2)\cdots \omega P(y_T)\,\mathbf{1}
+> $$
 >
 > "**The likelihood can be evaluated efficiently using a recursive process called the forward algorithm, with a
 > computational cost that is linear in the number of observations $O(TK^2)$.**"
 >
 > **On the log scale, for stability:**
-> $$\log \alpha_{1,k} = \log\delta_k + \log f(y_1|z_1=k)$$
-> $$\log \alpha_{t,k} = \log\left(\sum_{i=1}^K \exp\big(\log\alpha_{t-1,i} + \log\omega_{i,k}\big)\right) + \log f(y_t|z_t=k)$$
-> $$\ell_T = \log\sum_{i=1}^K \exp(\log\alpha_{T,i})$$
+> $$
+> \log \alpha_{1,k} = \log\delta_k + \log f(y_1|z_1=k)
+> $$
+> $$
+> \log \alpha_{t,k} = \log\left(\sum_{i=1}^K \exp\big(\log\alpha_{t-1,i} + \log\omega_{i,k}\big)\right) + \log f(y_t|z_t=k)
+> $$
+> $$
+> \ell_T = \log\sum_{i=1}^K \exp(\log\alpha_{T,i})
+> $$
 >
 > The Stan implementation uses `log_sum_exp` at each step and **pre-transposes the log transition matrix**
 > (`log_tpm_tr[j,i] = log(tpm[i,j])`) so the inner loop is a single vectorized `log_sum_exp`.
@@ -203,7 +217,9 @@ minimum distance "**so as to not affect their natural movements**," recording po
 > | **Forward-filtering backward-sampling (FFBS)** | **draws from the posterior of the whole state sequence** |
 >
 > The forward-backward code recomputes the forward variables $\alpha$ and adds backward variables $\beta$, with
-> $$\Pr(z_t = n \mid y) = \exp\big(\log\alpha_{t,n} + \log\beta_{t,n} - \ell\big)$$
+> $$
+> \Pr(z_t = n \mid y) = \exp\big(\log\alpha_{t,n} + \log\beta_{t,n} - \ell\big)
+> $$
 >
 > **FFBS** draws the last state from $p(z_T|y)$ and then walks backwards:
 > ```stan
@@ -229,7 +245,9 @@ minimum distance "**so as to not affect their natural movements**," recording po
 > exhibition of their behaviors depending on exogenous and endogenous variables.**"
 >
 > Via a multinomial logit link on each row — for $K=2$, a logistic regression on the off-diagonals:
-> $$\text{logit}(\omega^t_{ij}) = \beta_{0,i} + \beta_{1,i}\cos\!\left(\frac{2\pi t}{1440}\right) + \beta_{2,i}\sin\!\left(\frac{2\pi t}{1440}\right) + \beta_{3,i}\,\text{chum}_t + \beta_{4,i}\,\text{male}_t$$
+> $$
+> \text{logit}(\omega^t_{ij}) = \beta_{0,i} + \beta_{1,i}\cos\!\left(\frac{2\pi t}{1440}\right) + \beta_{2,i}\sin\!\left(\frac{2\pi t}{1440}\right) + \beta_{3,i}\,\text{chum}_t + \beta_{4,i}\,\text{male}_t
+> $$
 >
 > **The scientific question motivating this:** "**one of the key questions in the study of white shark movement
 > in South Africa is how their behaviors may be affected by the tourism industry's chumming activities.**"
@@ -243,7 +261,9 @@ minimum distance "**so as to not affect their natural movements**," recording po
 > [!important] Varying effects, and where to put them
 > "**Incorporation of predictors in the transition probability matrix may not completely explain the
 > heterogeneity across individuals.**"
-> $$\text{logit}(\omega^t_{ij}) = \epsilon_{n,i} + \sum_m \beta_{m,i} x_{m,t}, \qquad \epsilon_{n,i} \sim f(\cdot)$$
+> $$
+> \text{logit}(\omega^t_{ij}) = \epsilon_{n,i} + \sum_m \beta_{m,i} x_{m,t}, \qquad \epsilon_{n,i} \sim f(\cdot)
+> $$
 >
 > **Where to place them, and the tradeoff:** "**Varying effects can be modeled in the transition probability
 > matrix only, often to ensure that the states can be interpreted in the same context across individuals.

@@ -40,9 +40,13 @@ aliases:
 
 > [!definition] Kernel mean (kernel embedding of a measure)
 > For a kernel $k$ with RKHS $\mathcal H$ and a measure $\nu$ on $\mathcal X$, the **kernel mean** (or kernel embedding) of $\nu$ is the element
-> $$ \mu_\nu(\cdot) := \int_{\mathcal X} k(x,\cdot)\,\nu(\mathrm dx)\ \in\ \mathcal H. $$
+> $$
+> \mu_\nu(\cdot) := \int_{\mathcal X} k(x,\cdot)\,\nu(\mathrm dx)\ \in\ \mathcal H.
+> $$
 > Evaluated at a node, $\mu_\nu(x_i)=\ell(x_i)=\int k(x,x_i)\,\nu(\mathrm dx)$, recovering the BQ vector $\ell_X$. By the reproducing property, for any $f\in\mathcal H$,
-> $$ \int_{\mathcal X} f(x)\,\nu(\mathrm dx) = \big\langle f,\ \mu_\nu\big\rangle_{\mathcal H}, $$
+> $$
+> \int_{\mathcal X} f(x)\,\nu(\mathrm dx) = \big\langle f,\ \mu_\nu\big\rangle_{\mathcal H},
+> $$
 > i.e. $\mu_\nu$ is the Riesz representer of the integration functional $f\mapsto\int f\,\mathrm d\nu$.
 > ^def-kernel-mean
 
@@ -54,13 +58,19 @@ A quadrature rule $Q(f)=\sum_i w_i f(x_i)$ with weights $w=k_{XX}^{-1}\ell_X$ (t
 
 > [!theorem] Worst-case error = BQ posterior standard deviation
 > Define the worst-case integration error of the rule with weights $w$ over the RKHS unit ball,
-> $$ e(X,w) := \sup_{\|f\|_{\mathcal H}\le 1}\Big| \int_{\mathcal X} f\,\mathrm d\nu - \sum_{i=1}^N w_i f(x_i)\Big|. $$
+> $$
+> e(X,w) := \sup_{\|f\|_{\mathcal H}\le 1}\Big| \int_{\mathcal X} f\,\mathrm d\nu - \sum_{i=1}^N w_i f(x_i)\Big|.
+> $$
 > With the BQ weights $w=k_{XX}^{-1}\ell_X$ this worst-case error equals the BQ posterior standard deviation:
-> $$ e(X,w)^2 = \mathfrak K - \ell_X^{\!\top}k_{XX}^{-1}\ell_X = \mathfrak v. $$
+> $$
+> e(X,w)^2 = \mathfrak K - \ell_X^{\!\top}k_{XX}^{-1}\ell_X = \mathfrak v.
+> $$
 > ^thm-worst-case-error
 
 *Proof sketch.* Write the error functional as an inner product with $g:=\mu_\nu-\sum_i w_i k(\cdot,x_i)\in\mathcal H$ using the reproducing property: $\int f\,\mathrm d\nu-\sum_i w_i f(x_i)=\langle f,g\rangle_{\mathcal H}$. By Cauchy–Schwarz the supremum over $\|f\|_{\mathcal H}\le1$ is attained at $f=g/\|g\|$ and equals $\|g\|_{\mathcal H}$. Expanding
-$$ \|g\|_{\mathcal H}^2 = \langle\mu_\nu,\mu_\nu\rangle - 2\sum_i w_i\mu_\nu(x_i) + \sum_{ij}w_iw_j k(x_i,x_j) = \mathfrak K - 2w^\top\ell_X + w^\top k_{XX}w. $$
+$$
+\|g\|_{\mathcal H}^2 = \langle\mu_\nu,\mu_\nu\rangle - 2\sum_i w_i\mu_\nu(x_i) + \sum_{ij}w_iw_j k(x_i,x_j) = \mathfrak K - 2w^\top\ell_X + w^\top k_{XX}w.
+$$
 Minimising over $w$ gives $w^\star=k_{XX}^{-1}\ell_X$ and the minimal value $\mathfrak K-\ell_X^\top k_{XX}^{-1}\ell_X=\mathfrak v$. So the BQ weights are simultaneously the *minimum-worst-case-error* weights, and $\sqrt{\mathfrak v}$ is that minimal worst-case error. $\square$
 
 This is a foundational fact: the Bayesian posterior variance $\mathfrak v$ (a subjective, prior-dependent quantity) *coincides* with a hard, frequentist worst-case error bound over the RKHS ball. The BQ error bar is therefore an honest upper bound on the actual error for any integrand living in the unit ball of $\mathcal H$.
@@ -68,7 +78,9 @@ This is a foundational fact: the Bayesian posterior variance $\mathfrak v$ (a su
 ### Maximum mean discrepancy view
 
 If nodes carry *uniform* weights $w_i=1/N$ (as in Monte Carlo / quasi-Monte Carlo), the worst-case error becomes the **maximum mean discrepancy (MMD)** between the target measure $\nu$ and the empirical measure $\hat\nu_N=\frac1N\sum_i\delta_{x_i}$:
-$$ \mathrm{MMD}(\nu,\hat\nu_N) = \big\|\mu_\nu - \mu_{\hat\nu_N}\big\|_{\mathcal H} = \sup_{\|f\|_{\mathcal H}\le1}\Big|\int f\,\mathrm d\nu - \tfrac1N\sum_i f(x_i)\Big|. $$
+$$
+\mathrm{MMD}(\nu,\hat\nu_N) = \big\|\mu_\nu - \mu_{\hat\nu_N}\big\|_{\mathcal H} = \sup_{\|f\|_{\mathcal H}\le1}\Big|\int f\,\mathrm d\nu - \tfrac1N\sum_i f(x_i)\Big|.
+$$
 Minimising MMD by choosing nodes greedily is **kernel herding**; choosing both nodes *and* weights to minimise $e(X,w)$ is **kernel quadrature**. Bayesian quadrature is thus the probabilistic member of a family that also contains kernel herding, kernel quadrature, and (via low-discrepancy sequences) quasi-Monte Carlo.
 
 ### Initial error and node contraction
@@ -83,7 +95,9 @@ Bayesian quadrature keeps the kernel $k$ **fixed** (a genuine prior). *Kernel qu
 
 > [!example] Kernel mean for the Gaussian pairing
 > With $k(x,x')=\theta^2\mathcal N(x;x',\lambda^2)$ and $\nu(x)=\mathcal N(x;\mu,\sigma^2)$ (see [[Bayesian Quadrature]]), the kernel mean is available in closed form by Gaussian convolution:
-> $$ \mu_\nu(x_i)=\int \theta^2\mathcal N(x;x_i,\lambda^2)\,\mathcal N(x;\mu,\sigma^2)\,\mathrm dx = \theta^2\mathcal N(x_i;\mu,\lambda^2+\sigma^2), $$
+> $$
+> \mu_\nu(x_i)=\int \theta^2\mathcal N(x;x_i,\lambda^2)\,\mathcal N(x;\mu,\sigma^2)\,\mathrm dx = \theta^2\mathcal N(x_i;\mu,\lambda^2+\sigma^2),
+> $$
 > and its squared RKHS norm is $\mathfrak K=\theta^2/\sqrt{2\pi(2\sigma^2+\lambda^2)}$. Every quantity needed for the worst-case error / posterior variance is thus a Gaussian evaluation.
 
 > [!example] Worst-case interpretation of an error bar

@@ -13,7 +13,7 @@ source: "[[raw/Mostly Harmless Econometrics.pdf]]"
 date_ingested: 2026-04-08
 date_updated: 2026-08-24
 folder: "Econometrics/Foundations"
-doc_type: concept
+doc_type: textbook
 source_location: "MHE Ch. 1, pp. 3-7"
 depends_on:
   - "[[Mostly Harmless Econometrics - Overview]]"

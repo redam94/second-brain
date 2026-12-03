@@ -3,7 +3,7 @@ title: "Index: Pre-registration and Open Science"
 tags:
   - type/index
   - source/ingested
-parent: "[[Research Methodology/_Index|Research Methodology]]"
+parent: "[[Research/Research Methodology/_Index|Research Methodology]]"
 date_updated: 2026-06-28
 concept_count: 5
 ---
@@ -41,7 +41,7 @@ concept_count: 5
 
 ## See Also
 
-- [[Research Methodology/_Index|Research Methodology]] — parent index
+- [[Research/Research Methodology/_Index|Research Methodology]] — parent index
 - [[Garden of Forking Paths]] — the problem pre-registration addresses
 - [[Researcher Degrees of Freedom]] — the analytic flexibility a pre-analysis plan removes
 - [[Forking Paths and Bayesian Approaches]] — pre-registration as a complementary frequentist safeguard

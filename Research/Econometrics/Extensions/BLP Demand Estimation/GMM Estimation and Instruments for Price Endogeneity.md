@@ -39,14 +39,18 @@ Price is **endogenous**: $p_{jt}$ depends on the unobserved quality $\xi_{jt}$ t
 
 > [!definition] Demand moment conditions
 > From the inverted linear index $\delta_{jt} = [x_{jt}, v_{jt}]\beta - \alpha p_{jt} + \xi_{jt}$, with instruments $Z^D_{jt}$ (which include the exogenous regressors $x_{jt}, v_{jt}$):
-> $$\xi_{jt} = \delta_{jt}(\boldsymbol{\mathcal{S}}_t,\widetilde{\theta}_2) - [x_{jt}, v_{jt}]\beta + \alpha p_{jt}, \qquad E[\xi_{jt} Z^D_{jt}] = 0.$$
+> $$
+> \xi_{jt} = \delta_{jt}(\boldsymbol{\mathcal{S}}_t,\widetilde{\theta}_2) - [x_{jt}, v_{jt}]\beta + \alpha p_{jt}, \qquad E[\xi_{jt} Z^D_{jt}] = 0.
+> $$
 > The demand-only GMM program is $\min_\theta q_D(\theta) = g_D(\theta)' W g_D(\theta)$ with $g_D(\theta) = \tfrac{1}{N}\sum_{j,t}\xi_{jt}Z^D_{jt}$.
 
 ^demand-moments
 
 > [!definition] The full GMM estimator (supply + demand)
 > Stack demand and supply sample moments and minimize over $\theta = [\beta, \alpha, \widetilde{\theta}_2, \gamma]$:
-> $$\min_\theta\ q(\theta) \equiv g(\theta)' W g(\theta), \qquad g(\theta) = \begin{bmatrix}\tfrac{1}{N}\sum_{j,t}\xi_{jt}Z^D_{jt}\\[2pt] \tfrac{1}{N}\sum_{j,t}\omega_{jt}Z^S_{jt}\end{bmatrix}.$$
+> $$
+> \min_\theta\ q(\theta) \equiv g(\theta)' W g(\theta), \qquad g(\theta) = \begin{bmatrix}\tfrac{1}{N}\sum_{j,t}\xi_{jt}Z^D_{jt}\\[2pt] \tfrac{1}{N}\sum_{j,t}\omega_{jt}Z^S_{jt}\end{bmatrix}.
+> $$
 > where $\omega_{jt} = f_{MC}(p_{jt}-\eta_{jt}) - [x_{jt}, w_{jt}]\gamma$ is the supply-side (marginal cost) error and $\eta_t = \Delta_t(\theta_2)^{-1}\boldsymbol{s}_t$ the markup (see [[Supply Side and Markups]]). The program is solved **twice**: once to obtain a consistent estimate of the efficient weighting matrix $W$, and again for the efficient two-step GMM estimator.
 
 ^gmm-objective
@@ -61,14 +65,18 @@ Price is **endogenous**: $p_{jt}$ depends on the unobserved quality $\xi_{jt}$ t
 
 > [!theorem] Approximation to the optimal instruments (Amemiya 1977 / Chamberlain 1987)
 > The asymptotic GMM variance depends on $(D'\Omega^{-1}D)$ with $D = E[(\partial\xi_{jt}/\partial\theta, \partial\omega_{jt}/\partial\theta)\mid Z_t]$ and $\Omega = E[(\xi_{jt},\omega_{jt})'(\xi_{jt},\omega_{jt})\mid Z_t]$. Chamberlain (1987): the optimal instruments are the **expected Jacobian** $Z^{Opt}_{jt} = E[D_{jt}(Z_t)\Omega^{-1}_{jt}\mid Z_t]$. Conlon & Gortmaker partition these into demand and supply instruments,
-> $$Z^{Opt,D}_{jt} \equiv E[(D_{jt}\Omega^{-1}_t \odot \Theta)_{\cdot 1}\mid Z_t], \qquad Z^{Opt,S}_{jt} \equiv E[(D_{jt}\Omega^{-1}_t \odot \Theta)_{\cdot 2}\mid Z_t].$$
+> $$
+> Z^{Opt,D}_{jt} \equiv E[(D_{jt}\Omega^{-1}_t \odot \Theta)_{\cdot 1}\mid Z_t], \qquad Z^{Opt,S}_{jt} \equiv E[(D_{jt}\Omega^{-1}_t \odot \Theta)_{\cdot 2}\mid Z_t].
+> $$
 > The optimal instruments from the **linear** parts are exogenous regressors rescaled by covariances; those for $\theta_2$ are **nonlinear functions of the data** ("quantity/markup shifters"). This formulation makes the **exclusion restrictions explicit**: $w_{jt}$ (cost shifters excluded from demand) give $K_3-K_x$ restrictions; $v_{jt}$ (demand shifters excluded from supply) give $K_1-K_x$ restrictions; and joint estimation adds $K_2$ cross-equation restrictions. The true optimal IV are infeasible (they require knowing the equilibrium pricing function); the **feasible approximation** (Berry et al. 1999, Algorithm 2) draws structural errors $(\xi^*_t, \omega^*_t)$, re-solves for equilibrium $(\hat{p}_t, \hat{s}_t)$ via the $\zeta$-markup fixed point, and averages the analytic Jacobian. The "approximate" variant (replacing errors by their expectation 0) performs as well as the costlier "asymptotic" and "empirical" variants.
 
 ^optimal-iv
 
 > [!definition] Testing supply-side validity (overidentification)
 > Including a (possibly misspecified) supply side adds moments that can be tested. A Hausman-style likelihood-ratio test compares the full-model objective with the demand-only objective:
-> $$\mathrm{LR} = N\big[g(\hat{\theta})'W g(\hat{\theta}) - g_D(\hat{\theta}_D)'W_D g_D(\hat{\theta}_D)\big] \sim \chi^2_{K - K_x}.$$
+> $$
+> \mathrm{LR} = N\big[g(\hat{\theta})'W g(\hat{\theta}) - g_D(\hat{\theta}_D)'W_D g_D(\hat{\theta}_D)\big] \sim \chi^2_{K - K_x}.
+> $$
 > In Monte Carlo, the authors reject **misspecified** conduct assumptions but not correctly specified ones.
 
 ^lr-test

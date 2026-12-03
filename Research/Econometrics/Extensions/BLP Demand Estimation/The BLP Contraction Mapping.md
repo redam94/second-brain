@@ -37,25 +37,35 @@ For each candidate $\theta_2$, and **separately and in parallel for each market 
 
 > [!theorem] The system to solve
 > In market $t$ we seek the $J_t$-vector $\boldsymbol{\delta}_t$ satisfying
-> $$\mathcal{S}_{jt} = s_{jt}(\boldsymbol{\delta}_t \mid \theta_2) = \int \frac{\exp(\delta_{jt} + \mu_{ijt})}{\sum_{k\in J_t}\exp(\delta_{kt}+\mu_{ikt})}\, f(\boldsymbol{\mu}_{it}\mid\widetilde{\theta}_2)\, \mathrm{d}\boldsymbol{\mu}_{it}.$$
+> $$
+> \mathcal{S}_{jt} = s_{jt}(\boldsymbol{\delta}_t \mid \theta_2) = \int \frac{\exp(\delta_{jt} + \mu_{ijt})}{\sum_{k\in J_t}\exp(\delta_{kt}+\mu_{ikt})}\, f(\boldsymbol{\mu}_{it}\mid\widetilde{\theta}_2)\, \mathrm{d}\boldsymbol{\mu}_{it}.
+> $$
 > A unique solution exists mathematically, but it cannot be solved exactly numerically; instead we solve to a tolerance expressed in the **log difference in shares**:
-> $$\lVert \log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t, \theta_2)\rVert_\infty \le \epsilon^{tol}.$$
+> $$
+> \lVert \log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t, \theta_2)\rVert_\infty \le \epsilon^{tol}.
+> $$
 > Tolerance is a tradeoff: too loose and numerical error propagates to $\hat{\theta}$ (Dubé et al. 2012); too tight and it can never be met. The recommended $\epsilon^{tol}$ is between `1E-14` and `1E-12` (machine epsilon $\approx$ `1E-16` in double precision).
 
 ^share-system
 
 > [!theorem] The BLP fixed point is a contraction
 > Berry et al. (1995) show the relation $f(\boldsymbol{\delta}_t) = \boldsymbol{\delta}_t$ given by
-> $$f:\ \boldsymbol{\delta}_t^{h+1} \leftarrow \boldsymbol{\delta}_t^{h} + \log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t^h, \widetilde{\theta}_2)$$
+> $$
+> f:\ \boldsymbol{\delta}_t^{h+1} \leftarrow \boldsymbol{\delta}_t^{h} + \log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t^h, \widetilde{\theta}_2)
+> $$
 > is a **contraction mapping**. Iteration is **linearly convergent** at a rate proportional to $L(\widetilde{\theta}_2)/[1 - L(\widetilde{\theta}_2)]$, where the **Lipschitz constant** (Dubé et al. 2012) is
-> $$L(\widetilde{\theta}_2) = \max_{\boldsymbol{\delta}_t}\ \Big\lVert I_{J_t} - \tfrac{\partial \log \boldsymbol{s}_t}{\partial \boldsymbol{\delta}_t}(\boldsymbol{\delta}_t, \widetilde{\theta}_2)\Big\rVert_\infty < 1.$$
+> $$
+> L(\widetilde{\theta}_2) = \max_{\boldsymbol{\delta}_t}\ \Big\lVert I_{J_t} - \tfrac{\partial \log \boldsymbol{s}_t}{\partial \boldsymbol{\delta}_t}(\boldsymbol{\delta}_t, \widetilde{\theta}_2)\Big\rVert_\infty < 1.
+> $$
 > A smaller $L$ converges faster. A **larger outside-good share** generally implies a smaller Lipschitz constant; as the outside share shrinks, convergence takes increasingly many steps. (Empirically, shrinking $s_{0t}$ from 0.91 to 0.27 raised iteration counts by ~5x.)
 
 ^contraction
 
 > [!theorem] RCNL: the contraction must be dampened
 > For random-coefficients **nested** logit, the plain update is no longer a contraction; it must be dampened by $(1-\rho)$:
-> $$\boldsymbol{\delta}_t \leftarrow \boldsymbol{\delta}_t + (1-\rho)\big[\log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t, \theta_2)\big].$$
+> $$
+> \boldsymbol{\delta}_t \leftarrow \boldsymbol{\delta}_t + (1-\rho)\big[\log\boldsymbol{\mathcal{S}}_t - \log \boldsymbol{s}_t(\boldsymbol{\delta}_t, \theta_2)\big].
+> $$
 > Convergence becomes **arbitrarily slow as $\rho \to 1$** (more within-nest substitution), making RCNL harder to estimate. Without random coefficients ($\mu_{ijt}=0$) the inversion has the closed form $\delta_{jt} = \log\mathcal{S}_{jt} - \log\mathcal{S}_{0t} - \rho\log\mathcal{S}_{j\mid ht}$ (Berry 1994).
 
 ^rcnl-dampen

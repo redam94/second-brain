@@ -13,7 +13,7 @@ aliases:
   - "Bayesian decision theory"
   - "Loss function"
   - "Utility"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.9:237-258"
 depends_on:
   - "[[Probability and Bayesian Inference]]"
@@ -39,7 +39,9 @@ used_by:
 
 Given a decision $d$, unknown parameters $\theta$, and a loss function $L(d, \theta)$:
 
-$$d^* = \arg\min_d \; \text{E}[L(d, \theta) \mid y] = \arg\min_d \int L(d, \theta)\, p(\theta \mid y)\, d\theta$$
+$$
+d^* = \arg\min_d \; \text{E}[L(d, \theta) \mid y] = \arg\min_d \int L(d, \theta)\, p(\theta \mid y)\, d\theta
+$$
 
 Common loss functions yield familiar estimators:
 - **Squared error loss** → posterior mean

@@ -62,18 +62,24 @@ The central idea of gauge theory: **local symmetry generates (indeed demands) in
 ### The Problem with Local Transformations
 
 Consider the O($n$) global symmetry of $n$ scalar fields:
-$$\mathcal{L} = \frac{1}{2}(\partial_\mu\Phi)^\mathsf{T}\partial^\mu\Phi - \frac{1}{2}m^2\Phi^\mathsf{T}\Phi$$
+$$
+\mathcal{L} = \frac{1}{2}(\partial_\mu\Phi)^\mathsf{T}\partial^\mu\Phi - \frac{1}{2}m^2\Phi^\mathsf{T}\Phi
+$$
 Under a global rotation $\Phi \mapsto G\Phi$ (constant $G \in O(n)$), both $\Phi$ and $\partial_\mu\Phi$ transform identically — invariance holds.
 
 Under a **local** transformation $\Phi \mapsto G(x)\Phi$, ordinary derivatives fail to transform covariantly:
-$$\partial_\mu(G(x)\Phi) = G(x)\partial_\mu\Phi + (\partial_\mu G)\Phi \neq G(x)\partial_\mu\Phi$$
+$$
+\partial_\mu(G(x)\Phi) = G(x)\partial_\mu\Phi + (\partial_\mu G)\Phi \neq G(x)\partial_\mu\Phi
+$$
 The extra term $(\partial_\mu G)\Phi$ spoils the invariance of the Lagrangian. The solution is to introduce a gauge field.
 
 ### Gauge Fields and Covariant Derivatives
 
 > [!definition] Gauge Covariant Derivative
 > To restore local gauge invariance, replace the ordinary derivative $\partial_\mu$ with the **gauge covariant derivative**:
-> $$D_\mu = \partial_\mu - igA_\mu$$
+> $$
+> D_\mu = \partial_\mu - igA_\mu
+> $$
 > where:
 > - $g$ = **coupling constant** (interaction strength)
 > - $A_\mu(x)$ = **gauge field** (a Lie-algebra-valued 1-form / connection)
@@ -83,10 +89,14 @@ The extra term $(\partial_\mu G)\Phi$ spoils the invariance of the Lagrangian. T
 
 > [!definition] Gauge Field
 > To ensure $(D_\mu\Phi)' = G(D_\mu\Phi)$, the **gauge field** $A_\mu$ must transform as:
-> $$A'_\mu = GA_\mu G^{-1} - \frac{i}{g}(\partial_\mu G)G^{-1}$$
+> $$
+> A'_\mu = GA_\mu G^{-1} - \frac{i}{g}(\partial_\mu G)G^{-1}
+> $$
 >
 > The gauge field can be expanded in terms of the Lie algebra generators $T^a$:
-> $$A_\mu = \sum_a A_\mu^a T^a$$
+> $$
+> A_\mu = \sum_a A_\mu^a T^a
+> $$
 > There is **one gauge field component per generator** of the Lie algebra — as many gauge fields as there are generators of the symmetry group.
 ^def-gauge-field
 
@@ -115,9 +125,13 @@ The extra term $(\partial_\mu G)\Phi$ spoils the invariance of the Lagrangian. T
 
 > [!definition] Yang-Mills Action
 > The Lagrangian for the gauge field itself (which gives gauge bosons kinetic energy and allows them to propagate) is:
-> $$\mathcal{L}_\text{gf} = -\frac{1}{4}F^{a\mu\nu}F_{\mu\nu}^a$$
+> $$
+> \mathcal{L}_\text{gf} = -\frac{1}{4}F^{a\mu\nu}F_{\mu\nu}^a
+> $$
 > where the **field strength tensor** $F_{\mu\nu}^a$ is:
-> $$F_{\mu\nu}^a = \partial_\mu A_\nu^a - \partial_\nu A_\mu^a + g\sum_{b,c}f^{abc}A_\mu^b A_\nu^c$$
+> $$
+> F_{\mu\nu}^a = \partial_\mu A_\nu^a - \partial_\nu A_\mu^a + g\sum_{b,c}f^{abc}A_\mu^b A_\nu^c
+> $$
 > and $f^{abc}$ are the **structure constants** of the Lie algebra.
 >
 > For abelian (U(1)) gauge theory, the $f^{abc}$ terms vanish and this reduces to the familiar electromagnetic field strength $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$.
@@ -137,7 +151,9 @@ When the gauge group is non-abelian (e.g., SU(2), SU(3)):
 
 > [!theorem] Gauge Symmetry → Conserved Currents
 > By Noether's theorem, every continuous global symmetry of a Lagrangian gives rise to a conserved current. For O($n$) global symmetry:
-> $$J_\mu^a = i\partial_\mu\Phi^\mathsf{T} T^a \Phi$$
+> $$
+> J_\mu^a = i\partial_\mu\Phi^\mathsf{T} T^a \Phi
+> $$
 > with one conserved current per generator.
 >
 > For U(1): the single conserved current is the **electric current** $J^\mu = \frac{e}{\hbar}\bar{\psi}\gamma^\mu\psi$, and the conserved charge is the **electric charge**.
@@ -153,7 +169,9 @@ In differential geometry, gauge theory is the theory of **connections on princip
 - **Gauge transformation**: change of local section of the principal bundle
 
 The curvature is
-$$\mathbf{F} = d\mathbf{A} + \mathbf{A}\wedge\mathbf{A}$$
+$$
+\mathbf{F} = d\mathbf{A} + \mathbf{A}\wedge\mathbf{A}
+$$
 where $d$ is the exterior derivative and $\wedge$ is the wedge product. For an abelian group (e.g., U(1)), $\mathbf{A}\wedge\mathbf{A} = 0$ and $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$ is the electromagnetic field tensor: the physical electromagnetic field is the curvature of a U(1) connection. The condition "zero curvature everywhere" means the gauge field can be removed by a gauge transformation (it is pure gauge).
 
 ### Historical Development
@@ -175,21 +193,29 @@ where $d$ is the exterior derivative and $\wedge$ is the wedge product. For an a
 
 > [!example] Classical Gauge Freedom of the Electromagnetic Potentials
 > The potentials can be shifted by
-> $$V \mapsto V - \frac{\partial f}{\partial t}, \qquad \mathbf{A} \mapsto \mathbf{A} + \nabla f$$
+> $$
+> V \mapsto V - \frac{\partial f}{\partial t}, \qquad \mathbf{A} \mapsto \mathbf{A} + \nabla f
+> $$
 > for any twice-differentiable $f(x,t)$, leaving $\mathbf{E}$ and $\mathbf{B}$ unchanged. This is the original gauge invariance of classical electrodynamics (Maxwell, 1864–65).
 
 > [!example] Deriving the Electromagnetic Interaction from U(1) Gauge Symmetry
 > **Setup**: Start with the free Dirac action for an electron field $\psi$:
-> $$\mathcal{S} = \int \bar{\psi}(i\hbar c\,\gamma^\mu\partial_\mu - mc^2)\psi\, d^4x$$
+> $$
+> \mathcal{S} = \int \bar{\psi}(i\hbar c\,\gamma^\mu\partial_\mu - mc^2)\psi\, d^4x
+> $$
 > This has the **global U(1) symmetry** $\psi \mapsto e^{i\theta}\psi$ for constant $\theta$.
 >
 > **Localizing**: Demanding **local U(1) symmetry**, $\theta \to \theta(x)$, i.e. $\psi(x) \mapsto e^{i\theta(x)}\psi(x)$, requires the covariant derivative:
-> $$D_\mu = \partial_\mu - i\frac{e}{\hbar}A_\mu$$
+> $$
+> D_\mu = \partial_\mu - i\frac{e}{\hbar}A_\mu
+> $$
 >
 > **Identification**: $A_\mu(x)$ is the **electromagnetic four-potential**; $e$ is the electric charge.
 >
 > **Interaction Lagrangian**:
-> $$\mathcal{L}_\text{int} = \frac{e}{\hbar}\bar{\psi}(x)\gamma^\mu\psi(x)A_\mu(x) = J^\mu(x)A_\mu(x)$$
+> $$
+> \mathcal{L}_\text{int} = \frac{e}{\hbar}\bar{\psi}(x)\gamma^\mu\psi(x)A_\mu(x) = J^\mu(x)A_\mu(x)
+> $$
 > where $J^\mu = \frac{e}{\hbar}\bar{\psi}\gamma^\mu\psi$ is the electric four-current.
 >
 > This is exactly the **minimal coupling** of electromagnetism! The electromagnetic field $A_\mu$ is forced into existence by demanding local phase invariance.
@@ -197,7 +223,9 @@ where $d$ is the exterior derivative and $\wedge$ is the wedge product. For an a
 
 > [!example] Electromagnetism: U(1) Gauge Theory and the QED Lagrangian
 > Adding the gauge-field (Yang-Mills) term for the abelian field strength $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$ to the locally invariant Dirac Lagrangian of the previous example gives the full **QED Lagrangian**:
-> $$\mathcal{L}_\text{QED} = \bar{\psi}\left(i\hbar c\,\gamma^\mu D_\mu - mc^2\right)\psi - \frac{1}{4\mu_0}F_{\mu\nu}F^{\mu\nu}$$
+> $$
+> \mathcal{L}_\text{QED} = \bar{\psi}\left(i\hbar c\,\gamma^\mu D_\mu - mc^2\right)\psi - \frac{1}{4\mu_0}F_{\mu\nu}F^{\mu\nu}
+> $$
 >
 > **Conclusion**: The entire electromagnetic interaction arises from demanding U(1) local invariance of the free Dirac Lagrangian.
 ^ex-qed-gauge-theory

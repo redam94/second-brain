@@ -16,7 +16,7 @@ aliases:
   - "Cox proportional hazards"
   - "Hazard ratio"
   - "Censoring"
-doc_type: overview
+doc_type: paper
 source_location: "PMC6110618 (review article)"
 depends_on:
   - "[[The Experimental Ideal]]"

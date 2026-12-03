@@ -48,7 +48,9 @@ This note collects the empirical evidence: (1) large-vs-small-sample recovery si
 ## Main Content
 
 > [!definition] Bayesian Information Criterion (BIC)
-> $$ \text{BIC} = -2\log\hat{\mathcal{L}} + k\log n, $$
+> $$
+> \text{BIC} = -2\log\hat{\mathcal{L}} + k\log n,
+> $$
 > where $\hat{\mathcal{L}}$ is the maximized likelihood, $k$ the number of free parameters, and $n$ the sample size. $\log\hat{\mathcal{L}}$ is approximated by averaging the log-likelihood over post-burn-in posterior samples. BIC balances fit against complexity; the model with the **smallest** BIC is preferred. (DIC and WAIC are alternatives.) **Caveat:** these criteria select the best *regression* model, not the best *causal* model. (Eq. 18, Schwarz 1978)
 ^bic-eq
 

@@ -3,7 +3,7 @@ title: "Index: Foundations"
 tags:
   - type/index
   - source/ingested
-parent: "[[Workflow/_Index|Bayesian Workflow]]"
+parent: "[[Research/Bayesian Statistics/Workflow/_Index|Bayesian Workflow]]"
 date_updated: 2026-08-18
 concept_count: 8
 ---
@@ -49,6 +49,6 @@ concept_count: 8
 - [[raw/Gelman Vehtari McElreath 2026 - Bayesian Workflow (book).pdf]] — Chapters 1–4, pp. 3–60
 
 ## See Also
-- [[Building Models/_Index|Building Models]] — where the workflow goes next
+- [[Research/Bayesian Statistics/Workflow/Building Models/_Index|Building Models]] — where the workflow goes next
 - [[Bayesian Workflow Book - Overview]] — the book's routing index
 - [[Statistical and Computational Workflow for Bayesians and Non-Bayesians]] — the non-Bayesian translation of these foundations

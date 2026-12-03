@@ -4,12 +4,12 @@ tags:
   - source/ingested
   - topic/causal-sensitivity
   - type/concept
-  - doc/concept
+  - doc/concept-note
 source: "concept note, no raw source (literature cited: Betancourt 2018 workflow case study; Vehtari, Gelman & Gabry 2017; Chan & Perry 2017; Gustafson 2015; Heath et al. 2015 in the vault)"
 source_location: "Concept note for the PyMC example E62 'When the model cannot answer': general principles only; no claims about that example's specific results"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Causal Sensitivity and Mediation/Unidentified Parameters and Question Contracts (concept)"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Unidentified Parameters - Partial Identification and Bayesian Updating]]"
 used_by: []

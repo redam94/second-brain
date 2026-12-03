@@ -43,7 +43,9 @@ Permutation importance is the standard model-agnostic importance measure. Its ge
 
 > [!definition] Tree-wise OOB permutation importance (Strobl 2008, §2.3, Eq. 1)
 > Let $\overline{\mathcal{B}}^{(t)}$ be the out-of-bag (OOB) sample of tree $t \in \{1,\dots,ntree\}$. The importance of $X_j$ in tree $t$ is
-> $$VI^{(t)}(\mathbf{X}_j) = \frac{\sum_{i \in \overline{\mathcal{B}}^{(t)}} I\big(y_i = \hat y_i^{(t)}\big)}{\big|\overline{\mathcal{B}}^{(t)}\big|} - \frac{\sum_{i \in \overline{\mathcal{B}}^{(t)}} I\big(y_i = \hat y_{i,\pi_j}^{(t)}\big)}{\big|\overline{\mathcal{B}}^{(t)}\big|}$$
+> $$
+> VI^{(t)}(\mathbf{X}_j) = \frac{\sum_{i \in \overline{\mathcal{B}}^{(t)}} I\big(y_i = \hat y_i^{(t)}\big)}{\big|\overline{\mathcal{B}}^{(t)}\big|} - \frac{\sum_{i \in \overline{\mathcal{B}}^{(t)}} I\big(y_i = \hat y_{i,\pi_j}^{(t)}\big)}{\big|\overline{\mathcal{B}}^{(t)}\big|}
+> $$
 > where
 > - $\hat y_i^{(t)} = f^{(t)}(\mathbf{x}_i)$ is tree $t$'s predicted class for observation $i$;
 > - $\hat y_{i,\pi_j}^{(t)} = f^{(t)}(\mathbf{x}_{i,\pi_j})$ is the prediction after permuting $X_j$, with $\mathbf{x}_{i,\pi_j} = (x_{i,1},\dots,x_{i,j-1}, x_{\pi_j(i),j}, x_{i,j+1},\dots,x_{i,p})$ and $\pi_j$ a random permutation of the OOB indices;
@@ -53,7 +55,9 @@ Permutation importance is the standard model-agnostic importance measure. Its ge
 ^def-vi-tree
 
 > [!definition] Forest-level raw permutation importance (§2.3)
-> $$VI(\mathbf{X}_j) = \frac{1}{ntree}\sum_{t=1}^{ntree} VI^{(t)}(\mathbf{X}_j)$$
+> $$
+> VI(\mathbf{X}_j) = \frac{1}{ntree}\sum_{t=1}^{ntree} VI^{(t)}(\mathbf{X}_j)
+> $$
 > Standard software also reports a **scaled** version ("z-score"): the raw importance divided by its standard error. Because "recent results [16,17]" indicate that the raw importance has better statistical properties, the paper uses **only the unscaled raw importance**. In the published reference list, [16] is Strobl & Zeileis (2008), "Danger: High Power! – Exploring the Statistical Properties of a Test for Random Forest Variable Importance" (COMPSTAT 2008), and [17] is Diaz-Uriarte & Alvarez de Andrés (2006), "Gene Selection and Classification of Microarray Data Using Random Forest". Ref. [16] is also the source for the poor properties of the Breiman–Cutler test. It is *not* Strobl et al. 2007, which is ref. [13].
 ^def-vi-forest
 
@@ -62,7 +66,9 @@ Permutation importance is the standard model-agnostic importance measure. Its ge
 ### Permutation tests as a lens (§2.4, paras. 1-3)
 
 In a permutation test ([[Permutation Tests and Exact Inference]]), the null hypothesis says which permutations leave the joint distribution unchanged. For example, under the global null $Y \perp (X_1,\dots,X_p)$,
-$$P(Y, X_1, \dots, X_p) = P(Y)\cdot P(X_1,\dots,X_p),$$
+$$
+P(Y, X_1, \dots, X_p) = P(Y)\cdot P(X_1,\dots,X_p),
+$$
 so permuting $Y$ alters nothing. If the null is false, the permutation changes the joint distribution, or a test statistic computed from it.
 
 The authors then ask which null hypothesis makes the RF permutation scheme valid. Under that null the importance is a random draw from a distribution with mean zero. Any departure from it lowers accuracy, which serves as the test statistic, and so raises the importance.
@@ -73,9 +79,13 @@ The authors then ask which null hypothesis makes the RF permutation scheme valid
 
 > [!theorem] Null hypothesis of the marginal (original) permutation importance (§2.4)
 > Let $Z = (X_1,\dots,X_{j-1},X_{j+1},\dots,X_p)$. Permuting $X_j$ against both $Y$ and $Z$ corresponds to
-> $$H_0:\; X_j \perp Y, Z \qquad\text{or equivalently}\qquad X_j \perp Y \;\wedge\; X_j \perp Z,$$
+> $$
+> H_0:\; X_j \perp Y, Z \qquad\text{or equivalently}\qquad X_j \perp Y \;\wedge\; X_j \perp Z,
+> $$
 > under which the joint distribution factorizes as
-> $$P(Y, X_j, Z) \overset{H_0}{=} P(Y, Z)\cdot P(X_j).$$
+> $$
+> P(Y, X_j, Z) \overset{H_0}{=} P(Y, Z)\cdot P(X_j).
+> $$
 > **Consequence.** A positive importance shows a violation of *either* part, $X_j \not\perp Y$ **or** $X_j \not\perp Z$. Only the first part matters for whether $X_j$ helps predict $Y$.
 ^thm-h0-marginal
 
@@ -83,9 +93,13 @@ The authors then ask which null hypothesis makes the RF permutation scheme valid
 
 > [!theorem] Null hypothesis of the conditional permutation importance (§2.4)
 > Permuting $X_j$ only within groups of observations with $Z = z$ corresponds to
-> $$H_0:\; (X_j \perp Y)\mid Z,$$
+> $$
+> H_0:\; (X_j \perp Y)\mid Z,
+> $$
 > under which the conditional distribution factorizes as
-> $$P(Y, X_j \mid Z) \overset{H_0}{=} P(Y\mid Z)\cdot P(X_j \mid Z) \qquad\text{or}\qquad P(Y \mid X_j, Z) \overset{H_0}{=} P(Y \mid Z),$$
+> $$
+> P(Y, X_j \mid Z) \overset{H_0}{=} P(Y\mid Z)\cdot P(X_j \mid Z) \qquad\text{or}\qquad P(Y \mid X_j, Z) \overset{H_0}{=} P(Y \mid Z),
+> $$
 > "which is the definition of conditional independence." The within-group permutation keeps the empirical dependence between $X_j$ and $Z$, so only the $X_j$–$Y$ link given $Z$ is broken.
 ^thm-h0-conditional
 
@@ -104,11 +118,15 @@ The authors then ask which null hypothesis makes the RF permutation scheme valid
 
 > [!example] Oracle linear model: how much each scheme should give (illustrative derivation, not in the paper)
 > Take the §2.1 design and the **true** regression function $f(\mathbf{x}) = \boldsymbol\beta^\top \mathbf{x}$. Replacing $x_j$ with an independent copy $x_j'$ raises the expected squared error by
-> $$\Delta_{\text{marg}} = \beta_j^2\,\mathbb{E}[(X_j - X_j')^2] = 2\beta_j^2\,\mathrm{Var}(X_j).$$
+> $$
+> \Delta_{\text{marg}} = \beta_j^2\,\mathbb{E}[(X_j - X_j')^2] = 2\beta_j^2\,\mathrm{Var}(X_j).
+> $$
 > For $X_1$ this is $2\cdot 25 \cdot 1 = 50$, the same as for $X_5$. For the oracle model, correlation does **not** inflate marginal importance. The inflation in forests comes from fitted trees that split on proxies such as $X_4$ (see [[Strobl 2008 - Correlated Predictor Selection in Tree Ensembles]]).
 >
 > Permuting within exact $Z$-cells instead gives
-> $$\Delta_{\text{cond}} = 2\beta_j^2\,\mathrm{Var}(X_j \mid Z).$$
+> $$
+> \Delta_{\text{cond}} = 2\beta_j^2\,\mathrm{Var}(X_j \mid Z).
+> $$
 > For $X_1$ given $(X_2,X_3,X_4)$ with equicorrelation 0.9: $c = (0.9,0.9,0.9)^\top$, and $\Sigma_{ZZ}\mathbf 1 = 2.8\cdot\mathbf 1$, so $c^\top\Sigma_{ZZ}^{-1}c = 3(0.81)/2.8 \approx 0.868$. Then $\mathrm{Var}(X_1\mid Z)\approx 0.132$ and $\Delta_{\text{cond}} \approx 6.6$, against 50 for $X_5$.
 >
 > **Interpretation.** *Exact* conditioning measures the **unique** information in $X_j$. It shrinks strongly correlated true drivers well below uncorrelated drivers with the same $\beta$. The tree-cutpoint grid in [[Conditional Permutation Importance (Strobl 2008 Algorithm)]] conditions only coarsely. That may explain why the paper's conditional scores for $X_1, X_2$ come out near those for $X_5, X_6$ (the text says "almost equal"; the digitized Fig. 3 medians are 16–31 vs 9–16, so still *above*) rather than far below them. See [[Strobl 2008 - Digitized Figure Data for Selection Rates and Importance#^thm-fig3-readings]]. This tension comes up again in [[Strobl 2008 - Discussion, mtry Guidance and Limitations]].

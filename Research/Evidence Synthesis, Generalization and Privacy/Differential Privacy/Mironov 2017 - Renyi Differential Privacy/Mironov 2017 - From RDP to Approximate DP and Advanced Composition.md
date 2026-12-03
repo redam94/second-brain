@@ -49,7 +49,9 @@ Since $\alpha$ is free, one reports $\min_\alpha\{\varepsilon(\alpha)+\log(1/\de
 
 > [!theorem] Proposition 4 (advanced composition, probability form)
 > Let $f$ be an adaptive composition of $n$ mechanisms, each $\varepsilon$-DP, and let $D,D'$ be adjacent. For any $S\subset\mathcal R$,
-> $$\Pr[f(D)\in S]\le\exp\Big(2\varepsilon\sqrt{n\log\frac{1}{\Pr[f(D')\in S]}}\Big)\cdot\Pr[f(D')\in S].$$
+> $$
+> \Pr[f(D)\in S]\le\exp\Big(2\varepsilon\sqrt{n\log\frac{1}{\Pr[f(D')\in S]}}\Big)\cdot\Pr[f(D')\in S].
+> $$
 ^thm-prop4
 
 *Proof.* Lemma 1 plus Proposition 1 give $D_\alpha(f(D)\Vert f(D'))\le2\alpha n\varepsilon^2$ for all $\alpha\ge1$. Put $Q=\Pr[f(D')\in S]$. Case $\log(1/Q)\ge\varepsilon^2n$: choose $\alpha=\sqrt{\log(1/Q)}/(\varepsilon\sqrt n)\ge1$; Proposition 10 gives $\Pr[f(D)\in S]\le\exp(2(\alpha-1)n\varepsilon^2)Q^{1-1/\alpha}<\exp(2\varepsilon\sqrt{n\log(1/Q)})Q$. Case $\log(1/Q)<\varepsilon^2n$: the right-hand side exceeds 1 trivially.

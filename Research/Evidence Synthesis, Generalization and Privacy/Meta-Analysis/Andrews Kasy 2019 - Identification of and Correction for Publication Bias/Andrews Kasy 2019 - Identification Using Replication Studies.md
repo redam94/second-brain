@@ -31,16 +31,22 @@ This note covers Section 3.1: the replication DGP, the symmetry argument, Theore
 
 > [!definition] Definition 2 - Replication data generating process
 > $(\Theta_i^*,X_i^*,D_i,X_i^{*r})$ are jointly i.i.d. with
-> $$\Theta_i^*\sim\mu,\quad X_i^*|\Theta_i^*\sim f_{X^*|\Theta^*},\quad D_i|X_i^*,\Theta_i^*\sim\text{Bernoulli}(p(X_i^*)),\quad X_i^{*r}\mid D_i,X_i^*,\Theta_i^*\sim f_{X^*|\Theta^*}(\cdot|\Theta_i^*).$$
+> $$
+> \Theta_i^*\sim\mu,\quad X_i^*|\Theta_i^*\sim f_{X^*|\Theta^*},\quad D_i|X_i^*,\Theta_i^*\sim\text{Bernoulli}(p(X_i^*)),\quad X_i^{*r}\mid D_i,X_i^*,\Theta_i^*\sim f_{X^*|\Theta^*}(\cdot|\Theta_i^*).
+> $$
 > We observe i.i.d. $(X_j,X_j^r)=(X^*_{I_j},X^{*r}_{I_j})$. Key features: $(X^*,X^{*r})$ is **symmetric** in distribution, and selectivity acts only on $X^*$, not on the replication. Plausible for systematic replication projects (OSC 2015; Camerer et al. 2016) but may fail for non-systematic replications published only when they "debunk" earlier results.
 
 ^def-replication-dgp
 
 > [!theorem] Lemma 2 - Replication density
 > Conditional on $\Theta$, $f_{X,X^r|\Theta}(x,x^r|\theta)=\dfrac{p(x)}{E[p(X_i^*)|\Theta_i^*=\theta]}f_{X^*|\Theta^*}(x|\theta)f_{X^*|\Theta^*}(x^r|\theta)$. The marginal density is
-> $$f_{X,X^r}(x,x^r)=\frac{p(x)}{E[p(X_i^*)]}\int f_{X^*|\Theta^*}(x|\theta)f_{X^*|\Theta^*}(x^r|\theta)\,d\mu(\theta).$$
+> $$
+> f_{X,X^r}(x,x^r)=\frac{p(x)}{E[p(X_i^*)]}\int f_{X^*|\Theta^*}(x|\theta)f_{X^*|\Theta^*}(x^r|\theta)\,d\mu(\theta).
+> $$
 > Hence for any $a,b$ with non-zero denominators
-> $$\frac{f_{X,X^r}(b,a)}{f_{X,X^r}(a,b)}=\frac{p(b)}{p(a)}.$$
+> $$
+> \frac{f_{X,X^r}(b,a)}{f_{X,X^r}(a,b)}=\frac{p(b)}{p(a)}.
+> $$
 > *Proof sketch:* $D\perp X^{*r}|(X^*,\Theta^*)$ gives the product; integrating out $\Theta$ gives the marginal; the integral is symmetric in $(x,x^r)$ so cancels in the ratio.
 
 ^thm-replication-density
@@ -54,7 +60,9 @@ This note covers Section 3.1: the replication DGP, the symmetry argument, Theore
 
 > [!theorem] Testable restrictions
 > Define $h(a,b)=\log f_{X,X^r}(b,a)-\log f_{X,X^r}(a,b)$. By Lemma 2, $h(a,b)=\log p(b)-\log p(a)$, hence for any three values $a,b,c$
-> $$h(a,b)+h(b,c)+h(c,a)=0.$$
+> $$
+> h(a,b)+h(b,c)+h(c,a)=0.
+> $$
 > One could build a nonparametric specification test from this and an estimate of $f_{X,X^r}$; the paper instead tests restrictions of a larger identified model (Thm 2 specification, below).
 
 ^thm-cycle-restriction
@@ -71,7 +79,9 @@ This note covers Section 3.1: the replication DGP, the symmetry argument, Theore
 ### Generalisations (Sec. 3.1.2)
 
 **Different variances.** Replication sample sizes differ from originals, and may depend on $Z^*$ (power calculations in OSC and Camerer et al. make $\sigma^*$ increase with $|Z^*|$ but unrelated to $\Theta^*$ conditionally). Normalising the original's variance to one:
-$$\Theta_i^*\sim\mu,\;Z_i^*|\Theta_i^*\sim N(\Theta_i^*,1),\;D_i|Z_i^*,\Theta_i^*\sim\text{Bernoulli}(p(Z_i^*)),\;\sigma_i^*|Z_i^*,D_i,\Theta_i^*\sim f_{\sigma|Z^*},\;Z_i^{*r}|\sigma_i^*,Z_i^*,D_i,\Theta_i^*\sim N(\Theta_i^*,\sigma_i^{*2}).\tag{2}$$
+$$
+\Theta_i^*\sim\mu,\;Z_i^*|\Theta_i^*\sim N(\Theta_i^*,1),\;D_i|Z_i^*,\Theta_i^*\sim\text{Bernoulli}(p(Z_i^*)),\;\sigma_i^*|Z_i^*,D_i,\Theta_i^*\sim f_{\sigma|Z^*},\;Z_i^{*r}|\sigma_i^*,Z_i^*,D_i,\Theta_i^*\sim N(\Theta_i^*,\sigma_i^{*2}).\tag{2}
+$$
 
 > [!theorem] Corollary 1
 > In the setup (2), given i.i.d. draws of $(Z,Z^r)$ (and $\sigma$), $p(\cdot)$ is nonparametrically identified on $\mathbb R$ up to scale, and $\mu$ is identified as well. *Proof idea:* recover the symmetric setting by (de)convolving $Z^r$ with normal noise given $Z$ and $\sigma$, then apply Theorem 1; normality allows recovery of $\mu$.
@@ -91,7 +101,9 @@ Publication may depend on other findings in the manuscript or on unreported resu
 
 > [!theorem] Theorem 2
 > In the setup (3), $f_{Z|\Theta}$ is nonparametrically identified. The joint density of $(Z,Z^r,\sigma,\Theta)$ is
-> $$f_{Z,Z^r,\sigma,\Theta}(z,z^r,\sigma,\theta)=\frac{p(z,\theta)}{E[p(Z^*,\Theta^*)]}\varphi(z-\theta)\,\frac1\sigma\varphi\!\Big(\frac{z^r-\theta}{\sigma}\Big)f_{\sigma|Z^*}(\sigma|z)\,\frac{d\mu}{d\nu}(\theta).$$
+> $$
+> f_{Z,Z^r,\sigma,\Theta}(z,z^r,\sigma,\theta)=\frac{p(z,\theta)}{E[p(Z^*,\Theta^*)]}\varphi(z-\theta)\,\frac1\sigma\varphi\!\Big(\frac{z^r-\theta}{\sigma}\Big)f_{\sigma|Z^*}(\sigma|z)\,\frac{d\mu}{d\nu}(\theta).
+> $$
 > Without restrictions $p(z,\theta)$ is not identified (divide $p$ by $g(\theta)$ and multiply $d\mu/d\nu$ by $g(\theta)$ for an observationally equivalent model), but $p(z,\theta)$ is identified up to a $\theta$-dependent normalisation, since $f_{Z|\Theta}(z|\theta)/f_{Z^*|\Theta^*}(z|\theta)=p(z,\theta)/E[p(Z^*,\Theta^*)|\Theta^*=\theta]$; e.g. impose $\sup_zp(z,\theta)=1$.
 
 ^thm-theorem2

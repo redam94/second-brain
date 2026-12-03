@@ -15,7 +15,7 @@ aliases:
   - "MCAR"
   - "MAR"
   - "MNAR"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.18:449-468"
 depends_on:
   - "[[Data Collection Models]]"

@@ -43,7 +43,9 @@ Synthetic data came from a deterministic or stochastic SEIR model with $R_0=2.0$
 
 > [!theorem] Cori et al. estimator (posterior)
 > With a Gamma$(a,\text{scale }b)$ prior on $R_t$ and a sliding window of $\tau$ days ending at $t$, the posterior is
-> $$R_t\mid I_{1:t}\sim\text{Gamma}\Big(a+\sum_{s=t-\tau+1}^{t}I_s,\ \text{rate }\tfrac1b+\sum_{s=t-\tau+1}^{t}\Lambda_s\Big).$$
+> $$
+> R_t\mid I_{1:t}\sim\text{Gamma}\Big(a+\sum_{s=t-\tau+1}^{t}I_s,\ \text{rate }\tfrac1b+\sum_{s=t-\tau+1}^{t}\Lambda_s\Big).
+> $$
 > Only the generation interval $w$ is assumed. (Posterior form is from Cori et al. 2013, not reproduced in the Gostic text; stated here as the standard result, flagged as from memory.) ^thm-cori-posterior
 
 > [!definition] Wallinga-Teunis

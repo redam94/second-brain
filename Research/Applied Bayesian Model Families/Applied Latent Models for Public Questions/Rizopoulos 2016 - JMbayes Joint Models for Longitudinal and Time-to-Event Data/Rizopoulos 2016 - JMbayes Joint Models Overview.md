@@ -54,10 +54,10 @@ aliases:
 | Appendices A-C (knots sensitivity, diagnostics, left truncation), references | 38-46 | [[Rizopoulos 2016 - Implementation MCMC and Baseline Hazard]], [[Rizopoulos 2016 - PBC Basic Joint Model and Extended Longitudinal Outcomes]] |
 
 ## Connections
-[[Survival Analysis]], [[Hierarchical Models]], [[Missing Data Models]] (dropout), [[Efficient MCMC]] (hierarchical centering), [[Model Comparison]], [[Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index|HDDM]] (hazard-like first-passage modelling).
+[[Survival Analysis]], [[Hierarchical Models]], [[Missing Data Models]] (dropout), [[Efficient MCMC]] (hierarchical centering), [[Model Comparison]], [[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index|HDDM]] (hazard-like first-passage modelling).
 
 > [!tip] Relevance to marketing measurement
 > A latent customer trajectory (engagement, spend) linked to a churn or conversion hazard is the same structure; ignoring measurement error and dropout biases the apparent effect of engagement on churn. The paper's evidence is clinical; the mapping is analogy.
 
 ## See Also
-[[Rizopoulos 2016 - JMbayes Joint Models for Longitudinal and Time-to-Event Data/_Index]]
+[[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Rizopoulos 2016 - JMbayes Joint Models for Longitudinal and Time-to-Event Data/_Index]]

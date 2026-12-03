@@ -54,12 +54,16 @@ Post-processing induces the **Blackwell order** $\preceq_{\text{Blackwell}}$ on 
 
 > [!theorem] Proposition 2.12 (primal to dual)
 > For a symmetric trade-off function $f$ (extended by $f(x)=\infty$ for $x<0$ and $x>1$), with convex conjugate $g^*(y)=\sup_x\{yx-g(x)\}$, a mechanism is $f$-DP if and only if it is $(\varepsilon,\delta(\varepsilon))$-DP for all $\varepsilon\ge0$ with
-> $$\delta(\varepsilon)=1+f^*(-e^{\varepsilon}).$$
+> $$
+> \delta(\varepsilon)=1+f^*(-e^{\varepsilon}).
+> $$
 ^thm-primal-to-dual
 
 > [!theorem] Corollary 2.13 (GDP to $(\varepsilon,\delta)$)
 > A mechanism is $\mu$-GDP if and only if it is $(\varepsilon,\delta(\varepsilon))$-DP for all $\varepsilon\ge0$, where
-> $$\delta(\varepsilon)=\Phi\Big(-\frac\varepsilon\mu+\frac\mu2\Big)-e^{\varepsilon}\Phi\Big(-\frac\varepsilon\mu-\frac\mu2\Big).$$
+> $$
+> \delta(\varepsilon)=\Phi\Big(-\frac\varepsilon\mu+\frac\mu2\Big)-e^{\varepsilon}\Phi\Big(-\frac\varepsilon\mu-\frac\mu2\Big).
+> $$
 ^thm-gdp-eps-delta
 
 The conversion is exact: any $(\varepsilon,\delta)$ guarantee derived for the Gaussian mechanism is implied by this corollary (it appeared earlier in Balle-Wang; "privacy profile" of Balle-Barthe-Gaboardi is an infinite collection of $(\varepsilon,\delta)$). Figure 4: each $(\varepsilon,\delta(\varepsilon))$ guarantee corresponds to two supporting lines (symmetric to each other) of the trade-off function, so keeping only a subset of $(\varepsilon,\delta)$ pairs (say, only small $\delta$) loses information. The primal view is easier for composition; the dual view (lower complexity of two parameters) is convenient for importing subsampling results ([[Dong Roth Su 2022 - Privacy Amplification by Subsampling]]).

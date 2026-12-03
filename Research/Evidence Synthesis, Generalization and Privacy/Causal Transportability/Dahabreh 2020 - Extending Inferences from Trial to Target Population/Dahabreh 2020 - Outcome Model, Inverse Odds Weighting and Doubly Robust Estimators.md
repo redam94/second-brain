@@ -59,8 +59,12 @@ Under consistency the unknown $Y^a$ for target individuals is a **missing outcom
 > so dividing by $\Pr[S=0]$ gives $E[g_a(X)\mid S=0]=\mu(a)$. (Derived here from the definitions; it is the expectation behind eq. 2.) ^thm-iow-unbiased
 
 > [!definition] Doubly robust estimators (eqs. 4-6)
-> $$\hat\mu_{DR1}(a)=\Big(\sum_i(1-S_i)\Big)^{-1}\sum_i\Big\{\hat w_a\big(Y_i-g_a(X_i;\hat\theta)\big)+(1-S_i)g_a(X_i;\hat\theta)\Big\}$$
-> $$\hat\mu_{DR2}(a)=\Big(\sum_i\hat w_a\Big)^{-1}\sum_i\hat w_a\big(Y_i-g_a(X_i;\hat\theta)\big)+\Big(\sum_i(1-S_i)\Big)^{-1}\sum_i(1-S_i)g_a(X_i;\hat\theta)$$
+> $$
+> \hat\mu_{DR1}(a)=\Big(\sum_i(1-S_i)\Big)^{-1}\sum_i\Big\{\hat w_a\big(Y_i-g_a(X_i;\hat\theta)\big)+(1-S_i)g_a(X_i;\hat\theta)\Big\}
+> $$
+> $$
+> \hat\mu_{DR2}(a)=\Big(\sum_i\hat w_a\Big)^{-1}\sum_i\hat w_a\big(Y_i-g_a(X_i;\hat\theta)\big)+\Big(\sum_i(1-S_i)\Big)^{-1}\sum_i(1-S_i)g_a(X_i;\hat\theta)
+> $$
 > $$
 > \hat\mu_{DR3}(a)=\Big(\sum_i(1-S_i)\Big)^{-1}\sum_i(1-S_i)\,g_a(X_i;\hat\theta_w)
 > $$

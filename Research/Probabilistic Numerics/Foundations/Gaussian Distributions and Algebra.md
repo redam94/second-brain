@@ -39,42 +39,65 @@ PN quantifies uncertainty with probability measures, but for continuous-valued q
 ## Main Content
 > [!definition] Gaussian probability density
 > The **Gaussian** / **normal** distribution over $\mathbb{R}^D$ has density
-> $$ \mathcal{N}(x;\mu,\Sigma) = \frac{1}{(2\pi)^{D/2}\,|\Sigma|^{1/2}}\exp\!\left(-\tfrac{1}{2}(x-\mu)^\top \Sigma^{-1}(x-\mu)\right), $$
+> $$
+> \mathcal{N}(x;\mu,\Sigma) = \frac{1}{(2\pi)^{D/2}\,|\Sigma|^{1/2}}\exp\!\left(-\tfrac{1}{2}(x-\mu)^\top \Sigma^{-1}(x-\mu)\right),
+> $$
 > where $\mu\in\mathbb{R}^D$ is the **mean** $\mu_i=\mathbb{E}(x_i)$ and $\Sigma\in\mathbb{R}^{D\times D}$ is the **covariance**, a symmetric positive definite (SPD) matrix with $\Sigma_{ij}=\operatorname{cov}(x_i,x_j)$. The inverse $\Sigma^{-1}$ is the **precision** matrix; its diagonal gives *conditional* (not marginal) variances: $\operatorname{var}_{x_i\mid x_{j\neq i}}(x_i)=1/[\Sigma^{-1}]_{ii}$. The differential entropy is $\mathbb{H}[\mathcal{N}]=\tfrac{D}{2}(1+\log 2\pi)+\tfrac{1}{2}\log|\Sigma|$.
 ^def-gaussian
 
 ### Closure properties
 > [!theorem] Affine maps preserve Gaussianity
 > If $p(x)=\mathcal{N}(x;\mu,\Sigma)$ and $y := Ax+b$ for $A\in\mathbb{R}^{M\times D}$, $b\in\mathbb{R}^M$, then
-> $$ p(y)=\mathcal{N}(y;\,A\mu+b,\;A\Sigma A^\top). $$
+> $$
+> p(y)=\mathcal{N}(y;\,A\mu+b,\;A\Sigma A^\top).
+> $$
 > Every affine transformation of a Gaussian is Gaussian. (Eq. 3.4.)
 ^thm-affine-map
 
 > [!theorem] Product of two Gaussian densities
 > The pointwise product of two Gaussian densities in $x$ is an unnormalised Gaussian; the normaliser is itself a Gaussian density evaluated at the means:
-> $$ \mathcal{N}(x;a,A)\,\mathcal{N}(x;b,B)=\mathcal{N}(x;c,C)\,\mathcal{N}(a;b,A+B), $$
-> $$ C:=(A^{-1}+B^{-1})^{-1},\qquad c:=C(A^{-1}a+B^{-1}b). $$
+> $$
+> \mathcal{N}(x;a,A)\,\mathcal{N}(x;b,B)=\mathcal{N}(x;c,C)\,\mathcal{N}(a;b,A+B),
+> $$
+> $$
+> C:=(A^{-1}+B^{-1})^{-1},\qquad c:=C(A^{-1}a+B^{-1}b).
+> $$
 > (Eq. 3.5. This concerns products of *densities*; the product of two Gaussian *random variables* is not Gaussian.)
 ^thm-gaussian-product
 
 > [!theorem] Gaussian inference (conditioning) — master formula
 > Let $x\in\mathbb{R}^D$ have a Gaussian prior and let observations $y\in\mathbb{R}^M$ be linear-Gaussian in $x$:
-> $$ p(x)=\mathcal{N}(x;\mu,\Sigma),\qquad p(y\mid x)=\mathcal{N}(y;\,Ax+b,\;\Lambda). $$
+> $$
+> p(x)=\mathcal{N}(x;\mu,\Sigma),\qquad p(y\mid x)=\mathcal{N}(y;\,Ax+b,\;\Lambda).
+> $$
 > Then the posterior on $x$ and the marginal (evidence) on $y$ are both Gaussian:
-> $$ p(x\mid y)=\mathcal{N}(x;\tilde\mu,\tilde\Sigma), $$
-> $$ \tilde\Sigma := (\Sigma^{-1}+A^\top\Lambda^{-1}A)^{-1} = \Sigma - \Sigma A^\top(A\Sigma A^\top+\Lambda)^{-1}A\Sigma, $$
-> $$ \tilde\mu := \tilde\Sigma\,(A^\top\Lambda^{-1}(y-b)+\Sigma^{-1}\mu) = \mu + \Sigma A^\top(A\Sigma A^\top+\Lambda)^{-1}(y-(A\mu+b)), $$
-> $$ p(y)=\mathcal{N}(y;\,A\mu+b,\;A\Sigma A^\top+\Lambda). $$
+> $$
+> p(x\mid y)=\mathcal{N}(x;\tilde\mu,\tilde\Sigma),
+> $$
+> $$
+> \tilde\Sigma := (\Sigma^{-1}+A^\top\Lambda^{-1}A)^{-1} = \Sigma - \Sigma A^\top(A\Sigma A^\top+\Lambda)^{-1}A\Sigma,
+> $$
+> $$
+> \tilde\mu := \tilde\Sigma\,(A^\top\Lambda^{-1}(y-b)+\Sigma^{-1}\mu) = \mu + \Sigma A^\top(A\Sigma A^\top+\Lambda)^{-1}(y-(A\mu+b)),
+> $$
+> $$
+> p(y)=\mathcal{N}(y;\,A\mu+b,\;A\Sigma A^\top+\Lambda).
+> $$
 > (Eqs. 3.6–3.11.) The two equivalent forms trade a $D\times D$ inverse for an $M\times M$ inverse — choose whichever is smaller. The evidence covariance $A\Sigma A^\top+\Lambda$ already appears inside the posterior, so computing the evidence adds negligible overhead.
 ^def-gaussian-conditioning
 
 ### Marginals and conditionals of a joint Gaussian
 For a partitioned Gaussian $x=[a,b]^\top$ with
-$$ p(x)=\mathcal{N}\!\left(\begin{bmatrix}a\\b\end{bmatrix};\begin{bmatrix}\mu_a\\\mu_b\end{bmatrix},\begin{bmatrix}\Sigma_{aa}&\Sigma_{ab}\\\Sigma_{ba}&\Sigma_{bb}\end{bmatrix}\right), $$
+$$
+p(x)=\mathcal{N}\!\left(\begin{bmatrix}a\\b\end{bmatrix};\begin{bmatrix}\mu_a\\\mu_b\end{bmatrix},\begin{bmatrix}\Sigma_{aa}&\Sigma_{ab}\\\Sigma_{ba}&\Sigma_{bb}\end{bmatrix}\right),
+$$
 the **marginal** simply reads off the corresponding sub-blocks (via the selector map $A=[I_d,0]$ in the affine rule):
-$$ p(a)=\int p(a,b)\,\mathrm{d}b=\mathcal{N}(a;\mu_a,\Sigma_{aa}), \tag{3.12} $$
+$$
+p(a)=\int p(a,b)\,\mathrm{d}b=\mathcal{N}(a;\mu_a,\Sigma_{aa}), \tag{3.12}
+$$
 and the **conditional** is
-$$ p(a\mid b)=\mathcal{N}\!\big(a;\;\mu_a+\Sigma_{ab}\Sigma_{bb}^{-1}(b-\mu_b),\;\Sigma_{aa}-\Sigma_{ab}\Sigma_{bb}^{-1}\Sigma_{ba}\big). \tag{3.13}
+$$
+p(a\mid b)=\mathcal{N}\!\big(a;\;\mu_a+\Sigma_{ab}\Sigma_{bb}^{-1}(b-\mu_b),\;\Sigma_{aa}-\Sigma_{ab}\Sigma_{bb}^{-1}\Sigma_{ba}\big). \tag{3.13}
 $$
 ^marginal-conditional
 

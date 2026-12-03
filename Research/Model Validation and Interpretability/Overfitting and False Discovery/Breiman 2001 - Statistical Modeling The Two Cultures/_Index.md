@@ -11,7 +11,6 @@ source: "[[raw/Breiman 2001 - Statistical Modeling The Two Cultures.pdf]]"
 source_location: "Statistical Science 16(3): 199-231 (whole paper, comments and rejoinder)"
 date_ingested: 2026-10-13
 folder: "Model Validation and Interpretability/Overfitting and False Discovery/Breiman 2001 - Statistical Modeling The Two Cultures"
-doc_type: index
 depends_on: []
 used_by: []
 aliases: []

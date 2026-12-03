@@ -29,8 +29,12 @@ aliases:
 
 The paper starts from two regressions. The investigator would like the **full** model but cannot observe $Z$, so runs the **restricted** one:
 
-$$Y=\hat\tau D+X\hat\beta+\hat\gamma Z+\hat\varepsilon_{full}\qquad(3)$$
-$$Y=\hat\tau_{res}D+X\hat\beta_{res}+\hat\varepsilon_{res}\qquad(4)$$
+$$
+Y=\hat\tau D+X\hat\beta+\hat\gamma Z+\hat\varepsilon_{full}\qquad(3)
+$$
+$$
+Y=\hat\tau_{res}D+X\hat\beta_{res}+\hat\varepsilon_{res}\qquad(4)
+$$
 
 Here $Y$ is the outcome, $D$ the treatment (binary or continuous), $X$ the $n\times p$ matrix of observed pre-treatment covariates (including the constant), $Z$ a single unobserved covariate. The target is $\hat\tau$ (from the full model) and the observed quantity is $\hat\tau_{res}$.
 
@@ -38,7 +42,9 @@ Here $Y$ is the outcome, $D$ the treatment (binary or continuous), $X$ the $n\ti
 
 > [!definition] Omitted variable bias (sample version)
 > Let $A^{\perp X}$ denote the residual of $A$ after linear projection on $X$ (Frisch-Waugh-Lovell). Define the sample bias $\widehat{\text{bias}}:=\hat\tau_{res}-\hat\tau$ and the **imbalance** $\hat\delta:=\dfrac{\text{cov}(D^{\perp X},Z^{\perp X})}{\text{var}(D^{\perp X})}$, the coefficient on $D$ in the reverse regression $Z=\hat\delta D+X\hat\psi+\hat\varepsilon_Z$. Then
-> $$\hat\tau_{res}=\hat\tau+\hat\gamma\hat\delta,\qquad \widehat{\text{bias}}=\hat\gamma\hat\delta.\qquad(5)\text{-}(6)$$
+> $$
+> \hat\tau_{res}=\hat\tau+\hat\gamma\hat\delta,\qquad \widehat{\text{bias}}=\hat\gamma\hat\delta.\qquad(5)\text{-}(6)
+> $$
 ^def-ovb-impact-imbalance
 
 *Derivation (Eq. 5).* By FWL, $\hat\tau_{res}=\text{cov}(D^{\perp X},Y^{\perp X})/\text{var}(D^{\perp X})$. Substituting $Y^{\perp X}=\hat\tau D^{\perp X}+\hat\gamma Z^{\perp X}+\hat\varepsilon_{full}$, and using that $\hat\varepsilon_{full}$ is orthogonal to $D$ and $X$, gives $\hat\tau_{res}=\hat\tau+\hat\gamma\,\text{cov}(D^{\perp X},Z^{\perp X})/\text{var}(D^{\perp X})$.

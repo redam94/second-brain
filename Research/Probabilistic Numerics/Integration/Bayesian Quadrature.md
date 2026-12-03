@@ -62,7 +62,9 @@ Because $F$ is a *linear functional* of $f$ and Gaussians are closed under linea
 
 > [!theorem] Bayesian quadrature posterior
 > The conditional $p(F\mid Y)$ is the univariate Gaussian
-> $$ p(F\mid Y)=\mathcal N(F;\mathfrak m,\mathfrak v), $$
+> $$
+> p(F\mid Y)=\mathcal N(F;\mathfrak m,\mathfrak v),
+> $$
 > with mean $\mathfrak m\in\mathbb R$ and variance $\mathfrak v\in\mathbb R_+$
 > $$
 > \mathfrak m := \int_{\mathcal X} m\,\nu(\mathrm dx) + k_{xX}k_{XX}^{-1}(Y-m_X)\,\nu(\mathrm dx)
@@ -81,9 +83,15 @@ Because $F$ is a *linear functional* of $f$ and Gaussians are closed under linea
 The posterior is available in closed form precisely when these three integrals of the *mean and kernel* (never the intractable $f$ itself) have analytic forms:
 
 > [!definition] Integrated mean, kernel mean, and initial error
-> $$ \mathfrak m_0 := \int_{\mathcal X} m(x)\,\nu(\mathrm dx)\in\mathbb R, \qquad\text{(integrated prior mean)}$$
-> $$ \ell(x_i) := \int_{\mathcal X} k(x,x_i)\,\nu(\mathrm dx)\in\mathbb R, \qquad\text{(kernel mean / kernel embedding of }\nu)$$
-> $$ \mathfrak K := \iint_{\mathcal X} k(x,x')\,\nu(\mathrm dx)\nu(\mathrm dx')\in\mathbb R_+. \qquad\text{(doubly-integrated kernel / initial variance)}$$
+> $$
+> \mathfrak m_0 := \int_{\mathcal X} m(x)\,\nu(\mathrm dx)\in\mathbb R, \qquad\text{(integrated prior mean)}
+> $$
+> $$
+> \ell(x_i) := \int_{\mathcal X} k(x,x_i)\,\nu(\mathrm dx)\in\mathbb R, \qquad\text{(kernel mean / kernel embedding of }\nu)
+> $$
+> $$
+> \mathfrak K := \iint_{\mathcal X} k(x,x')\,\nu(\mathrm dx)\nu(\mathrm dx')\in\mathbb R_+. \qquad\text{(doubly-integrated kernel / initial variance)}
+> $$
 > ^def-three-integrals
 
 Here $\ell_X:=[\ell(x_1),\dots,\ell(x_N)]^\top$ is the vector of kernel means at the nodes. $\ell(x)$ is exactly the **kernel mean** (kernel embedding) of the measure $\nu$ in the RKHS of $k$; BQ is thereby connected to *kernel herding* and *kernel means* in machine learning (see [[Kernel Quadrature and Kernel Means]]). $\mathfrak K$ is the prior variance of $F$ before any evaluation — the **initial (worst-case) error**.
@@ -93,20 +101,28 @@ Here $\ell_X:=[\ell(x_1),\dots,\ell(x_N)]^\top$ is the vector of kernel means at
 The posterior mean is an **affine function of $Y$**, exposing the classical quadrature structure:
 
 > [!theorem] BQ weights
-> $$ \mathfrak m = F_0 + w^{\!\top}Y = F_0 + \sum_{i=1}^N w_i\, y_i, $$
+> $$
+> \mathfrak m = F_0 + w^{\!\top}Y = F_0 + \sum_{i=1}^N w_i\, y_i,
+> $$
 > with offset and weights
-> $$ F_0 := \mathfrak m_0 - \ell_X^{\!\top}k_{XX}^{-1}m_X, \qquad w_i := \sum_{j=1}^N \ell_{x_j}\,[k_{XX}^{-1}]_{ji},\quad i=1,\dots,N. $$
+> $$
+> F_0 := \mathfrak m_0 - \ell_X^{\!\top}k_{XX}^{-1}m_X, \qquad w_i := \sum_{j=1}^N \ell_{x_j}\,[k_{XX}^{-1}]_{ji},\quad i=1,\dots,N.
+> $$
 > ^thm-bq-weights
 
 Thus BQ *is* a quadrature rule $\hat F=F_0+\sum_i w_i f(x_i)$, but with weights determined by the prior (via $\ell_X$ and $k_{XX}^{-1}$) rather than by ad-hoc polynomial-exactness conditions. This is the precise sense in which **classical quadrature is contained in Bayesian quadrature** (developed in [[Classical Quadrature as Inference]]).
 
 **The zero-mean simplification.** In practice $m(x)\equiv0$ almost always (rarely is an integrand known well enough before evaluation to justify otherwise). Then $\mathfrak m_0=0$, $F_0=0$, and
-$$ \mathfrak m = \ell_X^{\!\top}k_{XX}^{-1}Y, \qquad \mathfrak v = \mathfrak K - \ell_X^{\!\top}k_{XX}^{-1}\ell_X. $$
+$$
+\mathfrak m = \ell_X^{\!\top}k_{XX}^{-1}Y, \qquad \mathfrak v = \mathfrak K - \ell_X^{\!\top}k_{XX}^{-1}\ell_X.
+$$
 
 ### Scale separation and hierarchical inference
 
 Following the hierarchical construction, the text uses a *scaled* covariance family separating a scale $\theta\in\mathbb R$ from a "unit" kernel $\tilde k$:
-$$ k(x,x') := \theta^2\,\tilde k(x,x'). \tag{10.9} $$
+$$
+k(x,x') := \theta^2\,\tilde k(x,x'). \tag{10.9}
+$$
 The unit kernel $\tilde k$ controls the *shape* of the posterior and the *rate* at which uncertainty contracts; the scale $\theta$ sets the overall magnitude of the error bar. Because $\theta$ appears multiplicatively in the posterior variance, it can be inferred hierarchically (conjugate Gamma prior on $\theta^{-2}$), exactly as in [[Hierarchical Inference in Gaussian Models]], to calibrate the error estimate at runtime (see [[Convergence and Priors in Bayesian Quadrature]]).
 
 ### The variance is data-independent (open-loop)
@@ -119,7 +135,9 @@ A striking property (from ^thm-bq-posterior): **$\mathfrak v$ does not depend on
 ### Node selection
 
 Thinking of the design rule as minimising an expected loss (the square error), the natural criterion is to place nodes to minimise the posterior variance:
-$$ X = \arg\min_{\tilde X\in\mathbb R^N} \mathfrak v(\tilde X). $$
+$$
+X = \arg\min_{\tilde X\in\mathbb R^N} \mathfrak v(\tilde X).
+$$
 Since the entropy of a Gaussian is monotone in its variance, this is equivalently the **maximally informative** design (minimum conditional entropy of $F$). Finding the exact optimal grid can be computationally hard; sampling from the $N$-**determinantal point process (DPP)** associated with $k$ costs $\mathcal O(N^3)$ and gives only limited performance loss — a *deterministic* way to draw good "samples."
 
 ### Tractable model pairings
@@ -130,14 +148,20 @@ The posterior is only usable when $\mathfrak m_0,\ell,\mathfrak K$ are analytic.
 
 > [!example] Gaussian kernel × Gaussian measure (the workhorse univariate BQ)
 > Take zero prior mean, the scaled Gaussian covariance written via the Gaussian density
-> $$ k(x,x')=\theta^2\,\mathcal N(x;x',\lambda^2), \qquad \nu(x)=\mathcal N(x;\mu,\sigma^2). $$
+> $$
+> k(x,x')=\theta^2\,\mathcal N(x;x',\lambda^2), \qquad \nu(x)=\mathcal N(x;\mu,\sigma^2).
+> $$
 > Then the three integrals are closed-form:
-> $$ [\ell]_i = \theta^2\,\mathcal N(x_i;\mu,\lambda^2+\sigma^2)\in\mathbb R,\quad i=1,\dots,N,\qquad \mathfrak K = \frac{\theta^2}{\sqrt{2\pi(2\sigma^2+\lambda^2)}}\in\mathbb R. $$
+> $$
+> [\ell]_i = \theta^2\,\mathcal N(x_i;\mu,\lambda^2+\sigma^2)\in\mathbb R,\quad i=1,\dots,N,\qquad \mathfrak K = \frac{\theta^2}{\sqrt{2\pi(2\sigma^2+\lambda^2)}}\in\mathbb R.
+> $$
 > The posterior is $p(F\mid Y)=\mathcal N(F;\ \ell_X^\top k_{XX}^{-1}Y,\ \mathfrak K-\ell_X^\top k_{XX}^{-1}\ell_X)$. This gives a fully practical univariate BQ procedure: evaluate $f$ at chosen nodes, assemble $\ell_X$, $k_{XX}$, and read off point estimate and error bar.
 
 > [!example] Multivariate extension
 > On $\mathbb R^d$ with Gaussian measure $\nu(\boldsymbol x)=\mathcal N(\boldsymbol x;\boldsymbol\mu,\Sigma)$ and $d$-dimensional Gaussian covariance $k(\boldsymbol x,\boldsymbol x')=\theta^2\mathcal N(\boldsymbol x;\boldsymbol x',\Lambda)$,
-> $$ [\ell]_i=\theta^2\,\mathcal N(\boldsymbol x_i;\boldsymbol\mu,\Lambda+\Sigma),\qquad \mathfrak K=\theta^2\big(\det 2\pi(2\Sigma+\Lambda)\big)^{-1/2}. $$
+> $$
+> [\ell]_i=\theta^2\,\mathcal N(\boldsymbol x_i;\boldsymbol\mu,\Lambda+\Sigma),\qquad \mathfrak K=\theta^2\big(\det 2\pi(2\Sigma+\Lambda)\big)^{-1/2}.
+> $$
 > BQ extends readily in form, but the *curse of dimensionality* limits it: the volume grows exponentially, evaluations become sparse, the model matters more than the data, and the light-tailed Gaussian kernel predicts poorly in unexplored regions. At the time of writing BQ is rarely used above $d\approx20$.
 
 ## Connections

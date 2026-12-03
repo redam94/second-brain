@@ -59,7 +59,9 @@ aliases:
 
 > [!proof]- Proof (p. 42)
 > Fix $x,y$ with $\|x-y\|_1\le1$ and $(r_1,r_2)\in R_1\times R_2$. By independence of the two mechanisms' coins,
-> $$\frac{\Pr[\mathcal{M}_{1,2}(x)=(r_1,r_2)]}{\Pr[\mathcal{M}_{1,2}(y)=(r_1,r_2)]}=\frac{\Pr[\mathcal{M}_1(x)=r_1]}{\Pr[\mathcal{M}_1(y)=r_1]}\cdot\frac{\Pr[\mathcal{M}_2(x)=r_2]}{\Pr[\mathcal{M}_2(y)=r_2]}\le e^{\varepsilon_1}e^{\varepsilon_2}=e^{\varepsilon_1+\varepsilon_2}.$$
+> $$
+> \frac{\Pr[\mathcal{M}_{1,2}(x)=(r_1,r_2)]}{\Pr[\mathcal{M}_{1,2}(y)=(r_1,r_2)]}=\frac{\Pr[\mathcal{M}_1(x)=r_1]}{\Pr[\mathcal{M}_1(y)=r_1]}\cdot\frac{\Pr[\mathcal{M}_2(x)=r_2]}{\Pr[\mathcal{M}_2(y)=r_2]}\le e^{\varepsilon_1}e^{\varepsilon_2}=e^{\varepsilon_1+\varepsilon_2}.
+> $$
 > By symmetry the ratio is at least $e^{-(\varepsilon_1+\varepsilon_2)}$.
 
 > [!theorem] Corollary 3.15 (p. 43)
@@ -77,7 +79,9 @@ aliases:
 ^def-kl
 
 > [!definition] Definition 3.6 - Max divergence and $\delta$-approximate max divergence (pp. 43-44)
-> $$D_\infty(Y\|Z)=\max_{S\subseteq\mathrm{Supp}(Y)}\ln\frac{\Pr[Y\in S]}{\Pr[Z\in S]},\qquad D_\infty^{\delta}(Y\|Z)=\max_{S\subseteq\mathrm{Supp}(Y):\Pr[Y\in S]\ge\delta}\ln\frac{\Pr[Y\in S]-\delta}{\Pr[Z\in S]}.$$
+> $$
+> D_\infty(Y\|Z)=\max_{S\subseteq\mathrm{Supp}(Y)}\ln\frac{\Pr[Y\in S]}{\Pr[Z\in S]},\qquad D_\infty^{\delta}(Y\|Z)=\max_{S\subseteq\mathrm{Supp}(Y):\Pr[Y\in S]\ge\delta}\ln\frac{\Pr[Y\in S]-\delta}{\Pr[Z\in S]}.
+> $$
 ^def-max-divergence
 
 > [!remark] Remark 3.2 (p. 44)
@@ -104,7 +108,9 @@ The **statistical distance** is $\Delta(Y,Z)=\max_S|\Pr[Y\in S]-\Pr[Z\in S]|$; $
 
 > [!theorem] Lemma 3.19 - Azuma's inequality for martingale-difference sums (pp. 47-48)
 > Let $C_1,\dots,C_k$ be real-valued random variables with $\Pr[|C_i|\le\alpha]=1$ and, for every $(c_1,\dots,c_{i-1})\in\mathrm{Supp}(C_1,\dots,C_{i-1})$, $\mathbb{E}[C_i\mid C_1=c_1,\dots,C_{i-1}=c_{i-1}]\le\beta$. Then for every $z>0$:
-> $$\Pr\Big[\sum_{i=1}^kC_i>k\beta+z\sqrt k\cdot\alpha\Big]\le e^{-z^2/2}.$$
+> $$
+> \Pr\Big[\sum_{i=1}^kC_i>k\beta+z\sqrt k\cdot\alpha\Big]\le e^{-z^2/2}.
+> $$
 ^lem-azuma-dp
 
 ## Examples

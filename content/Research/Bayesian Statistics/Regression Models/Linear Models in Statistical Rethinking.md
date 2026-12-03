@@ -14,7 +14,7 @@ aliases:
   - "Gaussian model"
   - "MAP estimation"
   - "rethinking linear model"
-doc_type: concept
+doc_type: textbook
 source_location: "Statistical Rethinking Ch.9:267-290"
 depends_on:
   - "[[Probability and Bayesian Inference]]"

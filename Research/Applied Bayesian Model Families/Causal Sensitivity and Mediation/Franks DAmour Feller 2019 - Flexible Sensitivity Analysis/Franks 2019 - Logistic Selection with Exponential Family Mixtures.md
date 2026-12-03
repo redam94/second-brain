@@ -29,12 +29,16 @@ aliases:
 ## Overview
 
 > [!definition] Logistic selection (Eq. 7)
-> $$f(T=1|Y(t),X)=\text{logit}^{-1}\{\alpha_t(X)+\gamma_t'\,s_t(Y(t))\}.$$
+> $$
+> f(T=1|Y(t),X)=\text{logit}^{-1}\{\alpha_t(X)+\gamma_t'\,s_t(Y(t))\}.
+> $$
 > $\gamma=(\gamma_0,\gamma_1)$ are the **sensitivity parameters** (how treatment depends marginally on each potential outcome); $\alpha_t(X)$ is identified by the data once $\gamma_t$ is set. Parameters are assumed independent of covariates (extension: $\gamma_t(X)$).
 ^def-logistic-selection
 
 Properties: for any $\gamma_t$ giving a proper missing distribution, a unique $\alpha_t(X)$ satisfies Condition 1 (Robins et al. 2000); the missing distribution is free of $\alpha_t(X)$ (Rotnitzky et al. 2001; Scharfstein et al. 2003):
-$$f^{mis}(Y(t)|T=1{-}t,X)=f^{obs}(Y(t)|T=t,X)\,\frac{\exp(\gamma_t's_t(Y(t)))}{C(\gamma_t,X)},\quad C(\gamma_t,X)=\int e^{\gamma_t's_t(y)}f^{obs}(y|T=t,X)\,dy\quad(8)$$
+$$
+f^{mis}(Y(t)|T=1{-}t,X)=f^{obs}(Y(t)|T=t,X)\,\frac{\exp(\gamma_t's_t(Y(t)))}{C(\gamma_t,X)},\quad C(\gamma_t,X)=\int e^{\gamma_t's_t(y)}f^{obs}(y|T=t,X)\,dy\quad(8)
+$$
 and $\gamma_0,\gamma_1$ are variation independent. The difficulty is computing $C$; Scharfstein et al. used the empirical CDF or MCMC on the joint space; the logistic-mEF class avoids it.
 
 > [!warning] Sign convention
@@ -44,12 +48,16 @@ and $\gamma_0,\gamma_1$ are variation independent. The difficulty is computing $
 
 > [!theorem] Proposition 1 (single exponential family)
 > Let $f^{obs}_t(Y(t)|T=t,X)=h(Y(t))\,g(\eta_t(X))\,e^{s(Y(t))'\eta_t(X)}$ with natural parameter $\eta_t(X)$. Under logistic selection (7), if $\eta_t^*(X)=\eta_t(X)+\gamma_t$ lies in the natural parameter space, the missing outcomes are in the same family,
-> $$f^{mis}_{\gamma_t,t}(Y(t)|T=1{-}t,X)=h(Y(t))\,g(\eta_t^*(X))\,e^{s(Y(t))'\eta_t^*(X)},\qquad C(\gamma_t,X)=\frac{g(\eta_t(X))}{g(\gamma_t+\eta_t(X))}.$$
+> $$
+> f^{mis}_{\gamma_t,t}(Y(t)|T=1{-}t,X)=h(Y(t))\,g(\eta_t^*(X))\,e^{s(Y(t))'\eta_t^*(X)},\qquad C(\gamma_t,X)=\frac{g(\eta_t(X))}{g(\gamma_t+\eta_t(X))}.
+> $$
 ^prop-single-ef
 
 > [!theorem] Proposition 2 (mixtures of exponential families)
 > Let $f^{obs}_t=\sum_k\pi_kh_k(Y(t))g_k(\eta_{tk})e^{s(Y(t))'\eta_{tk}}$ with common sufficient statistic $s$. Under logistic selection with $\eta_{tk}^*=\eta_{tk}+\gamma_t$ inside each component's natural parameter space, the missing distribution is a $K$-component mixture of the same families,
-> $$f^{mis}=\sum_k\pi_k^*h_k(Y)g_k(\eta_{tk}^*)e^{s(Y)'\eta_{tk}^*},\qquad\pi_k^*=\frac{\pi_k\,g_k(\eta_k)/g_k(\eta_k^*)}{\sum_{k'}\pi_{k'}\,g_{k'}(\eta_{k'})/g_{k'}(\eta_{k'}^*)}\quad(12\text{-}13),$$
+> $$
+> f^{mis}=\sum_k\pi_k^*h_k(Y)g_k(\eta_{tk}^*)e^{s(Y)'\eta_{tk}^*},\qquad\pi_k^*=\frac{\pi_k\,g_k(\eta_k)/g_k(\eta_k^*)}{\sum_{k'}\pi_{k'}\,g_{k'}(\eta_{k'})/g_{k'}(\eta_{k'}^*)}\quad(12\text{-}13),
+> $$
 > and $C(\gamma_t,X)=\sum_k\pi_k\,g_k(\eta_{tk})/g_k(\gamma_t+\eta_{tk})$. Includes Dirichlet-process mixtures and BART observed models.
 ^prop-mixture-ef
 
@@ -61,13 +69,17 @@ and $\gamma_0,\gamma_1$ are variation independent. The difficulty is computing $
 
 > [!example] Example 3: normal outcome, quadratic selection
 > $f^{obs}_t=N(\mu_t(X),\sigma_t^2)$, sufficient statistics $(Y,Y^2)$, selection $\text{logit}^{-1}(\alpha_t(X)+\gamma_tY(t)+\psi_tY(t)^2)$. Then
-> $$f^{mis}=N\!\left(\frac{\mu_t(X)+\gamma_t\sigma_t^2}{1-2\psi_t\sigma_t^2},\ \frac{\sigma_t^2}{1-2\psi_t\sigma_t^2}\right)\quad(11).$$
+> $$
+> f^{mis}=N\!\left(\frac{\mu_t(X)+\gamma_t\sigma_t^2}{1-2\psi_t\sigma_t^2},\ \frac{\sigma_t^2}{1-2\psi_t\sigma_t^2}\right)\quad(11).
+> $$
 > With $\psi_t=0$ the standard deviations of observed and missing distributions coincide (mean shift $\gamma_t\sigma_t^2$). Propriety requires $\psi_t<1/(2\sigma_t^2)$ (footnote 3).
 ^ex-normal-tilt
 
 > [!example] Example 4: normal mixture
 > $f^{obs}_t=\sum_k\pi_kN(\mu_{tk}(X),\sigma_{tk}^2)$, $\psi_t=0$: $f^{mis}=\sum_k\pi_k^*N(\mu_{tk}+\gamma_t\sigma_{tk}^2,\sigma_{tk}^2)$ with
-> $$\pi_k^*\propto\pi_k\exp\!\Big\{\gamma_t\mu_{tk}(X)+\tfrac12\gamma_t^2\sigma_{tk}^2\Big\}=\pi_k\,E_k\big[e^{\gamma_tY}\big].$$
+> $$
+> \pi_k^*\propto\pi_k\exp\!\Big\{\gamma_t\mu_{tk}(X)+\tfrac12\gamma_t^2\sigma_{tk}^2\Big\}=\pi_k\,E_k\big[e^{\gamma_tY}\big].
+> $$
 > (This is the expansion of $g_k(\eta_k)/g_k(\eta_k^*)$ for a Gaussian component, i.e. the moment generating function of component $k$ at $\gamma_t$. The paper prints a different-looking exponent, $\tfrac12\{\mu_{tk}^2/\sigma_{tk}^2-(\mu_{tk}/\sigma_{tk}-\gamma_t)^2\}$, which does not match this derivation dimensionally, so the form above is this note's own derivation.) Both the mixture weights and the component means move with $\gamma_t$: for $\gamma_t>0$ components with larger mean or variance are up-weighted.
 ^ex-normal-mixture
 

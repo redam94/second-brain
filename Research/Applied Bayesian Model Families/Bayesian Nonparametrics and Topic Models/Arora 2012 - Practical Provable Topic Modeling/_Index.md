@@ -9,7 +9,6 @@ source: "[[raw/Arora et al 2012 - A Practical Algorithm for Topic Modeling with 
 source_location: "Index"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Arora 2012 - Practical Provable Topic Modeling"
-doc_type: paper
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 5

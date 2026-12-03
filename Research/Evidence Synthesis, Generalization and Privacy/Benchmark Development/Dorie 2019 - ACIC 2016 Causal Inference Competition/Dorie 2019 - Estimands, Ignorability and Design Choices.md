@@ -49,7 +49,9 @@ Related estimand vocabulary: [[Causal Estimands]].
 
 > [!definition] Ignorability and overlap
 > **Ignorability** (a.k.a. selection on observables, all confounders measured, exchangeability, conditional independence, no hidden bias):
-> $$Y(0),Y(1)\perp Z\mid X.$$
+> $$
+> Y(0),Y(1)\perp Z\mid X.
+> $$
 > Then $\mathbb{E}[Y(a)\mid Z=a,X]=\mathbb{E}[Y(a)\mid X]$ and an average effect is identified by averaging $\mathbb{E}[Y(1)\mid Z=1,X]-\mathbb{E}[Y(0)\mid Z=0,X]$ over the distribution of $X$ (over the treated units' $X$ for ATT; controls' for ATC). In a completely randomised experiment, $Y(0),Y(1)\perp Z$.
 > **Strong ignorability** adds **overlap** (common support): $0<\Pr(Z=1\mid X)<1$ for all $X$ in the sample. Without it there are regions with treated but no controls (or vice versa), so "empirical counterfactuals" may not exist and methods rely on extrapolation of the response model.
 > In causal-graph language the observed covariates form an admissible back-door adjustment set. All covariates are pre-treatment.

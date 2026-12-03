@@ -46,4 +46,4 @@ concept_count: 6
 
 ## See Also
 - [[Hierarchical Models]], [[Posterior Predictive Checking]], [[Type S and Type M Errors]]
-- [[Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index|Wiecki 2013]] - another latent-threshold model
+- [[Research/Applied Bayesian Model Families/Applied Latent Models for Public Questions/Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model/_Index|Wiecki 2013]] - another latent-threshold model

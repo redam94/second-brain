@@ -101,7 +101,9 @@ aliases:
 > ```
 >
 > Ignoring the small posterior uncertainty in $\sigma$, the posterior is analytic:
-> $$\theta \mid y \sim \text{normal}(0.5\,\bar{y},\; 0.71)$$
+> $$
+> \theta \mid y \sim \text{normal}(0.5\,\bar{y},\; 0.71)
+> $$
 > "which makes sense: prior and data are weighted equally."
 >
 > | Data | Posterior | Assessment |

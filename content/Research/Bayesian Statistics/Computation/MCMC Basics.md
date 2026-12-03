@@ -15,7 +15,7 @@ aliases:
   - "Gibbs sampler"
   - "Metropolis-Hastings"
   - "Markov chain Monte Carlo"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.11, pp. 275-292"
 depends_on:
   - "[[Introduction to Bayesian Computation]]"

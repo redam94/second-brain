@@ -29,7 +29,9 @@ aliases:
 
 **Setting (Sec. 2).** Villages in Darfur were attacked from 2003 with aerial bombing and Janjaweed raids. Within a village, violence was arguably indiscriminate, except that women were targeted for sexual assault. The investigator claims village and gender suffice for adjustment and runs
 
-$$\text{PeaceIndex}=\hat\tau_{res}\,\text{DirectHarm}+\hat\beta_f\,\text{Female}+\text{Village}\,\hat\beta_v+X\hat\beta+\hat\varepsilon_{res}\qquad(1)$$
+$$
+\text{PeaceIndex}=\hat\tau_{res}\,\text{DirectHarm}+\hat\beta_f\,\text{Female}+\text{Village}\,\hat\beta_v+X\hat\beta+\hat\varepsilon_{res}\qquad(1)
+$$
 
 with controls age, farmer/herder/merchant indicators, household size, past voting. A critic proposes a missing `Center` indicator (model 2), or more complex stories about Wealth and Political Attitudes acting non-linearly. Sample: $df=783$.
 

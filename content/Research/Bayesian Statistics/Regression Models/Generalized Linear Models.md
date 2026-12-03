@@ -15,7 +15,7 @@ aliases:
   - "Bayesian GLM"
   - "Logistic regression"
   - "Poisson regression"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.16:405-432"
 depends_on:
   - "[[Bayesian Linear Regression]]"

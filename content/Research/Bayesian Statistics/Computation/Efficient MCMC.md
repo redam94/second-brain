@@ -14,7 +14,7 @@ aliases:
   - "Hamiltonian Monte Carlo"
   - "HMC"
   - "NUTS"
-doc_type: concept
+doc_type: textbook
 source_location: "BDA3 Ch.12, pp. 293-310"
 depends_on:
   - "[[MCMC Basics]]"

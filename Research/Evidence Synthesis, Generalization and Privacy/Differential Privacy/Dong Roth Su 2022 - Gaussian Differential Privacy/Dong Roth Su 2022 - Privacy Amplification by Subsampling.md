@@ -36,7 +36,9 @@ Subsampling before a private mechanism amplifies privacy: a person not in the su
 
 > [!definition] Definition 4.1 ($p$-sampling operator)
 > For $0\le p\le1$ write $f_p=pf+(1-p)\text{Id}$, where $\text{Id}(x)=1-x$. The **$p$-sampling operator** is
-> $$C_p(f)\triangleq\min\{f_p,\ f_p^{-1}\}^{**},$$
+> $$
+> C_p(f)\triangleq\min\{f_p,\ f_p^{-1}\}^{**},
+> $$
 > where $f_p^{-1}$ is the inverse defined in (4) and $h^{**}$ is the biconjugate (the greatest convex lower bound of $h$).
 ^def-p-sampling-operator
 
@@ -53,13 +55,17 @@ $C_p$ is a two-step transformation: **symmetrization** (min of $f_p$ and its inv
 
 > [!theorem] Closed form (Eq. 14)
 > For symmetric $f$, let $x^*$ be the unique fixed point $f(x^*)=x^*$. Then
-> $$C_p(f)(x)=\begin{cases}f_p(x),&x\in[0,x^*],\\ x^*+f_p(x^*)-x,&x\in[x^*,f_p(x^*)],\\ f_p^{-1}(x),&x\in[f_p(x^*),1].\end{cases}$$
+> $$
+> C_p(f)(x)=\begin{cases}f_p(x),&x\in[0,x^*],\\ x^*+f_p(x^*)-x,&x\in[x^*,f_p(x^*)],\\ f_p^{-1}(x),&x\in[f_p(x^*),1].\end{cases}
+> $$
 > (Proof in Appendix F.) The middle segment is the line of slope $-1$ joining the two curves, which is what the convexification produces.
 ^thm-cp-closed-form
 
 > [!theorem] Corollary 4.3 (amplification for $(\varepsilon,\delta)$-DP)
 > If $M$ is $(\varepsilon,\delta)$-DP on $X^m$ then $M\circ\text{Sample}_m$ is $C_p(f_{\varepsilon,\delta})$-DP on $X^n$, where
-> $$C_p(f_{\varepsilon,\delta})(\alpha)=\max\Big\{f_{\varepsilon',\delta'}(\alpha),\ 1-p\delta-p\frac{e^\varepsilon-1}{e^\varepsilon+1}-\alpha\Big\},\qquad\varepsilon'=\log(1-p+pe^{\varepsilon}),\ \delta'=p\delta,\ p=\tfrac mn.$$
+> $$
+> C_p(f_{\varepsilon,\delta})(\alpha)=\max\Big\{f_{\varepsilon',\delta'}(\alpha),\ 1-p\delta-p\frac{e^\varepsilon-1}{e^\varepsilon+1}-\alpha\Big\},\qquad\varepsilon'=\log(1-p+pe^{\varepsilon}),\ \delta'=p\delta,\ p=\tfrac mn.
+> $$
 ^thm-cp-eps-delta
 
 > [!theorem] Lemma 4.4 (classical, Ullman)

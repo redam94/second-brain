@@ -37,12 +37,16 @@ The horseshoe is the most prominent member of the [[Global-Local Shrinkage Prior
 
 > [!definition] Horseshoe prior
 > For the linear Gaussian regression $y_i = \boldsymbol\beta^\mathsf{T}\mathbf{x}_i + \varepsilon_i$, $\varepsilon_i\sim\mathrm{N}(0,\sigma^2)$:
-> $$\beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \mathrm{C}^{+}(0,1), \quad j=1,\dots,D.$$
+> $$
+> \beta_j \mid \lambda_j, \tau \sim \mathrm{N}\!\left(0,\ \tau^2\lambda_j^2\right), \qquad \lambda_j \sim \mathrm{C}^{+}(0,1), \quad j=1,\dots,D.
+> $$
 > The global scale $\tau$ pulls all coefficients toward zero; the thick half-Cauchy tails of $\lambda_j$ allow some coefficients to escape. Large $\tau$ gives diffuse priors with little shrinkage; $\tau\to0$ shrinks all $\beta_j$ to zero. An intercept $\beta_0$, if present, gets a flat prior. ^hs-def
 
 > [!theorem] Horseshoe-shaped density on $\kappa_j$
 > With $\lambda_j\sim\mathrm{C}^{+}(0,1)$, the shrinkage factor $\kappa_j = \big(1 + n\sigma^{-2}\tau^2 s_j^2\lambda_j^2\big)^{-1}$ follows, at fixed $\tau,\sigma$,
-> $$p(\kappa_j \mid \tau,\sigma) = \frac{1}{\pi}\,\frac{a_j}{(a_j^2-1)\kappa_j + 1}\,\frac{1}{\sqrt{\kappa_j}\sqrt{1-\kappa_j}}, \qquad a_j = \tau\sigma^{-1}\sqrt{n}\,s_j.$$
+> $$
+> p(\kappa_j \mid \tau,\sigma) = \frac{1}{\pi}\,\frac{a_j}{(a_j^2-1)\kappa_j + 1}\,\frac{1}{\sqrt{\kappa_j}\sqrt{1-\kappa_j}}, \qquad a_j = \tau\sigma^{-1}\sqrt{n}\,s_j.
+> $$
 > For $a_j=1$ this is exactly $\text{Beta}(\tfrac12,\tfrac12)$, the symmetric U-shaped "horseshoe" with unbounded density at both $\kappa_j=0$ and $\kappa_j=1$. A priori we therefore expect both relevant variables ($\kappa_j\approx0$, no shrinkage) and irrelevant variables ($\kappa_j\approx1$, complete shrinkage). ^horseshoe-density
 
 **Tail-robustness.** Because the half-Cauchy local scale has Cauchy tails, the marginal prior on a large $\beta_j$ has heavy tails too. The shrinkage factor satisfies $\kappa_j\to0$ for large signals, so $\bar\beta_j\to\hat\beta_j$ — strong coefficients are essentially **not shrunk**. Carvalho–Polson–Scott view this as a key strength: signals are not over-shrunk. The downside (motivating the [[Regularized Horseshoe (Finnish Horseshoe)]]) is that there is no way to regularize the largest coefficients: under a weak/flat likelihood (separable logistic regression), the heavy tails let $|\beta_j|\to\infty$ and posterior means can vanish, sharing the pathologies of the Cauchy prior.

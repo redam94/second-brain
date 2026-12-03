@@ -9,12 +9,13 @@ tags:
   - topic/functional-forms
   - topic/estimation
   - source/hanssens-parsons-schultz-2001
+  - doc/concept-note
 date_created: 2026-04-11
 date_updated: 2026-04-11
 source: "Hanssens, Parsons & Schultz (2001) Ch. 5"
 chapter: "5"
-status: complete
-doc_type: concept
+status: ingested
+doc_type: concept-note
 source_location: "Ch. 5, Sec. 5.3, pp. 225-228"
 depends_on:
   - "[[Functional Forms in Marketing]]"

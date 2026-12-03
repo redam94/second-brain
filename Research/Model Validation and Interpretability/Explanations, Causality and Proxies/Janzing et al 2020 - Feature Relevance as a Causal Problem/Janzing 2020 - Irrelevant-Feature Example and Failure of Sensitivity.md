@@ -38,25 +38,33 @@ This is the paper's main argument *against* eq. (3). It shows that conditional-e
 
 > [!example] Example 1: Irrelevant feature (§3, eq. 6-13, pp.4-5)
 > **Setup.** $f(x_1,x_2)=x_1$, so $X_2$ is "obviously" irrelevant. Both inputs are binary with
-> $$p(x_1,x_2)=\begin{cases}1/2 & x_1=x_2\\ 0 & \text{otherwise.}\end{cases}$$
+> $$
+> p(x_1,x_2)=\begin{cases}1/2 & x_1=x_2\\ 0 & \text{otherwise.}\end{cases}
+> $$
 >
 > **(i) Conditional expectations, eq. (3):**
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > f_\emptyset(x)&=\mathbb E[f(X_1,X_2)]=1/2 &(6)\\
 > f_{\{1\}}(x)&=\mathbb E[f(x_1,X_2)\mid x_1]=x_1 &(7)\\
 > f_{\{2\}}(x)&=\mathbb E[f(X_1,x_2)\mid x_2]=x_2 &(8)\\
 > f_{\{1,2\}}(x)&=f(x_1,x_2)=x_1 &(9)
-> \end{aligned}$$
+> \end{aligned}
+> $$
 > Hence $C(2\mid\emptyset)=f_{\{2\}}(x)-f_\emptyset(x)=x_1-1/2$ (on the support $x_2=x_1$) and $C(2\mid\{1\})=f_{\{1,2\}}(x)-f_{\{1\}}(x)=x_1-x_1=0$, so
-> $$\phi_2=\tfrac12\big(x_1-\tfrac12+x_1-x_1\big)=\frac{x_1}{2}-\frac14\neq0 .$$
+> $$
+> \phi_2=\tfrac12\big(x_1-\tfrac12+x_1-x_1\big)=\frac{x_1}{2}-\frac14\neq0 .
+> $$
 >
 > **(ii) Marginal expectations, eq. (4):**
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > f_\emptyset(x)&=\mathbb E[f(X_1,X_2)]=1/2 &(10)\\
 > f_{\{1\}}(x)&=\mathbb E[f(x_1,X_2)]=x_1 &(11)\\
 > f_{\{2\}}(x)&=\mathbb E[f(X_1,x_2)]=1/2 &(12)\\
 > f_{\{1,2\}}(x)&=f(x_1,x_2)=x_1 &(13)
-> \end{aligned}$$
+> \end{aligned}
+> $$
 > giving $C(2\mid\emptyset)=0$ and $C(2\mid\{1\})=0$, hence $\phi_2=0$.
 ^ex-1-irrelevant-feature
 

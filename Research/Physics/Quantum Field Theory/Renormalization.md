@@ -35,7 +35,9 @@ When Dirac and others first computed higher-order corrections in QED, they found
 ## The Problem: UV Divergences
 
 In perturbation theory, higher-order Feynman diagrams involve **loop integrals** over all internal momenta:
-$$\int_0^\infty d^4k \, (\text{propagator})^n$$
+$$
+\int_0^\infty d^4k \, (\text{propagator})^n
+$$
 These integrals often diverge as $k \to \infty$ — these are **ultraviolet (UV) divergences**. They arise because QFT assumes the theory is valid at all energy scales, which is physically unreasonable.
 
 **Examples of divergent quantities:**
@@ -71,12 +73,16 @@ Non-renormalizability doesn't mean a theory is wrong — it means it is an effec
 ## Running Coupling Constant
 
 Renormalization reveals that coupling constants **depend on the energy scale** $\mu$ at which they are measured. This is the **running coupling**:
-$$\frac{d\alpha}{d\ln\mu} = \beta(\alpha)$$
+$$
+\frac{d\alpha}{d\ln\mu} = \beta(\alpha)
+$$
 where $\beta(\alpha)$ is the beta function, computed from loop diagrams.
 
 > [!definition] Asymptotic Freedom
 > In **QCD** (the theory of the strong force), the coupling constant $\alpha_s$ *decreases* as energy increases:
-> $$\alpha_s(\mu) \to 0 \text{ as } \mu \to \infty$$
+> $$
+> \alpha_s(\mu) \to 0 \text{ as } \mu \to \infty
+> $$
 > This is called **asymptotic freedom**, discovered by Gross, Wilczek, and Politzer (1973 Nobel Prize). At high energies, quarks interact weakly and perturbation theory is valid; at low energies, the coupling is large — quarks are confined inside hadrons.
 ^def-asymptotic-freedom
 

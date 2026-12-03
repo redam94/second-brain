@@ -50,7 +50,9 @@ aliases:
 
 > [!definition] Generalizability index (Tipton 2014)
 > With $k$ propensity-score bins, target-sample proportions $w_{pj}$ and study-sample proportions $w_{sj}$, $j=1,\dots,k$:
-> $$\beta=\sum_{j=1}^k\sqrt{w_{pj}\,w_{sj}}\ \in[0,1].$$
+> $$
+> \beta=\sum_{j=1}^k\sqrt{w_{pj}\,w_{sj}}\ \in[0,1].
+> $$
 > (The PDF text extraction of the review lost the radical; the square-root form is Tipton's Bhattacharyya-type coefficient and is the form consistent with the stated bounds 0 to 1.) $\beta<0.5$: the study is "very challenging to generalize from"; $\beta>0.9$: high generalizability. Based on PS *distributions*, not just means; requires patient-level data from both samples.
 ^def-generalizability-index
 
@@ -61,7 +63,9 @@ The review's warning: these tests require **investigator knowledge of which char
 When individual-level outcomes (or joint distributions of group-level outcomes) exist in both samples for at least one treatment group, one can assess whether measured effect modifiers account for population differences.
 
 1. **Observed target vs weighted study outcomes on the same arm.** Compare the target sample's observed outcomes with predictions from study controls (Stuart et al. 2011) or, more generally, study individuals on the same treatment (Hotz, Imbens and Mortimer 2005):
-$$\frac1{n_a}\sum_{i=1}^N\mathbb 1(A_i=a)\,Y_i\quad\text{vs.}\quad\frac1{n_{s,a}}\sum_{i:S_i=1}\mathbb 1(A_i=a)\,w_i\,Y_i,$$
+$$
+\frac1{n_a}\sum_{i=1}^N\mathbb 1(A_i=a)\,Y_i\quad\text{vs.}\quad\frac1{n_{s,a}}\sum_{i:S_i=1}\mathbb 1(A_i=a)\,w_i\,Y_i,
+$$
 with $w_i$ from the weighting or matching methods of [[Degtiar 2023 - Weighting and Matching Methods]]. Hartman et al. (2015) formalize this with **equivalence tests** (and give the identifiability assumptions violated if each is rejected).
 2. **Conditional outcome comparison.** $E(Y\mid X,A=a,S=1)$ versus $E(Y\mid X,A=a,S=0)$ detects *unmeasured* effect modification (other identifiability violations could also be at fault). Tests: ANCOVA, Mantel-Haenszel, U-statistic tests, stratified log-rank or rank-sum depending on the outcome (Marcus 1997; Hotz et al. 2005; Luedtke, Carone and van der Laan 2019). Example: compare study controls with target subgroups known to be excluded from the study, such as patients who declined RCT participation (Davis 1988). Disaggregating a characteristic that differentiates study from target is an imperfect test of unmeasured modification (Allcott and Mullainathan 2012). These outcome differences should not exceed those between study treatment groups (Begg 1992).
 3. **Coefficient or baseline-hazard comparisons.** Test differences between study and target regression coefficients, or baseline hazards in Cox regression (Pan and Schaubel 2009).

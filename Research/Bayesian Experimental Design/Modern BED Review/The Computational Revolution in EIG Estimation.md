@@ -37,9 +37,13 @@ Whichever form of the EIG we use, we hit a doubly-intractable nested expectation
 
 > [!example] Goda et al. (2022) unbiased MLMC EIG (Rainforth 2023, Eqs. 9–11)
 > Express the EIG as the expectation of the $N=1$, $M=\infty$ NMC estimator, then write that as a telescoping sum:
-> $$\mathrm{EIG}_\theta(\xi) = \mathbb{E}[\hat\mu_{1,\infty,q}] = \mathbb{E}\!\left[\sum_{\ell=0}^\infty \Delta_\ell\right], \quad \Delta_\ell := \hat\mu_{1,M_0 2^\ell,q} - \tfrac12\big(\hat\mu^{(a)}_{1,M_0 2^{\ell-1},q} + \hat\mu^{(b)}_{1,M_0 2^{\ell-1},q}\big),$$
+> $$
+> \mathrm{EIG}_\theta(\xi) = \mathbb{E}[\hat\mu_{1,\infty,q}] = \mathbb{E}\!\left[\sum_{\ell=0}^\infty \Delta_\ell\right], \quad \Delta_\ell := \hat\mu_{1,M_0 2^\ell,q} - \tfrac12\big(\hat\mu^{(a)}_{1,M_0 2^{\ell-1},q} + \hat\mu^{(b)}_{1,M_0 2^{\ell-1},q}\big),
+> $$
 > where the level-$\ell$ inner samples are split into two **antithetically coupled** halves $(a),(b)$. An importance sampler over levels, $r(\ell)\propto 2^{-\tau\ell}$ with $1<\tau<2$, produces an unbiased estimate of the infinite sum from a single sampled term:
-> $$\mathrm{EIG}_\theta(\xi) = \mathbb{E}_{\ell\sim r,\,\Delta_\ell}\!\left[\Delta_\ell/r(\ell)\right].$$
+> $$
+> \mathrm{EIG}_\theta(\xi) = \mathbb{E}_{\ell\sim r,\,\Delta_\ell}\!\left[\Delta_\ell/r(\ell)\right].
+> $$
 > The antithetic coupling gives the estimator (and its $\xi$-gradient) **finite expected variance and cost**, recovering the standard (unnested) Monte Carlo rate $\mathcal{O}(C^{-1/2})$. Cost per sample can still be significant ($M_0 2^\ell+1$ likelihood evaluations), but it needs *no* variational family — and so removes any family-misspecification bias.
 
 ### Thread 2 — Functional and variational approximation

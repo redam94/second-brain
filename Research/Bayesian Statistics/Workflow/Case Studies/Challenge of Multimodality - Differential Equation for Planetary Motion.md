@@ -46,8 +46,12 @@ A mechanistic model based on classical mechanics is chosen deliberately: it allo
 
 > [!definition] Hamilton's formulation of the two-body problem
 > Newton's laws as a system of two first-order differential equations:
-> $$\frac{dq}{dt} = \frac{p}{m}$$
-> $$\frac{dp}{dt} = -\frac{k}{r^3}(q - q^*)$$
+> $$
+> \frac{dq}{dt} = \frac{p}{m}
+> $$
+> $$
+> \frac{dp}{dt} = -\frac{k}{r^3}(q - q^*)
+> $$
 > where
 > - $q(t)$ is the planet's position vector over time,
 > - $p(t)$ is the planet's momentum vector over time,
@@ -61,7 +65,9 @@ A mechanistic model based on classical mechanics is chosen deliberately: it allo
 **Target of inference:** the gravitational force between star and planet, in particular the latent variable $k$. Other latents: initial position $q_0$ and momentum $p_0$, the subsequent positions $q(t)$, and the star's position $q^*$. (An astronomer would realistically use cylindrical coordinates; Cartesian is used for simplicity.)
 
 **Data model** — positions recorded at regular intervals $t_1,\ldots,t_n$, each observation two-dimensional with independent normal errors:
-$$q_{\text{obs},i} \sim \text{MVN}\!\left(q(t_i),\ \sigma^2 I\right)$$
+$$
+q_{\text{obs},i} \sim \text{MVN}\!\left(q(t_i),\ \sigma^2 I\right)
+$$
 
 Following the general workflow, the model is fit to **simulated data** to check parameter recovery, using Stan's numerical ODE solver. **The first attempt fails dramatically: the chains do not converge and take a long time to run.** That is the invitation to simplify — still in the controlled setting of simulated data, where every true value is known.
 
@@ -89,7 +95,9 @@ Traceplots (Figure 30.1) show chains stuck at local modes, not cohesively explor
 
 Figure 30.2 plots the quadrature-computed likelihood across $k$ and confirms local modes: a dominating mode near $k=1$, followed by minor modes as $k$ increases. The mechanism follows from reading the log likelihood as a distance penalty:
 
-$$\log p(q_{\text{obs}} \mid k) = C - \frac{\|q_{\text{obs}} - q(k)\|_2^2}{2\sigma^2}$$
+$$
+\log p(q_{\text{obs}} \mid k) = C - \frac{\|q_{\text{obs}} - q(k)\|_2^2}{2\sigma^2}
+$$
 
 with $C$ not depending on $k$.
 

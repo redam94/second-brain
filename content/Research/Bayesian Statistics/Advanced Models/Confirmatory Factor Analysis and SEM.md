@@ -15,7 +15,7 @@ aliases:
 date_ingested: 2026-04-09
 date_updated: 2026-04-09
 folder: "Bayesian Statistics/Advanced Models"
-doc_type: concept
+doc_type: tutorial
 source: "[[raw/Confirmatory Factor Analysis and Structural Equation Models in Psychometrics]]"
 source_location: "raw/Confirmatory Factor Analysis and Structural Equation Models in Psychometrics"
 depends_on:

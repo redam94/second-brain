@@ -32,16 +32,22 @@ Section 4 turns identification into inference. This note states Theorem 4 and Le
 
 > [!definition] Truncated CDF and the quantile-unbiased estimator
 > With $f_{X|\Theta}$ from Lemma 1, define
-> $$F_{X|\Theta}(x|\theta)=\int_{-\infty}^xf_{X|\Theta}(\tilde x|\theta)\,d\tilde x=\frac{1}{E[p(X^*)|\Theta^*=\theta]}\int_{-\infty}^xp(\tilde x)f_{X^*|\Theta^*}(\tilde x|\theta)\,d\tilde x.$$
+> $$
+> F_{X|\Theta}(x|\theta)=\int_{-\infty}^xf_{X|\Theta}(\tilde x|\theta)\,d\tilde x=\frac{1}{E[p(X^*)|\Theta^*=\theta]}\int_{-\infty}^xp(\tilde x)f_{X^*|\Theta^*}(\tilde x|\theta)\,d\tilde x.
+> $$
 > For $\alpha\in(0,1)$ let $\hat\theta_\alpha(x)$ solve
-> $$F_{X|\Theta}\big(x\,\big|\,\hat\theta_\alpha(x)\big)=\alpha,\tag{4}$$
+> $$
+> F_{X|\Theta}\big(x\,\big|\,\hat\theta_\alpha(x)\big)=\alpha,\tag{4}
+> $$
 > so $x$ sits at the $\alpha$-quantile of the distribution implied by $\hat\theta_\alpha(x)$. (An approach used by D. Andrews 1993 and Stock and Watson 1998.)
 
 ^def-quantile-unbiased
 
 > [!theorem] Theorem 4
 > If for all $x$, $F_{X|\Theta}(x|\theta)$ is continuous and strictly decreasing in $\theta$, tends to one as $\theta\to-\infty$ and to zero as $\theta\to\infty$, then $\hat\theta_\alpha(x)$ defined in (4) exists, is unique, and is continuous and strictly increasing in $x$. If further $F_{X|\Theta}(x|\theta)$ is continuous in $x$ for all $\theta$, then $\hat\theta_\alpha(X)$ is $\alpha$-quantile unbiased under Definition 1:
-> $$P\big(\hat\theta_\alpha(X)\le\theta\mid\Theta=\theta\big)=\alpha\quad\text{for all }\theta.$$
+> $$
+> P\big(\hat\theta_\alpha(X)\le\theta\mid\Theta=\theta\big)=\alpha\quad\text{for all }\theta.
+> $$
 > *Proof sketch:* $\hat\theta_\alpha(X)\le\theta\iff F(X|\hat\theta_\alpha(X))\ge F(X|\theta)\iff\alpha\ge F(X|\theta)$, and $F(X|\theta)$ is uniform on $(0,1)$ under the truncated model (probability integral transform).
 
 ^thm-quantile-unbiased
@@ -112,7 +118,9 @@ If $p_\eta(\cdot)$ is indexed by a finite-dimensional $\eta$ with a consistent a
 
 > [!theorem] Bonferroni interval for estimated $p$
 > For $0<\gamma<\alpha$ consider
-> $$\Big[\hat\theta_{1-\frac{\alpha-\gamma}2}(X;\hat\eta)-c_{1-\frac\gamma2}\hat\sigma_L(X),\;\;\hat\theta_{\frac{\alpha-\gamma}2}(X;\hat\eta)+c_{1-\frac\gamma2}\hat\sigma_U(X)\Big],$$
+> $$
+> \Big[\hat\theta_{1-\frac{\alpha-\gamma}2}(X;\hat\eta)-c_{1-\frac\gamma2}\hat\sigma_L(X),\;\;\hat\theta_{\frac{\alpha-\gamma}2}(X;\hat\eta)+c_{1-\frac\gamma2}\hat\sigma_U(X)\Big],
+> $$
 > where $c_{1-\gamma/2}$ is the $1-\gamma/2$ quantile of $N(0,1)$ and $\hat\sigma_L,\hat\sigma_U$ are delta-method standard errors of the two endpoint estimators (endpoint labelling follows the convention in the warning above). If the model for $p$ is correctly specified, Bonferroni's inequality gives coverage at least $1-\alpha$ in large samples. For a fully nonparametric $p$ (no asymptotically normal estimator), take an initial level-$(1-\gamma)$ confidence set $CS$ for $\eta$ and use $\big[\inf_{\eta\in CS}\hat\theta_{\text{lower}}(X;\eta),\;\sup_{\eta\in CS}\hat\theta_{\text{upper}}(X;\eta)\big]$ at level $\alpha-\gamma$.
 
 ^thm-bonferroni

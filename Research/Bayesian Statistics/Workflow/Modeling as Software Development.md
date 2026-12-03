@@ -13,7 +13,7 @@ folder: "Bayesian Statistics/Workflow"
 aliases:
   - "Bayesian software engineering"
   - "Statistical reproducibility"
-doc_type: concept
+doc_type: textbook
 source_location: "Bayesian Workflow paper"
 depends_on:
   - "[[Bayesian Workflow - Overview]]"

@@ -9,7 +9,6 @@ source: "[[raw/Griffiths Ghahramani 2011 - The Indian Buffet Process An Introduc
 source_location: "Index"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Griffiths 2011 - The Indian Buffet Process"
-doc_type: paper
 parent: "[[../_Index|Bayesian Nonparametrics and Topic Models]]"
 date_updated: 2026-11-08
 concept_count: 8

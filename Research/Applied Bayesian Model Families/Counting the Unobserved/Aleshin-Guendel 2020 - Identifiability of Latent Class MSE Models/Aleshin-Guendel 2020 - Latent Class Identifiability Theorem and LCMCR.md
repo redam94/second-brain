@@ -35,11 +35,15 @@ Restrict to $\mathcal Q_J$ with distinct class sampling probabilities ($\lambda_
 ^thm-aleshin-theorem2
 
 *Proof sketch, if direction ($2J\le K$).* Take $Q,R\in\mathcal Q_J$ with $\mathbf m_Q=A\mathbf m_R$ (Theorem 1). Then for all $h\in H^*$
-$$\sum_{j}\nu_{Q,j}\prod_k\lambda_{Q,jk}^{h_k}-A\sum_j\nu_{R,j}\prod_k\lambda_{R,jk}^{h_k}=0.$$
+$$
+\sum_{j}\nu_{Q,j}\prod_k\lambda_{Q,jk}^{h_k}-A\sum_j\nu_{R,j}\prod_k\lambda_{R,jk}^{h_k}=0.
+$$
 Let $I_Q$ be classes of $Q$ whose profile does not appear among $R$'s, $I_R$ the converse, $m=|I_Q|=|I_R|$. After cancelling shared profiles the system becomes $\Lambda\mathbf y=0$ where the columns of $\Lambda$ are the monomial vectors $\big(\prod_k x_k^{h_k}\big)_{h\in H^*}$ for the $J+m\le 2J\le K$ distinct profiles. Appendix 1 shows $\Lambda$ has full column rank (induction on $K$, using a generalised Vandermonde-type matrix with distinct entries in each coordinate), so $\mathbf y=0$. Three cases follow: $m=0$ (profiles match, $\nu_{Q,j}=A\nu_{R,j'}$, summing weights gives $A=1$); $0<m<J$ (unmatched classes have zero weight, again $A=1$); $m=J$ (all weights zero, contradiction). So $A=1$ and $\pi_{Q,0}=\pi_{R,0}$.
 
 *Only-if direction ($2J>K$).* Construct explicit $Q,R\in\mathcal Q_J$ with $\mathbf m_Q=A\mathbf m_R$, $A\ne1$ (modified from Tahmasebi et al. 2018). Take weights and profiles
-$$\nu_{Q,j}=\frac{\binom{2J}{2j}}{2^{2J-1}-1},\quad \nu_{R,j}=\frac{\binom{2J}{2j-1}}{2^{2J-1}},\quad \lambda_{Q,jk}=\alpha\,(2j),\quad\lambda_{R,jk}=\alpha\,(2j-1),$$
+$$
+\nu_{Q,j}=\frac{\binom{2J}{2j}}{2^{2J-1}-1},\quad \nu_{R,j}=\frac{\binom{2J}{2j-1}}{2^{2J-1}},\quad \lambda_{Q,jk}=\alpha\,(2j),\quad\lambda_{R,jk}=\alpha\,(2j-1),
+$$
 for $0<\alpha<1/(2J)$ and all $k$. Appendix 2 proves $m_{Q,h}=A\,m_{R,h}$ for all $h\in H^*$ with $A=2^{2J-1}/(2^{2J-1}-1)\ne1$, using the function $h(x)=(1-e^{\alpha x})^{2J}=\sum_{i=0}^{2J}\binom{2J}{i}(-1)^ie^{\alpha ix}$: differentiating the series $t$ times at 0 and the closed form (zero for $t<2J$, and $K<2J$) equates alternating sums of $(\alpha i)^t$ over even and odd $i$, which are the moment vectors of $Q$ and $R$.
 
 **Parameter counting versus identification.** $J(K+1)-1\le2^K-2$ is necessary but far weaker: e.g. $K=10$ allows $J\le 93$ by counting but only $J\le5$ by Theorem 2.

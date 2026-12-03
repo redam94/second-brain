@@ -49,7 +49,9 @@ A misbehaving analysis can show several deviations at once, but because the sign
 > [!definition] Autocorrelation signature & thinning correction
 > Correlated posterior samples (from MCMC) cluster relative to the preceding prior sample, **biasing ranks toward the extremes** and producing spikes at the boundaries (Fig. 4) — visually similar to the under-dispersed ∪-shape. This violates Theorem 1's independence assumption. The correction is **thinning**:
 > - Under ergodicity, an MCMC estimator obeys a CLT $\tfrac{1}{N_{\mathrm{eff}}}\sum_{n=1}^{N_{\mathrm{eff}}} f(\theta_n) \sim \mathrm{N}\!\big(\mathbb{E}[f], \mathbb{V}[f]/N_{\mathrm{eff}}[f]\big)$ with effective sample size
-> $$N_{\mathrm{eff}}[f] = \frac{N_{\mathrm{samp}}}{1 + 2\sum_{m=0}^{\infty}\rho_m[f]},$$
+> $$
+> N_{\mathrm{eff}}[f] = \frac{N_{\mathrm{samp}}}{1 + 2\sum_{m=0}^{\infty}\rho_m[f]},
+> $$
 > where $\rho_m[f]$ is the lag-$m$ autocorrelation. Roughly, $N_{\mathrm{samp}}$ correlated draws carry the information of $N_{\mathrm{eff}}$ independent draws.
 > - **Thin** by keeping every $T$-th state so that $2\sum_{m=T}^{\infty}\rho_m[f] < \epsilon$ ⇒ negligible autocorrelation. In practice, when $N_{\mathrm{eff}}[f] \le N$, thinning by $\lceil N/N_{\mathrm{eff}}[f]\rceil$ suffices (this is Algorithm 2's step). Antithetic chains (e.g. dynamic HMC) can have $N_{\mathrm{eff}} > N$; first thin by 2 to remove negative odd-lag correlations, then thin as above.
 > - More conservative thinning (Geyer 1992) can remove autocorrelation entirely but yields much smaller samples with no observed SBC benefit.

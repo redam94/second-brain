@@ -62,8 +62,12 @@ aliases:
 > probability should be approximately 95%, but it is actually much lower.**"
 >
 > Out of 1000 people: 10 have the disease, 990 do not.
-> $$0.95 \times 10 = 9.5 \text{ true positives}, \qquad 0.05 \times 990 = 49.5 \text{ false positives}$$
-> $$\text{positive predictive value} = \frac{9.5}{9.5 + 49.5} = \mathbf{0.16}$$
+> $$
+> 0.95 \times 10 = 9.5 \text{ true positives}, \qquad 0.05 \times 990 = 49.5 \text{ false positives}
+> $$
+> $$
+> \text{positive predictive value} = \frac{9.5}{9.5 + 49.5} = \mathbf{0.16}
+> $$
 > "**a number that is difficult to make sense of without visualizing the hypothetical populations.**"
 
 ## Main Content
@@ -72,13 +76,19 @@ aliases:
 
 > [!definition] Prevalence from an imperfect test (Eq. 19.1, Ch. 19.2, p. 306)
 > With prevalence $\pi$, specificity $\gamma$, and sensitivity $\delta$, the expected positive rate is
-> $$p = \pi\delta + (1-\pi)(1-\gamma)$$
+> $$
+> p = \pi\delta + (1-\pi)(1-\gamma)
+> $$
 > which inverts to
-> $$\pi = \frac{p + \gamma - 1}{\delta + \gamma - 1}$$
+> $$
+> \pi = \frac{p + \gamma - 1}{\delta + \gamma - 1}
+> $$
 >
 > **The classical calculation for these data:** $\hat{p} = 50/3330 = 0.015$ with se
 > $\sqrt{0.015(1-0.015)/3330} = 0.002$. With $\gamma = 0.995$, $\delta = 0.80$:
-> $$\hat\pi = \frac{0.015 + 0.995 - 1}{0.80 + 0.995 - 1} = 0.013, \qquad \text{se} = \frac{0.002}{0.795} = 0.003$$
+> $$
+> \hat\pi = \frac{0.015 + 0.995 - 1}{0.80 + 0.995 - 1} = 0.013, \qquad \text{se} = \frac{0.002}{0.795} = 0.003
+> $$
 >
 > **Two immediate difficulties:**
 > 1. "**If the observed rate $\hat{p}$ is less than $1-\gamma$, the false positive rate of the test, then the
@@ -90,8 +100,12 @@ aliases:
 ### Model 1 — calibration data as part of the model
 
 > [!definition] The pooled model (Eq. 19.2, Ch. 19.2, p. 307)
-> $$y \sim \text{binomial}(n, p), \qquad p = (1-\gamma)(1-\pi) + \delta\pi$$
-> $$y_\gamma \sim \text{binomial}(n_\gamma, \gamma), \qquad y_\delta \sim \text{binomial}(n_\delta, \delta)$$
+> $$
+> y \sim \text{binomial}(n, p), \qquad p = (1-\gamma)(1-\pi) + \delta\pi
+> $$
+> $$
+> y_\gamma \sim \text{binomial}(n_\gamma, \gamma), \qquad y_\delta \sim \text{binomial}(n_\delta, \delta)
+> $$
 > with $\text{uniform}(0,1)$ priors on $\pi, \gamma, \delta$.
 >
 > **The identification point:** "**The three parameters $\pi$, $\gamma$, and $\delta$ are not jointly
@@ -129,7 +143,9 @@ aliases:
 > shortest posterior interval**" (Liu, Gelman, and Zheng 2015) — see
 > [[Point Estimates and Uncertainties#Univariate summaries]].
 >
-> $$\text{95\% shortest posterior interval for } \pi: \quad (0,\ 1.8\%)$$
+> $$
+> \text{95\% shortest posterior interval for } \pi: \quad (0,\ 1.8\%)
+> $$
 >
 > "**which is much different from the intervals reported by Bendavid et al. (2020a,b), with or without their
 > correction for nonrepresentativeness of the sample. As a result, the substantive conclusion from that earlier
@@ -161,7 +177,9 @@ aliases:
 > "**Sensitivity and specificity can vary across experiments, so it is not appropriate to simply pool the data
 > from these separate studies; indeed, these particular data are not consistent with constant error rates**"
 > (Fithian 2020).
-> $$\text{logit}(\gamma_j) \sim \text{normal}(\mu_\gamma, \sigma_\gamma), \qquad \text{logit}(\delta_j) \sim \text{normal}(\mu_\delta, \sigma_\delta)$$
+> $$
+> \text{logit}(\gamma_j) \sim \text{normal}(\mu_\gamma, \sigma_\gamma), \qquad \text{logit}(\delta_j) \sim \text{normal}(\mu_\delta, \sigma_\delta)
+> $$
 >
 > **The coding convention:** "**$j=1$ corresponds to the study of interest, with other $j>1$ representing
 > studies of specificity or sensitivity given known samples.**" The Stan program uses the
@@ -286,7 +304,9 @@ aliases:
 > adjust for age, and second because of noisy weights.**"
 >
 > The MRP alternative:
-> $$\pi_i = \text{logit}^{-1}\!\left(\beta_1 + \beta_2\,\text{male}_i + \beta_3 x^{\text{zip}}_{\text{zip}[i]} + \alpha^{\text{eth}}_{\text{eth}[i]} + \alpha^{\text{age}}_{\text{age}[i]} + \alpha^{\text{zip}}_{\text{zip}[i]}\right)$$
+> $$
+> \pi_i = \text{logit}^{-1}\!\left(\beta_1 + \beta_2\,\text{male}_i + \beta_3 x^{\text{zip}}_{\text{zip}[i]} + \alpha^{\text{eth}}_{\text{eth}[i]} + \alpha^{\text{age}}_{\text{age}[i]} + \alpha^{\text{zip}}_{\text{zip}[i]}\right)
+> $$
 > with $\alpha^{\text{name}} \sim \text{normal}(0, \sigma^{\text{name}})$ and
 > $\sigma^{\text{eth}}, \sigma^{\text{age}}, \sigma^{\text{zip}} \sim \text{normal}_+(0, 0.5)$.
 >
@@ -304,7 +324,9 @@ aliases:
 > adjustment**.")
 >
 > **Then poststratify** in `generated quantities`:
-> $$p_{\text{avg}} = \frac{\sum_j N_j \pi_j}{\sum_j N_j}$$
+> $$
+> p_{\text{avg}} = \frac{\sum_j N_j \pi_j}{\sum_j N_j}
+> $$
 >
 > **And a candid note:** "**Unfortunately the raw data from the Santa Clara study are not available, so we fit
 > the model to simulated data to check the stability of the computation.**"

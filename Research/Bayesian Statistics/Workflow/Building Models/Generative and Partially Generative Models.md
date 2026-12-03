@@ -105,7 +105,9 @@ process with nearly independent errors.**"
 >    with no probability distribution for $\theta$.**
 > 3. **The Bayesian models we usually fit** — generative on $y$ and $\theta$ but including additional
 >    **unmodeled data $x$** such as sample sizes, design settings, and hyperparameters:
->    $$p(y, \theta \mid x)$$
+>    $$
+>    p(y, \theta \mid x)
+>    $$
 > 4. **A completely generative model** $p(y, \theta, x)$ — **with no data $x$.**
 ^def-generativity-ladder
 
@@ -214,14 +216,18 @@ See [[Canonical Causal DAGs]] and [[Causal Estimands]] for the identification ma
 
 > [!example] Weight and height — the parameters that vanish (Ch. 5.5, pp. 74-75)
 > If a person were a perfect cylinder,
-> $$w = k\pi r^2 h = k \pi p^2 h^3$$
+> $$
+> w = k\pi r^2 h = k \pi p^2 h^3
+> $$
 > where $w$ is weight (kg), $h$ height (cm), $r = ph$ the radius as a proportion $p$ of height, and $k$
 > the person's density. Two unknowns, $k$ and $p$; fit with a suitable distribution for $w$ (lognormal
 > is appropriate — see Ch. 16 of McElreath 2020 for code).
 >
 > **But divide height by the mean height in the population, and weight likewise.** Both are now
 > dimensionless with mean 1. Since a person of average height is expected to have average weight,
-> $$1 = k\pi p^2 \cdot 1^3 \quad \Longrightarrow \quad k\pi p^2 = 1$$
+> $$
+> 1 = k\pi p^2 \cdot 1^3 \quad \Longrightarrow \quad k\pi p^2 = 1
+> $$
 >
 > **So instead of estimating $k$ and $p$, we just predict that transformed weight is the cube of
 > transformed height. No parameters are required** — "because the parameters in this example serve to
