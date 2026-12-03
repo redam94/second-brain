@@ -26,6 +26,7 @@ used_by:
   - "[[Q - Common Pitfalls in Statistical Modeling]]"
   - "[[Data Collection Models]]"
   - "[[Counterfactual Inference]]"
+  - "[[Posterior Predictive Checking - Synthesis]]"
 ---
 
 # Model Checking
@@ -75,3 +76,4 @@ Values near 0 or 1 indicate model misfit. Unlike classical p-values, this accoun
 - [[Regression Discontinuity Designs]] — Bayesian model checks for formalizing RD validity tests
 - [[Statistical Rethinking - Overview]] — McElreath's iterative golem-building approach centers on posterior predictive checks (Ch. 6)
 - [[Decision Analysis]] — decisions downstream of a model require the model to pass posterior predictive checks first
+- [[Posterior Predictive Checking - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

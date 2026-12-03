@@ -58,6 +58,7 @@ used_by:
   - "[[Simmons 2011 - Table 1 Simulations of Four Researcher Degrees of Freedom]]"
   - "[[Multiple Testing Corrections]]"
   - "[[Pre-analysis Plans and the Open Science Ecosystem]]"
+  - "[[Researcher Degrees of Freedom - Synthesis]]"
 ---
 
 # Researcher Degrees of Freedom
@@ -131,6 +132,7 @@ This mechanism explains why:
 - [[Andrews Kasy 2019 - Identification of and Correction for Publication Bias - Overview]] — selective publication as a filter on results
 - [[Dehghani 2021 - Stateful Benchmarks and Adaptive Overfitting]] — test-set reuse as forking paths
 - [[Wang 2018 - Appendices and Implementation Details]] — the dev-test gap on GLUE
+- [[Researcher Degrees of Freedom - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ
 
 ## Source-Verified Fork Catalogue (coverage audit 2026-10-13)
 

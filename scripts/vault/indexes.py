@@ -28,6 +28,12 @@ BLOCK_HEADING = "## Also in this folder"
 SEE_ALSO = "## See Also"
 LANDING_FILE = "content/index.md"
 LANDING_HEADING = "## Knowledge Base"
+SYNTHESIS_DIR = "Synthesis"
+SYNTHESIS_BLOCK = "synthesis"
+#: The synthesis list goes before the first of these headings the landing page has.
+SYNTHESIS_BEFORE = ("## Selected Analyses", LANDING_HEADING)
+SYNTHESIS_LEAD = ("What the sources jointly say about one idea: where they agree, where they disagree "
+                  "and what stays open.")
 LEARNING_PATH_NAME = "Learning Path"
 #: Detail lines printed before the human output is cut ("at most a screen").
 DETAIL_LINES = 20
@@ -330,6 +336,28 @@ def replace_landing_table(text: str, table: str) -> str | None:
     return "\n".join(lines[:first] + table_lines + lines[last + 1:])
 
 
+def landing_syntheses(root: Path) -> list[dict]:
+    """The synthesis notes, by concept name, for the landing page's list."""
+    items = []
+    for note in common.iter_notes(root, (SYNTHESIS_DIR,)):
+        if note.is_index or note.is_generated:
+            continue
+        items.append({"path": note.rel, "label": re.sub(r"\s+-\s+Synthesis$", "", note.title),
+                      "summary": summary_sentence(note)})
+    return sorted(items, key=lambda item: item["label"].lower())
+
+
+def render_landing_syntheses(items: list[dict]) -> str | None:
+    """The generated Synthesis section, or None when there is nothing to list."""
+    if not items:
+        return None
+    lines = ["## Synthesis", "", SYNTHESIS_LEAD, ""]
+    for item in items:
+        link = common.wikilink(item["path"][:-3], item["label"])
+        lines.append(f"- {link}" + (f" — {item['summary']}" if item["summary"] else ""))
+    return "\n".join(lines)
+
+
 def cmd_landing(root: Path, as_json: bool, dry_run: bool) -> int:
     path = root / LANDING_FILE
     if not path.is_file():
@@ -342,15 +370,21 @@ def cmd_landing(root: Path, as_json: bool, dry_run: bool) -> int:
     if new_text is None:
         print(f"indexes.py: no '{LANDING_HEADING}' heading in {LANDING_FILE}", file=sys.stderr)
         return 2
+    syntheses = landing_syntheses(root)
+    before = next((h for h in SYNTHESIS_BEFORE if re.search(rf"^{re.escape(h)}[ \t]*$", new_text, re.M)), None)
+    new_text = common.upsert_generated_block(new_text, SYNTHESIS_BLOCK, render_landing_syntheses(syntheses), before)
     changed = new_text != text
     if changed and not dry_run:
         common.write_if_changed(path, new_text)
     if as_json:
-        print(json.dumps({"dry_run": dry_run, "changed": changed, "topics": topics, "table": table},
+        print(json.dumps({"dry_run": dry_run, "changed": changed, "topics": topics, "table": table,
+                          "syntheses": syntheses},
                          ensure_ascii=False, indent=2))
     else:
         state = "unchanged" if not changed else ("would be updated" if dry_run else "updated")
         print(f"Knowledge Base table: {plural(len(topics), 'topic')}, {LANDING_FILE} {state}")
+        if syntheses:
+            print(f"Synthesis list: {plural(len(syntheses), 'note')}")
         if dry_run:
             print(table, end="")
     return 0

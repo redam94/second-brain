@@ -29,6 +29,7 @@ concept_count: 748
 | Area | Notes | Domain |
 |------|-------|--------|
 | [[Research/_Index\|Research]] | 1375 | Applied statistics, econometrics, causal inference, causal discovery, Bayesian experimental design, probabilistic numerics, agent-based modeling, market response models, category theory from textbooks and papers, **machine learning and AI**, **model validation and interpretability**, **meta-analysis, benchmarks, causal transportability, differential privacy**, **applied Bayesian model families** |
+| [[Synthesis/_Index\|Synthesis]] | 8 | What several sources jointly say about one concept: where they agree, disagree and what stays open |
 | [[Clippings/_Index\|Clippings]] | 13 | Web articles and saved content (raw source material) |
 
 ## Topic Map

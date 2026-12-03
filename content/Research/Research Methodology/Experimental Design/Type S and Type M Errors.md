@@ -33,6 +33,7 @@ used_by:
   - "[[Concept Note - Forecasting Replication from Published Effects]]"
   - "[[Gelman Loken 2013 - Garden of Forking Paths - Overview]]"
   - "[[Gelman Loken 2013 - Main Effects vs Interactions Case Studies]]"
+  - "[[Power Analysis and Sample Size - Synthesis]]"
 aliases:
   - "Type S error"
   - "Type M error"
@@ -128,3 +129,4 @@ Classical multiple comparisons corrections (Bonferroni, FDR) address Type 1 erro
 - [[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]] — exaggeration factor in low-powered ad tests
 - [[Gelman Loken 2013 - Way Forward - Preregistration, Replication and Analyzing All Comparisons]] — >99% power replication returning p = .59
 - [[Concept Note - Forecasting Replication from Published Effects]] — forecasting replication under a publication filter
+- [[Power Analysis and Sample Size - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

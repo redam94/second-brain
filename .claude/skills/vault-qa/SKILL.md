@@ -38,10 +38,12 @@ python3 scripts/vault/search.py "<the question or its key terms>" -k 20
 1. **Use `-k 20`.** The right note is in the top 5 for about 81% of questions (75% when the question is a paraphrase) and in the top 20 for about 93% of paraphrases, so the note you need is often below the first few results.
 2. **Search a second time before concluding the vault lacks something**, with a phrasing that uses the field's own terms (the method's name, the estimator, the author). Only after both searches may a gap go into the Gaps section.
 3. **Narrow when useful**: `--topic "<Topic>"` limits the search to one topic folder and `--type <role>` to one role. Raw sources are never searched.
-4. **Find earlier answers**: `python3 scripts/vault/search.py "<the question>" --type qa -k 20` lists saved answers on the subject. Link them in `related_questions`. If one already answers this question, tell the user and write a new note only for what it does not cover.
-5. **Read the top notes**, then follow `depends_on` and `used_by` from them, read the folder's `_Index.md` for neighbouring notes, and follow the wikilinks that bear on the question.
-6. **Trace to raw sources**: use each note's `source_location` to verify claims against the original PDF or file.
-7. **Mind each note's status** (shown in the search results). When a note you rely on is `disputed`, give both sides and cite the note in its `disputed_by` as well. For a `superseded` note, answer from the note in its `superseded_by`.
+4. **Read the synthesis first when there is one**: a result under `Synthesis/` gives the overall picture of a concept across sources and links each source's notes, so open it before the individual notes and cite both.
+
+5. **Find earlier answers**: `python3 scripts/vault/search.py "<the question>" --type qa -k 20` lists saved answers on the subject. Link them in `related_questions`. If one already answers this question, tell the user and write a new note only for what it does not cover.
+6. **Read the top notes**, then follow `depends_on` and `used_by` from them, read the folder's `_Index.md` for neighbouring notes, and follow the wikilinks that bear on the question.
+7. **Trace to raw sources**: use each note's `source_location` to verify claims against the original PDF or file.
+8. **Mind each note's status** (shown in the search results). When a note you rely on is `disputed`, give both sides and cite the note in its `disputed_by` as well. For a `superseded` note, answer from the note in its `superseded_by`.
 
 Collect:
 - All relevant notes (paths and key content)

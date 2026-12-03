@@ -40,6 +40,7 @@ used_by:
   - "[[Blake 2015 - OLS vs IV Spend Elasticities and the Endogeneity Gap]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
   - "[[Observational vs Experimental Methods in Advertising]]"
+  - "[[Instrumental Variables - Synthesis]]"
 ---
 
 # Instrumental Variables
@@ -113,3 +114,4 @@ With heterogeneous effects, IV estimates the causal effect on **compliers** — 
 - [[GMM Estimation and Instruments for Price Endogeneity]] — IV/GMM for price endogeneity in demand estimation
 - [[Synthetic Control]] — the primary alternative identification strategy for single-treated-unit panel settings where IV instruments are unavailable and parallel trends is implausible
 - [[Generalized Random Forests - Local Moment Equations]] — instrumental forests for heterogeneous IV effects
+- [[Instrumental Variables - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Q - Optimizing Media Spend on CLV with Delayed Feedback]]"
   - "[[From ITT to Treatment-on-the-Treated in Ad Experiments]]"
+  - "[[Instrumental Variables - Synthesis]]"
 aliases:
   - IV causal inference
   - instrumental variable
@@ -158,3 +159,4 @@ The Bayesian IV approach is closely related to the 2SLS estimator: the CACE equa
 - [[Sensitivity Analysis in Observational Studies]] — alternative when IV is unavailable
 - [[Frequentist Causal Estimation]] — 2SLS as the frequentist counterpart; doubly-robust estimators for IV settings
 - [[Metalearners for CATE]] — CACE is a LATE; CATE metalearners generalize beyond the complier subgroup
+- [[Instrumental Variables - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

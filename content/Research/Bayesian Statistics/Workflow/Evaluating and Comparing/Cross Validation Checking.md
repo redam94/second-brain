@@ -35,6 +35,7 @@ used_by:
   - "[[Bergmeir 2018 - Lag-Embedded K-Fold CV vs h-Block CV]]"
   - "[[Bergmeir Hyndman Koo 2018 - CV for Time Series - Overview]]"
   - "[[Out-of-Sample Validation for Time-Series Models]]"
+  - "[[Model Selection and Overfitting - Synthesis]]"
 aliases:
   - "LOO-CV"
   - "LOO-PIT"
@@ -164,3 +165,4 @@ status: grounded
 - [[Breiman 2001 - Critique of Data Models - Goodness of Fit, Multiplicity and Predictive Accuracy]] — predictive accuracy over goodness-of-fit tests
 - [[Bergmeir 2018 - Theorem 1 Validity of K-Fold CV for Autoregressive Models]] — dependent-data analogue of LOO-CV
 - [[Model Validation and Interpretability - Overview]] — forward-in-time validation and when shuffled CV fails
+- [[Model Selection and Overfitting - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

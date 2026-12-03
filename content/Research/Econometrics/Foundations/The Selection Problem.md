@@ -49,6 +49,7 @@ used_by:
   - "[[Table 2 Fallacy]]"
   - "[[Within-Between Persons Causal Inference]]"
   - "[[Within-Between Persons Distinction - Overview]]"
+  - "[[Potential Outcomes Framework - Synthesis]]"
 aliases: []
 ---
 
@@ -97,3 +98,4 @@ $$
 - [[Synthetic Control Extensions]] — penalized and matrix completion methods that address selection when pre-treatment fit is imperfect
 - [[Xu 2016 - Overview]] — GSC as a general solution to the selection problem under time-varying confounding
 - [[Synthetic Control Inference and Diagnostics]] — permutation inference for the synthetic control estimator that addresses selection
+- [[Potential Outcomes Framework - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

@@ -69,6 +69,7 @@ used_by:
   - "[[Table 2 Fallacy]]"
   - "[[Within-Between Persons Causal Inference]]"
   - "[[Within-Between Persons Distinction - Overview]]"
+  - "[[Potential Outcomes Framework - Synthesis]]"
 aliases:
   - Rubin causal model
   - potential outcomes
@@ -163,3 +164,4 @@ A/B testing and randomized controlled trials are the gold standard for causal in
 - [[Conformal Inference for Counterfactuals and ITEs]] — distribution-free intervals for counterfactuals
 - [[Degtiar 2023 - Populations, Estimands and External Validity Bias]] — target-population estimands
 - [[Imai 2010 - Potential Outcomes Mediation Effects and Sequential Ignorability]] — mediation estimands
+- [[Potential Outcomes Framework - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

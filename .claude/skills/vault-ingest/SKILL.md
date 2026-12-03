@@ -673,6 +673,7 @@ python3 scripts/vault/search.py "<the question or its key terms>" -k 20
 - Before concluding the vault lacks something, search again with a second phrasing that uses the field's own terms (the method's name, the estimator, the author).
 - `--topic "<Topic>"` limits the search to one topic folder; `--type <role>` to one role (for example `--type overview` or `--type qa`). Raw sources are never searched.
 - Each result shows the note's path, the first sentence of its summary and its status.
+- When a result is under `Synthesis/`, open it first: it gives the overall picture of the concept across sources and links each source's notes.
 
 ## Step 3: Read and expand
 

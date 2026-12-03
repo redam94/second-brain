@@ -44,6 +44,7 @@ used_by:
   - "[[Simmons 2011 - Ambiguity, Motivated Reasoning and the Cost of False Positives]]"
   - "[[Multiple Comparisons - Bayesian Perspective]]"
   - "[[Pre-registration and Open Science - Overview]]"
+  - "[[Researcher Degrees of Freedom - Synthesis]]"
 ---
 
 # The Garden of Forking Paths
@@ -101,6 +102,7 @@ Conditional on the observed data, each analytic choice seems like the *only* rea
 - [[Chan Perry 2017 - Five Plausible MMMs (Model Selection and Model Uncertainty)]] — dozens of choices behind any single MMM
 - [[Model Validation and Interpretability - Overview]] — how forking paths show up when validating predictive-analytics products
 - [[Dehghani 2021 - Stateful Benchmarks and Adaptive Overfitting]] — adaptive overfitting to benchmarks
+- [[Researcher Degrees of Freedom - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ
 
 ## Source-Verified Detail (coverage audit 2026-10-13)
 

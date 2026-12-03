@@ -13,6 +13,7 @@ Agents write most of the notes. This file is the schema they follow. `scripts/va
 |---|---|---|
 | `Research/<Topic>/...` | Knowledge notes, with an `_Index.md` in every folder | Source of truth |
 | `Research/**/raw/` | Original sources (PDFs, clipped markdown) | Immutable: never edit or delete |
+| `Synthesis/` | One note per concept several sources cover, `<Concept> - Synthesis.md`: what the sources jointly say | Written by `vault-synthesize`. States nothing the notes under `Research/` do not say |
 | `Questions-and-Answers/` | Saved answers, `Q - <summary>.md` | Written by `vault-qa` |
 | `Notes/` | The owner's own thinking; daily notes in `Notes/Daily/` | Agents write here only when asked. Not published |
 | `Inbox/` | Captures nobody has processed yet | Processed by `vault-inbox`. Not published |
@@ -58,6 +59,7 @@ last_reviewed: 2026-02-14            # optional: the owner's last review
 
 - **`doc_type` is the kind of source**, never the note's role: `textbook`, `paper`, `tutorial`, `article`, `reference`, `concept-note` (no single raw source) or `synthesis` (written across several sources). Index notes carry no `doc_type`.
 - **The role is the `type/*` tag**: `index`, `overview`, `concept`, `theorem`, `definition`, `example`, `proof`, `method`, `algorithm`, `application`, `tutorial`, `reference`, `synthesis`, `qa`, `note`, `learning-path`.
+- **A synthesis note** (under `Synthesis/`) has no `source`. It carries `doc_type: synthesis`, the tag `type/synthesis`, `concept` (the vault's main note on the idea) and `sources` (the overview note of every source it draws on).
 - **`depends_on` is authoritative and strict:** list only what a reader must know first. It drives the learning paths, the review queue and the prerequisites shown on the site. `used_by` must include every note that depends on this one and may also list looser downstream uses. An overview note never lists its own chapter notes in `depends_on`: that creates a cycle.
 
 ### Status
@@ -121,7 +123,7 @@ Run the tests with `python3 -m pytest scripts/vault/tests -q`.
 
 ## Workflows
 
-**Answering a question.** Run `search.py` with `-k 20`, open the top notes, follow `depends_on` and the folder `_Index.md` for context, and cite the notes used. Search is lexical: on the benchmark in `_meta/retrieval-eval/` it puts the right note in the top 5 for 81% of questions and in the top 20 for 93% of paraphrased ones, so try a second phrasing in the field's own terms before saying the vault lacks something. Save answers worth keeping with `vault-qa`.
+**Answering a question.** Run `search.py` with `-k 20`, open the top notes (a `Synthesis/` note first when one covers the concept: it gives the overall picture and links the sources), follow `depends_on` and the folder `_Index.md` for context, and cite the notes used. Search is lexical: on the benchmark in `_meta/retrieval-eval/` it puts the right note in the top 5 for 81% of questions and in the top 20 for 93% of paraphrased ones, so try a second phrasing in the field's own terms before saying the vault lacks something. Save answers worth keeping with `vault-qa`.
 
 **Ingesting a source** (`vault-ingest` has the detail):
 

@@ -9,7 +9,8 @@ export const sharedPageComponents: SharedLayout = {
     Component.SiteNav({
       links: [
         { label: "Research", href: "Research/_Index", section: "Research/" },
-        { label: "Questions and answers", href: "Questions-and-Answers/_Index", section: "Questions-and-Answers/" },
+        { label: "Synthesis", href: "Synthesis/_Index", section: "Synthesis/" },
+        { label: "Q&A", href: "Questions-and-Answers/_Index", section: "Questions-and-Answers/" },
         { label: "3D graph", href: "static/graph3d/", reload: true },
         { label: "Matthew Reda", href: "https://redam94.github.io/", external: true, wideOnly: true },
       ],

@@ -28,6 +28,7 @@ used_by:
   - "[[User-Level Ad Experiments - Overview]]"
   - "[[Predicted Ghost Ads and Ghost Bids Mechanics]]"
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
+  - "[[Instrumental Variables - Synthesis]]"
 ---
 
 # Local Average Treatment Effects
@@ -81,3 +82,4 @@ You can't identify individual compliers, but you can describe them statistically
 - [[Potential Outcomes Framework]] — LATE is defined in terms of $Y_{1i}$, $Y_{0i}$ for complier subgroup
 - [[Metalearners for CATE]] — ML approach to conditional ATE estimation; LATE targets a specific subgroup (compliers) rather than the full conditional average
 - [[From ITT to Treatment-on-the-Treated in Ad Experiments]] — a worked one-sided-noncompliance case where LATE equals ATT
+- [[Instrumental Variables - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

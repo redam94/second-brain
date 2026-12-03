@@ -24,6 +24,7 @@ used_by:
   - "[[Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices]]"
   - "[[Chipman 2010 - Sum-of-Trees Model and Regularization Prior]]"
   - "[[Izmailov 2021 - Priors, Prior Predictive and Cold Posteriors]]"
+  - "[[Posterior Predictive Checking - Synthesis]]"
 aliases:
   - "Prior predictive check"
   - "Prior predictive simulation"
@@ -202,3 +203,4 @@ The mechanics — which variables to fix and which to simulate, in which order �
 - [[Joint Priors and Covariance Matrices]] — the fix for the dimension effect
 - [[Choosing and Building Models]] — the 2020 paper's treatment of prior predictive checking
 - [[Bronk Ramsey 2009 - MCMC Outputs Diagnostics and Agreement Indices]] — span priors and agreement indices
+- [[Posterior Predictive Checking - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

@@ -23,10 +23,10 @@ Run every command from the vault root.
 
 - No new facts. Every statement comes from a note in the vault and links that note. Nothing from general knowledge. When a raw source says something relevant that none of its notes record, report an ingest gap and leave it out.
 - Copy figures exactly as the cited note gives them. `ground.py` cannot check a synthesis, because the note has no raw source of its own.
-- Name it exactly: file `Research/<Topic>/<Concept> - Synthesis.md`, title `<Concept> - Synthesis`, tag `type/synthesis`, `doc_type: synthesis`, where `<Concept>` is the concept note's title. `synthesis_candidates.py` recognises coverage by that title and tag, so any other name leaves the concept on the candidate list.
+- Name it exactly: file `Synthesis/<Concept> - Synthesis.md`, title `<Concept> - Synthesis`, tag `type/synthesis`, `doc_type: synthesis`, where `<Concept>` is the concept note's title. `synthesis_candidates.py` recognises coverage by that title and tag, so any other name leaves the concept on the candidate list.
 - One synthesis per concept. When one exists, extend it; do not write a second.
 - Do not give the synthesis the bare concept name as an alias: it collides with the concept note, and a colliding alias makes links ambiguous.
-- Link only into `Research/` and `Questions-and-Answers/`. `Notes/` is not published, so a link into it is dead on the site.
+- Link only into `Research/`, `Synthesis/` and `Questions-and-Answers/`. `Notes/` is not published, so a link into it is dead on the site.
 - Never overwrite either side of a disagreement, and do not pick a winner unless a note in the vault does.
 - Never edit `content/`, `public/` or anything under a `raw/` folder.
 
@@ -38,8 +38,8 @@ Run every command from the vault root.
 
 3. **Read** every listed note in full, and the overview note of each note's source (`python3 scripts/vault/registry.py check "<source id>"` prints its `overview` path; the id is in the JSON). For each source record what it claims about the concept, under which assumptions and in which setting, and in which note. Separate the sources that treat the concept in depth from those that only mention it; mentions are not evidence. With fewer than three in-depth sources, stop and tell the owner.
 
-4. **Write** `Research/<Topic>/<Concept> - Synthesis.md` from `Templates/Synthesis.md`, in the topic folder of the concept note. Keep the template's headings.
-   - Frontmatter: `title`; tags `source/ingested`, the concept note's `topic/<domain>`, `type/synthesis`, `doc/synthesis`; `doc_type: synthesis`; `sources` (the overview note of each in-depth source, or its main note when it has no overview); `date_ingested` (today); `depends_on`; `used_by: []`; `aliases: []`. No `source` field.
+4. **Write** `Synthesis/<Concept> - Synthesis.md` from `Templates/Synthesis.md`. All synthesis notes live in the top-level `Synthesis/` folder, whatever topic the concept belongs to, because the concepts worth synthesising cut across topics. Keep the template's headings.
+   - Frontmatter: `title`; tags `source/ingested`, a `topic/<domain>` tag for every topic the concept spans, `type/synthesis`, `doc/synthesis`; `doc_type: synthesis`; `concept` (a link to the vault's main note on the idea); `sources` (the overview note of each in-depth source, or its main note when it has no overview); `date_ingested` (today); `depends_on`; `used_by: []`; `aliases: []`. No `source` field.
    - `depends_on` lists the concept notes the synthesis draws on, as strict prerequisites. Overview notes belong in `sources`, not here.
    - `> [!summary]`: what the sources jointly establish, in two or three sentences.
    - `## Where the sources agree`: each shared claim once, linked to every note that makes it. Link a theorem or definition by block, `[[Note#^block-id]]`.
@@ -59,7 +59,7 @@ Run every command from the vault root.
 7. **Check, index and log.**
 
    ```bash
-   python3 scripts/vault/lint.py "Research/<Topic>/<Concept> - Synthesis.md"
+   python3 scripts/vault/lint.py "Synthesis/<Concept> - Synthesis.md"
    python3 scripts/vault/lint.py --changed
    python3 scripts/vault/indexes.py fix
    python3 scripts/vault/learning_paths.py build

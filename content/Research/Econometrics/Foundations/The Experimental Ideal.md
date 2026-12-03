@@ -49,6 +49,7 @@ used_by:
   - "[[Survival Analysis]]"
   - "[[Garden of Forking Paths]]"
   - "[[Researcher Degrees of Freedom]]"
+  - "[[Potential Outcomes Framework - Synthesis]]"
 aliases: []
 status: grounded
 ---
@@ -113,3 +114,4 @@ $$
 - [[Dillon et al - Unobserved Confounding and Quasi-Experimental Remedies]] — confidently wrong DML under unobserved confounding motivates randomization
 - [[Allcott 2015 - Model of External Validity and Site Selection Bias]] — internal validity is not external validity
 - [[Pearl 2014 - Selection Diagrams and Definition of Transportability]] — formal conditions for carrying experimental results elsewhere
+- [[Potential Outcomes Framework - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

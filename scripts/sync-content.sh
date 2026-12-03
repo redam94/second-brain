@@ -9,7 +9,7 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 CONTENT_DIR="$REPO_ROOT/content"
 
 # Folders to sync from the vault
-VAULT_FOLDERS=("Research" "Questions-and-Answers")
+VAULT_FOLDERS=("Research" "Synthesis" "Questions-and-Answers")
 
 # Clean existing synced content (but keep index.md)
 for folder in "${VAULT_FOLDERS[@]}"; do

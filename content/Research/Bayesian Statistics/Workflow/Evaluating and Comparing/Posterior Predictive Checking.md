@@ -27,6 +27,7 @@ used_by:
   - "[[Posterior Predictive Checking - Stochastic Learning in Dogs]]"
   - "[[Predictive Model Checking and Comparison - Clinical Trial]]"
   - "[[Model Selection Using Predictive Performance]]"
+  - "[[Posterior Predictive Checking - Synthesis]]"
 aliases:
   - "PPC"
   - "Posterior predictive check"
@@ -267,3 +268,4 @@ aliases:
 - [[Simulation-Based Calibration - Overview]] — SBC checks the computation; posterior predictive checks test the model against data — complementary halves of model criticism
 - [[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]] — residual ACF over posterior draws as a misspecification check
 - [[Value of Information Concept Note - Showing Uncertainty and Choosing a Display]] — displaying posterior uncertainty
+- [[Posterior Predictive Checking - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

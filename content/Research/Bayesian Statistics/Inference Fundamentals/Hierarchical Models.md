@@ -92,6 +92,7 @@ used_by:
   - "[[Gelman Loken 2013 - Three Reactions and the Bayesian Reading of Bem's 53 Percent]]"
   - "[[Gelman Loken 2013 - Way Forward - Preregistration, Replication and Analyzing All Comparisons]]"
   - "[[Multiple Comparisons - Bayesian Perspective]]"
+  - "[[Hierarchical Models - Synthesis]]"
 ---
 
 # Hierarchical Models
@@ -225,3 +226,4 @@ Hierarchical models appear naturally in causal inference:
 - [[Wiecki 2013 - HDDM Hierarchical Drift-Diffusion Model - Overview]] — hierarchical drift diffusion
 - [[Margossian 2022 - Population Two-Compartment Model]] — population pharmacokinetics
 - [[Concept - Closed-Population Capture-Recapture and Otis Models]] — heterogeneous detection as random effects
+- [[Hierarchical Models - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ

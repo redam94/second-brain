@@ -93,6 +93,24 @@ class SynthesisSectionTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("Synthesis/Pooling - Synthesis.md", out)
 
+    def test_landing_lists_synthesis_notes_before_the_analyses(self):
+        landing = ("# Home\n\n## Selected Analyses\n\ntext\n\n## Knowledge Base\n\n"
+                   "| Domain | Core Topics |\n|---|---|\n| x | y |\n")
+        root = self.vault({"content/index.md": landing})
+        self.assertEqual(run("indexes.py", root, "landing")[0], 0)
+        text = (root / "content/index.md").read_text()
+        self.assertEqual(common.get_generated_block(text, "synthesis"), (
+            "## Synthesis\n\nWhat the sources jointly say about one idea: where they agree, where they disagree "
+            "and what stays open.\n\n- [[Synthesis/Pooling - Synthesis|Pooling]] — What the sources jointly say "
+            "about partial pooling."))
+        self.assertLess(text.index("vault:synthesis:start"), text.index("## Selected Analyses"))
+        self.assertIn("## Selected Analyses\n\ntext\n", text)
+        run("indexes.py", root, "landing")
+        self.assertEqual((root / "content/index.md").read_text(), text)
+        (root / "Synthesis/Pooling - Synthesis.md").unlink()
+        run("indexes.py", root, "landing")
+        self.assertNotIn("vault:synthesis", (root / "content/index.md").read_text())
+
 
 if __name__ == "__main__":
     unittest.main()

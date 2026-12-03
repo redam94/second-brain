@@ -38,6 +38,7 @@ used_by:
   - "[[Cross Validation Checking]]"
   - "[[Model Selection Using Predictive Performance]]"
   - "[[Model Selection and Exploratory Analysis]]"
+  - "[[Model Selection and Overfitting - Synthesis]]"
 ---
 
 # Overfitting and Information Criteria
@@ -108,3 +109,4 @@ WAIC is the most general: it uses the full posterior, makes no Gaussian approxim
 - [[Riley 2020 - Shrinkage and Optimism Criteria for Overfitting]] — optimism and shrinkage as the frequentist counterpart of effective-parameter penalties
 - [[Bayesian Media Mix Modeling - Overview]] — BIC on a nonlinear MMM picks the best regression model, not the best causal one
 - [[Abadi 2016 - MNIST and CIFAR-10 Experiments]] — small train/test gap under DP training
+- [[Model Selection and Overfitting - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ
