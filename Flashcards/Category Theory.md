@@ -29,13 +29,13 @@ Give the definition: Definition 2.1.1: Adjunction (Hom-Set Form) (from [[Adjoint
 >
 > [[Adjoint Functors#^adjunction-def]]
 
-State the theorem: Theorem: Adjoints Are Unique Up to Isomorphism (BCT, Ch. 2.2) (from [[Adjoint Functors]])
+State the theorem: Adjoints Are Unique Up to Isomorphism (BCT, Ch. 2.2) (from [[Adjoint Functors]])
 ?
 > If $F \dashv G$ and $F \dashv G'$, then $G \cong G'$ (natural isomorphism). Similarly, if $F \dashv G$ and $F' \dashv G$, then $F \cong F'$.
 >
 > [[Adjoint Functors#^adj-unique]]
 
-Give the definition: Definition: Initial and Terminal Objects (from [[Adjunctions via Initial Objects]])
+Give the definition: Initial and Terminal Objects (from [[Adjunctions via Initial Objects]])
 ?
 > In a category $\mathcal{A}$:
 > - An **initial object** $\varnothing$ satisfies: for every $A$, there is exactly one map $\varnothing \to A$.
@@ -45,7 +45,7 @@ Give the definition: Definition: Initial and Terminal Objects (from [[Adjunction
 >
 > [[Adjunctions via Initial Objects#^init-term-def]]
 
-Give the definition: Definition: Comma Category (from [[Adjunctions via Initial Objects]])
+Give the definition: Comma Category (from [[Adjunctions via Initial Objects]])
 ?
 > For functors $F: \mathcal{A} \to \mathcal{C}$ and $G: \mathcal{B} \to \mathcal{C}$, the **comma category** $(F \downarrow G)$ has:
 > - **Objects**: triples $(A, B, f)$ where $A \in \mathcal{A}$, $B \in \mathcal{B}$, $f: FA \to GB$ in $\mathcal{C}$
@@ -57,7 +57,7 @@ Give the definition: Definition: Comma Category (from [[Adjunctions via Initial 
 >
 > [[Adjunctions via Initial Objects#^comma-def]]
 
-State the theorem: Theorem: Adjunction ↔ Initial Objects in Comma Categories (BCT, Ch. 2.3) (from [[Adjunctions via Initial Objects]])
+State the theorem: Adjunction ↔ Initial Objects in Comma Categories (BCT, Ch. 2.3) (from [[Adjunctions via Initial Objects]])
 ?
 > The following are equivalent:
 > 1. $F \dashv G$ (adjunction with unit $\eta$)
@@ -70,7 +70,7 @@ State the theorem: Theorem: Adjunction ↔ Initial Objects in Comma Categories (
 >
 > [[Adjunctions via Initial Objects#^adj-initial-thm]]
 
-State the theorem: Theorem: Limits as Terminal Objects (BCT, Ch. 2.3) (from [[Adjunctions via Initial Objects]])
+State the theorem: Limits as Terminal Objects (BCT, Ch. 2.3) (from [[Adjunctions via Initial Objects]])
 ?
 > The limit of a diagram $D: \mathcal{I} \to \mathcal{A}$ is the **terminal object** of the category of **cones** over $D$, written $\mathrm{Cone}(D)$.
 >
@@ -80,7 +80,7 @@ State the theorem: Theorem: Limits as Terminal Objects (BCT, Ch. 2.3) (from [[Ad
 >
 > [[Adjunctions via Initial Objects#^limits-terminal]]
 
-Give the definition: Definition: Unit and Counit of an Adjunction (from [[Units and Counits]])
+Give the definition: Unit and Counit of an Adjunction (from [[Units and Counits]])
 ?
 > For an adjunction $F \dashv G$ with bijection $\overline{(-)}$:
 >
@@ -89,7 +89,7 @@ Give the definition: Definition: Unit and Counit of an Adjunction (from [[Units 
 >
 > [[Units and Counits#^unit-counit-def]]
 
-State the theorem: Theorem: Triangle Identities (BCT, Ch. 2.2) (from [[Units and Counits]])
+State the theorem: Triangle Identities (BCT, Ch. 2.2) (from [[Units and Counits]])
 ?
 > The unit $\eta$ and counit $\varepsilon$ of an adjunction $F \dashv G$ satisfy:
 > 1. $(G\varepsilon) \circ (\eta G) = 1_G$, i.e., for each $B$: $G\varepsilon_B \circ \eta_{GB} = 1_{GB}$
@@ -113,19 +113,19 @@ Give the definition: Definition 1.1.1: Category (from [[Categories]])
 >
 > [[Categories#^cat-def]]
 
-Give the definition: Definition: Isomorphism (from [[Categories]])
+Give the definition: Isomorphism (from [[Categories]])
 ?
 > A map $f: A \to B$ is an **isomorphism** if there exists $g: B \to A$ such that $g \circ f = 1_A$ and $f \circ g = 1_B$. We write $A \cong B$ and call $A$ and $B$ **isomorphic**.
 >
 > [[Categories#^iso-def]]
 
-Give the definition: Definition: Opposite Category (from [[Categories]])
+Give the definition: Opposite Category (from [[Categories]])
 ?
 > The **opposite** (or **dual**) category $\mathcal{A}^{\mathrm{op}}$ has the same objects as $\mathcal{A}$, with $\mathcal{A}^{\mathrm{op}}(A,B) = \mathcal{A}(B,A)$ and composition reversed. A map in $\mathcal{A}^{\mathrm{op}}$ from $A$ to $B$ is a map $B \to A$ in $\mathcal{A}$.
 >
 > [[Categories#^opposite-def]]
 
-Give the definition: Definition: Size Distinctions (BCT, Ch. 3.1–3.2) (from [[Categories]])
+Give the definition: Size Distinctions (BCT, Ch. 3.1–3.2) (from [[Categories]])
 ?
 > - A category is **small** if $\mathrm{ob}(\mathcal{A})$ is a set (not a proper class) and each $\mathcal{A}(A,B)$ is a set.
 > - A category is **locally small** if each hom-collection $\mathcal{A}(A,B)$ is a set (but $\mathrm{ob}(\mathcal{A})$ may be a proper class).
@@ -144,7 +144,7 @@ Give the definition: Definition 1.3.18: Functor Category (from [[Functor Categor
 >
 > [[Functor Categories#^functor-cat-def]]
 
-Give the definition: Definition: Presheaf and Presheaf Category (from [[Functor Categories]])
+Give the definition: Presheaf and Presheaf Category (from [[Functor Categories]])
 ?
 > A **presheaf** on a category $\mathcal{A}$ is a functor $X: \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$. The **presheaf category** (or **category of presheaves**) on $\mathcal{A}$ is:
 > $$
@@ -165,7 +165,7 @@ Give the definition: Definition 1.2.1: Functor (from [[Functors]])
 >
 > [[Functors#^functor-def]]
 
-Give the definition: Definition: Contravariant Functor (from [[Functors]])
+Give the definition: Contravariant Functor (from [[Functors]])
 ?
 > A **contravariant functor** from $\mathcal{A}$ to $\mathcal{B}$ is a (covariant) functor $\mathcal{A}^{\mathrm{op}} \to \mathcal{B}$. It sends $f: A \to A'$ to $Ff: FA' \to FA$ (arrow reversed).
 >
@@ -180,7 +180,7 @@ Give the definition: Definition 1.2.15: Full, Faithful, Fully Faithful (from [[F
 >
 > [[Functors#^full-faithful-def]]
 
-Give the definition: Definition: Equivalence of Categories (from [[Functors]])
+Give the definition: Equivalence of Categories (from [[Functors]])
 ?
 > A functor $F: \mathcal{A} \to \mathcal{B}$ is an **equivalence of categories** if there exists $G: \mathcal{B} \to \mathcal{A}$ such that $GF \cong 1_\mathcal{A}$ and $FG \cong 1_\mathcal{B}$ (natural isomorphisms). Write $\mathcal{A} \simeq \mathcal{B}$.
 >
@@ -188,7 +188,7 @@ Give the definition: Definition: Equivalence of Categories (from [[Functors]])
 >
 > [[Functors#^equivalence-def]]
 
-Give the definition: Definition: Diagonal Functor (from [[Functors]])
+Give the definition: Diagonal Functor (from [[Functors]])
 ?
 > For categories $\mathcal{A}$ and $\mathcal{I}$, the **diagonal functor** $\Delta: \mathcal{A} \to [\mathcal{I}, \mathcal{A}]$ sends each $A \in \mathcal{A}$ to the constant functor at $A$ (mapping every object of $\mathcal{I}$ to $A$ and every map to $1_A$). Used to define cones and limits.
 >
@@ -208,19 +208,19 @@ Give the definition: Definition 1.3.1: Natural Transformation (from [[Natural Tr
 >
 > [[Natural Transformations#^nat-trans-def]]
 
-Give the definition: Definition: Natural Isomorphism (from [[Natural Transformations]])
+Give the definition: Natural Isomorphism (from [[Natural Transformations]])
 ?
 > A natural transformation $\alpha: F \Rightarrow G$ is a **natural isomorphism** if every component $\alpha_A$ is an isomorphism in $\mathcal{B}$. We write $F \cong G$.
 >
 > [[Natural Transformations#^nat-iso-def]]
 
-Give the definition: Definition: Vertical Composition (from [[Natural Transformations]])
+Give the definition: Vertical Composition (from [[Natural Transformations]])
 ?
 > If $\alpha: F \Rightarrow G$ and $\beta: G \Rightarrow H$ are natural transformations $\mathcal{A} \to \mathcal{B}$, their **vertical composite** $\beta \circ \alpha: F \Rightarrow H$ has components $(\beta \circ \alpha)_A = \beta_A \circ \alpha_A$.
 >
 > [[Natural Transformations#^vert-comp-def]]
 
-Give the definition: Definition: Horizontal Composition (Whiskering) (from [[Natural Transformations]])
+Give the definition: Horizontal Composition (Whiskering) (from [[Natural Transformations]])
 ?
 > If $\alpha: F \Rightarrow G: \mathcal{A} \to \mathcal{B}$ and $\beta: H \Rightarrow K: \mathcal{B} \to \mathcal{C}$, the **horizontal composite** $\beta * \alpha: HF \Rightarrow KG: \mathcal{A} \to \mathcal{C}$ has components $(\beta * \alpha)_A = \beta_{GA} \circ H\alpha_A = K\alpha_A \circ \beta_{FA}$.
 >
@@ -240,13 +240,13 @@ Give the definition: Definition 5.2.1: Colimit (from [[Colimits]])
 >
 > [[Colimits#^colimit-def]]
 
-Give the definition: Definition: Coproduct (from [[Colimits]])
+Give the definition: Coproduct (from [[Colimits]])
 ?
 > A **coproduct** of $A, B \in \mathcal{A}$ is an object $A \sqcup B$ with maps $i_1: A \to A \sqcup B$ and $i_2: B \to A \sqcup B$ (the **coprojections** or **injections**) such that for any $C$ and $f: A \to C$, $g: B \to C$, there is a unique $[f,g]: A \sqcup B \to C$ with $[f,g] \circ i_1 = f$ and $[f,g] \circ i_2 = g$.
 >
 > [[Colimits#^coproduct-def]]
 
-Give the definition: Definition: Coequalizer (from [[Colimits]])
+Give the definition: Coequalizer (from [[Colimits]])
 ?
 > A **coequalizer** of $s, t: X \rightrightarrows Y$ is an object $Q$ with a map $q: Y \to Q$ such that $q \circ s = q \circ t$, universal with this property.
 >
@@ -262,7 +262,7 @@ Give the definition: Definition 5.2.17: Epimorphism (from [[Colimits]])
 >
 > [[Colimits#^epic-def]]
 
-Give the definition: Definition: Cocomplete Category (from [[Colimits]])
+Give the definition: Cocomplete Category (from [[Colimits]])
 ?
 > A category is **cocomplete** if it has all small colimits.
 >
@@ -328,7 +328,7 @@ Give the definition: Definition 5.1.20: Limit (from [[General Limits]])
 >
 > [[General Limits#^limit-def]]
 
-Give the definition: Definition: Complete Category (from [[General Limits]])
+Give the definition: Complete Category (from [[General Limits]])
 ?
 > A category $\mathcal{A}$ is **complete** if it has all small limits (i.e., limits of all diagrams $D: \mathcal{I} \to \mathcal{A}$ with $\mathcal{I}$ small).
 >
@@ -408,7 +408,7 @@ State the theorem: Lemma 5.1.32: Monos and Pullback Squares (BCT, Ch. 5.1) (from
 >
 > [[Pullbacks#^mono-pullback]]
 
-Give the definition: Definition: Pushout (from [[Pullbacks]])
+Give the definition: Pushout (from [[Pullbacks]])
 ?
 > Dually, the **pushout** of $f: Z \to Y$ and $g: Z \to X$ is an object $Q$ with maps $i_1: X \to Q$ and $i_2: Y \to Q$ such that $i_1 \circ g = i_2 \circ f$, universal with this property.
 >
@@ -603,7 +603,7 @@ Give the definition: Definition 4.1.1: Representable Functor (from [[Representab
 >
 > [[Representable Functors#^representable-def]]
 
-Give the definition: Definition: Covariant Hom-Functor $H^A$ (from [[Representable Functors]])
+Give the definition: Covariant Hom-Functor $H^A$ (from [[Representable Functors]])
 ?
 > For $A \in \mathcal{A}$, the **covariant hom-functor** $H^A = \mathcal{A}(A,-): \mathcal{A} \to \mathbf{Set}$ sends:
 > - Object $B \mapsto \mathcal{A}(A,B)$
@@ -611,7 +611,7 @@ Give the definition: Definition: Covariant Hom-Functor $H^A$ (from [[Representab
 >
 > [[Representable Functors#^hom-covariant-def]]
 
-Give the definition: Definition: Contravariant Hom-Functor $H_A$ (from [[Representable Functors]])
+Give the definition: Contravariant Hom-Functor $H_A$ (from [[Representable Functors]])
 ?
 > For $A \in \mathcal{A}$, the **contravariant hom-functor** $H_A = \mathcal{A}(-,A): \mathcal{A}^{\mathrm{op}} \to \mathbf{Set}$ sends:
 > - Object $B \mapsto \mathcal{A}(B,A)$
@@ -619,7 +619,7 @@ Give the definition: Definition: Contravariant Hom-Functor $H_A$ (from [[Represe
 >
 > [[Representable Functors#^hom-contravariant-def]]
 
-Give the definition: Definition: Bifunctor Hom (from [[Representable Functors]])
+Give the definition: Bifunctor Hom (from [[Representable Functors]])
 ?
 > The **hom bifunctor** $\mathcal{A}(-,-): \mathcal{A}^{\mathrm{op}} \times \mathcal{A} \to \mathbf{Set}$ sends $(B,C) \mapsto \mathcal{A}(B,C)$ and $(f: B' \to B, g: C \to C') \mapsto (h \mapsto g \circ h \circ f)$.
 >
@@ -633,7 +633,7 @@ Give the definition: Definition 4.1.25: Generalized Element (from [[Representabl
 >
 > [[Representable Functors#^gen-element-def]]
 
-State the theorem: Theorem: Representations via Universal Elements (BCT, Ch. 4.3, Cor. 4.3.2) (from [[Representable Functors]])
+State the theorem: Representations via Universal Elements (BCT, Ch. 4.3, Cor. 4.3.2) (from [[Representable Functors]])
 ?
 > A representation of $F: \mathcal{A} \to \mathbf{Set}$ is equivalently a pair $(A, u)$ where $A \in \mathcal{A}$ and $u \in F(A)$ such that:
 >
@@ -643,7 +643,7 @@ State the theorem: Theorem: Representations via Universal Elements (BCT, Ch. 4.3
 >
 > [[Representable Functors#^universal-element-thm]]
 
-Give the definition: Definition: Yoneda Embedding (from [[Yoneda Embedding and Consequences]])
+Give the definition: Yoneda Embedding (from [[Yoneda Embedding and Consequences]])
 ?
 > For a locally small category $\mathcal{A}$, the **Yoneda embedding** is the functor
 > $$
@@ -719,7 +719,7 @@ State the theorem: Proposition 6.3.7: AFT for Preorders (BCT, Ch. 6.3) (from [[A
 >
 > [[Adjoint Functor Theorems#^aft-preorder]]
 
-Give the definition: Definition: Solution-Set Condition (from [[Adjoint Functor Theorems]])
+Give the definition: Solution-Set Condition (from [[Adjoint Functor Theorems]])
 ?
 > A functor $G: \mathcal{B} \to \mathcal{A}$ satisfies the **solution-set condition** if for each $A \in \mathcal{A}$, there is a **small** set $\mathcal{S}$ of maps $(A \to GB_s)_{s \in \mathcal{S}}$ such that every map $A \to GB$ factors as $A \to GB_s \to GB$ for some $s \in \mathcal{S}$.
 >
@@ -735,7 +735,7 @@ State the theorem: Theorem 6.3.10: General Adjoint Functor Theorem (BCT, Ch. 6.3
 >
 > [[Adjoint Functor Theorems#^gaft]]
 
-Give the definition: Definition: Well-Powered and Cogenerating Set (from [[Adjoint Functor Theorems]])
+Give the definition: Well-Powered and Cogenerating Set (from [[Adjoint Functor Theorems]])
 ?
 > - A category is **well-powered** if for each object $A$, the collection of subobjects of $A$ is a small set.
 > - A **cogenerating set** for $\mathcal{B}$ is a set $\{C_i\}_{i \in I}$ of objects such that for any $f \neq g: A \to B$, there exists $i$ and $h: B \to C_i$ with $h \circ f \neq h \circ g$.
@@ -769,7 +769,7 @@ Give the definition: Definition 6.3.15: Cartesian Closed Category (from [[Cartes
 >
 > [[Cartesian Closed Categories#^ccc-def]]
 
-Give the definition: Definition: Evaluation Map (from [[Cartesian Closed Categories]])
+Give the definition: Evaluation Map (from [[Cartesian Closed Categories]])
 ?
 > The **evaluation map** is the counit of the adjunction $- \times B \dashv (-)^B$:
 > $$

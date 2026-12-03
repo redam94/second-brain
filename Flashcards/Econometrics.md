@@ -1283,7 +1283,7 @@ State the theorem: Faster solvers: Newton / Levenberg-Marquardt and SQUAREM (fro
 >
 > [[The BLP Contraction Mapping#^accelerated]]
 
-Give the definition: Definition: Spearman's Rank Correlation (Population) (from [[Dependence Measures for Copulas]])
+Give the definition: Spearman's Rank Correlation (Population) (from [[Dependence Measures for Copulas]])
 ?
 > For a pair of random variables $(\eta_i, \eta_j)$ with marginal CDFs $F_i, F_j$ and copula $C_{ij}$:
 > $$
@@ -1300,7 +1300,7 @@ Give the definition: Definition: Spearman's Rank Correlation (Population) (from 
 >
 > [[Dependence Measures for Copulas#^def-spearman-rank]]
 
-Give the definition: Definition: Spearman's Rank Correlation (Sample) (from [[Dependence Measures for Copulas]])
+Give the definition: Spearman's Rank Correlation (Sample) (from [[Dependence Measures for Copulas]])
 ?
 > Based on estimated standardized residuals $\{\hat{\eta}_{it}, \hat{\eta}_{jt}\}_{t=1}^T$ with empirical CDFs $\hat{F}_i, \hat{F}_j$:
 > $$
@@ -1313,7 +1313,7 @@ Give the definition: Definition: Spearman's Rank Correlation (Sample) (from [[De
 >
 > [[Dependence Measures for Copulas#^def-spearman-sample]]
 
-Give the definition: Definition: Quantile Dependence (Population) (from [[Dependence Measures for Copulas]])
+Give the definition: Quantile Dependence (Population) (from [[Dependence Measures for Copulas]])
 ?
 > For a pair $(\eta_i, \eta_j)$ with copula $C_{ij}$, the quantile dependence at level $q$ is:
 >
@@ -1336,7 +1336,7 @@ Give the definition: Definition: Quantile Dependence (Population) (from [[Depend
 >
 > [[Dependence Measures for Copulas#^def-quantile-dependence]]
 
-Give the definition: Definition: Quantile Dependence (Sample) (from [[Dependence Measures for Copulas]])
+Give the definition: Quantile Dependence (Sample) (from [[Dependence Measures for Copulas]])
 ?
 > Based on estimated standardized residuals:
 >
@@ -1352,7 +1352,7 @@ Give the definition: Definition: Quantile Dependence (Sample) (from [[Dependence
 >
 > [[Dependence Measures for Copulas#^def-quantile-dependence-sample]]
 
-Give the definition: Definition: Asymmetry Measure (from [[Dependence Measures for Copulas]])
+Give the definition: Asymmetry Measure (from [[Dependence Measures for Copulas]])
 ?
 > The difference between upper and lower quantile dependence at symmetric quantile levels:
 > $$
@@ -1365,7 +1365,7 @@ Give the definition: Definition: Asymmetry Measure (from [[Dependence Measures f
 >
 > [[Dependence Measures for Copulas#^def-asymmetry-measure]]
 
-Give the definition: Definition: Assumption 1 (Distributional Smoothness) (from [[SMM Copula Asymptotic Theory]])
+Give the definition: Assumption 1 (Distributional Smoothness) (from [[SMM Copula Asymptotic Theory]])
 ?
 > *(i)* The distributions $\mathbf{F}_\eta$ and $\mathbf{F}_x$ are **continuous**.
 >
@@ -1375,7 +1375,7 @@ Give the definition: Definition: Assumption 1 (Distributional Smoothness) (from 
 >
 > [[SMM Copula Asymptotic Theory#^assumption-1]]
 
-Give the definition: Definition: Assumption 2 (Time Series Regularity) (from [[SMM Copula Asymptotic Theory]])
+Give the definition: Assumption 2 (Time Series Regularity) (from [[SMM Copula Asymptotic Theory]])
 ?
 > These conditions control the estimation error from the first-stage marginal models. Define:
 > - $\boldsymbol{\gamma}_{0t} = \boldsymbol{\sigma}_t^{-1}(\hat{\phi}) \dot{\boldsymbol{\mu}}_t(\hat{\phi})$ and $\boldsymbol{\gamma}_{1kt} = \boldsymbol{\sigma}_t^{-1}(\hat{\phi}) \dot{\boldsymbol{\sigma}}_{kt}(\hat{\phi})$
@@ -1398,7 +1398,7 @@ Give the definition: Definition: Assumption 2 (Time Series Regularity) (from [[S
 >
 > [[SMM Copula Asymptotic Theory#^assumption-2]]
 
-Give the definition: Definition: Assumption 3 (Identification and Compactness) (from [[SMM Copula Asymptotic Theory]])
+Give the definition: Assumption 3 (Identification and Compactness) (from [[SMM Copula Asymptotic Theory]])
 ?
 > *(i)* $\mathbf{g}_0(\boldsymbol{\theta}) \neq \mathbf{0}$ for $\boldsymbol{\theta} \neq \boldsymbol{\theta}_0$ (global identification)
 >
@@ -1412,7 +1412,7 @@ Give the definition: Definition: Assumption 3 (Identification and Compactness) (
 >
 > [[SMM Copula Asymptotic Theory#^assumption-3]]
 
-State the theorem: Theorem: Consistency of the SMM Copula Estimator (Oh & Patton, Proposition 1) (from [[SMM Copula Asymptotic Theory]])
+State the theorem: Consistency of the SMM Copula Estimator (Oh & Patton, Proposition 1) (from [[SMM Copula Asymptotic Theory]])
 ?
 > **Suppose that Assumptions 1, 2, and 3 hold.** Then:
 > $$
@@ -1430,7 +1430,7 @@ State the theorem: Theorem: Consistency of the SMM Copula Estimator (Oh & Patton
 >
 > [[SMM Copula Asymptotic Theory#^prop-1-consistency]]
 
-Give the definition: Definition: Assumption 4 (Differentiability and Approximate Minimization) (from [[SMM Copula Asymptotic Theory]])
+Give the definition: Assumption 4 (Differentiability and Approximate Minimization) (from [[SMM Copula Asymptotic Theory]])
 ?
 > *(i)* $\boldsymbol{\theta}_0$ is an **interior point** of $\Theta$
 >
@@ -1442,7 +1442,7 @@ Give the definition: Definition: Assumption 4 (Differentiability and Approximate
 >
 > [[SMM Copula Asymptotic Theory#^assumption-4]]
 
-State the theorem: Theorem: Asymptotic Normality of the SMM Copula Estimator (Oh & Patton, Proposition 2) (from [[SMM Copula Asymptotic Theory]])
+State the theorem: Asymptotic Normality of the SMM Copula Estimator (Oh & Patton, Proposition 2) (from [[SMM Copula Asymptotic Theory]])
 ?
 > **Suppose that Assumptions 1, 2, 3, and 4 hold.** Then the asymptotic distribution depends on the relative rate at which $T$ and $S$ diverge:
 >
@@ -1477,7 +1477,7 @@ State the theorem: Theorem: Asymptotic Normality of the SMM Copula Estimator (Oh
 >
 > [[SMM Copula Asymptotic Theory#^prop-2-normality]]
 
-State the theorem: Theorem: Consistent Estimation of the Asymptotic Covariance (Oh & Patton, Proposition 3) (from [[SMM Copula Asymptotic Theory]])
+State the theorem: Consistent Estimation of the Asymptotic Covariance (Oh & Patton, Proposition 3) (from [[SMM Copula Asymptotic Theory]])
 ?
 > **Suppose that all assumptions of Proposition 2 are satisfied**, and that:
 > - $\varepsilon_{T,S} \to 0$
@@ -1511,7 +1511,7 @@ State the theorem: Theorem: Consistent Estimation of the Asymptotic Covariance (
 >
 > [[SMM Copula Asymptotic Theory#^prop-3-variance]]
 
-State the theorem: Theorem: Over-Identifying Restrictions Test (Oh & Patton, Proposition 4) (from [[SMM Copula Specification Testing]])
+State the theorem: Over-Identifying Restrictions Test (Oh & Patton, Proposition 4) (from [[SMM Copula Specification Testing]])
 ?
 > **Suppose that all assumptions of Proposition 2 are satisfied** and that the number of moments $m$ is greater than the number of copula parameters $p$. Then the test statistic:
 > $$
@@ -1540,7 +1540,7 @@ State the theorem: Theorem: Over-Identifying Restrictions Test (Oh & Patton, Pro
 >
 > [[SMM Copula Specification Testing#^prop-4-j-test]]
 
-Give the definition: Definition: Data Generating Process (Oh & Patton DGP) (from [[SMM Estimator for Copulas]])
+Give the definition: Data Generating Process (Oh & Patton DGP) (from [[SMM Estimator for Copulas]])
 ?
 > $$
 > [Y_{1t}, \ldots, Y_{Nt}]' \equiv \mathbf{Y}_t = \boldsymbol{\mu}_t(\phi_0) + \boldsymbol{\sigma}_t(\phi_0) \boldsymbol{\eta}_t
@@ -1557,7 +1557,7 @@ Give the definition: Definition: Data Generating Process (Oh & Patton DGP) (from
 >
 > [[SMM Estimator for Copulas#^def-dgp]]
 
-Give the definition: Definition: SMM Estimator for Copulas (Oh & Patton, 2011) (from [[SMM Estimator for Copulas]])
+Give the definition: SMM Estimator for Copulas (Oh & Patton, 2011) (from [[SMM Estimator for Copulas]])
 ?
 > Let $\hat{\mathbf{m}}_T$ be the $(m \times 1)$ vector of sample dependence measures computed from the standardized residuals $\{\hat{\boldsymbol{\eta}}_t\}_{t=1}^T$.
 >
@@ -1581,7 +1581,7 @@ Give the definition: Definition: SMM Estimator for Copulas (Oh & Patton, 2011) (
 >
 > [[SMM Estimator for Copulas#^def-smm-copula]]
 
-Give the definition: Definition: Factor Copula (Oh & Patton, 2011) (from [[SMM Estimator for Copulas]])
+Give the definition: Factor Copula (Oh & Patton, 2011) (from [[SMM Estimator for Copulas]])
 ?
 > $$
 > X_i = Z + \varepsilon_i, \quad i = 1, 2, \ldots, N
@@ -1600,7 +1600,7 @@ Give the definition: Definition: Factor Copula (Oh & Patton, 2011) (from [[SMM E
 >
 > [[SMM Estimator for Copulas#^def-factor-copula]]
 
-Give the definition: Definition: Brock-Mirman (1972) Structural System (from [[Brock-Mirman Model - SMM Estimation Exercise]])
+Give the definition: Brock-Mirman (1972) Structural System (from [[Brock-Mirman Model - SMM Estimation Exercise]])
 ?
 > **Euler equation (consumption):**
 > $$
@@ -1634,7 +1634,7 @@ Give the definition: Definition: Brock-Mirman (1972) Structural System (from [[B
 >
 > [[Brock-Mirman Model - SMM Estimation Exercise#^def-bm-system]]
 
-State the theorem: Theorem: Brock-Mirman Policy Function (from [[Brock-Mirman Model - SMM Estimation Exercise]])
+State the theorem: Brock-Mirman Policy Function (from [[Brock-Mirman Model - SMM Estimation Exercise]])
 ?
 > The household's optimal savings decision has the closed-form solution:
 > $$
@@ -1690,7 +1690,7 @@ Give the definition: State process and augmented state (D&S §2, Eqs. 2.5–2.6)
 >
 > [[Duffie-Singleton Asset-Pricing Model#^def-state]]
 
-Give the definition: Definition: Semi-Nonparametric (SNP) Conditional Density (from [[Efficient Method of Moments]])
+Give the definition: Semi-Nonparametric (SNP) Conditional Density (from [[Efficient Method of Moments]])
 ?
 > The SNP model represents any conditional density as:
 > $$
@@ -1709,7 +1709,7 @@ Give the definition: Definition: Semi-Nonparametric (SNP) Conditional Density (f
 >
 > [[Efficient Method of Moments#^def-snp-density]]
 
-Give the definition: Definition: EMM Estimator (from [[Efficient Method of Moments]])
+Give the definition: EMM Estimator (from [[Efficient Method of Moments]])
 ?
 > 1. Estimate the SNP auxiliary model on the observed data:
 >    $$
@@ -1730,7 +1730,7 @@ Give the definition: Definition: EMM Estimator (from [[Efficient Method of Momen
 >
 > [[Efficient Method of Moments#^def-emm-estimator]]
 
-State the theorem: Theorem: Asymptotic Efficiency of EMM (from [[Efficient Method of Moments]])
+State the theorem: Asymptotic Efficiency of EMM (from [[Efficient Method of Moments]])
 ?
 > If the dimension $q$ of the SNP model increases with the sample size $T$ such that $q \to \infty$ as $T \to \infty$, then under weak conditions the quasi-ML estimate $\tilde{\lambda}_T$ is an efficient nonparametric estimate of the true density $h_0(y_t | z_t)$. Consequently:
 >
@@ -1794,7 +1794,7 @@ State the theorem: Lemma 2 (Uniform Weak Law of Large Numbers) (D&S §4.2, Eq. 4
 >
 > [[Geometric Ergodicity and Uniform LLN#^thm-lemma2]]
 
-Give the definition: Definition: Binding Function (from [[Indirect Inference]])
+Give the definition: Binding Function (from [[Indirect Inference]])
 ?
 > The **binding function** $b(\theta)$ links the structural parameters $\theta$ to the auxiliary parameters $\lambda$. It is defined as the solution to:
 > $$
@@ -1806,7 +1806,7 @@ Give the definition: Definition: Binding Function (from [[Indirect Inference]])
 >
 > [[Indirect Inference#^def-binding-function]]
 
-Give the definition: Definition: Simulated Binding Function (from [[Indirect Inference]])
+Give the definition: Simulated Binding Function (from [[Indirect Inference]])
 ?
 > Generate $R$ simulated paths $y_1^{(r)}(\theta), \ldots, y_T^{(r)}(\theta)$ from the structural model. For each path, estimate the auxiliary model parameters:
 > $$
@@ -1820,7 +1820,7 @@ Give the definition: Definition: Simulated Binding Function (from [[Indirect Inf
 >
 > [[Indirect Inference#^def-simulated-binding]]
 
-Give the definition: Definition: Minimum Distance Indirect Inference Estimator (from [[Indirect Inference]])
+Give the definition: Minimum Distance Indirect Inference Estimator (from [[Indirect Inference]])
 ?
 > The **minimum distance** indirect inference estimator is:
 > $$
@@ -1831,7 +1831,7 @@ Give the definition: Definition: Minimum Distance Indirect Inference Estimator (
 >
 > [[Indirect Inference#^def-md-estimator]]
 
-Give the definition: Definition: Score-Based Indirect Inference Estimator (from [[Indirect Inference]])
+Give the definition: Score-Based Indirect Inference Estimator (from [[Indirect Inference]])
 ?
 > The **score-based** formulation, suggested by Gallant and Tauchen (1996a), uses the moment conditions implied by the scores of the auxiliary model:
 > $$
@@ -1852,7 +1852,7 @@ Give the definition: Definition: Score-Based Indirect Inference Estimator (from 
 >
 > [[Indirect Inference#^def-score-estimator]]
 
-State the theorem: Theorem: Consistency and Asymptotic Normality of Indirect Inference (from [[Indirect Inference]])
+State the theorem: Consistency and Asymptotic Normality of Indirect Inference (from [[Indirect Inference]])
 ?
 > Both the minimum distance and score-based indirect inference estimators are **consistent** as $T \to \infty$ for any fixed $R \geq 1$, and **asymptotically normal**:
 > $$
@@ -1863,7 +1863,7 @@ State the theorem: Theorem: Consistency and Asymptotic Normality of Indirect Inf
 >
 > [[Indirect Inference#^thm-ii-normality]]
 
-State the theorem: Theorem: Optimal Weight Matrix for Minimum Distance (from [[Indirect Inference]])
+State the theorem: Optimal Weight Matrix for Minimum Distance (from [[Indirect Inference]])
 ?
 > For the minimum distance estimator $\hat{\theta}_{MD}^R$, the asymptotic optimal weight matrix is:
 > $$
@@ -1882,7 +1882,7 @@ State the theorem: Theorem: Optimal Weight Matrix for Minimum Distance (from [[I
 >
 > [[Indirect Inference#^thm-ii-optimal-weight]]
 
-State the theorem: Theorem: Optimal Weight Matrix for Score-Based Estimator (from [[Indirect Inference]])
+State the theorem: Optimal Weight Matrix for Score-Based Estimator (from [[Indirect Inference]])
 ?
 > For the score-based estimator $\hat{\theta}_{GT}^R$, the asymptotic optimal weight matrix is:
 > $$
@@ -1896,7 +1896,7 @@ State the theorem: Theorem: Optimal Weight Matrix for Score-Based Estimator (fro
 >
 > [[Indirect Inference#^thm-gt-optimal-weight]]
 
-Give the definition: Definition: Moment Function (from [[Method of Simulated Moments]])
+Give the definition: Moment Function (from [[Method of Simulated Moments]])
 ?
 > The $m$-dimensional moment function of the MSM is:
 > $$
@@ -1911,7 +1911,7 @@ Give the definition: Definition: Moment Function (from [[Method of Simulated Mom
 >
 > [[Method of Simulated Moments#^def-moment-function]]
 
-Give the definition: Definition: MSM Estimator (Conditional Moments) (from [[Method of Simulated Moments]])
+Give the definition: MSM Estimator (Conditional Moments) (from [[Method of Simulated Moments]])
 ?
 > Given $R$ simulation replications, the **natural unbiased estimator** of $\sigma(z_t; \theta)$ is:
 > $$
@@ -1927,7 +1927,7 @@ Give the definition: Definition: MSM Estimator (Conditional Moments) (from [[Met
 >
 > [[Method of Simulated Moments#^def-msm-estimator]]
 
-Give the definition: Definition: MSM Estimator (Unconditional Moments) (from [[Method of Simulated Moments]])
+Give the definition: MSM Estimator (Unconditional Moments) (from [[Method of Simulated Moments]])
 ?
 > For models estimated using unconditional moments via path simulations, the estimator uses the *mean* of $\hat{\sigma}_R(z_t; \theta)$ across $t$:
 > $$
@@ -1937,7 +1937,7 @@ Give the definition: Definition: MSM Estimator (Unconditional Moments) (from [[M
 >
 > [[Method of Simulated Moments#^def-msm-unconditional]]
 
-State the theorem: Theorem: Consistency of the MSM Estimator (McFadden, 1989) (from [[Method of Simulated Moments]])
+State the theorem: Consistency of the MSM Estimator (McFadden, 1989) (from [[Method of Simulated Moments]])
 ?
 > As the sample size $T \to \infty$, the MSM estimator $\hat{\theta}_{MSM}^R$ is **consistent for any fixed** $R \geq 1$:
 > $$
@@ -1948,7 +1948,7 @@ State the theorem: Theorem: Consistency of the MSM Estimator (McFadden, 1989) (f
 >
 > [[Method of Simulated Moments#^thm-msm-consistency]]
 
-State the theorem: Theorem: Asymptotic Distribution of the MSM Estimator (from [[Method of Simulated Moments]])
+State the theorem: Asymptotic Distribution of the MSM Estimator (from [[Method of Simulated Moments]])
 ?
 > Under standard regularity conditions, the MSM estimator is asymptotically normal:
 > $$
@@ -1969,7 +1969,7 @@ State the theorem: Theorem: Asymptotic Distribution of the MSM Estimator (from [
 >
 > [[Method of Simulated Moments#^thm-msm-normality]]
 
-State the theorem: Theorem: Optimal Weight Matrix for MSM (from [[Method of Simulated Moments]])
+State the theorem: Optimal Weight Matrix for MSM (from [[Method of Simulated Moments]])
 ?
 > The asymptotic optimal weight matrix that minimizes the asymptotic covariance is:
 > $$
@@ -1985,7 +1985,7 @@ State the theorem: Theorem: Optimal Weight Matrix for MSM (from [[Method of Simu
 >
 > [[Method of Simulated Moments#^thm-msm-optimal-weight]]
 
-Give the definition: Definition: Antithetic Variates (from [[Practical Issues in Simulation Estimation]])
+Give the definition: Antithetic Variates (from [[Practical Issues in Simulation Estimation]])
 ?
 > To estimate a quantity $\omega$ by simulations, construct **two negatively correlated estimates** $\hat{\omega}_1$ and $\hat{\omega}_2$ such that their average $\frac{1}{2}(\hat{\omega}_1 + \hat{\omega}_2)$ has lower variance than either individual estimate.
 >
@@ -1997,7 +1997,7 @@ Give the definition: Definition: Antithetic Variates (from [[Practical Issues in
 >
 > [[Practical Issues in Simulation Estimation#^def-antithetic-variates]]
 
-Give the definition: Definition: Control Variates (from [[Practical Issues in Simulation Estimation]])
+Give the definition: Control Variates (from [[Practical Issues in Simulation Estimation]])
 ?
 > The control variate technique uses two components for the final Monte Carlo estimate of a quantity $\omega$:
 > 1. The natural Monte Carlo estimate $\hat{\omega}^*$
@@ -2118,7 +2118,7 @@ Give the definition: Extended SME with $g^\beta$ (D&S §6, Eqs. 6.1–6.4) (from
 >
 > [[SME Extensions and Applications#^def-extended-sme]]
 
-Give the definition: Definition: Two-Step SMM Estimator (from [[SMM Weighting Matrix and Inference]])
+Give the definition: Two-Step SMM Estimator (from [[SMM Weighting Matrix and Inference]])
 ?
 > **Step 1.** Estimate with identity matrix:
 > $$
@@ -2146,7 +2146,7 @@ Give the definition: Definition: Two-Step SMM Estimator (from [[SMM Weighting Ma
 >
 > [[SMM Weighting Matrix and Inference#^def-two-step-smm]]
 
-Give the definition: Definition: Newey-West Weighting Matrix (from [[SMM Weighting Matrix and Inference]])
+Give the definition: Newey-West Weighting Matrix (from [[SMM Weighting Matrix and Inference]])
 ?
 > The asymptotically optimal weighting matrix in the presence of autocorrelation:
 > $$
@@ -2162,7 +2162,7 @@ Give the definition: Definition: Newey-West Weighting Matrix (from [[SMM Weighti
 >
 > [[SMM Weighting Matrix and Inference#^def-nw-estimator]]
 
-State the theorem: Theorem: SMM Parameter Variance-Covariance (from [[SMM Weighting Matrix and Inference]])
+State the theorem: SMM Parameter Variance-Covariance (from [[SMM Weighting Matrix and Inference]])
 ?
 > Define the $R \times K$ Jacobian matrix $d(\tilde{x}, x | \theta)$ of derivatives of the moment error vector with respect to each parameter:
 > $$
@@ -2231,7 +2231,7 @@ Give the definition: GMM as the analytic-moment special case (D&S §3, Eq. 3.2) 
 >
 > [[Simulated Moments Estimator Definition#^def-gmm-comparison]]
 
-Give the definition: Definition: Simulation-Based Estimator (from [[Simulation-Based Estimation - Overview]])
+Give the definition: Simulation-Based Estimator (from [[Simulation-Based Estimation - Overview]])
 ?
 > A **simulation-based estimator** replaces an analytically intractable quantity — such as a likelihood, moment condition, or score — with its Monte Carlo approximation computed from $R$ simulated paths $\{y_t^{(r)}(\theta)\}_{r=1}^{R}$ drawn from the model at parameter value $\theta$. The estimator is obtained by optimizing the simulated criterion function over $\theta \in \Theta$.
 >
@@ -2595,7 +2595,7 @@ Give the definition: Assumption 1: Functional Form (Xu 2017, p. 60) (from [[Gene
 >
 > [[Generalized Synthetic Control Method#^def-ife-model]]
 
-Give the definition: Definition: Average Treatment Effect on the Treated (ATT) (from [[Generalized Synthetic Control Method]])
+Give the definition: Average Treatment Effect on the Treated (ATT) (from [[Generalized Synthetic Control Method]])
 ?
 > The target estimand at time $t > T_0$ is:
 > $$
@@ -2614,7 +2614,7 @@ Give the definition: Assumption 2: Strict Exogeneity (Xu 2017, p. 61) (from [[Ge
 >
 > [[Generalized Synthetic Control Method#^def-strict-exogeneity]]
 
-Give the definition: Definition: GSC Estimation Procedure (Xu 2017, Section 3) (from [[Generalized Synthetic Control Method]])
+Give the definition: GSC Estimation Procedure (Xu 2017, Section 3) (from [[Generalized Synthetic Control Method]])
 ?
 > **Step 1**: Estimate the IFE model on **control group data only**:
 > $$
@@ -2708,7 +2708,7 @@ Give the definition: Algorithm 2: Parametric Bootstrap for ATT Variance (Xu 2017
 >
 > [[Generalized Synthetic Control Method#^def-bootstrap]]
 
-Give the definition: Definition: Linear Factor Model (Abadie et al. 2010, Eq. 10) (from [[Synthetic Control Bias Theory]])
+Give the definition: Linear Factor Model (Abadie et al. 2010, Eq. 10) (from [[Synthetic Control Bias Theory]])
 ?
 > The potential outcome without treatment for unit $j$ at time $t$ follows:
 > $$
@@ -2723,7 +2723,7 @@ Give the definition: Definition: Linear Factor Model (Abadie et al. 2010, Eq. 10
 >
 > [[Synthetic Control Bias Theory#^def-linear-factor-model]]
 
-State the theorem: Theorem: Bias Bound for Synthetic Controls (Abadie, Diamond, and Hainmueller 2010) (from [[Synthetic Control Bias Theory]])
+State the theorem: Bias Bound for Synthetic Controls (Abadie, Diamond, and Hainmueller 2010) (from [[Synthetic Control Bias Theory]])
 ?
 > Under the linear factor model, suppose a synthetic control with weights $W^* = (w_2^*, \ldots, w_{J+1}^*)'$ reproduces the characteristics of the treated unit:
 > $$
@@ -2738,7 +2738,7 @@ State the theorem: Theorem: Bias Bound for Synthetic Controls (Abadie, Diamond, 
 >
 > [[Synthetic Control Bias Theory#^thm-bias-bound]]
 
-State the theorem: Theorem: Sparsity of Synthetic Controls (Abadie 2021, Section 3.2) (from [[Synthetic Control Bias Theory]])
+State the theorem: Sparsity of Synthetic Controls (Abadie 2021, Section 3.2) (from [[Synthetic Control Bias Theory]])
 ?
 > When $\mathbf{X}_1$ falls outside the convex hull of the columns of $\mathbf{X}_0$, and the columns of $\mathbf{X}_0$ are in general quadratic position, the synthetic control is **unique** and **sparse** — with the number of nonzero weights bounded by $k$ (the number of predictors in $\mathbf{X}_1$).
 >
@@ -2746,7 +2746,7 @@ State the theorem: Theorem: Sparsity of Synthetic Controls (Abadie 2021, Section
 >
 > [[Synthetic Control Bias Theory#^thm-sparsity]]
 
-Give the definition: Definition: Cross-Validation for V Matrix Selection (from [[Synthetic Control Bias Theory]])
+Give the definition: Cross-Validation for V Matrix Selection (from [[Synthetic Control Bias Theory]])
 ?
 > Split the pre-intervention periods $t = 1, \ldots, T_0$ into a **training period** $t = 1, \ldots, t_0$ and a **validation period** $t = t_0+1, \ldots, T_0$ (with $t_0 = T_0/2$ as a default). Then:
 > 1. For each candidate $\mathbf{V}$, compute weights $\tilde{\mathbf{W}}(\mathbf{V})$ using training period data only
@@ -2759,7 +2759,7 @@ Give the definition: Definition: Cross-Validation for V Matrix Selection (from [
 >
 > [[Synthetic Control Bias Theory#^def-v-selection]]
 
-Give the definition: Definition: Penalized Synthetic Control Estimator (Abadie and L'Hour 2019, Eq. 13) (from [[Synthetic Control Extensions]])
+Give the definition: Penalized Synthetic Control Estimator (Abadie and L'Hour 2019, Eq. 13) (from [[Synthetic Control Extensions]])
 ?
 > With $I$ treated units ($j = 1, \ldots, I$) and $J$ untreated units ($j = I+1, \ldots, I+J$), the penalized synthetic control minimizes for each treated unit $i$:
 > $$
@@ -2775,13 +2775,13 @@ Give the definition: Definition: Penalized Synthetic Control Estimator (Abadie a
 >
 > [[Synthetic Control Extensions#^def-penalized-sc]]
 
-State the theorem: Theorem: Uniqueness and Sparsity (Abadie and L'Hour 2019) (from [[Synthetic Control Extensions]])
+State the theorem: Uniqueness and Sparsity (Abadie and L'Hour 2019) (from [[Synthetic Control Extensions]])
 ?
 > If $\lambda > 0$ and the columns of $\mathbf{X}_0$ are in general quadratic position, the minimizer of the penalized objective is **unique and sparse** — resolving the non-uniqueness problem that arises with multiple treated units in the canonical formulation.
 >
 > [[Synthetic Control Extensions#^thm-penalized-uniqueness]]
 
-Give the definition: Definition: Bias-Corrected Synthetic Control (Ben-Michael et al. 2020, Eq. 15–16) (from [[Synthetic Control Extensions]])
+Give the definition: Bias-Corrected Synthetic Control (Ben-Michael et al. 2020, Eq. 15–16) (from [[Synthetic Control Extensions]])
 ?
 > Let $\hat{\mu}_{0t}(\cdot)$ be a (parametric or nonparametric) regression of untreated outcomes $Y_{I+1,t}, \ldots, Y_{I+J,t}$ on predictor values for the untreated units. The bias-corrected estimator is:
 > $$
@@ -2792,7 +2792,7 @@ Give the definition: Definition: Bias-Corrected Synthetic Control (Ben-Michael e
 >
 > [[Synthetic Control Extensions#^def-bias-corrected-sc]]
 
-Give the definition: Definition: Elastic Net Synthetic Control (Doudchenko and Imbens 2016, Eq. 17–18) (from [[Synthetic Control Extensions]])
+Give the definition: Elastic Net Synthetic Control (Doudchenko and Imbens 2016, Eq. 17–18) (from [[Synthetic Control Extensions]])
 ?
 > Minimize over $(\alpha, w_2, \ldots, w_{J+1}) \in \mathbb{R}^{J+1}$:
 > $$
@@ -2806,7 +2806,7 @@ Give the definition: Definition: Elastic Net Synthetic Control (Doudchenko and I
 >
 > [[Synthetic Control Extensions#^def-elastic-net-sc]]
 
-Give the definition: Definition: Matrix Completion for Synthetic Control (Amjad et al. 2018; Athey et al. 2020) (from [[Synthetic Control Extensions]])
+Give the definition: Matrix Completion for Synthetic Control (Amjad et al. 2018; Athey et al. 2020) (from [[Synthetic Control Extensions]])
 ?
 > Model the matrix of untreated potential outcomes $\{Y_{jt}^N\}$ as generated by a **nonlinear factor structure**:
 > $$
@@ -2821,7 +2821,7 @@ Give the definition: Definition: Matrix Completion for Synthetic Control (Amjad 
 >
 > [[Synthetic Control Extensions#^def-matrix-completion-sc]]
 
-Give the definition: Definition: RMSPE (Root Mean Squared Prediction Error) (from [[Synthetic Control Inference and Diagnostics]])
+Give the definition: RMSPE (Root Mean Squared Prediction Error) (from [[Synthetic Control Inference and Diagnostics]])
 ?
 > For unit $j$ and time interval $[t_1, t_2]$:
 > $$
@@ -2831,7 +2831,7 @@ Give the definition: Definition: RMSPE (Root Mean Squared Prediction Error) (fro
 >
 > [[Synthetic Control Inference and Diagnostics#^def-rmspe]]
 
-Give the definition: Definition: RMSPE Ratio (Abadie 2021, Eq. 12) (from [[Synthetic Control Inference and Diagnostics]])
+Give the definition: RMSPE Ratio (Abadie 2021, Eq. 12) (from [[Synthetic Control Inference and Diagnostics]])
 ?
 > For unit $j$, the **RMSPE ratio** is:
 > $$
@@ -2841,7 +2841,7 @@ Give the definition: Definition: RMSPE Ratio (Abadie 2021, Eq. 12) (from [[Synth
 >
 > [[Synthetic Control Inference and Diagnostics#^def-rmspe-ratio]]
 
-State the theorem: Theorem: Permutation Inference for Synthetic Controls (Abadie, Diamond, and Hainmueller 2010) (from [[Synthetic Control Inference and Diagnostics]])
+State the theorem: Permutation Inference for Synthetic Controls (Abadie, Diamond, and Hainmueller 2010) (from [[Synthetic Control Inference and Diagnostics]])
 ?
 > **Procedure:**
 > 1. For each unit $j = 1, \ldots, J+1$ (treated unit + all donor units), estimate a synthetic control as if $j$ were the treated unit, using all other units as the donor pool
@@ -2856,7 +2856,7 @@ State the theorem: Theorem: Permutation Inference for Synthetic Controls (Abadie
 >
 > [[Synthetic Control Inference and Diagnostics#^thm-permutation-inference]]
 
-Give the definition: Definition: Backdating (Abadie 2021, Section 7) (from [[Synthetic Control Inference and Diagnostics]])
+Give the definition: Backdating (Abadie 2021, Section 7) (from [[Synthetic Control Inference and Diagnostics]])
 ?
 > **Backdating** artificially moves the intervention date backward in time. If the synthetic control is credible, applying it with the intervention backdated should produce **near-zero estimated effects** for the backdated periods (before the actual intervention).
 >
@@ -2864,7 +2864,7 @@ Give the definition: Definition: Backdating (Abadie 2021, Section 7) (from [[Syn
 >
 > [[Synthetic Control Inference and Diagnostics#^def-backdating]]
 
-Give the definition: Definition: Leave-One-Out Robustness (Abadie 2021, Section 7) (from [[Synthetic Control Inference and Diagnostics]])
+Give the definition: Leave-One-Out Robustness (Abadie 2021, Section 7) (from [[Synthetic Control Inference and Diagnostics]])
 ?
 > Reestimate the synthetic control repeatedly, each time excluding one of the units that contributes positively to the synthetic control (i.e., one of the units with $w_j > 0$).
 >
@@ -2874,7 +2874,7 @@ Give the definition: Definition: Leave-One-Out Robustness (Abadie 2021, Section 
 >
 > [[Synthetic Control Inference and Diagnostics#^def-leave-one-out]]
 
-Give the definition: Definition: No Anticipation Assumption (from [[Synthetic Control Requirements]])
+Give the definition: No Anticipation Assumption (from [[Synthetic Control Requirements]])
 ?
 > The potential outcomes $Y_{jt}^N$ and $Y_{jt}^I$ in the setting of subsection 3.1 are defined only in terms of the treatment status for unit $j$ at time $t$. This is the **stable unit treatment value assumption (SUTVA)** applied to time: the outcome is invariant to the history of treatment status and there are no anticipation effects.
 >
@@ -2882,7 +2882,7 @@ Give the definition: Definition: No Anticipation Assumption (from [[Synthetic Co
 >
 > [[Synthetic Control Requirements#^def-no-anticipation]]
 
-Give the definition: Definition: No Interference (SUTVA) (from [[Synthetic Control Requirements]])
+Give the definition: No Interference (SUTVA) (from [[Synthetic Control Requirements]])
 ?
 > Unit $j$'s outcome $Y_{jt}$ depends only on unit $j$'s own treatment status, not on the treatment status of other units:
 > $$
@@ -2990,7 +2990,7 @@ Give the definition: Graphical diagnostics (from [[Covariate Balance Diagnostics
 >
 > [[Covariate Balance Diagnostics#^def-graphical]]
 
-Give the definition: Definition: Standardised Mean Difference (SMD) (from [[Covariate Balance and Matching Diagnostics]])
+Give the definition: Standardised Mean Difference (SMD) (from [[Covariate Balance and Matching Diagnostics]])
 ?
 > For covariate $X_j$, the SMD in the matched sample is:
 > $$
@@ -3002,13 +3002,13 @@ Give the definition: Definition: Standardised Mean Difference (SMD) (from [[Cova
 >
 > [[Covariate Balance and Matching Diagnostics#^def-smd]]
 
-Give the definition: Definition: Love Plot (Austin 2009, named after Thomas Love) (from [[Covariate Balance and Matching Diagnostics]])
+Give the definition: Love Plot (Austin 2009, named after Thomas Love) (from [[Covariate Balance and Matching Diagnostics]])
 ?
 > A dot plot showing the absolute SMD for each covariate, with two points per covariate: one for the **original (unmatched)** sample and one for the **matched** sample. A vertical reference line at 0.1 marks the balance threshold.
 >
 > [[Covariate Balance and Matching Diagnostics#^def-love-plot]]
 
-Give the definition: Definition: Variance Ratio (Rubin 2001) (from [[Covariate Balance and Matching Diagnostics]])
+Give the definition: Variance Ratio (Rubin 2001) (from [[Covariate Balance and Matching Diagnostics]])
 ?
 > $$
 > \text{VR}_j = \frac{s^2_{j,T=1}}{s^2_{j,T=0}}
@@ -3026,13 +3026,13 @@ State the theorem: Rubin (2001) Balance Criteria (from [[Covariate Balance and M
 >
 > [[Covariate Balance and Matching Diagnostics#^thm-rubin-balance]]
 
-Give the definition: Definition: Nearest Neighbour Matching (from [[Matching Algorithms and Caliper]])
+Give the definition: Nearest Neighbour Matching (from [[Matching Algorithms and Caliper]])
 ?
 > For each treated unit $i$, find the control unit $j$ minimising $d(i, j)$. Process treated units in a fixed order (random or by PS value). Once a control is used, it may or may not be re-used (with or without replacement).
 >
 > [[Matching Algorithms and Caliper#^def-nn-matching]]
 
-Give the definition: Definition: Caliper Matching (Rosenbaum & Rubin 1985) (from [[Matching Algorithms and Caliper]])
+Give the definition: Caliper Matching (Rosenbaum & Rubin 1985) (from [[Matching Algorithms and Caliper]])
 ?
 > Nearest-neighbour matching with the additional constraint that a match is only accepted if the distance is within caliper $\delta$:
 > $$
@@ -3042,7 +3042,7 @@ Give the definition: Definition: Caliper Matching (Rosenbaum & Rubin 1985) (from
 >
 > [[Matching Algorithms and Caliper#^def-caliper-matching]]
 
-Give the definition: Definition: Caliper Width Rule (Rosenbaum & Rubin 1985; Austin 2011) (from [[Matching Algorithms and Caliper]])
+Give the definition: Caliper Width Rule (Rosenbaum & Rubin 1985; Austin 2011) (from [[Matching Algorithms and Caliper]])
 ?
 > Set the caliper in logit-PS units to:
 > $$
@@ -3055,7 +3055,7 @@ Give the definition: Definition: Caliper Width Rule (Rosenbaum & Rubin 1985; Aus
 >
 > [[Matching Algorithms and Caliper#^def-caliper-width]]
 
-Give the definition: Definition: Optimal Matching (Rosenbaum 1989) (from [[Matching Algorithms and Caliper]])
+Give the definition: Optimal Matching (Rosenbaum 1989) (from [[Matching Algorithms and Caliper]])
 ?
 > Form matched pairs to minimise the **total** matched distance across all pairs simultaneously:
 > $$
@@ -3065,7 +3065,7 @@ Give the definition: Definition: Optimal Matching (Rosenbaum 1989) (from [[Match
 >
 > [[Matching Algorithms and Caliper#^def-optimal-matching]]
 
-Give the definition: Definition: Full Matching (Rosenbaum 1991; Rubin 1991) (from [[Matching Algorithms and Caliper]])
+Give the definition: Full Matching (Rosenbaum 1991; Rubin 1991) (from [[Matching Algorithms and Caliper]])
 ?
 > Partition all units (treated and control) into **subclasses** such that each subclass contains at least one treated unit and at least one control unit, and the within-subclass PS variation is minimised. Optimal full matching minimises the within-subclass total distance.
 >
@@ -3073,7 +3073,7 @@ Give the definition: Definition: Full Matching (Rosenbaum 1991; Rubin 1991) (fro
 >
 > [[Matching Algorithms and Caliper#^def-full-matching]]
 
-Give the definition: Definition: Subclassification (Cochran 1968, extended by Rosenbaum & Rubin 1983) (from [[Matching Algorithms and Caliper]])
+Give the definition: Subclassification (Cochran 1968, extended by Rosenbaum & Rubin 1983) (from [[Matching Algorithms and Caliper]])
 ?
 > Divide the propensity score distribution into $K$ strata (typically $K=5$ quintiles). Within each stratum, compare mean outcomes between treatment and control. The overall ATT is a weighted average of within-stratum estimates.
 >
@@ -3128,7 +3128,7 @@ Give the definition: Subclassification, full matching, and weighting (from [[Mat
 >
 > [[Matching Methods and Distance Measures#^def-subclass-full-weight]]
 
-Give the definition: Definition: Propensity Score (Rosenbaum & Rubin 1983) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
+Give the definition: Propensity Score (Rosenbaum & Rubin 1983) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
 ?
 > The **propensity score** is the conditional probability of receiving treatment given pre-treatment covariates:
 > $$
@@ -3141,7 +3141,7 @@ Give the definition: Definition: Propensity Score (Rosenbaum & Rubin 1983) (from
 >
 > [[Propensity Score Matching - Balancing Theorem and Failure Modes#^def-propensity-score]]
 
-State the theorem: Theorem: Propensity Score Balancing (Rosenbaum & Rubin 1983, Theorem 1) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
+State the theorem: Propensity Score Balancing (Rosenbaum & Rubin 1983, Theorem 1) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
 ?
 > If treatment assignment is **strongly ignorable** given $X$:
 > $$
@@ -3155,7 +3155,7 @@ State the theorem: Theorem: Propensity Score Balancing (Rosenbaum & Rubin 1983, 
 >
 > [[Propensity Score Matching - Balancing Theorem and Failure Modes#^thm-balancing]]
 
-Give the definition: Definition: Strong Ignorability (Rosenbaum & Rubin 1983) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
+Give the definition: Strong Ignorability (Rosenbaum & Rubin 1983) (from [[Propensity Score Matching - Balancing Theorem and Failure Modes]])
 ?
 > Treatment assignment is **strongly ignorable** given $X$ if:
 > 1. **Unconfoundedness** (CIA): $\{Y(0), Y(1)\} \perp T \mid X$ — no unobserved confounders
@@ -3587,7 +3587,7 @@ State the theorem: Headline results of Arkhangelsky et al. (2021) (from [[Synthe
 >
 > [[Synthetic Difference-in-Differences - Overview#^thm-sdid-headline]]
 
-Give the definition: Definition: Local Gaussian prior ($\S$2.3, Eq. 4) (from [[Gaussian Local Prior Approximation]])
+Give the definition: Local Gaussian prior ($\S$2.3, Eq. 4) (from [[Gaussian Local Prior Approximation]])
 ?
 > $$
 > \mu \sim \mathcal{N}\!\left(\mu_0, \frac{\Lambda}{T}\right),
@@ -3598,7 +3598,7 @@ Give the definition: Definition: Local Gaussian prior ($\S$2.3, Eq. 4) (from [[G
 >
 > [[Gaussian Local Prior Approximation#^def-local-prior]]
 
-Give the definition: Definition: Plausibility-adjusted weighting matrix ($\S$2.3) (from [[Gaussian Local Prior Approximation]])
+Give the definition: Plausibility-adjusted weighting matrix ($\S$2.3) (from [[Gaussian Local Prior Approximation]])
 ?
 > $$
 > \widehat{A}_{T,\theta} = \widehat{\Omega}_T(\theta)^{-1} - \widehat{\Omega}_T(\theta)^{-1}\bigl[\Lambda^{-1} + \widehat{\Omega}_T(\theta)^{-1}\bigr]^{-1}\widehat{\Omega}_T(\theta)^{-1},
@@ -3671,7 +3671,7 @@ Give the definition: Baseline prior PGMM-g ($\S$3.1) (from [[Plausible GMM - Ins
 >
 > [[Plausible GMM - Institutions and GDP Application#^def-pgmm-g]]
 
-Give the definition: Definition: Moment function and target ($\S$2.1) (from [[Plausible Moment Restriction Model]])
+Give the definition: Moment function and target ($\S$2.1) (from [[Plausible Moment Restriction Model]])
 ?
 > The structural model implies $q \ge k$ moment equations for the $k$-dimensional parameter $\theta$:
 > $$
@@ -3685,14 +3685,14 @@ Give the definition: Definition: Moment function and target ($\S$2.1) (from [[Pl
 >
 > [[Plausible Moment Restriction Model#^def-moment-target]]
 
-Give the definition: Definition: Dogmatic vs. plausible prior ($\S$2.1) (from [[Plausible Moment Restriction Model]])
+Give the definition: Dogmatic vs. plausible prior ($\S$2.1) (from [[Plausible Moment Restriction Model]])
 ?
 > - **Classical / dogmatic GMM:** $\mu_*$ is treated as a known fixed vector, WLOG $\mu_* \equiv 0$. This is equivalent to a dogmatic prior that the moment equations hold exactly — i.e. the model is correctly specified.
 > - **Plausible GMM:** the researcher departs from the dogmatic belief by using a proper, non-degenerate prior $\pi(\mu)$ over $\mu_*$. Concentrating $\pi(\mu)$ near $0$ captures the belief that the restrictions are *likely* correct; the spread/shape away from $0$ captures beliefs about economically motivated deviations.
 >
 > [[Plausible Moment Restriction Model#^def-dogmatic-vs-plausible]]
 
-Give the definition: Definition: Roots and the support assumption ($\S$2.1) (from [[Plausible Moment Restriction Model]])
+Give the definition: Roots and the support assumption ($\S$2.1) (from [[Plausible Moment Restriction Model]])
 ?
 > Denote any root of $m(\theta) = \mu$ by $\theta(\mu)$. For the formal results, $\pi(\mu)$ is assumed to place strictly positive mass over a region $\Gamma$ such that a solution $\theta(\mu)$ exists for every $\mu \in \Gamma$.
 > - **Just-identified ($q = k$):** essentially trivially satisfied for any prior (Hall & Inoue 2003).
@@ -3700,7 +3700,7 @@ Give the definition: Definition: Roots and the support assumption ($\S$2.1) (fro
 >
 > [[Plausible Moment Restriction Model#^def-roots-support]]
 
-Give the definition: Definition: Continuous-updating GMM criterion ($\S$2.2, Eq. 1) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
+Give the definition: Continuous-updating GMM criterion ($\S$2.2, Eq. 1) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
 ?
 > Let $\widehat{m}(\theta) := \tfrac{1}{T}\sum_{t=1}^{T} g(Z_t, \theta)$ be the empirical moment. The criterion for $(\theta,\mu)$ is
 > $$
@@ -3718,7 +3718,7 @@ Give the definition: Definition: Continuous-updating GMM criterion ($\S$2.2, Eq.
 >
 > [[Quasi-Bayes for Plausible Moment Restrictions#^def-criterion]]
 
-Give the definition: Definition: Quasi-posterior ($\S$2.2, Eq. 2) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
+Give the definition: Quasi-posterior ($\S$2.2, Eq. 2) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
 ?
 > With joint prior $\pi(\theta,\mu) = \pi(\theta\mid\mu)\,\pi(\mu)$ and joint support $\Xi$, the **quasi-posterior** is
 > $$
@@ -3728,7 +3728,7 @@ Give the definition: Definition: Quasi-posterior ($\S$2.2, Eq. 2) (from [[Quasi-
 >
 > [[Quasi-Bayes for Plausible Moment Restrictions#^def-quasi-posterior]]
 
-Give the definition: Definition: Marginal quasi-posteriors ($\S$2.2) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
+Give the definition: Marginal quasi-posteriors ($\S$2.2) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
 ?
 > Integrate out the other parameter:
 > $$
@@ -3740,7 +3740,7 @@ Give the definition: Definition: Marginal quasi-posteriors ($\S$2.2) (from [[Qua
 >
 > [[Quasi-Bayes for Plausible Moment Restrictions#^def-marginals]]
 
-Give the definition: Definition: Optimal quasi-Bayes decision ($\S$2.2, Eq. 3) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
+Give the definition: Optimal quasi-Bayes decision ($\S$2.2, Eq. 3) (from [[Quasi-Bayes for Plausible Moment Restrictions]])
 ?
 > For a loss $\ell(\theta,\mu,d)$ and decision $d \in \mathcal{D}$, the optimal decision minimizes quasi-posterior expected risk:
 > $$

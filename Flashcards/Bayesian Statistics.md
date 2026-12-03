@@ -77,13 +77,13 @@ Give the definition: Rubin's Rules (from [[Bayesian Inverse Probability Weightin
 >
 > [[Bayesian Inverse Probability Weighting#^def-rubin-rules]]
 
-Give the definition: Definition: BART for Causal Inference (from [[Bayesian Outcome Models]])
+Give the definition: BART for Causal Inference (from [[Bayesian Outcome Models]])
 ?
 > BART places priors on the parameters of an ensemble of regression trees to control the depth and the degree of shrinkage of the mean function in terminal nodes. For causal inference, one specifies $\mu(z, x)$ as an S-learner (joint model) or fits a separate BART model for each treatment arm (T-learner).
 >
 > [[Bayesian Outcome Models#^def-bart]]
 
-Give the definition: Definition: Bayesian Causal Forest (BCF) (from [[Bayesian Outcome Models]])
+Give the definition: Bayesian Causal Forest (BCF) (from [[Bayesian Outcome Models]])
 ?
 > Hahn et al. (2020) proposed BCF: separate the outcome model as
 > $$
@@ -93,7 +93,7 @@ Give the definition: Definition: Bayesian Causal Forest (BCF) (from [[Bayesian O
 >
 > [[Bayesian Outcome Models#^def-bcf]]
 
-Give the definition: Definition: Full-Data Likelihood Factorization (from [[General Structure of Bayesian CI]])
+Give the definition: Full-Data Likelihood Factorization (from [[General Structure of Bayesian CI]])
 ?
 > The joint distribution of the full data (observed and missing) for each unit $i$ factorizes as:
 > $$
@@ -135,7 +135,7 @@ Give the definition: Contrast-based A-learning estimating equations (§5.2, Eqs.
 >
 > [[A-learning and Robustness#^def-g-estimation]]
 
-Give the definition: Definition: Potential outcomes for sequential treatments (Robins 1986; §2, Eq. 1) (from [[Dynamic Treatment Regimes Framework]])
+Give the definition: Potential outcomes for sequential treatments (Robins 1986; §2, Eq. 1) (from [[Dynamic Treatment Regimes Framework]])
 ?
 > The full set of potential outcomes is
 > $$
@@ -145,7 +145,7 @@ Give the definition: Definition: Potential outcomes for sequential treatments (R
 >
 > [[Dynamic Treatment Regimes Framework#^def-potential-outcomes]]
 
-Give the definition: Definition: Dynamic treatment regime and optimal regime (§2-3, Eqs. 3-4) (from [[Dynamic Treatment Regimes Framework]])
+Give the definition: Dynamic treatment regime and optimal regime (§2-3, Eqs. 3-4) (from [[Dynamic Treatment Regimes Framework]])
 ?
 > A **dynamic treatment regime** $d = (d_1, \dots, d_K)$ is a set of rules where rule $d_k(\bar s_k, \bar a_{k-1}) \in \Psi_k(\bar s_k, \bar a_{k-1})$ maps the realized history to a treatment. Writing $Y^{*}(d)$ for the potential outcome under regime $d$, the regime $d^{\text{opt}} \in \mathcal{D}$ is **optimal** if
 > $$
@@ -344,7 +344,7 @@ State the theorem: Theorem 4.1 — Node Contraction ≡ Edge Addition (from [[Ca
 >
 > [[Canonical Causal DAGs#^thm-rb-equivalence]]
 
-Give the definition: Definition: Individual Treatment Effect (ITE) (from [[Causal Estimands]])
+Give the definition: Individual Treatment Effect (ITE) (from [[Causal Estimands]])
 ?
 > For unit $i$, the individual treatment effect is:
 > $$
@@ -354,7 +354,7 @@ Give the definition: Definition: Individual Treatment Effect (ITE) (from [[Causa
 >
 > [[Causal Estimands#^def-ite]]
 
-Give the definition: Definition: Sample Average Treatment Effect (SATE) (from [[Causal Estimands]])
+Give the definition: Sample Average Treatment Effect (SATE) (from [[Causal Estimands]])
 ?
 > The average ITE over the observed sample of $N$ units:
 > $$
@@ -363,7 +363,7 @@ Give the definition: Definition: Sample Average Treatment Effect (SATE) (from [[
 >
 > [[Causal Estimands#^def-sate]]
 
-Give the definition: Definition: Conditional Average Treatment Effect (CATE) (from [[Causal Estimands]])
+Give the definition: Conditional Average Treatment Effect (CATE) (from [[Causal Estimands]])
 ?
 > The average treatment effect for all units with covariate value $X_i = x$:
 > $$
@@ -373,7 +373,7 @@ Give the definition: Definition: Conditional Average Treatment Effect (CATE) (fr
 >
 > [[Causal Estimands#^def-cate]]
 
-Give the definition: Definition: Population Average Treatment Effect (PATE) (from [[Causal Estimands]])
+Give the definition: Population Average Treatment Effect (PATE) (from [[Causal Estimands]])
 ?
 > Averaging the CATE (or ITE) over a target population $F(x; \theta_X)$:
 > $$
@@ -382,7 +382,7 @@ Give the definition: Definition: Population Average Treatment Effect (PATE) (fro
 >
 > [[Causal Estimands#^def-pate]]
 
-Give the definition: Definition: Mixed Average Treatment Effect (MATE) (from [[Causal Estimands]])
+Give the definition: Mixed Average Treatment Effect (MATE) (from [[Causal Estimands]])
 ?
 > Replace the population distribution $F(x; \theta_X)$ in the PATE with the *empirical distribution* $\hat{F}_X$ of covariates in the sample:
 > $$
@@ -392,7 +392,7 @@ Give the definition: Definition: Mixed Average Treatment Effect (MATE) (from [[C
 >
 > [[Causal Estimands#^def-mate]]
 
-Give the definition: Definition: Principal Causal Effects (from [[Causal Estimands]])
+Give the definition: Principal Causal Effects (from [[Causal Estimands]])
 ?
 > For compliance stratum $U_i \in \{\text{co, at, nt, df}\}$ (compliers, always-takers, never-takers, defiers), the stratum-specific effect is:
 > $$
@@ -449,7 +449,7 @@ State the theorem: ATE Minimization (Robustness) (from [[Do-Calculus in Summary 
 >
 > [[Do-Calculus in Summary Causal DAGs#^thm-ate-minimization]]
 
-Give the definition: Definition: IPW Estimator (from [[Frequentist Causal Estimation]])
+Give the definition: IPW Estimator (from [[Frequentist Causal Estimation]])
 ?
 > $$
 > \hat{\tau}^{\text{IPW}} = N^{-1} \sum_{i=1}^{N} \left[ \frac{Z_i Y_i}{e(X_i)} - \frac{(1-Z_i)Y_i}{1 - e(X_i)} \right]
@@ -457,7 +457,7 @@ Give the definition: Definition: IPW Estimator (from [[Frequentist Causal Estima
 >
 > [[Frequentist Causal Estimation#^def-ipw]]
 
-Give the definition: Definition: Doubly-Robust (DR) Estimator (from [[Frequentist Causal Estimation]])
+Give the definition: Doubly-Robust (DR) Estimator (from [[Frequentist Causal Estimation]])
 ?
 > $$
 > \hat{\tau}^{\text{DR}} = \hat{\tau}^{\text{reg}} + N^{-1} \sum_{i=1}^{N} \left[ \frac{Z_i R_i}{e(X_i)} - \frac{(1-Z_i) R_i}{1 - e(X_i)} \right]
@@ -466,7 +466,7 @@ Give the definition: Definition: Doubly-Robust (DR) Estimator (from [[Frequentis
 >
 > [[Frequentist Causal Estimation#^def-dr]]
 
-State the theorem: Theorem: Double Robustness (from [[Frequentist Causal Estimation]])
+State the theorem: Double Robustness (from [[Frequentist Causal Estimation]])
 ?
 > $\hat{\tau}^{\text{DR}}$ is consistent for $\tau^P$ if *either*:
 > - the propensity score model $e(x)$ is correctly specified, **or**
@@ -603,13 +603,13 @@ State the theorem: Theorem 4.2 — Soundness and Completeness of s-Separation (f
 >
 > [[s-Separation in Summary DAGs#^thm-s-sep-soundness-completeness]]
 
-Give the definition: Definition: Cause (from [[Causal Model - Cause Precondition Effect]])
+Give the definition: Cause (from [[Causal Model - Cause Precondition Effect]])
 ?
 > An event or factor that **directly** triggers an effect. Without the cause, the effect cannot occur. In the FRAM analogy, this corresponds to the Input aspect.
 >
 > [[Causal Model - Cause Precondition Effect#^def-cause]]
 
-Give the definition: Definition: Precondition (from [[Causal Model - Cause Precondition Effect]])
+Give the definition: Precondition (from [[Causal Model - Cause Precondition Effect]])
 ?
 > An event or factor that is **not** the direct cause, but whose presence is **necessary** for the effect to occur. If the cause occurs without the precondition, the effect does not happen.
 >
@@ -617,7 +617,7 @@ Give the definition: Definition: Precondition (from [[Causal Model - Cause Preco
 >
 > [[Causal Model - Cause Precondition Effect#^def-precondition]]
 
-Give the definition: Definition: Effect (from [[Causal Model - Cause Precondition Effect]])
+Give the definition: Effect (from [[Causal Model - Cause Precondition Effect]])
 ?
 > The outcome or consequence that results when both a cause and its required preconditions are present.
 >
@@ -642,7 +642,7 @@ State the theorem: Finding: Programming Structure is the Critical Factor (from [
 >
 > [[Code Prompt Aspects Analysis#^finding-structure-critical]]
 
-Give the definition: Definition: Node Entropy in a BN (from [[Entropy-Based BN Evaluation]])
+Give the definition: Node Entropy in a BN (from [[Entropy-Based BN Evaluation]])
 ?
 > For a discrete random variable $X_i$ with marginal probability distribution $P(x_i)$, the **entropy** is:
 >
@@ -674,7 +674,7 @@ Give the definition: Counterfactual Reasoning (TimeTravel formulation) (from [[L
 >
 > [[LLM Causal Reasoning Tasks#^def-counterfactual-reasoning]]
 
-Give the definition: Definition: Compliance Types (Principal Strata) (from [[Instrumental Variables and Principal Stratification]])
+Give the definition: Compliance Types (Principal Strata) (from [[Instrumental Variables and Principal Stratification]])
 ?
 > | Type | $W_i(1)$ | $W_i(0)$ | Description |
 > |------|---------|---------|-------------|
@@ -696,7 +696,7 @@ Give the definition: Assumption: IV Validity (Angrist, Imbens & Rubin 1996) (fro
 >
 > [[Instrumental Variables and Principal Stratification#^def-iv-assumptions]]
 
-Give the definition: Definition: Complier Average Causal Effect (CACE) (from [[Instrumental Variables and Principal Stratification]])
+Give the definition: Complier Average Causal Effect (CACE) (from [[Instrumental Variables and Principal Stratification]])
 ?
 > The average treatment effect for **compliers** only:
 > $$
@@ -710,13 +710,13 @@ Give the definition: Definition: Complier Average Causal Effect (CACE) (from [[I
 >
 > [[Instrumental Variables and Principal Stratification#^def-cace]]
 
-State the theorem: Theorem: Cornfield Inequality (from [[Sensitivity Analysis in Observational Studies]])
+State the theorem: Cornfield Inequality (from [[Sensitivity Analysis in Observational Studies]])
 ?
 > If a hidden confounder $U$ could explain away the observed association between treatment $Z$ and outcome $Y$, the association between $U$ and $Z$, and between $U$ and $Y$, must both be *at least as large as* the observed association between $Z$ and $Y$.
 >
 > [[Sensitivity Analysis in Observational Studies#^thm-cornfield]]
 
-Give the definition: Definition: E-Value (from [[Sensitivity Analysis in Observational Studies]])
+Give the definition: E-Value (from [[Sensitivity Analysis in Observational Studies]])
 ?
 > The **E-value** is the minimum strength of association (on the risk ratio scale) that an unmeasured confounder $U$ would need to have with *both* the treatment $Z$ and outcome $Y$ — above and beyond measured covariates — to fully explain away the observed treatment-outcome association.
 >
@@ -724,7 +724,7 @@ Give the definition: Definition: E-Value (from [[Sensitivity Analysis in Observa
 >
 > [[Sensitivity Analysis in Observational Studies#^def-e-value]]
 
-Give the definition: Definition: Copula-Based Sensitivity Analysis (from [[Sensitivity Analysis in Observational Studies]])
+Give the definition: Copula-Based Sensitivity Analysis (from [[Sensitivity Analysis in Observational Studies]])
 ?
 > Franks et al. (2020) used a **copula** to connect the two identifiable marginal distributions of outcomes:
 > - $\Pr(Y(z) \mid Z=1, X)$ — identifiable from treated units
@@ -744,7 +744,7 @@ Give the definition: Assumption 7.2 — Sequential Ignorability (from [[Time-Var
 >
 > [[Time-Varying Treatments and G-computation#^def-sequential-ignorability]]
 
-State the theorem: Theorem: G-Formula (Robins 1986) (from [[Time-Varying Treatments and G-computation]])
+State the theorem: G-Formula (Robins 1986) (from [[Time-Varying Treatments and G-computation]])
 ?
 > Under sequential ignorability, the marginal mean potential outcome for treatment sequence $\bar{z}_T$ is identified from observed data as:
 > $$
@@ -753,7 +753,7 @@ State the theorem: Theorem: G-Formula (Robins 1986) (from [[Time-Varying Treatme
 >
 > [[Time-Varying Treatments and G-computation#^thm-g-formula]]
 
-Give the definition: Definition: BSTS State-Space Form (from [[Bayesian Structural Time-Series Model]])
+Give the definition: BSTS State-Space Form (from [[Bayesian Structural Time-Series Model]])
 ?
 > The model is defined by:
 >
@@ -778,7 +778,7 @@ Give the definition: Definition: BSTS State-Space Form (from [[Bayesian Structur
 >
 > [[Bayesian Structural Time-Series Model#^def-bsts]]
 
-Give the definition: Definition: Pointwise Causal Impact (from [[Counterfactual Impact Estimation]])
+Give the definition: Pointwise Causal Impact (from [[Counterfactual Impact Estimation]])
 ?
 > For each posterior draw $\tau$ and each post-intervention time point $t = n+1, \ldots, m$:
 >
@@ -792,7 +792,7 @@ Give the definition: Definition: Pointwise Causal Impact (from [[Counterfactual 
 >
 > [[Counterfactual Impact Estimation#^def-pointwise-impact]]
 
-Give the definition: Definition: Cumulative Causal Impact (from [[Counterfactual Impact Estimation]])
+Give the definition: Cumulative Causal Impact (from [[Counterfactual Impact Estimation]])
 ?
 > The cumulative effect of the intervention from $t = n+1$ through $t$:
 >
@@ -806,7 +806,7 @@ Give the definition: Definition: Cumulative Causal Impact (from [[Counterfactual
 >
 > [[Counterfactual Impact Estimation#^def-cumulative-impact]]
 
-Give the definition: Definition: Running Average Causal Impact (from [[Counterfactual Impact Estimation]])
+Give the definition: Running Average Causal Impact (from [[Counterfactual Impact Estimation]])
 ?
 > The average causal effect per time period from $t = n+1$ through $t$:
 >
@@ -820,7 +820,7 @@ Give the definition: Definition: Running Average Causal Impact (from [[Counterfa
 >
 > [[Counterfactual Impact Estimation#^def-running-average]]
 
-Give the definition: Definition: Local Linear Trend (from [[Local Linear Trend and Seasonality]])
+Give the definition: Local Linear Trend (from [[Local Linear Trend and Seasonality]])
 ?
 > The level $\mu_t$ and slope $\delta_t$ evolve as:
 >
@@ -838,7 +838,7 @@ Give the definition: Definition: Local Linear Trend (from [[Local Linear Trend a
 >
 > [[Local Linear Trend and Seasonality#^def-local-linear-trend]]
 
-Give the definition: Definition: Seasonal State Component (from [[Local Linear Trend and Seasonality]])
+Give the definition: Seasonal State Component (from [[Local Linear Trend and Seasonality]])
 ?
 > For $S$ seasons, the seasonal effect $\gamma_t$ evolves as:
 >
@@ -852,7 +852,7 @@ Give the definition: Definition: Seasonal State Component (from [[Local Linear T
 >
 > [[Local Linear Trend and Seasonality#^def-seasonality]]
 
-Give the definition: Definition: Spike-and-Slab Prior (from [[Spike-and-Slab Prior for Covariate Selection]])
+Give the definition: Spike-and-Slab Prior (from [[Spike-and-Slab Prior for Covariate Selection]])
 ?
 > Let $\varrho = (\varrho_1, \ldots, \varrho_J)$ be binary inclusion indicators, where $\varrho_j = 1$ if $\beta_j \neq 0$ and $\varrho_j = 0$ otherwise. The full prior factorizes as:
 >
@@ -878,7 +878,7 @@ Give the definition: Definition: Spike-and-Slab Prior (from [[Spike-and-Slab Pri
 >
 > [[Spike-and-Slab Prior for Covariate Selection#^def-spike-slab]]
 
-Give the definition: Definition: Probabilistic state-space model (Särkkä Def. 4.1) (from [[Linear-Gaussian State-Space Models]])
+Give the definition: Probabilistic state-space model (Särkkä Def. 4.1) (from [[Linear-Gaussian State-Space Models]])
 ?
 > A probabilistic state-space model (a.k.a. non-linear filtering model) is a sequence of conditional distributions
 > $$
@@ -892,7 +892,7 @@ Give the definition: Definition: Probabilistic state-space model (Särkkä Def. 
 >
 > [[Linear-Gaussian State-Space Models#^def-ssm]]
 
-Give the definition: Definition: Linear-Gaussian state-space model (Särkkä §4.3, Eq. 4.17–4.18) (from [[Linear-Gaussian State-Space Models]])
+Give the definition: Linear-Gaussian state-space model (Särkkä §4.3, Eq. 4.17–4.18) (from [[Linear-Gaussian State-Space Models]])
 ?
 > The linear-Gaussian (linear filtering) model is
 > $$
@@ -916,7 +916,7 @@ Give the definition: Definition: Linear-Gaussian state-space model (Särkkä §4
 >
 > [[Linear-Gaussian State-Space Models#^def-lg]]
 
-State the theorem: Theorem: Prediction-error decomposition (Särkkä Thm. 12.1, Eq. 12.5) (from [[Marginal Likelihood via the Kalman Filter]])
+State the theorem: Prediction-error decomposition (Särkkä Thm. 12.1, Eq. 12.5) (from [[Marginal Likelihood via the Kalman Filter]])
 ?
 > The marginal likelihood factors into one-step predictive densities:
 > $$
@@ -930,7 +930,7 @@ State the theorem: Theorem: Prediction-error decomposition (Särkkä Thm. 12.1, 
 >
 > [[Marginal Likelihood via the Kalman Filter#^thm-ped]]
 
-State the theorem: Theorem: Energy function for the linear-Gaussian model (Särkkä Thm. 12.3, Eq. 12.38) (from [[Marginal Likelihood via the Kalman Filter]])
+State the theorem: Energy function for the linear-Gaussian model (Särkkä Thm. 12.3, Eq. 12.38) (from [[Marginal Likelihood via the Kalman Filter]])
 ?
 > Define the **energy function** (unnormalized negative log-posterior) $\varphi_T(\boldsymbol\theta) = -\log p(\mathbf{y}_{1:T}\mid\boldsymbol\theta) - \log p(\boldsymbol\theta)$. For the linear-Gaussian model it is built recursively alongside the Kalman filter:
 > $$
@@ -944,7 +944,7 @@ State the theorem: Theorem: Energy function for the linear-Gaussian model (Särk
 >
 > [[Marginal Likelihood via the Kalman Filter#^thm-energy]]
 
-State the theorem: Theorem: Bayesian filtering equations (Särkkä Thm. 4.1) (from [[The Kalman Filter]])
+State the theorem: Bayesian filtering equations (Särkkä Thm. 4.1) (from [[The Kalman Filter]])
 ?
 > Starting from the prior $p(\mathbf{x}_0)$, the predicted and filtering distributions obey, for $k=1,2,\dots$:
 > - **Prediction step** (Chapman–Kolmogorov equation):
@@ -962,7 +962,7 @@ State the theorem: Theorem: Bayesian filtering equations (Särkkä Thm. 4.1) (fr
 >
 > [[The Kalman Filter#^thm-bayes-filter]]
 
-State the theorem: Theorem: Kalman filter (Särkkä Thm. 4.2) (from [[The Kalman Filter]])
+State the theorem: Kalman filter (Särkkä Thm. 4.2) (from [[The Kalman Filter]])
 ?
 > For the linear-Gaussian model $\mathbf{x}_k=\mathbf{A}_{k-1}\mathbf{x}_{k-1}+\mathbf{q}_{k-1}$, $\mathbf{y}_k=\mathbf{H}_k\mathbf{x}_k+\mathbf{r}_k$, the filtering distributions are Gaussian,
 > $$
@@ -997,7 +997,7 @@ State the theorem: Theorem: Kalman filter (Särkkä Thm. 4.2) (from [[The Kalman
 >
 > [[The Kalman Filter#^thm-kalman]]
 
-State the theorem: Theorem: Bayesian (fixed-interval) smoothing equations (Särkkä Thm. 8.1) (from [[The RTS Smoother]])
+State the theorem: Bayesian (fixed-interval) smoothing equations (Särkkä Thm. 8.1) (from [[The RTS Smoother]])
 ?
 > The smoothed distributions $p(\mathbf{x}_k\mid\mathbf{y}_{1:T})$ for $k<T$ satisfy the backward recursion
 > $$
@@ -1010,7 +1010,7 @@ State the theorem: Theorem: Bayesian (fixed-interval) smoothing equations (Särk
 >
 > [[The RTS Smoother#^thm-bayes-smooth]]
 
-State the theorem: Theorem: RTS smoother (Särkkä Thm. 8.2) (from [[The RTS Smoother]])
+State the theorem: RTS smoother (Särkkä Thm. 8.2) (from [[The RTS Smoother]])
 ?
 > For the linear-Gaussian model, the smoothed distribution is Gaussian, $p(\mathbf{x}_k\mid\mathbf{y}_{1:T})=\mathcal{N}(\mathbf{x}_k\mid\mathbf{m}_k^s,\mathbf{P}_k^s)$, computed by the **backward recursion** for $k=T-1,\dots,0$:
 > $$
@@ -1032,7 +1032,7 @@ State the theorem: Theorem: RTS smoother (Särkkä Thm. 8.2) (from [[The RTS Smo
 >
 > [[The RTS Smoother#^thm-rts]]
 
-Give the definition: Definition: Potential Outcomes Setup (from [[Metalearners for CATE]])
+Give the definition: Potential Outcomes Setup (from [[Metalearners for CATE]])
 ?
 > For each unit $i$ with covariates $X_i \in \mathbb{R}^p$:
 > - $Y_i(0)$ = potential outcome under control
@@ -1046,7 +1046,7 @@ Give the definition: Definition: Potential Outcomes Setup (from [[Metalearners f
 >
 > [[Metalearners for CATE#^def-potential-outcomes]]
 
-Give the definition: Definition: Metalearner (from [[Metalearners for CATE]])
+Give the definition: Metalearner (from [[Metalearners for CATE]])
 ?
 > A **metalearner** (or metaalgorithm) is an algorithm $\hat{\tau}$ that:
 > 1. Takes one or more supervised learning base learners $\mu_0, \mu_1$ (or $\mu$) as inputs
@@ -1057,7 +1057,7 @@ Give the definition: Definition: Metalearner (from [[Metalearners for CATE]])
 >
 > [[Metalearners for CATE#^def-metalearner]]
 
-Give the definition: Definition: Family with Bounded Minimax Rate (from [[Metalearners for CATE]])
+Give the definition: Family with Bounded Minimax Rate (from [[Metalearners for CATE]])
 ?
 > For $a \in (0,1]$, the family $S(a)$ is the set of families $\mathcal{F}$ with a minimax rate $CN^{-a}$:
 >
@@ -1072,7 +1072,7 @@ Give the definition: Definition: Family with Bounded Minimax Rate (from [[Metale
 >
 > [[Metalearners for CATE#^def-family]]
 
-Give the definition: Definition: EMSE for CATE Estimator (from [[Metalearners for CATE]])
+Give the definition: EMSE for CATE Estimator (from [[Metalearners for CATE]])
 ?
 > The **Expected Mean Squared Error** for a CATE estimator $\hat{\tau}$ over $N$ observations with $n$ treated units:
 >
@@ -1084,7 +1084,7 @@ Give the definition: Definition: EMSE for CATE Estimator (from [[Metalearners fo
 >
 > [[Metalearners for CATE#^def-emse]]
 
-Give the definition: Definition: S-Learner (from [[S-Learner]])
+Give the definition: S-Learner (from [[S-Learner]])
 ?
 > **Step 1:** Fit a single response function $\hat{\mu}$ using all observed data:
 > $$
@@ -1099,7 +1099,7 @@ Give the definition: Definition: S-Learner (from [[S-Learner]])
 >
 > [[S-Learner#^def-s-learner]]
 
-Give the definition: Definition: T-Learner (from [[T-Learner and Minimax Rate]])
+Give the definition: T-Learner (from [[T-Learner and Minimax Rate]])
 ?
 > **Step 1 (first stage):** Fit separate response functions on each arm:
 > $$
@@ -1132,7 +1132,7 @@ State the theorem: Theorem 1: Minimax Rate of T-Learner (Künzel et al. 2019) (f
 >
 > [[T-Learner and Minimax Rate#^thm-t-learner-minimax]]
 
-Give the definition: Definition: X-Learner (Three Steps) (from [[X-Learner]])
+Give the definition: X-Learner (Three Steps) (from [[X-Learner]])
 ?
 > **Stage 1 — Estimate response functions (same as T-learner):**
 > $$
@@ -1743,7 +1743,7 @@ Give the definition: Four generations of VI (from [[Variational Inference - Over
 >
 > [[Variational Inference - Overview#^def-generations]]
 
-Give the definition: Definition: Exchangeability (from [[Hierarchical Models]])
+Give the definition: Exchangeability (from [[Hierarchical Models]])
 ?
 > A sequence $\theta_1, \ldots, \theta_J$ is exchangeable if for any permutation $\pi$:
 > $$
@@ -1753,7 +1753,7 @@ Give the definition: Definition: Exchangeability (from [[Hierarchical Models]])
 >
 > [[Hierarchical Models#^def-exchangeability]]
 
-Give the definition: Definition: Three-Level Hierarchical Model (from [[Hierarchical Models]])
+Give the definition: Three-Level Hierarchical Model (from [[Hierarchical Models]])
 ?
 > $$
 > y_j \mid \theta_j \sim p(y_j \mid \theta_j) \quad \text{(data model)}
@@ -1768,7 +1768,7 @@ Give the definition: Definition: Three-Level Hierarchical Model (from [[Hierarch
 >
 > [[Hierarchical Models#^def-hierarchical-structure]]
 
-State the theorem: Theorem: Posterior Mean and Variance Under Partial Pooling (Gelman et al., 2009, Sec. 3.2) (from [[Partial Pooling as Multiple Comparisons Correction]])
+State the theorem: Posterior Mean and Variance Under Partial Pooling (Gelman et al., 2009, Sec. 3.2) (from [[Partial Pooling as Multiple Comparisons Correction]])
 ?
 > For the normal-normal hierarchical model, the posterior mean and standard deviation for group $j$ are:
 >
@@ -1784,7 +1784,7 @@ State the theorem: Theorem: Posterior Mean and Variance Under Partial Pooling (G
 >
 > [[Partial Pooling as Multiple Comparisons Correction#^thm-posterior-pooling]]
 
-State the theorem: Theorem: Z-Score Shrinkage Factor (Gelman et al., 2009, Sec. 3.2) (from [[Partial Pooling as Multiple Comparisons Correction]])
+State the theorem: Z-Score Shrinkage Factor (Gelman et al., 2009, Sec. 3.2) (from [[Partial Pooling as Multiple Comparisons Correction]])
 ?
 > For a comparison $\theta_j - \theta_k$ between two groups:
 >
@@ -1806,7 +1806,7 @@ State the theorem: Theorem: Z-Score Shrinkage Factor (Gelman et al., 2009, Sec. 
 >
 > [[Partial Pooling as Multiple Comparisons Correction#^thm-zscore-shrinkage]]
 
-Give the definition: Definition: Variance Ratio (from [[Partial Pooling as Multiple Comparisons Correction]])
+Give the definition: Variance Ratio (from [[Partial Pooling as Multiple Comparisons Correction]])
 ?
 > The **variance ratio** $\sigma_\theta^2 / \sigma_{\bar{y}}^2$ determines the degree of shrinkage:
 > - **Small** (groups similar): strong shrinkage, large reduction in z-scores, effective multiple comparisons correction

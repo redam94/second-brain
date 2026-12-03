@@ -2922,7 +2922,7 @@ State the theorem: Validity of control-ad approaches by platform generation (Joh
 >
 > [[Intent-to-Treat, PSA and Ghost Ad Designs#^thm-platform-generations]]
 
-Give the definition: Definition: Experimental estimator (eqs. 1-5, pp. 1948-1949) (from [[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]])
+Give the definition: Experimental estimator (eqs. 1-5, pp. 1948-1949) (from [[Lewis Rao 2015 - Impact-to-SD Ratio Derivation and Calibrated Campaign]])
 ?
 > Let $y_i$ be sales of individual $i$, $x_i\in\{0,1\}$ exposure (each exposed person gets the same campaign, so $c$ is suppressed). Exposed group $E$, unexposed group $U$, with $N_E=N_U=N$ and $\sigma_E=\sigma_U=\sigma$ (the best case for design).
 > $$
@@ -3018,7 +3018,7 @@ State the theorem: Covariate adjustment reduces standard errors sub-linearly (§
 >
 > [[Lewis Rao 2015 - Table II Estimation Protocol, Windows and ROI Standard Errors#^thm-lr-covariate-sublinear]]
 
-Give the definition: Definition: Expected t and experiment multiplier (§III.C, Table III notes a-b) (from [[Lewis Rao 2015 - Table III Power and Experiment Size Multipliers]])
+Give the definition: Expected t and experiment multiplier (§III.C, Table III notes a-b) (from [[Lewis Rao 2015 - Table III Power and Experiment Size Multipliers]])
 ?
 > For a hypothesis pair $H_0:\text{ROI}=r_0$ vs $H_a:\text{ROI}=r_a$, with experiment $j$'s ROI standard error $s_j$,
 > $$
@@ -3034,13 +3034,13 @@ State the theorem: Remark: Adding weeks vs adding people (p. 1961, fn. 17) (from
 >
 > [[Lewis Rao 2015 - Table III Power and Experiment Size Multipliers#^thm-lr-weeks-vs-people]]
 
-Give the definition: Definition: Campaign (§II.A, p. 1946) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
+Give the definition: Campaign (§II.A, p. 1946) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
 ?
 > A **campaign** is a set of advertisements delivered to a set of consumers through a single channel over a specified period of time using one "creative" (all messaging content such as pictures, text and audio).
 >
 > [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI#^def-lr-campaign]]
 
-Give the definition: Definition: Campaign economics (§II.A, p. 1946) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
+Give the definition: Campaign economics (§II.A, p. 1946) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
 ?
 > - $c$: cost per user, the only choice variable ("how much I advertise to each consumer"); for a given channel it determines the number of impressions each user sees.
 > - $\beta(c)$: per-person sales effect, a **continuous concave** function of $c$. Consumer heterogeneity can be added as a mean-zero multiplicative parameter on $\beta$ and integrated out, leaving a representative consumer.
@@ -3052,7 +3052,7 @@ Give the definition: Definition: Campaign economics (§II.A, p. 1946) (from [[Le
 >
 > [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI#^def-lr-roi]]
 
-Give the definition: Definition: Optimal and break-even spend (§II.A and §III.D, Figure I) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
+Give the definition: Optimal and break-even spend (§II.A and §III.D, Figure I) (from [[Lewis Rao 2015 - The Advertiser's Problem and Marginal ROI]])
 ?
 > - $c^*$ solves $\beta'(c^*)\,m=1$: the gross-profit curve's tangent is parallel to the 45-degree cost line. $c^*$ is optimal per-person spend and defines the **ROI target** $\dfrac{\beta(c^*)\,m-c^*}{c^*}$.
 > - $c_h$ solves $\beta(c_h)\,m=c_h$: the gross-profit curve crosses the cost line, so ROI is exactly 0%.

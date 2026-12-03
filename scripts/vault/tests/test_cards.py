@@ -276,6 +276,17 @@ class BuildTest(unittest.TestCase):
         self.assertEqual([c[1].split("\n")[0] for c in deck_cards(root, "Stats")],
                          ["Give the definition: First (from [[Dup]])"])
 
+    def test_front_does_not_repeat_the_kind_word_from_the_callout_title(self):
+        root = self.vault({"Research/Stats/Words.md": note("Words", "\n".join([
+            "> [!definition] Definition: Collider (Sec 2)", "> A node.", "", "^def-collider", "",
+            "> [!theorem] Theorem 3.1 - Identification", "> Holds.", "", "^thm-ident", "",
+            "> [!theorem] Lemma: Not a theorem word", "> Holds.", "", "^thm-lemma", ""]))})
+        run(root, "build")
+        self.assertEqual([c[1].split("\n")[0] for c in deck_cards(root, "Stats")],
+                         ["Give the definition: Collider (Sec 2) (from [[Words]])",
+                          "State the theorem: Theorem 3.1 - Identification (from [[Words]])",
+                          "State the theorem: Lemma: Not a theorem word (from [[Words]])"])
+
     def test_links_use_a_path_when_the_note_name_is_ambiguous(self):
         body = "> [!definition] Term\n> Meaning.\n\n^def-term\n"
         root = self.vault({"Research/A/Overview.md": note("A Overview", body),

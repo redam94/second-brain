@@ -66,7 +66,9 @@ class Card:
 
     @property
     def front(self) -> str:
-        return f"{PROMPTS[self.kind]}: {self.title} (from {common.wikilink(self.link, self.note_name)})"
+        # "Give the definition: Definition: X" reads badly: drop a bare leading kind word.
+        title = re.sub(rf"^{self.kind}\s*[:–—-]\s+", "", self.title, flags=re.I) or self.title
+        return f"{PROMPTS[self.kind]}: {title} (from {common.wikilink(self.link, self.note_name)})"
 
     @property
     def block_link(self) -> str:
