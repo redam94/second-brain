@@ -3,3 +3,5 @@ public/
 .quartz-cache/
 .obsidian/
 __pycache__/
+.vault-cache/
+.pytest_cache/
