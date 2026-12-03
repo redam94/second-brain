@@ -9,7 +9,7 @@ source: "concept note, no raw source"
 source_location: "Concept note, no raw source; literature: Miao et al. 2016 (NVDM), Srivastava and Sutton 2017 (ProdLDA), Dieng et al. 2020 (ETM), Angelov 2020 (Top2Vec), Grootendorst 2022 (BERTopic)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Blei 2003 - Variational Inference and Parameter Estimation]]"
   - "[[Reparameterization Trick and Variational Autoencoders]]"

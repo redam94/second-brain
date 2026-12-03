@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature cited in body)"
 source_location: "Concept note; literature: Dawid & Lauritzen 1993; Roverato 2002; Atay-Kayis & Massam 2005; Wang & Li 2012; Mohammadi & Wit 2015; Meinshausen & Buhlmann 2006; Carvalho et al. 2010; Li et al. 2019"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Structure Learning and Phylogenetics Concept Notes"
-doc_type: paper
+doc_type: concept-note
 depends_on:
   - "[[Li 2019 - Graphical Horseshoe Model and Gibbs Sampler]]"
 used_by:

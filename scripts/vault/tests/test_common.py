@@ -53,6 +53,12 @@ class LinkTest(unittest.TestCase):
             ("C", None, "blk", None, True), ("T", None, None, "alias", False)])
         self.assertEqual(links[-1].line, 5)
 
+    def test_code_fenced_inside_a_callout_is_not_prose(self):
+        text = "> [!example] Code\n> ```python\n> df[[\"a\", \"b\"]]\n> ```\n> See [[Real]].\n\nUse ``x[[y]]`` here.\n"
+        self.assertEqual([(l.target, l.line) for l in common.extract_wikilinks(text)], [("Real", 5)])
+        self.assertEqual(common.strip_code(text).split("\n")[1:4], [">", ">", ">"])
+        self.assertEqual([c.kind for c in common.iter_callouts(common.strip_code(text))], ["example"])
+
     def test_as_link_targets(self):
         self.assertEqual(common.as_link_targets(['[[A|x]]', "[[B#h]]", "Plain", None or ""]), ["A", "B", "Plain"])
         self.assertEqual(common.as_link_targets(None), [])

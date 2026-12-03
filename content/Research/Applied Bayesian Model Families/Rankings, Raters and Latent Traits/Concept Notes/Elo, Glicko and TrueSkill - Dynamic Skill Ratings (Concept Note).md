@@ -9,7 +9,7 @@ source: "concept note, no raw source (cites Elo 1978; Glickman 1999; Herbrich et
 source_location: "Synthesis; see Weng and Lin 2011 notes for the derivations"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Rankings, Raters and Latent Traits/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Weng and Lin 2011 - Bayesian Online Ranking Overview]]"
   - "[[Caron 2012 - Bayesian Inference for Generalized Bradley-Terry Models - Overview]]"

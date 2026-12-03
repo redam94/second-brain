@@ -10,7 +10,7 @@ source: "Concept note, no raw source (literature: Merton 1976, J. Financial Econ
 source_location: "Synthesis note"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Mechanistic and Scientific Models/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Likelihoods Built on Differential Equations (Concept Note)]]"
 used_by:

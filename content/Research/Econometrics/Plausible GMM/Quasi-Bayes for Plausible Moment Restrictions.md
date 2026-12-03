@@ -7,7 +7,7 @@ tags:
   - type/concept
   - doc/paper
   - topic/mcmc
-source: "[[raw/Plausible GMM - A Quasi-Bayesian Approach]]"
+source: "[[raw/Plausible GMM - A Quasi-Bayesian Approach.pdf]]"
 source_location: "§2.2 Quasi-Bayes for Plausible Moment Restrictions (pp. 7-10)"
 date_ingested: 2026-06-27
 folder: "Econometrics/Plausible GMM"

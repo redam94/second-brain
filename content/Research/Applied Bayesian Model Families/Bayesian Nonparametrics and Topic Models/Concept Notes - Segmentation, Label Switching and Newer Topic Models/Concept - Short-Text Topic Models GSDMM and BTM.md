@@ -9,7 +9,7 @@ source: "concept note, no raw source"
 source_location: "Concept note, no raw source; literature: Yin and Wang 2014 (KDD), Yan et al. 2013 (WWW), Nigam et al. 2000, Blei et al. 2003 Sec. 4.2"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Bayesian Nonparametrics and Topic Models/Concept Notes - Segmentation, Label Switching and Newer Topic Models"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Blei 2003 - Related Models and the Topic Simplex]]"
   - "[[Arora 2012 - Practical Provable Topic Modeling - Overview]]"

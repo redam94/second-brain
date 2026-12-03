@@ -9,7 +9,7 @@ source: "concept note, no raw source (cites Bürkner 2021; Frank et al. 2017 Wor
 source_location: "Synthesis; see Bürkner 2021 notes for the model classes"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Rankings, Raters and Latent Traits/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Bürkner 2021 - IRT Model Classes 1PL 2PL and Extensions]]"
   - "[[Bürkner 2021 - Priors Hierarchical Pooling and Identification]]"

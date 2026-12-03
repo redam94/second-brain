@@ -7,7 +7,7 @@ tags:
   - type/concept
   - type/definition
   - doc/paper
-source: "[[raw/Plausible GMM - A Quasi-Bayesian Approach]]"
+source: "[[raw/Plausible GMM - A Quasi-Bayesian Approach.pdf]]"
 source_location: "§2.1 Plausible Moment Restriction Model (pp. 5-7)"
 date_ingested: 2026-06-27
 folder: "Econometrics/Plausible GMM"

@@ -18,6 +18,7 @@ import os
 import posixpath
 import re
 import subprocess
+import sys
 import unicodedata
 from pathlib import Path
 from typing import Any, Iterable, Iterator
@@ -57,7 +58,7 @@ DOC_TYPES = ("textbook", "paper", "tutorial", "article", "reference", "concept-n
 NOTE_TYPE_TAGS = (
     "type/index", "type/overview", "type/concept", "type/theorem", "type/definition",
     "type/example", "type/proof", "type/method", "type/application", "type/reference",
-    "type/synthesis", "type/qa", "type/note", "type/learning-path",
+    "type/algorithm", "type/tutorial", "type/synthesis", "type/qa", "type/note", "type/learning-path",
 )
 #: Maturity ladder plus two exception states. An absent status means DEFAULT_STATUS.
 STATUSES = ("ingested", "grounded", "reviewed", "evergreen", "disputed", "superseded")
@@ -82,7 +83,8 @@ def vault_root(start: str | os.PathLike | None = None) -> Path:
         for candidate in (here, *here.parents):
             if (candidate / ROOT_MARKER).exists():
                 return candidate
-    raise SystemExit(f"vault root not found: no {ROOT_MARKER} above {Path.cwd()} (set VAULT_ROOT)")
+    print(f"vault root not found: no {ROOT_MARKER} above {Path.cwd()} (set VAULT_ROOT)", file=sys.stderr)
+    raise SystemExit(2)
 
 
 # --------------------------------------------------------------------------
@@ -345,9 +347,12 @@ def write_if_changed(path: Path, text: str) -> bool:
 # --------------------------------------------------------------------------
 
 _WIKILINK_RE = re.compile(r"(!?)\[\[([^\[\]\n]+?)\]\]")
-_FENCE_RE = re.compile(r"^(```|~~~).*?^\1[^\n]*$", re.S | re.M)
-_INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
-
+_FENCE_OPEN_RE = re.compile(r"^((?:\s*>)*\s*)(`{3,}|~{3,})")
+_QUOTE_PREFIX_RE = re.compile(r"^((?:\s*>)*)")
+_INLINE_CODE_RE = re.compile(r"(?<!`)(`+)(?!`)(.+?)(?<!`)\1(?!`)")
+#: Public names for scripts that need the same patterns (span-preserving masks, link rewrites).
+WIKILINK_RE = _WIKILINK_RE
+INLINE_CODE_RE = _INLINE_CODE_RE
 
 @dataclasses.dataclass(frozen=True)
 class Link:
@@ -360,9 +365,26 @@ class Link:
 
 
 def strip_code(text: str) -> str:
-    """Blank out fenced and inline code, preserving line numbers."""
-    text = _FENCE_RE.sub(lambda m: "\n" * m.group(0).count("\n"), text)
-    return _INLINE_CODE_RE.sub("", text)
+    """Blank out fenced and inline code, preserving line numbers.
+
+    Fences inside callouts and block quotes ("> ```python") count too; their
+    quote prefix is kept so the surrounding callout stays one block.
+    """
+    out = []
+    fence: tuple[str, int] | None = None
+    for line in text.split("\n"):
+        m = _FENCE_OPEN_RE.match(line)
+        if fence is None:
+            if m:
+                fence = (m.group(2)[0], len(m.group(2)))
+                out.append(_QUOTE_PREFIX_RE.match(line).group(1))
+            else:
+                out.append(_INLINE_CODE_RE.sub("", line))
+            continue
+        if m and m.group(2)[0] == fence[0] and len(m.group(2)) >= fence[1] and not line[m.end():].strip():
+            fence = None
+        out.append(_QUOTE_PREFIX_RE.match(line).group(1))
+    return "\n".join(out)
 
 
 def parse_link(inner: str) -> tuple[str, str | None, str | None, str | None]:

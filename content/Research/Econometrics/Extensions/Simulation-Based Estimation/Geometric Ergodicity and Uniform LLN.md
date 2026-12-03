@@ -6,7 +6,7 @@ tags:
   - type/theorem
   - type/definition
   - doc/paper
-source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices]]"
+source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices.pdf]]"
 source_location: "§4.1 Geometric Ergodicity, §4.2 Uniform Weak LLN, pp. 936-938"
 date_ingested: 2026-06-27
 folder: "Econometrics/Extensions/Simulation-Based Estimation"

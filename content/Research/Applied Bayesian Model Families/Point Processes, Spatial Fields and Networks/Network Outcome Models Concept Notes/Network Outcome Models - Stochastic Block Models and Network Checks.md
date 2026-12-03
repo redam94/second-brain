@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature cited in body)"
 source_location: "Concept note; literature: Holland, Laskey & Leinhardt 1983; Wang & Wong 1987; Nowicki & Snijders 2001; Airoldi et al. 2008; Karrer & Newman 2011"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Network Outcome Models Concept Notes"
-doc_type: paper
+doc_type: concept-note
 depends_on:
   - "[[Hoff 2002 - Distance and Projection Models]]"
 used_by:

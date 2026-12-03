@@ -58,7 +58,7 @@ last_reviewed: 2026-02-14            # optional: the owner's last review
 
 - **`doc_type` is the kind of source**, never the note's role: `textbook`, `paper`, `tutorial`, `article`, `reference`, `concept-note` (no single raw source) or `synthesis` (written across several sources). Index notes carry no `doc_type`.
 - **The role is the `type/*` tag**: `index`, `overview`, `concept`, `theorem`, `definition`, `example`, `proof`, `method`, `application`, `reference`, `synthesis`, `qa`, `note`, `learning-path`.
-- **`depends_on` and `used_by` are inverses.** When A lists B in `depends_on`, B lists A in `used_by`. They drive the learning paths and the prerequisites shown on the site.
+- **`depends_on` is authoritative and strict:** list only what a reader must know first. It drives the learning paths, the review queue and the prerequisites shown on the site. `used_by` must include every note that depends on this one and may also list looser downstream uses. An overview note never lists its own chapter notes in `depends_on`: that creates a cycle.
 
 ### Status
 
@@ -102,13 +102,13 @@ All tools live in `scripts/vault/`, take `--root` and `--json`, and accept `--dr
 
 | Command | Use it to |
 |---|---|
-| `search.py "<question>" -k 10` | Find notes. Start every lookup here, not with grep over the tree |
+| `search.py "<question>" -k 20` | Find notes. Start every lookup here, not with grep over the tree |
 | `registry.py check <file\|url\|doi\|arxiv-id\|title>` | Ask whether a source is already in the vault (exit 0 means yes) |
 | `registry.py add ...`, `registry.py build` | Register a new source; rescan notes into the registry |
 | `registry.py log <kind> "<title>" -d "<detail>"` | Append an entry to `_Log.md` |
 | `resolve.py <arxiv-id\|doi> [--download DIR]` | Get a paper's metadata and PDF from its identifier |
 | `lint.py [--changed] [--fix]` | Check links, frontmatter, math and status rules; `--fix` applies the safe repairs |
-| `ground.py <note>... [--mark]` | Check a note's numbers and quotations against its raw source |
+| `ground.py <note>... [--mark]` | Check a note's numbers and quotations against its raw source (worked examples are skipped) |
 | `indexes.py check`, `indexes.py fix`, `indexes.py landing` | Keep every note listed in its folder index; rebuild the site landing table |
 | `learning_paths.py build` | Rebuild each topic's `Learning Path.md` from `depends_on` |
 | `citations.py fetch`, `citations.py apply` | Link paper overviews by who cites whom |
@@ -121,7 +121,7 @@ Run the tests with `python3 -m pytest scripts/vault/tests -q`.
 
 ## Workflows
 
-**Answering a question.** Run `search.py`, open the top notes, follow `depends_on` and the folder `_Index.md` for context, and cite the notes used. Search the full text with synonyms before saying the vault lacks something. Save answers worth keeping with `vault-qa`.
+**Answering a question.** Run `search.py` with `-k 20`, open the top notes, follow `depends_on` and the folder `_Index.md` for context, and cite the notes used. Search is lexical: on the benchmark in `_meta/retrieval-eval/` it puts the right note in the top 5 for 81% of questions and in the top 20 for 93% of paraphrased ones, so try a second phrasing in the field's own terms before saying the vault lacks something. Save answers worth keeping with `vault-qa`.
 
 **Ingesting a source** (`vault-ingest` has the detail):
 

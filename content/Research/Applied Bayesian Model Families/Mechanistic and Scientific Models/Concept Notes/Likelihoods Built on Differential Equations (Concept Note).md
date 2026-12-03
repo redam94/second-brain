@@ -9,7 +9,7 @@ source: "Concept note, no raw source; builds on [[raw/Chen 2018 - Neural Ordinar
 source_location: "Synthesis note"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Mechanistic and Scientific Models/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Chen 2018 - Adjoint Sensitivity Method]]"
   - "[[Margossian 2022 - Nonlinear PKPD and ODE Solvers]]"

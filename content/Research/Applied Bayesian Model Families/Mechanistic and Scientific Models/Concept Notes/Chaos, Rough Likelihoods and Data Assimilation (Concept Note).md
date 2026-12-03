@@ -10,7 +10,7 @@ source: "Concept note, no raw source; primary literature Wood 2010 (Nature 466:1
 source_location: "Synthesis note"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Mechanistic and Scientific Models/Concept Notes"
-doc_type: concept
+doc_type: concept-note
 depends_on:
   - "[[Chaos and Phase-Insensitive Statistics]]"
   - "[[Synthetic Likelihood Construction]]"

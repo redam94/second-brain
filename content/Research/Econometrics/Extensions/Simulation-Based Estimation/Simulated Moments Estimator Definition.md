@@ -5,7 +5,7 @@ tags:
   - topic/econometrics
   - type/definition
   - doc/paper
-source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices]]"
+source: "[[raw/Duffie Singleton 1993 - Simulated Moments Estimation of Markov Models of Asset Prices.pdf]]"
 source_location: "§3 The Estimation Problem, pp. 934-935"
 date_ingested: 2026-06-27
 folder: "Econometrics/Extensions/Simulation-Based Estimation"

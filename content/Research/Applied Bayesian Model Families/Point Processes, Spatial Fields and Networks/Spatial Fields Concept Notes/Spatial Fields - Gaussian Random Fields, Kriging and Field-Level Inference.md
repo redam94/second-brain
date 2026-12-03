@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature cited in body)"
 source_location: "Concept note; literature: Matheron 1963; Cressie 1993; Stein 1999; Rasmussen & Williams 2006; Lindgren et al. 2011; Whittle 1954"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Spatial Fields Concept Notes"
-doc_type: paper
+doc_type: concept-note
 depends_on:
   - "[[Simpson 2016 - Matern SPDE and GMRF Representation]]"
 used_by:

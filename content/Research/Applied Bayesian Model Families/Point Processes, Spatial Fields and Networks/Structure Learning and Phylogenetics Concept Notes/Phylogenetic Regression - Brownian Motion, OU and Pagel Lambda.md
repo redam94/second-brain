@@ -9,7 +9,7 @@ source: "Concept note, no raw source (literature cited in body)"
 source_location: "Concept note; literature: Felsenstein 1985; Grafen 1989; Hansen 1997; Pagel 1999; Freckleton, Harvey & Pagel 2002; Ho & Ane 2014; Vehtari et al. 2016; Harmon 2019 (Phylogenetic Comparative Methods)"
 date_ingested: 2026-11-08
 folder: "Applied Bayesian Model Families/Point Processes, Spatial Fields and Networks/Structure Learning and Phylogenetics Concept Notes"
-doc_type: paper
+doc_type: concept-note
 depends_on:
 used_by:
   - "[[Spatial Fields - Gaussian Random Fields, Kriging and Field-Level Inference]]"
