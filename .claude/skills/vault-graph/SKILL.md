@@ -21,6 +21,25 @@ All scripts are in the same directory as this SKILL.md:
 
 **Dependencies**: `networkx`, `pyyaml`, `numpy` (install with `pip3 install networkx pyyaml numpy`)
 
+## Where the Fixes Live
+
+These scripts analyze; they do not repair. Three kinds of finding have their own tools in `scripts/vault/` (run from the vault root; `CLAUDE.md` lists them all). Use those tools for the exact list and for the fix, and do not repair these by hand:
+
+| Finding | Exact list | Fix |
+|---------|-----------|-----|
+| Orphans (no other note links to the note) | `python3 scripts/vault/lint.py --rule orphan` | `python3 scripts/vault/indexes.py fix` gives every note an inbound link from its folder index; add a real link from a related note where one belongs |
+| Unindexed notes (the folder's `_Index.md` does not link the note) | `python3 scripts/vault/lint.py --rule unindexed` | `python3 scripts/vault/indexes.py fix` |
+| Missing index entries (notes or sub-folder indexes an index does not list) | `python3 scripts/vault/indexes.py check` | `python3 scripts/vault/indexes.py fix` (preview with `--dry-run`) |
+
+`lint.py` resolves links the way the vault does (titles, aliases and paths), so when its orphan count and the `orphans` mode below disagree, report the `lint.py` count. `indexes.py fix` lists the missing notes in a generated "Also in this folder" block and never changes the hand-written part of an index.
+
+**`depends_on` has a consumer.** `python3 scripts/vault/learning_paths.py build` turns the `depends_on` edges into each topic's `Learning Path.md`, an ordered reading path, and lists the cycles it had to break. So when the analysis touches `depends_on` edges:
+- Report cycles in `depends_on` as defects. The usual cause is an overview note that lists its own chapter notes in `depends_on`.
+- `depends_on` means strict prerequisites and is authoritative; `used_by` must include every note that depends on the note and may also list looser downstream uses. `python3 scripts/vault/lint.py --rule dependency-inverse` reports where the two disagree.
+- After adding or removing a `depends_on` entry, or moving a note to another topic, rerun `python3 scripts/vault/learning_paths.py build`.
+
+**Generated notes distort the graph.** `build_graph.py` does not tell generated notes apart: each topic's `Learning Path.md` and the decks in `Flashcards/` link to most notes of a topic. Leave them out of hub, bridge and community findings, and do not count a link from them as evidence that a note is connected.
+
 ## Workflow
 
 ### Step 1: Determine scope and mode
@@ -103,7 +122,7 @@ After running the scripts, interpret the JSON output and present findings to the
 
 **For analytics results**:
 - Highlight the top 5 most central notes — these are the knowledge hubs
-- Flag true orphans as needing attention (add links or consider deletion)
+- Flag true orphans as needing attention, confirm them with `python3 scripts/vault/lint.py --rule orphan`, and name `python3 scripts/vault/indexes.py fix` as the fix (see "Where the Fixes Live"). Never propose deleting a note; that is the owner's decision
 - Describe the community structure in plain language
 - Identify cross-folder link patterns that reveal hidden connections
 
@@ -140,8 +159,22 @@ python3 "$SKILL_DIR/build_graph.py" "$VAULT" -o /tmp/g.json && \
 After presenting analysis, ask the user which suggestions to act on. Then:
 
 - **Add missing wikilinks**: Use Edit tool to insert `[[Note Name]]` in relevant sections
-- **Move a note**: Use Bash `mv` to move the file, then update `_Index.md` files
-- **Create a new folder**: `mkdir` + move relevant notes + create `_Index.md`
-- **Update indexes**: Re-read and edit relevant `_Index.md` files to reflect changes
+- **Move a note**: Use Bash `mv` to move the file, then update `_Index.md` files and the note's `folder` field
+- **Create a new folder**: `mkdir` + move relevant notes + create `_Index.md` (named exactly `_Index.md`, in the routing format of `vault-ingest` Step 7)
+- **Update indexes**: Re-read and edit relevant `_Index.md` files to reflect changes; never delete an existing entry
+- **Link orphans and list unindexed notes**: run `python3 scripts/vault/indexes.py fix` instead of editing indexes entry by entry
+
+Never move or edit anything under a `raw/` folder, `content/` or `public/`.
+
+After any change, run:
+
+```bash
+python3 scripts/vault/lint.py --changed --fix
+python3 scripts/vault/indexes.py fix
+python3 scripts/vault/learning_paths.py build
+python3 scripts/vault/lint.py --changed
+```
+
+The first applies the safe repairs to the files you touched and reports links a move broke (fix those by hand). The second lists moved or new notes in their folder indexes. The third rebuilds the reading paths, which depend on which topic folder a note is in. The last must report no errors.
 
 Always re-run `build_graph.py` after making structural changes to verify improvements.

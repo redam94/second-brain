@@ -1,6 +1,6 @@
 ---
 name: vault-qa
-description: "Answer questions using the vault knowledge base and save the answers as richly cross-linked Obsidian markdown notes in the Questions-and-Answers folder. Use when the user asks a question about their knowledge base and wants the answer preserved as a permanent, interconnected note that strengthens the vault's knowledge graph. Also use when the user explicitly says /vault-qa or asks to 'save the answer' or 'add to Q&A'."
+description: "Answer a question from the vault's notes, found with search.py, and save the answer as a cross-linked note in Questions-and-Answers/, then lint it and log it. Use when the user asks a question about their knowledge base and wants the answer kept as a permanent note, says /vault-qa, or asks to 'save the answer' or 'add to Q&A'. For an answer that is not saved, use vault-ingest's query mode."
 user-invocable: true
 argument-hint: "[question]"
 ---
@@ -9,13 +9,14 @@ argument-hint: "[question]"
 
 Answer questions by searching the vault knowledge base, then save the answer as a richly cross-linked Obsidian markdown note in the `Questions-and-Answers/` folder. Every answer note becomes a new node in the knowledge graph, linking back to source notes and forward to related concepts.
 
+Saved answers are published on the site and are searched by later agents, so an answer must be traceable to the notes it came from. `CLAUDE.md` at the repository root is the vault schema. Run the tools from the vault root as `python3 scripts/vault/<tool>.py`.
+
 ## Skill Dependencies
 
 | Skill | When to use |
 |-------|-------------|
-| **vault-ingest** | Query mode — search the vault knowledge base for relevant information |
+| **vault-ingest** | The note standard the source notes follow, and its math and block-ID rules (Step 6D) |
 | **obsidian-markdown** | All note formatting — wikilinks, callouts, frontmatter, LaTeX |
-| **obsidian-cli** | Note creation and vault search when Obsidian is running |
 
 ## Workflow
 
@@ -28,13 +29,19 @@ Extract from the user's message:
 
 ### Step 2: Search the Vault
 
-Use the **vault-ingest** skill's Query mode strategy:
+Start with `search.py`, not with grep over the tree or a walk down the indexes:
 
-1. **Check indexes first** — read `_Vault_Index.md` and follow routing summaries to the right area
-2. **Full-text search** — use `obsidian search` (obsidian-cli) or Grep/Glob as fallback
-3. **Traverse the concept graph** — follow `depends_on` and `used_by` frontmatter links from found notes
-4. **Follow crosslinks** — read wikilinked notes for additional context
-5. **Trace to raw sources** — use `source_location` properties to verify claims against original PDFs/files
+```bash
+python3 scripts/vault/search.py "<the question or its key terms>" -k 20
+```
+
+1. **Use `-k 20`.** The right note is in the top 5 for about 81% of questions (75% when the question is a paraphrase) and in the top 20 for about 93% of paraphrases, so the note you need is often below the first few results.
+2. **Search a second time before concluding the vault lacks something**, with a phrasing that uses the field's own terms (the method's name, the estimator, the author). Only after both searches may a gap go into the Gaps section.
+3. **Narrow when useful**: `--topic "<Topic>"` limits the search to one topic folder and `--type <role>` to one role. Raw sources are never searched.
+4. **Find earlier answers**: `python3 scripts/vault/search.py "<the question>" --type qa -k 20` lists saved answers on the subject. Link them in `related_questions`. If one already answers this question, tell the user and write a new note only for what it does not cover.
+5. **Read the top notes**, then follow `depends_on` and `used_by` from them, read the folder's `_Index.md` for neighbouring notes, and follow the wikilinks that bear on the question.
+6. **Trace to raw sources**: use each note's `source_location` to verify claims against the original PDF or file.
+7. **Mind each note's status** (shown in the search results). When a note you rely on is `disputed`, give both sides and cite the note in its `disputed_by` as well. For a `superseded` note, answer from the note in its `superseded_by`.
 
 Collect:
 - All relevant notes (paths and key content)
@@ -47,8 +54,9 @@ Write a complete, self-contained answer that:
 - Directly answers the question with precision
 - Includes formal definitions, theorems, or examples from the vault where relevant
 - Cites every claim with wikilinks to source notes and raw files
-- Uses LaTeX for any mathematical content (`$...$` inline, `$$...$$` display)
+- Uses LaTeX for any mathematical content (`$...$` inline; display math with `$$` alone on its own lines, and `> $$` inside a callout, because the site parses a mid-line `$$...$$` as inline math)
 - Identifies gaps where the vault lacks information
+- Draws only on `Research/` and `Questions-and-Answers/` notes unless the owner asks otherwise: `Notes/`, `Inbox/` and `Clippings/` are not published, so a link to them is dead on the site and a quotation from them publishes the owner's private text
 
 ### Step 4: Create the Q&A Note
 
@@ -136,6 +144,8 @@ If the vault doesn't fully cover the question:
 - These become candidates for future `/vault-qa` invocations
 ```
 
+A `> [!theorem]` or `> [!definition]` callout reproduced in the answer needs its own block ID on a separate line after the callout, with a blank line between (`lint.py` warns otherwise). To show a statement without restating it, embed it: `![[Source Note#^thm-id]]`.
+
 ### Step 5: Update Source Notes with Backlinks
 
 For each note referenced in `answered_from`, check if it has a `used_by` property. If so, add the new Q&A note to that list:
@@ -194,18 +204,40 @@ When updating an existing index:
 - Add to the Recent Questions table
 - Update `question_count` and `date_updated`
 
-### Step 7: Report to User
+### Step 7: Lint the Answer and Log It
+
+Lint the saved note:
+
+```bash
+python3 scripts/vault/lint.py "Questions-and-Answers/Q - <Short Question Summary>.md"
+```
+
+Fix every error and rerun until it reports none. The usual findings are a `broken-link` (a source note's title misspelled, or a raw link without its `.pdf` extension: use the suggested target), a `math` fence that is not on its own line, and a `duplicate-title` or `duplicate-alias` (rephrase the alias; titles and aliases are unique across the vault). Then run `python3 scripts/vault/lint.py --changed` to cover the index and the source notes edited in Steps 5 and 6; it must report no errors.
+
+Append a `qa` entry to the vault log:
+
+```bash
+python3 scripts/vault/registry.py log qa "<Short Question Summary>" \
+  -d "Questions-and-Answers/Q - <Short Question Summary>.md" \
+  -d "answered from <N> notes" \
+  -d "gaps: <what the vault lacks, or none>"
+```
+
+Never edit `_Log.md` directly.
+
+### Step 8: Report to User
 
 After saving, report:
 - The answer (displayed in conversation)
 - Path to the saved note
 - Number of cross-links created
 - Any gaps identified
+- Any `disputed` or `superseded` note the answer relied on
 - Suggested follow-up questions
 
 ## Rules
 
-1. **Always search before answering** — never answer from general knowledge alone when vault content exists
+1. **Always search before answering**, with `search.py -k 20` — never answer from general knowledge alone when vault content exists, and never report a gap after a single search
 2. **Always cite sources** with wikilinks and location references
 3. **Be honest about gaps** — clearly mark what the vault covers vs. what it doesn't
 4. **Maximize cross-links** — the primary goal beyond answering is to increase graph connectivity. Link to:
@@ -216,3 +248,5 @@ After saving, report:
 5. **Use consistent tags** — always include `type/qa` plus relevant `topic/` tags from the vault's existing tag taxonomy
 6. **Don't duplicate content** — embed or link to existing notes rather than copying large blocks. Use `![[Note#Section]]` for key passages.
 7. **Integrate with the obsidian-markdown skill** for all formatting decisions
+8. **Never edit** `content/`, `public/`, anything under a `raw/` folder, or text between `<!-- vault:NAME:start -->` and `<!-- vault:NAME:end -->` markers
+9. **Do not change a source note's `status`.** If the answer exposes an error or a contradiction in a source note, report it to the user; contradictions are handled by the rules in `CLAUDE.md`

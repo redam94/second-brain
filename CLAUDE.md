@@ -57,7 +57,7 @@ last_reviewed: 2026-02-14            # optional: the owner's last review
 ```
 
 - **`doc_type` is the kind of source**, never the note's role: `textbook`, `paper`, `tutorial`, `article`, `reference`, `concept-note` (no single raw source) or `synthesis` (written across several sources). Index notes carry no `doc_type`.
-- **The role is the `type/*` tag**: `index`, `overview`, `concept`, `theorem`, `definition`, `example`, `proof`, `method`, `application`, `reference`, `synthesis`, `qa`, `note`, `learning-path`.
+- **The role is the `type/*` tag**: `index`, `overview`, `concept`, `theorem`, `definition`, `example`, `proof`, `method`, `algorithm`, `application`, `tutorial`, `reference`, `synthesis`, `qa`, `note`, `learning-path`.
 - **`depends_on` is authoritative and strict:** list only what a reader must know first. It drives the learning paths, the review queue and the prerequisites shown on the site. `used_by` must include every note that depends on this one and may also list looser downstream uses. An overview note never lists its own chapter notes in `depends_on`: that creates a cycle.
 
 ### Status
@@ -98,7 +98,7 @@ Scripts own any text between `<!-- vault:NAME:start -->` and `<!-- vault:NAME:en
 
 ## Tools
 
-All tools live in `scripts/vault/`, take `--root` and `--json`, and accept `--dry-run` wherever they write. They exit 0 when clean, 1 when they found something, 2 on a usage error. They need PyYAML, and `pdftotext` for PDFs.
+All tools live in `scripts/vault/`, take `--root` and `--json` (after the subcommand, where a tool has subcommands), and accept `--dry-run` wherever they write. They exit 0 when clean, 1 when they found something, 2 on a usage error. They need PyYAML, and `pdftotext` for PDFs.
 
 | Command | Use it to |
 |---|---|

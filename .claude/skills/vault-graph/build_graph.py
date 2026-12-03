@@ -47,7 +47,8 @@ import yaml
 WIKILINK_RE = re.compile(r'\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]')
 FRONTMATTER_RE = re.compile(r'^---\s*\n(.*?)\n---', re.DOTALL)
 # Non-vault directories at the repo root: Quartz site tooling and the content/ mirror of the vault
-EXCLUDED_TOP_DIRS = {'node_modules', 'content', 'public', 'quartz', 'scripts'}
+EXCLUDED_TOP_DIRS = {'node_modules', 'content', 'public', 'quartz', 'scripts',
+                     'Flashcards', 'Templates', 'Inbox', '_meta', 'odd'}
 
 
 def parse_frontmatter(text: str) -> dict:

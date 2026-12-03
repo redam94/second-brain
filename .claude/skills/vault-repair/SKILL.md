@@ -1,293 +1,283 @@
 ---
 name: vault-repair
-description: "Scan an Obsidian vault and repair/enrich existing notes: add missing frontmatter fields (depends_on, used_by, source_location, doc_type), deepen shallow notes with more detail from their raw sources, fix broken wikilinks, standardize tags, update indexes to routing format, and create new notes for orphaned raw files that lack corresponding processed notes. Use this skill whenever the user wants to fix, repair, clean up, enrich, update, or improve their vault's existing notes, or when they mention broken links, missing metadata, shallow notes, orphaned files, or inconsistent tags. Also use when the user wants to bring old notes up to the current vault-ingest standard."
+description: "Repair and enrich the vault's existing notes. Detection comes from lint.py, registry.py stats and ground.py; the mechanical fixes come from lint.py --fix and indexes.py fix; this skill adds the judgment work the tools cannot do: resolving broken links, filling missing frontmatter, verifying ungrounded figures, deepening shallow notes, writing notes for orphaned raw files, and upgrading indexes to the routing format. Use whenever the user wants to fix, repair, clean up, enrich or improve existing vault notes, mentions broken links, missing metadata, lint errors, shallow notes, orphaned raw files, ungrounded numbers or inconsistent tags, or wants old notes brought up to the current vault-ingest standard."
 ---
 
 # Vault Repair Skill
 
-Scans the vault and fixes structural issues in existing notes — enriching frontmatter, deepening shallow content, fixing cross-references, standardizing tags, and creating notes for orphaned raw files.
+Brings existing notes up to the standard `vault-ingest` produces. The tools in `scripts/vault/` find the problems and apply every mechanical fix. This skill is the order to run them in and the judgment work they leave: do not detect or repair by hand anything a tool covers.
 
-This skill complements vault-ingest: where vault-ingest creates new notes from external sources, vault-repair improves notes that already exist.
+`CLAUDE.md` at the repository root is the schema. Read it first. Run every tool from the vault root as `python3 scripts/vault/<tool>.py`; exit 0 means clean, 1 means findings, 2 means a usage error; `--dry-run` previews any command that writes.
 
 ## Skill Dependencies
 
 | Skill | When to use |
 |-------|-------------|
-| **vault-ingest** | Read its SKILL.md to understand the target schema — all repairs should bring notes into compliance with vault-ingest's standards (frontmatter, callouts, note structure, index format) |
-| **obsidian-markdown** | All note formatting — wikilinks, embeds, callouts, LaTeX, frontmatter conventions |
-| **obsidian-cli** | Primary tool for reading/updating notes and searching when Obsidian is running |
-| **obsidian-bases** | Creating or updating .base files after repairs |
+| **vault-ingest** | The target standard: note-set recipes, frontmatter (Step 6C), body template, math and block-ID rules (Step 6D), index format (Step 7) |
+| **obsidian-markdown** | Note formatting: wikilinks, embeds, callouts, frontmatter |
+| **obsidian-bases** | Creating a missing `.base` view |
 
-## Overview of the Repair Process
+## The Repair Pipeline
 
-The skill runs as one continuous pipeline:
+1. **Audit** with the tools (read-only)
+2. **Apply the mechanical fixes** with the tools
+3. **Resolve what lint could not fix** (judgment)
+4. **Ground** the notes and resolve each miss (judgment)
+5. **Deepen shallow notes** (judgment)
+6. **Write notes for orphaned raw files** (judgment)
+7. **Upgrade indexes** to the routing format (judgment)
+8. **Close and report**
 
-1. **Audit** — scan the vault and build a repair manifest
-2. **Repair frontmatter** — add missing fields, standardize tags
-3. **Deepen shallow notes** — re-read raw sources and expand notes that lack detail
-4. **Process orphaned raws** — create new notes for raw files with no corresponding processed notes
-5. **Fix cross-references** — repair broken wikilinks, populate depends_on/used_by
-6. **Update indexes** — bring all _Index.md files to routing table format
-7. **Create/update .base files** — add dynamic views if missing
-8. **Report** — summarize everything that was changed
+When the user names a folder or a kind of problem, pass that folder to the tools and run only the matching steps.
 
 ---
 
-## Step 1: Audit the Vault
+## Step 1: Audit
 
-Scan the entire vault to build a repair manifest. This is the diagnostic pass — no files are modified yet.
+Nothing is modified in this step.
 
-### 1a. Inventory raw files and their notes
+### 1a. Lint
 
-For each folder that contains a `raw/` subdirectory:
+```bash
+python3 scripts/vault/lint.py --json
+```
 
-1. List all files in `raw/`
-2. For each raw file, search for notes that reference it (grep for `[[raw/filename]]` or `source:.*filename`)
-3. Classify each raw file as:
-   - **Fully processed**: Has 3+ corresponding notes with detailed content
-   - **Shallow**: Has 1-2 notes but they're thin (under 40 lines of content excluding frontmatter)
-   - **Orphaned**: No corresponding notes at all
+Add a path (`python3 scripts/vault/lint.py "Research/<Topic>" --json`) to audit one folder. The output has:
+- `summary`: `errors`, `warnings`, `fixable`, `fixable_when_named`, and `by_rule` (counts per rule and severity)
+- `findings`: one object per finding with `rule`, `severity`, `path`, `line`, `message`, `suggestion` and `fixable`
 
-### 1b. Audit frontmatter
+The rules cover frontmatter (`frontmatter-parse`, `frontmatter-required`, `doc-type`, `doc-tag`, `status`), links (`broken-link`, `ambiguous-link`, `index-link`, `dependency-inverse`), rendering (`math`, `block-id`), naming (`duplicate-title`, `duplicate-alias`), coverage (`orphan`, `unindexed`) and captures (`clipping-status`).
 
-For every `.md` note (excluding raw/ files and .obsidian/):
+### 1b. Orphaned raw files
 
-1. Check which fields are present in YAML frontmatter
-2. Flag notes missing any of these required fields:
-   - `title`, `tags`, `source`, `date_ingested`, `folder` (basic — likely present)
-   - `depends_on`, `used_by`, `source_location`, `doc_type` (enhanced — likely missing in older notes)
-3. Check tag consistency:
-   - Is `source/ingested` present on all ingested notes?
-   - Are `type/` tags using the standard taxonomy? (`type/concept`, `type/theorem`, `type/definition`, `type/example`, `type/overview`, `type/index`)
-   - Are there variant tags that should be unified? (e.g., `type/book-overview` → `type/overview`)
+```bash
+python3 scripts/vault/registry.py stats
+```
 
-### 1c. Audit wikilinks
+"sources with no notes" lists the raw files no note cites: these are the orphaned raws for Step 6. "sources with no identifier" lists sources without a DOI, arXiv id or URL.
 
-For each wikilink `[[Target]]` found in notes:
+### 1c. Shallow sources
 
-1. Check if Target.md exists somewhere in the vault (Obsidian resolves by name, not path)
-2. Flag broken links where no matching file exists
-3. Flag "dangling" links where the target exists but doesn't link back (not necessarily broken, but useful to know)
+No tool measures depth. Read `_meta/sources.jsonl` (one JSON record per source, with `raw`, `overview` and `notes`; read it, never edit it) and flag a source as shallow when:
+- it has one or two notes, or fewer than full capture calls for (about 3-4 notes for a source of 10 pages or fewer, 6-9 for 25 pages or more), or
+- it has no overview note, or its overview has no Source Map, or
+- its notes are thin (under about 40 lines of content each).
 
-### 1d. Audit indexes
+### 1d. Index format
 
-For each `_Index.md` file:
+`lint.py` and `indexes.py` check that an index links its notes, not how useful it is. Flag each `_Index.md` that lacks a `> [!abstract] Routing Summary` with conditional routing lines, a Concept Map table, or CONTAINS / COVERS annotations.
 
-1. Check if it has a routing summary (`> [!abstract] Routing Summary` with conditional navigation)
-2. Check if it has a concept map table
-3. Check if note entries have CONTAINS/COVERS annotations
-4. Flag indexes that are just simple lists without routing metadata
-
-### 1e. Present the audit report
-
-Before making any changes, present a summary to the user:
+### 1e. Present the audit
 
 ```
 Vault Repair Audit
 ==================
 
-Frontmatter:
-  - N notes missing depends_on/used_by
-  - N notes missing doc_type
-  - N notes missing source_location
-  - N tag inconsistencies found
+Lint:               N errors, N warnings (N fixed by --fix, N by the dependency-inverse fix)
+  by rule:          <rule>: N, ...
+Left for judgment:  N broken links, N missing frontmatter fields, N duplicate titles or aliases, ...
 
 Content depth:
-  - N raw files fully processed
-  - N raw files with shallow notes (need enrichment)
-  - N orphaned raw files (need new notes)
-
-Cross-references:
-  - N broken wikilinks
-  - N dangling backlinks
+  - N sources fully captured
+  - N shallow sources (need deepening)
+  - N orphaned raw files (need notes)
 
 Indexes:
-  - N indexes need routing summary upgrade
-  - N indexes missing concept maps
+  - N indexes without a routing summary or concept map
 
 Estimated work: ~N notes to modify, ~N notes to create
-
-Proceeding with all repairs...
 ```
 
-Then proceed immediately with repairs (the user chose "scan all, fix all").
+Then proceed with the repairs unless the user asked for the audit only.
 
 ---
 
-## Step 2: Repair Frontmatter
+## Step 2: Apply the Mechanical Fixes
 
-For every note that's missing enhanced frontmatter fields, add them.
+Preview, then apply:
 
-### Adding `doc_type`
+```bash
+python3 scripts/vault/lint.py --fix --dry-run
+python3 scripts/vault/lint.py --fix
+```
 
-Classify each note based on its content and tags:
+`--fix` repairs these rules surgically and prints each change:
 
-| Content signals | doc_type value |
-|----------------|---------------|
-| Has `type/overview` tag, or filename contains "Overview" | `overview` |
-| Has `type/theorem` tag, or contains `> [!theorem]` callouts | `theorem` |
-| Has `type/definition` tag, or contains `> [!definition]` callouts | `definition` |
-| Has `type/example` tag, or contains `> [!example]` callouts, or filename contains "Example" or "Case Study" | `example` |
-| Has `type/index` tag | `index` |
-| Has code blocks and step-by-step structure | `tutorial` |
-| Default for conceptual/explanatory notes | `concept` |
+| Rule | What `--fix` does |
+|------|-------------------|
+| `doc-type` | Replaces a note role that leaked into `doc_type` (`concept`, `overview`, `theorem`, ...) with the source kind; removes `doc_type` from index notes |
+| `doc-tag` | Makes the `doc/*` tag mirror `doc_type` |
+| `status` | Maps the legacy `complete` to `ingested` |
+| `math` | Moves `$$` fences onto their own lines where that is safe, in callouts and blockquotes too |
+| `index-link` | Rewrites a partial-path `_Index` link to the full path |
 
-### Adding `source_location`
+Then make `depends_on` and `used_by` inverses. This fix runs only when named:
 
-This field should be as specific as possible — always include page numbers when they can be determined. The goal is to let an LLM jump directly to the right pages in the raw source for verification.
+```bash
+python3 scripts/vault/lint.py --rule dependency-inverse --fix
+```
 
-**How to determine page numbers:**
+It adds each note to the `used_by` of every note it depends on. `depends_on` is authoritative and is never edited; `used_by` may also hold looser downstream uses, so nothing is removed.
 
-1. If the note content explicitly mentions pages, chapters, or sections, use those directly
-2. If the note references a specific chapter but no pages, read the source PDF's table of contents (first 5-10 pages) to find the page range for that chapter
-3. For textbooks, most chapters have clear page boundaries in the TOC — look them up rather than omitting
+Then list every note in its folder index, which also gives each orphan an inbound link:
 
-**Format examples (always include page numbers when possible):**
-- `source_location: "Ch. 2, pp. 31-52"` (preferred — chapter + pages)
-- `source_location: "Ch. 5, Sec. 5.2, pp. 117-125"` (chapter + section + pages)
-- `source_location: "pp. 45-67"` (pages only, when chapter is unclear)
-- `source_location: "Sec. 3-4"` (last resort — only when page numbers truly can't be determined)
+```bash
+python3 scripts/vault/indexes.py fix
+```
 
-Do not leave `source_location` empty if the note has a `source` field pointing to a PDF — read the PDF's TOC to find the page range.
-
-### Adding `depends_on` and `used_by`
-
-This is the most important repair — and the `used_by` side is easy to miss, so handle it carefully.
-
-**Phase 1: Build the full dependency graph first.**
-
-Before writing any frontmatter, scan ALL notes and build a complete graph in memory:
-
-1. For each note, scan outgoing wikilinks and content for prerequisite language ("building on", "requires", "assumes familiarity with", "as shown in", "using the result from")
-2. Determine directionality:
-   - If Note A says "using the result from [[Note B]]" → A depends_on B
-   - If Note A says "this extends to [[Note C]]" → C depends_on A
-3. Be conservative — only add dependencies where there's a clear conceptual prerequisite relationship, not every mention. A "See Also" link is not a dependency.
-
-**Phase 2: Compute the reverse graph.**
-
-For every `A depends_on B` relationship, derive `B used_by A`. This is a mechanical inversion — every depends_on edge must produce a used_by edge on the other side.
-
-**Phase 3: Write both sides.**
-
-For each note, write both its `depends_on` list AND its `used_by` list. Then verify: for every entry in `depends_on`, check that the target note's `used_by` includes this note. Fix any asymmetries.
-
-The reason for doing this in three phases rather than note-by-note is that updating notes one at a time tends to miss the `used_by` side — you update Note A's frontmatter but forget to go back and update Note B. Building the full graph first prevents this.
-
-### Standardizing tags
-
-Apply these unification rules:
-
-| Old tag | Standard tag |
-|---------|-------------|
-| `type/book-overview` | `type/overview` |
-| `method/pymc` | `method/pymc` (keep — method/ is fine for computational tools) |
-| Any `type/` tag not in the standard set | Map to nearest standard: `type/concept`, `type/theorem`, `type/definition`, `type/example`, `type/overview`, `type/index`, `type/proof` |
-
-Add missing `type/` tags based on content analysis (same logic as doc_type classification above).
-
-Add `doc/textbook`, `doc/paper`, `doc/tutorial`, or `doc/article` tags based on the source file type.
+Add a path to either `lint.py` command to limit it to one folder.
 
 ---
 
-## Step 3: Deepen Shallow Notes
+## Step 3: Resolve What Lint Could Not Fix
 
-For each raw file classified as "shallow" in the audit (has notes, but they're thin):
+Rerun `python3 scripts/vault/lint.py --json` and work through what remains. Read a note before editing it.
 
-### 3a. Identify what's missing
+### Broken links (`broken-link`)
 
-1. Read the raw source file (for PDFs, use the Read tool with `pages` parameter)
-2. Read the existing note(s) derived from it
-3. Compare: what content from the source is absent from the notes?
-4. Look specifically for:
-   - **Theorems/definitions mentioned but not formally stated** — the note says "by Theorem X" but doesn't include the statement
-   - **Examples skipped** — the source has worked examples the note doesn't cover
-   - **Derivations abbreviated** — the note says "it can be shown that" instead of showing the key steps
-   - **Figures/tables not referenced** — important visual content from the source
+1. If the finding has a suggestion and it is the same concept, use it.
+2. A raw link without its extension: add it (`[[raw/Smith 2020 - Title.pdf]]`).
+3. The target was renamed: point the link at the new name.
+4. No such note exists: if three or more notes link to the concept, write the note (`vault-ingest` Step 6); otherwise replace the link with plain text.
 
-### 3b. Enrich the notes
+`ambiguous-link`: replace the link with the target's full vault path.
 
-For each gap found:
+### Missing frontmatter (`frontmatter-required`)
 
-1. If a theorem/definition is missing, add it using the standard callout format from vault-ingest:
+**`doc_type`** is the kind of source, never the note's role. Choose it from the note's `source`:
+
+| `doc_type` | The source is |
+|------------|---------------|
+| `textbook` | A book or book chapter |
+| `paper` | A research paper, preprint or report |
+| `tutorial` | A step-by-step guide or notebook with code |
+| `article` | A blog post, essay or news piece |
+| `reference` | API documentation, a specification, a standard or guidance document |
+| `concept-note` | No single raw source |
+| `synthesis` | Several sources, written as a `<Concept> - Synthesis` note |
+
+Index notes carry no `doc_type`. The note's role goes in its `type/*` tag: `index`, `overview`, `concept`, `theorem`, `definition`, `example`, `proof`, `method`, `application`, `reference`, `synthesis`, `qa`, `note`, `learning-path`. Map any other `type/` tag to the nearest of these (for example `type/book-overview` to `type/overview`) and keep `method/<tool>` tags.
+
+**`source_location`** should let a reader jump to the right pages:
+1. If the note mentions pages, chapters or sections, use those.
+2. If it names a chapter but no pages, read the source's table of contents (first 5-10 pages) for the page range.
+3. Formats, best first: `"Ch. 5, Sec. 5.2, pp. 117-125"`, `"Ch. 2, pp. 31-52"`, `"pp. 45-67"`, and `"Sec. 3-4"` only when page numbers cannot be determined.
+
+**`depends_on`** holds strict prerequisites only. Add an entry where the note's text shows a real prerequisite ("building on", "requires", "using the result from [[B]]"), not for every mention; a See Also link is not a dependency. An overview must not depend on its own chapter notes: that creates a cycle in the learning path. Write an empty list (`depends_on: []`) when a note has none. Do not edit `used_by` to match: rerun the `dependency-inverse` fix from Step 2.
+
+**`source`**, `date_ingested`, `aliases`, `title`, `tags`: fill from the note's folder, its sibling notes and the registry record of its source. `source` keeps the file extension.
+
+### Duplicate titles and aliases (`duplicate-title`, `duplicate-alias`)
+
+- An alias that equals another note's title or alias: remove it from the note it fits less well, or make it more specific.
+- Two notes with one title and different content: make the source-specific one distinct with its `<FirstAuthor> <Year> - ` prefix, then rerun lint to find links that used the old title.
+- Two notes that are the same source ingested twice: do not delete or merge either. Report the pair to the owner.
+
+### Block IDs (`block-id`)
+
+- Error, an ID on a callout title line or a heading: move it to its own line after the callout, with a blank line between.
+- Warning, a theorem or definition callout without an ID: add one (`^thm-name`, `^def-name`) the same way. Flashcards are built only from callouts that have both a title and a block ID.
+
+### Math (`math`) left after `--fix`
+
+- Display math in the middle of a sentence: move the equation onto its own `$$` fence lines.
+- A control character or a tab followed by `imes`: a LaTeX command was corrupted (`\times`, `\beta`, `\frac`, `\alpha`). Restore the command from context, checking the raw source when unsure.
+- `\$` inside inline math: move the currency outside the math (`$\beta=$\$50`).
+- An `_{:` subscript: write `A_{\,:i}`.
+
+### Status (`status`)
+
+- `disputed` without `disputed_by`, or `superseded` without `superseded_by`: find the counterpart (the note's `> [!warning] Disputed` callout usually names it) and complete both sides. If you cannot identify it, report the note.
+- Never clear `disputed` or `superseded`, and never lower a `reviewed` or `evergreen` note: those belong to the owner.
+
+### Orphans left after `indexes.py fix` (`orphan`, `unindexed`)
+
+These sit in folders that have no `_Index.md`. Create the index in the routing format (Step 7).
+
+### Captures (`clipping-status`)
+
+Files in `Clippings/` and `Inbox/` belong to `vault-inbox`. Report these findings; do not process captures here.
+
+---
+
+## Step 4: Ground the Notes
+
+```bash
+python3 scripts/vault/ground.py "Research/<Topic>"
+```
+
+A folder argument checks every note in it; work one topic or sub-folder at a time. `ground.py` looks up each note's numbers and quotations in its raw source and skips worked examples (example callouts and the Examples section), whose numbers the note computes itself. A miss means "verify this figure against the source", not automatically "wrong". For each miss, open the raw file at the note's `source_location`:
+
+| What you find | Do |
+|---------------|----|
+| The note's figure or quotation is wrong | Correct it from the source |
+| The figure is right but written differently (rounded, another unit) | Write it as the source prints it |
+| The note computed the figure itself | Move the computation into an `> [!example]` callout or the Examples section |
+| The quoted text is a paraphrase | Make it verbatim or remove the quote marks |
+| The figure comes from another source | Cite that source in the sentence and list the miss in the report |
+| The raw file cannot be read (a scanned PDF) | List the source in the report |
+
+Then mark the clean notes:
+
+```bash
+python3 scripts/vault/ground.py "Research/<Topic>" --mark
+```
+
+`--mark` sets `status: grounded` only on `ingested` notes with nothing missing and at least one fact checked. It never changes `reviewed`, `evergreen`, `disputed` or `superseded` notes. Tell the owner about every wrong figure you corrected in a `reviewed` or `evergreen` note.
+
+---
+
+## Step 5: Deepen Shallow Notes
+
+For each source flagged in Step 1c:
+
+### 5a. Find what is missing
+
+1. Read the raw source (for PDFs, the Read tool with `pages`, using the three-pass strategy of `vault-ingest` Step 6A).
+2. Read the existing notes written from it.
+3. List the source's sections, appendices, tables and figures, and mark each one no note covers. Look in particular for:
+   - **Theorems or definitions mentioned but not stated**: the note says "by Theorem X" without the statement
+   - **Examples skipped**: the source has worked examples the notes do not cover
+   - **Derivations abbreviated**: "it can be shown that" where the source shows the key steps
+   - **Tables and figures not captured**: results the notes never report
+
+### 5b. Enrich the notes
+
+1. Add a missing theorem or definition in the standard callout, with its block ID on its own line:
    ```markdown
    > [!theorem] Theorem: Name (Source, Ch. X, Thm Y.Z)
    > Full formal statement with all conditions.
+
    ^thm-name
    ```
-
-2. If an example is missing, add it:
+2. Add a missing example:
    ```markdown
    > [!example] Example: Description (Source, Ch. X, Ex. Y)
-   > Setup, solution, and interpretation.
-   ^ex-name
+   > Setup, solution and interpretation.
    ```
+3. If a note lacks the standard structure (summary callout, Overview, Main Content, Examples, Connections, See Also), restructure it and keep all existing content.
 
-3. If the note is missing the standard structure (Overview, Main Content, Examples, Connections, See Also), restructure it while preserving all existing content.
+### 5c. Complete the note set
 
-4. Add block IDs (`^thm-name`, `^def-name`) to formal content for precise cross-referencing.
-
-### 3c. Create additional notes if needed
-
-If the raw source covers topics not represented by any existing note, create new atomic notes following the vault-ingest schema. Place them in the appropriate sub-folder based on the existing hierarchy.
+Where the source covers material no existing note holds, write new notes following `vault-ingest` Steps 4-6 in the source's existing folder. Give the source an Overview note with a Source Map (one row per section, pointing at the note that covers it) if it has none. The target is full capture: every section of the source has a home.
 
 ---
 
-## Step 4: Process Orphaned Raw Files
+## Step 6: Write Notes for Orphaned Raw Files
 
-For each raw file classified as "orphaned" (no corresponding notes):
+For each source listed under "sources with no notes" in Step 1b:
 
-Follow the vault-ingest skill's processing pipeline for the appropriate document type:
+1. **Decide whether it is a source.** A figure or supplementary file that belongs to another source, or a second copy of a source that already has notes, needs no note set: list it in the report and leave the file alone.
+2. **Otherwise ingest it** with `vault-ingest`, starting at Step 1 (the raw file is already stored, and Step 0 will report it as registered with no notes): classify, plan the full note set, triage against the vault, write, index.
+3. Orphaned markdown files are usually tutorials: keep the code blocks complete, put the theory in separate concept notes, and write a tutorial overview note.
 
-1. **Classify** the document type (textbook, paper, tutorial, article, reference)
-2. **Read the raw file** using multi-pass strategy for PDFs, or full read for markdown/text
-3. **Create atomic notes** with full frontmatter, formal callouts for theorems/definitions, worked examples, and proper wikilinks to existing vault notes
-4. **Place notes** in the appropriate sub-folder — either within the existing hierarchy or create a new sub-folder if the topic doesn't fit anywhere
-
-For orphaned markdown files (like PyMC tutorials), these are typically tutorials:
-- Preserve code blocks completely
-- Extract the underlying statistical/ML concepts into separate concept notes
-- Link the tutorial steps to the concept notes
-- Create a tutorial overview note
+Never move, rename or delete a file under `raw/`.
 
 ---
 
-## Step 5: Fix Cross-References
+## Step 7: Upgrade Indexes
 
-### 5a. Repair broken wikilinks
-
-For each broken `[[Target]]` link:
-
-1. Search for files with similar names (fuzzy match — the target may have been renamed)
-2. If a close match exists, update the link
-3. If no match exists, either:
-   - Create a stub note if the concept is important enough (has 3+ references from other notes)
-   - Remove the broken link and replace with plain text if it's an isolated reference
-
-### 5b. Add missing backlinks
-
-For each note A that references `[[B]]` in its body:
-
-1. Check if B has a "See Also" or "Connections" section
-2. If B doesn't mention A anywhere and the relationship is meaningful, add A to B's "See Also" section
-
-### 5c. Verify depends_on/used_by consistency
-
-After Step 2 populated these fields:
-
-1. For every `depends_on: [[X]]` in note A, verify X has `used_by: [[A]]`
-2. For every `used_by: [[Y]]` in note A, verify Y has `depends_on: [[A]]`
-3. Fix any asymmetries
-
----
-
-## Step 6: Update Indexes
-
-For each `_Index.md` that was flagged in the audit as needing upgrades:
-
-### Convert to routing table format
-
-Replace simple note lists with the vault-ingest index format:
+For each `_Index.md` flagged in Step 1d, add the routing content in the `vault-ingest` index format (its Step 7), keeping every existing entry:
 
 ```markdown
 > [!abstract] Routing Summary
@@ -305,57 +295,66 @@ Replace simple note lists with the vault-ingest index format:
 - [[Note 1]] — CONTAINS: [specific theorems, definitions, examples]
 ```
 
-Build the concept map table from the `depends_on` frontmatter populated in Step 2.
-
-Build the routing summary by reading each note's `> [!summary]` callout to understand what it covers.
-
-### Update the vault root index
-
-Update `_Vault_Index.md` with any new folders or notes created during repair.
+- Build the routing summary from each note's `> [!summary]` callout and the concept map from the notes' `depends_on`.
+- Never delete an entry from an index, and do not edit inside a `<!-- vault:unlisted:start -->` block: when you write a routing line for a note listed there, `indexes.py fix` removes it from the block on its next run.
+- Add any folder or entry-point note created during the repair to the Topic Map in `_Vault_Index.md`.
+- If a topic folder lacks its `.base` views (`Ingested Notes.base`, `Concept Dependencies.base`, `Theorems and Definitions.base`), create them with the **obsidian-bases** skill as described in `vault-ingest` Step 7e.
 
 ---
 
-## Step 7: Create/Update .base Files
+## Step 8: Close and Report
 
-For each folder that received repairs, check if these .base files exist:
+Run in order:
 
-1. **`Ingested Notes.base`** — table of all notes with metadata columns
-2. **`Concept Dependencies.base`** — dependency graph view
-3. **`Theorems and Definitions.base`** — filtered view of formal results
+```bash
+python3 scripts/vault/lint.py --changed --fix
+python3 scripts/vault/indexes.py fix
+python3 scripts/vault/registry.py build
+python3 scripts/vault/learning_paths.py build
+python3 scripts/vault/lint.py --changed
+```
 
-If missing, create them using the **obsidian-bases** skill with the same schema as vault-ingest.
+- `registry.py build` rescans notes into the registry, so sources that gained notes show them. Skip it when no note was created and no `source` field changed.
+- `learning_paths.py build` rebuilds the reading order from `depends_on`. Skip it when no `depends_on` changed and no note was created.
+- The last `lint.py --changed` must report no errors.
 
-If they exist, verify their filters still match the current folder structure.
+Then record the run:
 
----
+```bash
+python3 scripts/vault/registry.py log repair "<scope of the repair>" \
+  -d "lint: <N> errors before, <N> after" \
+  -d "<N> notes deepened, <N> notes created for <N> orphaned raw files" \
+  -d "ground: <N> misses resolved, <N> left"
+```
 
-## Step 8: Report
-
-After all repairs, report:
+Report to the user:
 
 ```
 Vault Repair Complete
 =====================
 
-Frontmatter repairs:
-  - N notes: added depends_on/used_by
-  - N notes: added doc_type
-  - N notes: added source_location
-  - N tag standardizations applied
+Tool fixes:
+  - lint.py --fix: N changes (by rule)
+  - dependency-inverse: N used_by entries added
+  - indexes.py fix: N entries listed
 
-Content enrichment:
-  - N shallow notes deepened (added M theorems, K examples)
-  - N new notes created from orphaned raw files
+Judgment repairs:
+  - N broken links resolved
+  - N notes: frontmatter completed
+  - N duplicate titles or aliases resolved
 
-Cross-references:
-  - N broken wikilinks fixed
-  - N backlinks added
-  - N depends_on/used_by pairs synchronized
+Grounding:
+  - N notes marked grounded
+  - N figures corrected (list them)
+  - N misses left, with reasons
 
-Indexes:
-  - N indexes upgraded to routing format
-  - N .base files created/updated
+Content:
+  - N shallow sources deepened (M theorems, K examples added)
+  - N notes created from N orphaned raw files
+  - N indexes upgraded to the routing format
 
+Lint now: N errors, N warnings
+Needs the owner: duplicate ingests, unresolved disputes, unreadable sources, misses left
 Files modified: [list]
 Files created: [list]
 ```
@@ -364,10 +363,11 @@ Files created: [list]
 
 ## General Rules
 
-- **Read before modifying** — always read a file's current content before editing to avoid overwriting
-- **Preserve existing content** — repairs should add or restructure, never delete existing content unless it's clearly wrong (e.g., a broken link being replaced)
-- **Use obsidian-cli when available** — prefer `obsidian create`, `obsidian read`, `obsidian search`, `obsidian property:set` over raw file operations
-- **Follow obsidian-markdown conventions** — all formatting should match the obsidian-markdown skill
-- **Batch progress updates** — for large vaults, report progress every 10-15 notes rather than flooding the user with per-file updates
-- **Respect existing hierarchy** — don't reorganize folders; repair notes in place within their current structure
-- **Match vault-ingest standards** — the target state for every repaired note is what vault-ingest would have produced. Read the vault-ingest SKILL.md for the authoritative schema if uncertain about any format.
+- **Tools first.** Never find or fix by hand what `lint.py`, `indexes.py`, `registry.py` or `ground.py` covers.
+- **Read before modifying**, and preserve existing content: repairs add or restructure. Delete only what is clearly wrong, such as a broken link being replaced.
+- **Never edit** `content/`, `public/`, anything under a `raw/` folder, `_meta/`, `Flashcards/`, `_Log.md` (append with `registry.py log`), or text between `<!-- vault:NAME:start -->` and `<!-- vault:NAME:end -->` markers.
+- **Status belongs to its owner.** Do not set `reviewed` or `evergreen`, do not lower them, and do not clear `disputed` or `superseded`.
+- **Titles and aliases stay unique.** Check with `python3 scripts/vault/search.py "<title>" -k 20` before adding either.
+- **Respect the existing hierarchy.** Repair notes in place; do not reorganize folders.
+- **Batch progress updates.** In a large vault, report every 10-15 notes, not per file.
+- **The target state** of every repaired note is what `vault-ingest` would have produced, under the schema in `CLAUDE.md`.
