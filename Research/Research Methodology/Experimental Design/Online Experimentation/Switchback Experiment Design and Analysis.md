@@ -23,6 +23,12 @@ used_by:
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
+  - "[[Jia Kallus Yu 2023 - Clustered Switchback Design and Truncated HT Estimator]]"
+  - "[[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]]"
+  - "[[Yang et al 2024 - Dynamic Setting with Carryover]]"
+  - "[[Yang et al 2024 - Spatially Randomized Designs - Overview]]"
+  - "[[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]]"
+  - "[[Yu Ma Liu 2025 - Two-stage Time-series Design and Effect Definitions]]"
 aliases:
   - Switchback Experiments
   - Switchback Design
@@ -203,3 +209,6 @@ The naive contrast is precise but **biased by 37%**, because it counts periods j
 - [[Differences-in-Differences]]
 - [[Standard Errors and Clustering]]
 - [[Sequential and Adaptive BED]]
+- [[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]] — switchbacks crossed with spatial clusters under spatio-temporal interference
+- [[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]] — minimax time-series designs that generalize the switchback to spillover
+- [[Yang et al 2024 - Spatially Randomized Designs - Overview]] — spatial randomization with a dynamic, switchback-timed extension

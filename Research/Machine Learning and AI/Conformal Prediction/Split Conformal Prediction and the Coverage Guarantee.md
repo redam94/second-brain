@@ -24,6 +24,8 @@ used_by:
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
   - "[[Q - Four Meanings of Calibration]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
+  - "[[Abadie Zhao 2021 - Blank-Period Permutation Test and Conformal Intervals]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Model and Permutation Test]]"
 aliases:
   - Split Conformal
   - Inductive Conformal Prediction

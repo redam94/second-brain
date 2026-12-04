@@ -18,6 +18,9 @@ used_by:
   - "[[Doubly-Robust Estimands for ATT(g,t)]]"
   - "[[Aggregating Group-Time Effects]]"
   - "[[Q - Which Heterogeneous Treatment Effect Method Answers Which Question]]"
+  - "[[Baker et al 2025 - Staggered Adoption, Comparison Groups and TWFE]]"
+  - "[[Callaway Goodman-Bacon SantAnna 2021 - Continuous DiD Setup and Causal Parameters]]"
+  - "[[Sun Xie Zhang 2025 - Repeated Cross-Sections and Staggered Adoption]]"
 aliases:
   - ATT(g,t)
   - group-time ATT

@@ -24,6 +24,7 @@ used_by:
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
   - "[[Q - Optimizing Media Spend on CLV with Delayed Feedback]]"
   - "[[Q - Using Experiment Results as Priors in a Bayesian MMM]]"
+  - "[[Chen Au 2019 - Symmetry-Test Estimators and Model-Based Alternatives]]"
 aliases:
   - Time-Based Regression
   - TBR

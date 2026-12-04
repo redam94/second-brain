@@ -39,6 +39,7 @@ used_by:
   - "[[Blake 2015 - OLS vs IV Spend Elasticities and the Endogeneity Gap]]"
   - "[[Blake 2015 - SEM Mechanics and the Endogeneity of Click-Priced Spend]]"
   - "[[Chan Perry 2017 - Selection Bias in MMM (Ad Targeting, Seasonality, Funnels, Endogenous Controls)]]"
+  - "[[Wang et al 2026 - OVB in DiD - Overview]]"
 ---
 
 # Omitted Variables Bias

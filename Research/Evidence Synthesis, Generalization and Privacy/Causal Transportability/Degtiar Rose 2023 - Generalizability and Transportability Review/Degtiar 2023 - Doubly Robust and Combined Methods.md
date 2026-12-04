@@ -17,6 +17,7 @@ depends_on:
 used_by:
   - "[[Degtiar 2023 - Recommendations, Summary-Level Methods and Comparison Tables]]"
   - "[[Degtiar 2023 - Marketing Application Transporting Experiment Results]]"
+  - "[[Shi Pan Miao 2021 - Generalizability and Transportability Estimators]]"
 aliases:
   - A-IPPW
   - Augmented inverse probability of participation weighting

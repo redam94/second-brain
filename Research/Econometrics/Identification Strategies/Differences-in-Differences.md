@@ -49,6 +49,10 @@ used_by:
   - "[[Blake 2015 - Non-Brand DMA Geo Experiment and DiD Estimates]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
   - "[[Differences-in-Differences - Synthesis]]"
+  - "[[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]]"
+  - "[[Baker et al 2025 - The 2x2 Building Block, Weights and Inference]]"
+  - "[[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Proxy Estimators]]"
 status: grounded
 ---
 
@@ -135,3 +139,6 @@ Advantages:
 - [[Pre-Trend Testing and Its Pitfalls]] — why passing a pre-trend test does not validate parallel trends
 - [[Activity Bias in Advertising]] — a cautionary marketing application: parallel trends fails when treatment timing is driven by user activity
 - [[Differences-in-Differences - Synthesis]] — what the vault's sources jointly say about this idea, and where they differ
+- [[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]] — a practitioner's guide to modern DiD designs
+- [[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]] — DiD when treatment has a dose
+- [[Wang et al 2026 - OVB in DiD - Overview]] — omitted variable bias and robustness values for DiD

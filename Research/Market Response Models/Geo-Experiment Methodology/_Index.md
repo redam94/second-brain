@@ -4,8 +4,8 @@ tags:
   - type/index
   - source/ingested
 parent: "[[../_Index|Market Response Models]]"
-date_updated: 2026-07-03
-concept_count: 4
+date_updated: 2026-12-04
+concept_count: 15
 ---
 
 # Geo-Experiment Methodology
@@ -16,6 +16,13 @@ concept_count: 4
 > - Need the GBR model, ad-spend differential construction, variance formula, and simulation-based power analysis? → [[Geo-Experiment Design and Power Analysis]]
 > - Need the TBR model, counterfactual prediction, cumulative causal effect, and iROAS posterior? → [[Time-Based Regression Estimator for Geo Experiments]]
 > - Need TBR's design/power procedure, per-parameter sensitivity, bias/coverage evaluation, and the stationarity assumption (+ TBR-OR)? → [[TBR Design Sensitivity and the Stationarity Assumption]]
+> - Need a robust iROAS estimator for randomized paired geos (Trimmed Match, data-driven trim rate, studentized interval)? → [[Chen Au 2019 - Trimmed Match for Paired Geo Experiments - Overview]]
+> - Need to pair groups of geos (supergeos) when single geos match poorly or iROAS is heterogeneous? → [[Chen et al 2023 - Supergeo Design - Overview]]
+
+## Sub-topics
+
+- [[Research/Market Response Models/Geo-Experiment Methodology/Chen Au 2019 - Trimmed Match for Paired Geo Experiments/_Index|Chen Au 2019 - Trimmed Match for Paired Geo Experiments]] (6 notes) — COVERS: Chen & Au (AoAS 2022): the iROAS estimand, the uninfluenced-response assumption, sign- and rank-test estimators, the Trimmed Match estimator with its studentized interval and fast algorithm, the data-driven trim rate, heavy-tailed simulations and three case studies.
+- [[Research/Market Response Models/Geo-Experiment Methodology/Chen et al 2023 - Supergeo Design/_Index|Chen et al 2023 - Supergeo Design]] (5 notes) — COVERS: Chen et al. (arXiv 2023): matching groups of geos instead of single geos, the bias that trimming introduces under heterogeneous iROAS, NP-hardness of the design and its covering MIP, and half-synthetic results on 210 US DMAs against Trimmed Match.
 
 ## Concept Map
 

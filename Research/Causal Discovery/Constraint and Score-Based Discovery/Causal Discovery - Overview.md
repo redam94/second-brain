@@ -20,6 +20,7 @@ used_by:
   - "[[Functional Causal Models (LiNGAM, ANM)]]"
   - "[[Friedman 2000 - Being Bayesian about Network Structure - Overview]]"
   - "[[Bayesian Causal Discovery - BGe Score, Interventions and Sachs Data]]"
+  - "[[Shi Pan Miao 2021 - Distributed, Bayesian and Causal Discovery Settings]]"
 aliases:
   - Causal Structure Learning
   - Causal Search

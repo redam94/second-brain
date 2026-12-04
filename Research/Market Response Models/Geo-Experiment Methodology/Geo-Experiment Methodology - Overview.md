@@ -34,6 +34,9 @@ used_by:
   - "[[Meager 2019 - Conclusion, Limitations and Marketing Analogues]]"
   - "[[Roever 2020 - Prediction, Shrinkage and Credible Intervals]]"
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
+  - "[[Chen Lim 2026 - Geo-Holdout Application Two Advertisers]]"
+  - "[[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]]"
+  - "[[Chen Au 2019 - Trimmed Match for Paired Geo Experiments - Overview]]"
 aliases:
   - Geo Experiments
   - Matched Market Testing
@@ -129,3 +132,7 @@ Cited by: [[Brodersen 2015 - Overview]]
 - [[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]] — when a geo-test result transports to a new market
 - [[Meager 2019 - Conclusion, Limitations and Marketing Analogues]] — hierarchical pooling of several geo tests
 - [[Roever 2020 - Prediction, Shrinkage and Credible Intervals]] — predictive distribution for the next market's effect
+- [[Chen Au 2019 - Trimmed Match for Paired Geo Experiments - Overview]] — robust iROAS for randomized paired geos
+- [[Chen et al 2023 - Supergeo Design - Overview]] — pairing groups of geos when single geos match poorly
+- [[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]] — choosing treated and control markets with synthetic-control weights
+- [[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]] — estimating MMM adstock and saturation from geo-tests

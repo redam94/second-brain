@@ -22,6 +22,7 @@ used_by:
   - "[[Synthetic Control Inference and Diagnostics]]"
   - "[[Synthetic Control Requirements]]"
   - "[[Synthetic Control Extensions]]"
+  - "[[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]]"
 aliases:
   - "Abadie 2021"
   - "Using Synthetic Controls"

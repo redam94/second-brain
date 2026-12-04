@@ -18,6 +18,7 @@ used_by:
   - "[[Pearl 2014 - Appendix Derivations of Transport Formulas]]"
   - "[[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]]"
   - "[[Pearl 2014 - Conclusions, Extensions and Limits]]"
+  - "[[Hung Chen 2026 - Proxies, Unconfoundedness and Transportability]]"
 aliases:
   - S-admissibility
   - Transportability Theorem 2

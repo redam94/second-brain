@@ -41,6 +41,11 @@ used_by:
   - "[[Blake Nosko Tadelis 2015 - Paid Search Effectiveness - Overview]]"
   - "[[Observational vs Experimental Methods in Advertising]]"
   - "[[Instrumental Variables - Synthesis]]"
+  - "[[Ahrens et al 2025 - Many-Instrument and ATE Simulations]]"
+  - "[[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]]"
+  - "[[Shi et al 2021 - Supplemental Proxies and GMM for SC Weights]]"
+  - "[[Tchetgen Tchetgen 2020 - Proximal g-Computation and Proximal 2SLS]]"
+  - "[[Shi Pan Miao 2021 - Two-Sample IV and Mendelian Randomization]]"
 ---
 
 # Instrumental Variables

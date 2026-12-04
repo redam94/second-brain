@@ -16,6 +16,7 @@ used_by:
   - "[[Cinelli Hazlett 2020 - Darfur Application and Reporting]]"
   - "[[Cinelli Hazlett 2020 - Informal Benchmarking Pitfalls and Related Methods]]"
   - "[[Cinelli Hazlett 2020 - Planted Confounders and Bayesian Sketch]]"
+  - "[[Wang et al 2026 - Benchmarking Against Covariates and Pre-Trends]]"
 aliases:
   - benchmarking with observed covariates
   - k times as strong as

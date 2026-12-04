@@ -19,6 +19,9 @@ used_by:
   - "[[Doubly-Robust Estimands for ATT(g,t)]]"
   - "[[Aggregating Group-Time Effects]]"
   - "[[Simultaneous Inference via Multiplier Bootstrap]]"
+  - "[[Ahrens et al 2025 - Hospital Admission and Split Variability]]"
+  - "[[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]]"
+  - "[[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]]"
 aliases:
   - Callaway Sant'Anna 2020
   - CS DiD
@@ -90,3 +93,6 @@ Cited by: [[Synthetic Difference-in-Differences - Overview]]
 - [[Directed Acyclic Graphs]] — graphical view of conditional parallel trends
 - [[Potential Outcomes Framework]] — foundational notation for $ATT(g,t)$ and the three-step identification strategy
 - [[Frequentist Causal Estimation]] — doubly-robust and IPW estimators that the CS framework generalizes to the staggered setting
+- [[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]] — the same framework extended to continuous treatments
+- [[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]] — practical guidance built on group-time effects
+- [[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]] — a doubly robust DiD-SC estimator for group-level treatment

@@ -19,6 +19,7 @@ depends_on:
 used_by:
   - "[[Q - A Map of Sequential Decision Methods from Bandits to RLHF]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
+  - "[[Tchetgen Tchetgen 2020 - Proximal Identification with Time-Varying Treatments]]"
 aliases:
   - g-computation
   - g-formula

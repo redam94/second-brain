@@ -29,6 +29,7 @@ used_by:
   - "[[Model Validation and Interpretability - Overview]]"
   - "[[Hooker Mentch Zhou 2021 - Extrapolation Mechanism in Forests and Neural Nets]]"
   - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview]]"
+  - "[[Hong Gao Liu 2026 - CPF Algorithm and X-Conditional Ridge CCA]]"
 aliases:
   - Causal Forest
   - Causal Forests

@@ -24,6 +24,13 @@ used_by:
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
   - "[[Dillon et al - Observed Confounding and Double ML for Ad Spend]]"
+  - "[[Ahrens et al 2025 - Constructing Orthogonal Scores via Riesz Representers]]"
+  - "[[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]]"
+  - "[[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]]"
+  - "[[Ahrens et al 2025 - Two Nuisance Biases and the DML Algorithm]]"
+  - "[[Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves - Overview]]"
+  - "[[Sun Xie Zhang 2025 - Estimation, Asymmetric Asymptotics and Bootstrap]]"
+  - "[[Wang et al 2026 - DML Inference and Robustness Values for DiD]]"
 aliases:
   - Neyman Orthogonal Score
   - Orthogonal Moment Condition

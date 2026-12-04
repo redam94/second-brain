@@ -23,6 +23,7 @@ used_by:
   - "[[Degtiar 2023 - Doubly Robust and Combined Methods]]"
   - "[[Degtiar 2023 - Recommendations, Summary-Level Methods and Comparison Tables]]"
   - "[[Degtiar 2023 - Marketing Application Transporting Experiment Results]]"
+  - "[[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]]"
 aliases:
   - Degtiar and Rose review
   - Generalizability and transportability review
@@ -100,3 +101,6 @@ Cites: [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]], 
 - [[Hierarchical Models]] (multilevel regression and post-stratification is one of the review's pooling devices)
 - [[Instrumental Variables and Principal Stratification]] (principal stratification for post-treatment differences, cited in Sec. 5.1.2)
 - Sibling sources in this cluster: [[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]] (identification and doubly robust estimation for trial-to-target inference) and [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]] (site selection bias, marketing implications).
+- [[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]] — a wider review that also covers external controls, two-sample IV and distributed data
+- [[Athey Chetty Imbens 2020 - Experimental Selection Correction - Overview]] — using an experiment to correct observational selection
+- [[Yang et al 2025 - Cross-Validated Causal Inference - Overview]] — cross-validated combination of experimental and observational data

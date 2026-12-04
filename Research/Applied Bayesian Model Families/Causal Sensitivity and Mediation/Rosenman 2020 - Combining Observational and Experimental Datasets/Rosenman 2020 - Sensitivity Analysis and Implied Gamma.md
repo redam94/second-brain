@@ -14,6 +14,7 @@ depends_on:
   - "[[Rosenman 2020 - Variance-Weighted Shrinkage and Practical Estimation]]"
 used_by:
   - "[[Rosenman 2020 - Hierarchical Bias Model Sketch for Few Holdouts]]"
+  - "[[Wang et al 2026 - Selection Strength via Treatment Odds and Imbalance]]"
 aliases:
   - implied Gamma
   - marginal sensitivity model for shrinkage

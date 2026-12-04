@@ -17,6 +17,7 @@ depends_on:
   - "[[Pearl 2014 - Selection Diagrams and Definition of Transportability]]"
 used_by:
   - "[[Degtiar 2023 - Marketing Application Transporting Experiment Results]]"
+  - "[[Shi Pan Miao 2021 - Data Combination Without Complete Data]]"
 aliases:
   - Data fusion problem
   - Meta-transportability (2016 summary)

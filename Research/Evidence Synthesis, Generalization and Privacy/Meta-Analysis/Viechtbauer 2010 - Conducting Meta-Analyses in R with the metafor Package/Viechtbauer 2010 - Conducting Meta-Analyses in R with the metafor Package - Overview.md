@@ -23,6 +23,7 @@ used_by:
   - "[[Viechtbauer 2010 - LRT, Permutation Tests, BLUPs and Model Fit]]"
   - "[[Viechtbauer 2010 - Technical Details, Validation and Package Comparison]]"
   - "[[Roever 2020 - Bayesian Random-Effects Meta-Analysis with bayesmeta - Overview]]"
+  - "[[Shi Pan Miao 2021 - Distributed, Bayesian and Causal Discovery Settings]]"
 aliases:
   - metafor package paper
   - Viechtbauer metafor JSS 2010

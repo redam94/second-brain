@@ -33,6 +33,9 @@ used_by:
   - "[[Jin 2017 MMM - Simulation Design, Signal Strength and Priors]]"
   - "[[Chan Perry 2017 - MMM Data Sources and the Additive Regression Specification]]"
   - "[[Zhang Vaver 2017 - Aggregate Marketing System Simulator - Overview]]"
+  - "[[Chen Lim 2026 - MMM Specification and Constrained Estimation]]"
+  - "[[Chen Lim 2026 - Motivating Example Fit vs RoAS]]"
+  - "[[Heusch 2026 - Differencing Equation and Identification]]"
 aliases:
   - Hill Function
   - Shape Effect

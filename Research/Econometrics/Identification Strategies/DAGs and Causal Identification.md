@@ -31,6 +31,8 @@ used_by:
   - "[[Logic of Regression Adjustment]]"
   - "[[Nuisance Parameter Bias Simulation]]"
   - "[[Table 2 Fallacy]]"
+  - "[[Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning - Overview]]"
+  - "[[Hung Chen 2026 - Confounded Surrogates and the Front-Door View]]"
 aliases:
   - DAG
   - d-separation

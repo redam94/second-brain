@@ -26,6 +26,8 @@ used_by:
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
   - "[[Generalized Synthetic Control Method]]"
   - "[[Xu 2016 - Overview]]"
+  - "[[Abadie Zhao 2021 - Factor Model and Bias Bounds]]"
+  - "[[Shi et al 2021 - Interactive Fixed Effects and SC Identification]]"
 aliases:
   - "linear factor model synthetic control"
   - "synthetic control bias bound"

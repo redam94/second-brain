@@ -5,13 +5,13 @@ tags:
   - source/generated
   - topic/bayesian-statistics
 generated: true
-date_updated: 2026-12-03
+date_updated: 2026-12-04
 ---
 
 # Bayesian Statistics - Learning Path
 
 > [!summary]
-> A reading order for the 216 notes of [[Research/Bayesian Statistics/_Index|Bayesian Statistics]], in 29 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
+> A reading order for the 221 notes of [[Research/Bayesian Statistics/_Index|Bayesian Statistics]], in 29 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
 
 ## Before you start
 
@@ -22,9 +22,11 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[ABM Calibration Overview]] (Agent-Based Modeling) — needed by 1 note
 - [[DAGs and Causal Identification]] (Econometrics) — needed by 1 note
 - [[Differences-in-Differences]] (Econometrics) — needed by 1 note
+- [[Local Average Treatment Effects]] (Econometrics) — needed by 1 note
 - [[Multiple Comparisons - Bayesian Perspective]] (Research Methodology) — needed by 1 note
 - [[The Selection Problem]] (Econometrics) — needed by 1 note
 - [[Type S and Type M Errors]] (Research Methodology) — needed by 1 note
+- [[Unidentified Parameters - Partial Identification and Bayesian Updating]] (Applied Bayesian Model Families) — needed by 1 note
 
 ## Stage 1
 
@@ -226,6 +228,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Time-Varying Treatments and G-computation]] — Time-varying treatments involve sequential assignment over $T$ time points, where intermediate confounders are affected by past treatment.
 
+### Causal Inference / Sensitivity and Complex Mechanisms / Tian et al 2026 - Cross-World Correlation Bounds
+
+- [[Tian et al 2026 - Cross-World Correlation Bounds - Overview]] — Tian, Liu, Liu and Wu use one number, the **cross-world correlation** $\rho=\mathrm{Corr}(T(0),T(1))$ between a unit's treatment status under each instrument value, as the sensitivity parameter for randomized experiments with imperfect compliance and a binary outcome.
+
 ### Causal Inference / Time Series Causal Inference
 
 - [[MCMC Inference for CausalImpact]] — Posterior inference in the BSTS model uses a Gibbs sampler that alternates between a data-augmentation step (sampling states $\alpha$ given parameters $\theta$, using the Kalman filter and fast mean smoother) and a parameter-simulation step (sampling $\theta$ given states, with the spike-and-slab Gibbs draw for variable selection).
@@ -264,6 +270,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Code Prompts for Causal Structure]] — Liu et al. encode causal reasoning tasks as Python programs where events become functions and causal dependencies become `if`/`elif` conditional flows.
 
+### Causal Inference / Sensitivity and Complex Mechanisms / Tian et al 2026 - Cross-World Correlation Bounds
+
+- [[Tian et al 2026 - Cross-World Correlation and Principal Strata]] — With binary instrument $Z$, treatment $T$ and outcome $Y$, the joint law of $(T(0),T(1))$ is unidentified, but its two marginals $\lambda_0=\Pr(T=1\mid Z=0)$ and $\lambda_1=\Pr(T=1\mid Z=1)$ are.
+
 ### Causal Inference / Time Series Causal Inference
 
 - [[Counterfactual Impact Estimation]] — Given posterior predictive samples of the counterfactual time series, causal impact is estimated as the difference between observed outcomes and predicted counterfactuals.
@@ -298,6 +308,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Inference / Knowledge Elicitation
 
 - [[Code vs Text Prompt Evaluation]] — Across zero-shot and one-shot settings on abductive (αNLG) and counterfactual (TimeTravel) tasks, code prompts outperform text prompts for most models (+5.1% BLEU, +5.3% BERTScore average in zero-shot).
+
+### Causal Inference / Sensitivity and Complex Mechanisms / Tian et al 2026 - Cross-World Correlation Bounds
+
+- [[Tian et al 2026 - Sharp ATE Bounds and the Balke-Pearl Threshold]] — At a fixed cross-world correlation $\rho$, the sharp ATE bounds are a max and a min of nine linear expressions in the cell probabilities $p_{yt|z}$ (Theorem 1).
 
 ### Causal Inference / Time Series Causal Inference
 
@@ -338,6 +352,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Code Prompt Aspects Analysis]] — Section 6 of Liu et al. runs a systematic intervention study on four aspects of code prompts — information, structure, format, and language — to isolate what drives performance gains.
 
+### Causal Inference / Sensitivity and Complex Mechanisms / Tian et al 2026 - Cross-World Correlation Bounds
+
+- [[Tian et al 2026 - Sharp LATE Bounds, Point Identification and Wald Breakdown]] — At a fixed $\rho$ the sharp LATE bounds are nine-term max and min expressions divided by the complier share $\pi_c(\rho)=\Delta_T+\pi_d(\rho)$ (Theorem 2).
+
 ### Computation / Variational Inference
 
 - [[Variational Inference - Overview]] — **Variational inference (VI)** approximates an intractable posterior $p(z \mid x)$ by *optimization* rather than sampling: posit a family of densities $\mathcal Q$ and find the member closest to the posterior in Kullback-Leibler divergence, $q^* = \arg\min_{q\in\mathcal Q}\mathrm{KL}(q(z)\,\|\,p(z\mid x))$ (Blei, Kucukelbir & McAuliffe 2017, Eq. 1).
@@ -377,6 +395,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Inference / Knowledge Elicitation
 
 - [[Fine-tuning on Conditional Statements]] — Section 7 shows that fine-tuning 7B models (LLaMA-2, QWEN1.5, DeepSeek-LLM) on a ~4,000-instance corpus of conditional-statement code (filtered from CodeAlpaca-20k) improves causal reasoning on both abductive and counterfactual tasks — and crucially, the gains transfer to text-prompted evaluation.
+
+### Causal Inference / Sensitivity and Complex Mechanisms / Tian et al 2026 - Cross-World Correlation Bounds
+
+- [[Tian et al 2026 - Four Randomized Encouragement Applications]] — The paper runs a three-step workflow (check monotonicity compatibility and compute thresholds; report baseline Balke-Pearl and LATE bounds plus the Wald ratio; trace the correlation-restricted bounds over a grid of $\rho$) on four studies with binary instrument, treatment and outcome.
 
 ### Computation / Variational Inference
 

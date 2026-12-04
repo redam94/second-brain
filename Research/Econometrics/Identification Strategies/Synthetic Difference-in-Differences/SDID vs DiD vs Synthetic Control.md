@@ -168,3 +168,4 @@ DiD collapses (bias $\approx$ RMSE); SDID "across all simulation settings domina
 - [[SDID Inference - Bootstrap, Jackknife and Placebo]]
 - [[Fixed-Effects Model]]
 - [[Abadie 2021 - Overview]]
+- [[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]] — one moment valid under either parallel trends or a synthetic control condition

@@ -32,6 +32,8 @@ used_by:
   - "[[Geo-Experiment Methodology - Overview]]"
   - "[[SR 11-7 - Applying Model Risk Management to Marketing Analytics]]"
   - "[[Chan Perry 2017 - Opportunities (Better Data, Bayesian, Category, Geo, Controls, Graphs)]]"
+  - "[[Chen Lim 2026 - When Predictive Fit Misleads - Overview]]"
+  - "[[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]]"
 aliases:
   - MMM
   - Media Mix Model
@@ -174,3 +176,5 @@ Every reference in the paper, where it is used, and where the vault covers it.
 - [[Hierarchical Models]] — geo-level and brand-level MMMs pool channel parameters through hierarchical priors
 - [[Model Validation and Interpretability - Overview]] — validation checklist for MMMs and driver rankings
 - [[Abowd 2022 - Conclusion, Limitations and Marketing Relevance]] — DP-noised KPIs as measurements with known variance
+- [[Chen Lim 2026 - When Predictive Fit Misleads - Overview]] — selecting MMMs against experimental RoAS benchmarks instead of fit
+- [[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]] — channel response parameters estimated from geo-tests

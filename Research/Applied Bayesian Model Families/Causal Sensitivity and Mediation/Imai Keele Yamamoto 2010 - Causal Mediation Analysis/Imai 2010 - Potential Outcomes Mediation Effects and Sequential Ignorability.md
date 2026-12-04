@@ -16,6 +16,7 @@ used_by:
   - "[[Imai 2010 - LSEM Baron-Kenny Interaction and Estimation]]"
   - "[[Imai 2010 - Sensitivity Analysis with Error Correlation Rho]]"
   - "[[Imai 2010 - Identification Compared with Pearl Robins and Principal Strata]]"
+  - "[[Athey Chetty Imbens Kang 2016 - Surrogacy versus Mediation, IV and Missing Data]]"
 aliases:
   - natural direct and indirect effects
   - ACME definition

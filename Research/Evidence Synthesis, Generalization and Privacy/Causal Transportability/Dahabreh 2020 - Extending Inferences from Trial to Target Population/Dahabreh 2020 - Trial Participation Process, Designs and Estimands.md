@@ -16,6 +16,7 @@ used_by:
   - "[[Dahabreh 2020 - Identifiability Conditions and Identification]]"
   - "[[Dahabreh 2020 - Outcome Model, Inverse Odds Weighting and Doubly Robust Estimators]]"
   - "[[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]]"
+  - "[[Shi Pan Miao 2021 - Generalizability and Transportability Estimators]]"
 aliases:
   - "Dahabreh generalizability vs transportability"
   - "nested trial design and non-nested trial design"

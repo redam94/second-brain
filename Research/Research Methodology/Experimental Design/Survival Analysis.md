@@ -36,6 +36,7 @@ used_by:
   - "[[Rizopoulos 2016 - JMbayes Joint Models Overview]]"
   - "[[Reinhart 2018 - Likelihood, EM and Bayesian Estimation]]"
   - "[[Delayed and Censored Feedback - Overview]]"
+  - "[[Hong Gao Liu 2026 - MIMIC-IV and NHANES Trial Benchmarks]]"
 ---
 
 # Survival Analysis

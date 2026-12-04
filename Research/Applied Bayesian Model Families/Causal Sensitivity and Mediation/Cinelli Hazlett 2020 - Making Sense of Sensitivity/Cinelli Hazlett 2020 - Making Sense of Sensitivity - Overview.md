@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Cinelli Hazlett 2020 - Traditional OVB and Sensitivity Contours]]"
   - "[[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]]"
+  - "[[Wang et al 2026 - OVB in DiD - Overview]]"
 aliases:
   - Making Sense of Sensitivity
   - sensemakr paper
@@ -102,3 +103,4 @@ Cited by: [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Impli
 ## See Also
 
 [[Potential Outcomes Framework]], [[DAGs and Causal Identification]], [[Propensity Score in Bayesian CI]]
+- [[Wang et al 2026 - OVB in DiD - Overview]] — the partial-R2 sensitivity approach carried over to difference-in-differences
