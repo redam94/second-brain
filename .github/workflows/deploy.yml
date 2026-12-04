@@ -28,6 +28,11 @@ jobs:
       - name: Sync vault content into content/
         run: bash scripts/sync-content.sh
 
+      # The Knowledge Base table in content/index.md is tracked, and the sync keeps it,
+      # so rebuild it here: a merge on GitHub runs no local hook.
+      - name: Rebuild the landing page table
+        run: python3 scripts/vault/indexes.py landing
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
