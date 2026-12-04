@@ -24,6 +24,7 @@ used_by:
   - "[[Synthetic Control Extensions]]"
   - "[[Bayesian Difference in Differences]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Proxy Estimators]]"
 aliases:
   - "GSC method"
   - "generalized synthetic control"

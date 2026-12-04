@@ -15,6 +15,7 @@ depends_on:
   - "[[Doubly-Robust Estimands for ATT(g,t)]]"
 used_by:
   - "[[Simultaneous Inference via Multiplier Bootstrap]]"
+  - "[[Callaway Goodman-Bacon SantAnna 2021 - Estimators, Staggered Timing and Event Studies]]"
 aliases:
   - event-study aggregation
   - dynamic treatment effects DiD

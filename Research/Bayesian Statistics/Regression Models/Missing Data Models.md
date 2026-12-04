@@ -23,6 +23,7 @@ depends_on:
   - "[[MCMC Basics]]"
 used_by:
   - "[[Missing Data - Statistical Rethinking]]"
+  - "[[Shi Pan Miao 2021 - Data Combination Without Complete Data]]"
 ---
 
 # Missing Data Models

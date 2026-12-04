@@ -21,6 +21,7 @@ used_by:
   - "[[Switchback Experiment Design and Analysis]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
   - "[[Gordon et al 2019 - Study Sample, Covariate Sets and Randomization Check]]"
+  - "[[Chen Au 2019 - Trimmed Match for Paired Geo Experiments - Overview]]"
 aliases:
   - Randomization-Based Inference
   - Randomization Inference Overview

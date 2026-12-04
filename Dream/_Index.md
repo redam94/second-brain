@@ -3,7 +3,7 @@ title: "Dream: Research Gaps"
 tags:
   - type/index
   - type/dream
-date_updated: 2026-11-08
+date_updated: 2026-12-04
 ---
 
 # Dream: Research Gaps
@@ -605,7 +605,7 @@ The vault has two complementary sections that are not yet connected: `Econometri
 ### 40. Double/Debiased Machine Learning (DML) and Neyman Orthogonality
 **Status:** 🍂 covered
 
-**Covered by:** [[Causal Machine Learning - Overview]], [[Regularization Bias and the Partially Linear Model]], [[Neyman Orthogonality]], [[Cross-Fitting and Sample Splitting]], [[DML Estimators for ATE and the Interactive Model]], [[R-Learner and Orthogonal CATE Estimation]] (all in `Econometrics/Causal Machine Learning/`, ingested 2026-09-18 from Chernozhukov et al. 2018 and Nie & Wager 2021)
+**Covered by:** [[Causal Machine Learning - Overview]], [[Regularization Bias and the Partially Linear Model]], [[Neyman Orthogonality]], [[Cross-Fitting and Sample Splitting]], [[DML Estimators for ATE and the Interactive Model]], [[R-Learner and Orthogonal CATE Estimation]], [[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]] (added 2026-12-04) (all in `Econometrics/Causal Machine Learning/`, ingested 2026-09-18 from Chernozhukov et al. 2018 and Nie & Wager 2021)
 
 **Why it's a gap:**
 [[Synthetic Control Extensions]] covers matrix completion and elastic-net SC — methods that apply ML regularization to panel counterfactual estimation. [[Metalearners for CATE]] (X-Learner, T-Learner, S-Learner) use cross-fitting to avoid regularization bias in treatment effect estimation. [[Frequentist Causal Estimation]] establishes the doubly-robust (DR) framework that DML extends. Yet no note covers the Chernozhukov et al. (2018) Double/Debiased Machine Learning framework, which unifies all three: (1) **Neyman orthogonality** — using a loss function whose gradient is insensitive (locally orthogonal) to nuisance function errors, so that $\sqrt{n}$-consistent estimation of structural parameters is possible even with slow ($n^{1/4}$-consistent) nuisance estimators; (2) **cross-fitting** (sample splitting) — avoids the "own-observation" bias of using the same data to estimate nuisance functions and target parameters; (3) **DR scores** as the canonical Neyman-orthogonal score for the ATE/ATT/CATE. DML directly addresses the regularization-induced confounding problem (gap #35) in a frequentist framework — BART-BCF is the Bayesian solution, DML is the frequentist solution. The `EconML` (Microsoft) and `DoubleML` (Python/R) libraries implement DML and are increasingly standard in applied causal ML work.
@@ -1079,7 +1079,7 @@ With ML models now in the vault (forests, DeepAR, transformers), there is no not
 ---
 
 ### 67. Advanced Online Experimentation: Long-Term Effects, e-Values, Network Interference
-**Status:** 🌱 new
+**Status:** 🌿 partially covered (2026-12-04). Long-term effects via surrogates are now in [[Research/Research Methodology/Experimental Design/Surrogates and Long-Term Effects/_Index|Surrogates and Long-Term Effects]] (Athey, Chetty, Imbens & Kang; Zhang et al. 2023 Netflix; Hung & Chen 2026), and interference-aware designs in [[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]], [[Yang et al 2024 - Spatially Randomized Designs - Overview]] and [[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]]. E-values, alpha-spending, adaptive-allocation inference and novelty decay are still missing.
 
 **Why it's a gap:**
 [[Online Experimentation - Overview]] covers the core stack. Still missing: surrogate indices and novelty decay for long-term effects, group-sequential alpha-spending and e-values / game-theoretic testing (the theory behind [[Confidence Sequences]]), inference after adaptive bandit allocation, exposure-mapping estimators for network interference, and the delta method for ratio metrics.
@@ -1095,7 +1095,7 @@ With ML models now in the vault (forests, DeepAR, transformers), there is no not
 ---
 
 ### 68. Modern Panel Causal Methods: Augmented SC, Matrix Completion, Imputation DiD
-**Status:** 🌱 new
+**Status:** 🌿 partially covered (2026-12-04). Modern DiD practice, staggered adoption and TWFE pitfalls are in [[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]], a doubly robust DiD and synthetic control hybrid in [[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]], and conformal inference for few treated units in [[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]]. Augmented SC, matrix completion and imputation estimators are still missing.
 
 **Why it's a gap:**
 [[SDID vs DiD vs Synthetic Control]] places three estimators in one family; the neighbours are missing — augmented synthetic control, matrix-completion estimators, Sun–Abraham / Borusyak–Jaravel–Spiess imputation estimators, Goodman-Bacon decomposition, and Conley–Taber inference with few treated units (the usual geo-test situation).
@@ -1143,7 +1143,7 @@ With ML models now in the vault (forests, DeepAR, transformers), there is no not
 ---
 
 ### 71. MMM Calibration with Experiments (Practice and Theory)
-**Status:** 🌱 new
+**Status:** 🌿 partially covered (2026-12-04). [[Chen Lim 2026 - When Predictive Fit Misleads - Overview]] selects MMMs against experimental RoAS benchmarks and [[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]] estimates channel response parameters from geo-tests. Experiment-as-prior practice, power and commensurate priors, and lift-unit conversion are still missing.
 
 **Why it's a gap:**
 [[Q - Using Experiment Results as Priors in a Bayesian MMM]] had to mark most of its answer as synthesis: the vault has no source on how lift tests are actually used to calibrate MMMs — experiment-as-likelihood vs prior, power / commensurate priors for discounting, converting user-level lift into MMM units, time-varying coefficients, or hierarchical pooling of many lift tests.
@@ -1233,7 +1233,7 @@ With ML models now in the vault (forests, DeepAR, transformers), there is no not
 ---
 
 ### 77. CLV-Based Media Optimization: Surrogates and Marginal Customer Quality
-**Status:** 🌱 new
+**Status:** 🌿 partially covered (2026-12-04). The surrogate index is now in [[Athey Chetty Imbens Kang 2016 - Surrogate Index - Overview]]. Marginal customer quality and CLV models with marketing covariates are still missing.
 
 **Why it's a gap:**
 [[Q - Optimizing Media Spend on CLV with Delayed Feedback]] found no surrogate-index note, no model of marginal customer quality (are ad-acquired customers worth less?), no CLV model with time-varying marketing covariates, and no empirical evidence in the vault either way. Overlaps gap #69 (extended BTYD models) and #67 (surrogate indices).

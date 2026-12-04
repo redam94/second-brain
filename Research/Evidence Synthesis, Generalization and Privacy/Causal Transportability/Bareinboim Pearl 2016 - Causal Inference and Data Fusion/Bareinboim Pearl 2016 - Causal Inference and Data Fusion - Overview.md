@@ -17,6 +17,7 @@ used_by:
   - "[[Bareinboim 2016 - Sample Selection Bias and Recoverability]]"
   - "[[Bareinboim 2016 - Transportability and Data Fusion]]"
   - "[[Degtiar Rose 2023 - Generalizability and Transportability Review - Overview]]"
+  - "[[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]]"
 aliases:
   - Causal inference and the data-fusion problem
   - Bareinboim Pearl PNAS 2016
@@ -96,3 +97,4 @@ Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - O
 
 - [[Potential Outcomes Framework]], [[Propensity Score Matching - Overview]], [[Instrumental Variables]]
 - Sibling sources in this cluster: [[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]] (identification and doubly robust estimation for trial-to-target inference) and [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]] (site selection bias, marketing implications).
+- [[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]] — a statistical review of data-integration designs and estimators

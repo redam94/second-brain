@@ -26,6 +26,11 @@ used_by:
   - "[[Q - Which Heterogeneous Treatment Effect Method Answers Which Question]]"
   - "[[Experimental Benchmarks for Observational Ad Measurement]]"
   - "[[Kumar et al - Shapley Values in Normative Model Evaluation]]"
+  - "[[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]]"
+  - "[[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]]"
+  - "[[Wang et al 2026 - DML Inference and Robustness Values for DiD]]"
+  - "[[Athey Chetty Imbens Kang 2016 - Identification and Efficiency Bounds]]"
+  - "[[Hung Chen 2026 - Multiply Robust Estimation and Efficiency]]"
 aliases:
   - Interactive Regression Model
   - IRM
@@ -148,3 +153,4 @@ def dml_ate(Y, D, X, fit_g, fit_m, K=5, clip=0.01):
 - [[Covariate Balance and Matching Diagnostics]] — diagnostics that remain useful for checking the fitted propensity.
 - [[Experimental Benchmarks for Observational Ad Measurement]] — DML tested against RCT ground truth
 - [[Kumar et al - Shapley Values in Normative Model Evaluation]] — DML as the direct test for causal questions SHAP cannot answer
+- [[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]] — orthogonal scores for many target parameters in one table

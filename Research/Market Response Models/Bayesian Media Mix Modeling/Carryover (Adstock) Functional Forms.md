@@ -29,6 +29,9 @@ used_by:
   - "[[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]"
   - "[[Jin 2017 MMM - Sample Size vs Bias Study (Two vs Sixty Years)]]"
   - "[[Jin 2017 MMM - Simulation Design, Signal Strength and Priors]]"
+  - "[[Chen Lim 2026 - MMM Specification and Constrained Estimation]]"
+  - "[[Chen Lim 2026 - Motivating Example Fit vs RoAS]]"
+  - "[[Heusch 2026 - Differencing Equation and Identification]]"
 aliases:
   - Adstock
   - Geometric Adstock

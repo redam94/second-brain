@@ -22,6 +22,11 @@ used_by:
   - "[[Switchback Experiment Design and Analysis]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
+  - "[[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]]"
+  - "[[Jia Kallus Yu 2023 - Spatio-temporal Interference Model and GATE]]"
+  - "[[Yang et al 2024 - Spatial Designs and Mean-field Interference Models]]"
+  - "[[Yang et al 2024 - Spatially Randomized Designs - Overview]]"
+  - "[[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]]"
 aliases:
   - Interference and Marketplace Experiments (Switchback, Cluster Randomization)
   - SUTVA Violations in A/B Tests
@@ -138,3 +143,6 @@ For network interference the dominant design is **graph-cluster randomization** 
 - [[Q - Carryover Dynamics and the Timing of Sequential Media Experiments]]
 - [[Q - Encoding a Geo-Holdout as a Bayesian Experimental Design and Computing Its EIG]]
 - [[Identity Fragmentation and the Privacy-Era Limits of User-Level Tests]] — contamination across a user's devices and identities as a form of interference
+- [[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]] — clustered switchbacks for spillover plus carryover
+- [[Yang et al 2024 - Spatially Randomized Designs - Overview]] — choosing the cluster size for city-wide tests under spatial interference
+- [[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]] — direct and spillover effects under stratified interference

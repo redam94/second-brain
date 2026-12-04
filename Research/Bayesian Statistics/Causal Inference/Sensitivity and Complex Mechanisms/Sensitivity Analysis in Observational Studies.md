@@ -20,6 +20,7 @@ used_by:
   - "[[Gordon et al 2019 - Sensitivity to Unobservables and Bias-Reduction Ratio]]"
   - "[[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]]"
   - "[[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]]"
+  - "[[Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion - Overview]]"
 aliases:
   - E-value
   - Rosenbaum bounds
@@ -146,3 +147,6 @@ This connects to the broader theme of identifiability in Bayesian causal inferen
 - [[Gordon et al 2019 - Sensitivity to Unobservables and Bias-Reduction Ratio]] — simulated-confounder analysis calibrated by relative R2
 - [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]] — partial-R2 robustness values
 - [[Franks 2019 - Flexible Sensitivity Analysis Without Observable Implications - Overview]] — Tukey-factorization sensitivity
+- [[Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion - Overview]] — Bayesian sensitivity when fusing a trial with confounded observational data
+- [[Tian et al 2026 - Cross-World Correlation Bounds - Overview]] — sharp bounds indexed by a cross-world correlation under imperfect compliance
+- [[Research/Econometrics/Identification Strategies/Proximal Causal Inference/_Index|Proximal Causal Inference]] — identification despite unmeasured confounding when proxies are available

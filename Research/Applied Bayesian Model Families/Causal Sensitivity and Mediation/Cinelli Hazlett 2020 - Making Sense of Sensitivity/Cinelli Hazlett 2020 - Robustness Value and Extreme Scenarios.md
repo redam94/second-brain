@@ -15,6 +15,7 @@ depends_on:
 used_by:
   - "[[Cinelli Hazlett 2020 - Darfur Application and Reporting]]"
   - "[[Cinelli Hazlett 2020 - Planted Confounders and Bayesian Sketch]]"
+  - "[[Wang et al 2026 - DML Inference and Robustness Values for DiD]]"
 aliases:
   - robustness value
   - RV

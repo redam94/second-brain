@@ -25,6 +25,7 @@ depends_on:
 used_by:
   - "[[Pre-Trend Testing and Its Pitfalls]]"
   - "[[Honest DiD - Sensitivity to Parallel Trends Violations]]"
+  - "[[Baker et al 2025 - Event Studies and Pre-Trends in 2xT Designs]]"
 aliases:
   - Event Study
   - Event-Study Design

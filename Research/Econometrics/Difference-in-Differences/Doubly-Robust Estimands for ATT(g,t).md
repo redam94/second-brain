@@ -18,6 +18,10 @@ used_by:
   - "[[Simultaneous Inference via Multiplier Bootstrap]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
   - "[[Dahabreh 2020 - Outcome Model, Inverse Odds Weighting and Doubly Robust Estimators]]"
+  - "[[Ahrens et al 2025 - Hospital Admission and Split Variability]]"
+  - "[[Baker et al 2025 - Regression Adjustment, IPW and Doubly Robust DiD]]"
+  - "[[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]]"
+  - "[[Sun Xie Zhang 2025 - Doubly Robust DiD-SC Moment]]"
 aliases:
   - DR estimand DiD
   - outcome regression DiD

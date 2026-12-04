@@ -22,6 +22,7 @@ used_by:
   - "[[Gordon et al 2019 - Propensity Estimation, Bootstrap Inference and Balance Diagnostics]]"
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
   - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
+  - "[[Shi Pan Miao 2021 - Setup, Biases and Exchangeability Assumptions]]"
 aliases:
   - Common Support
   - Overlap

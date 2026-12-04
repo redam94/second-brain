@@ -29,6 +29,7 @@ used_by:
   - "[[Predicted Ghost Ads and Ghost Bids Mechanics]]"
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
   - "[[Instrumental Variables - Synthesis]]"
+  - "[[Tian et al 2026 - Sharp LATE Bounds, Point Identification and Wald Breakdown]]"
 ---
 
 # Local Average Treatment Effects

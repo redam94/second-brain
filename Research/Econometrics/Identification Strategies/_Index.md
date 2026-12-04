@@ -4,8 +4,8 @@ tags:
   - type/index
   - source/ingested
 parent: "[[Research/Econometrics/_Index|Econometrics]]"
-date_updated: 2026-09-18
-concept_count: 20
+date_updated: 2026-12-04
+concept_count: 62
 ---
 
 # Identification Strategies
@@ -27,6 +27,9 @@ concept_count: 20
 > - Need **synthetic difference-in-differences**, event-study designs, pre-trend testing pitfalls, or Honest DiD sensitivity analysis? → [[Research/Econometrics/Identification Strategies/Synthetic Difference-in-Differences/_Index|Synthetic Difference-in-Differences]]
 > - Need DAG concepts, forks/chains/colliders, backdoor adjustment, d-separation? → [[DAGs and Causal Identification]]
 > - Need Bayesian inverse probability weighting / Liao-Zigler marginalization method? → [[Bayesian Inverse Probability Weighting]] (merged note, lives in Bayesian Statistics / Advanced Models; includes the R/brms implementation)
+> - Need to choose which few markets to treat and control with synthetic-control weights, with blank-period permutation inference? → [[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]]
+> - Need exact or robust conformal inference for one treated unit with any counterfactual model (SC, DiD, Lasso, factor models)? → [[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]]
+> - Need **proximal causal inference** (proxies for an unmeasured confounder, bridge functions, proximal synthetic control)? → [[Research/Econometrics/Identification Strategies/Proximal Causal Inference/_Index|Proximal Causal Inference]]
 
 ## Sub-topics
 
@@ -34,6 +37,9 @@ concept_count: 20
 |-----------|-------|--------|
 | [[Research/Econometrics/Identification Strategies/Propensity Score Matching/_Index\|Propensity Score Matching]] | 8 | Propensity score & the balancing property (Rosenbaum-Rubin), matching methods & distance measures (nearest-neighbor, caliper, Mahalanobis, full/optimal), covariate balance diagnostics, common support / overlap — Stuart (2010) |
 | [[Research/Econometrics/Identification Strategies/Synthetic Difference-in-Differences/_Index\|Synthetic Difference-in-Differences]] | 8 | SDID unit and time weights, SDID vs DiD vs SC (weighted TWFE family, double robustness), bootstrap / jackknife / placebo inference, SDID for geo experiments and marketing panels, event-study designs, pre-trend testing pitfalls (Roth 2022), Honest DiD (Rambachan & Roth 2023) — Arkhangelsky et al. 2021 |
+| [[Research/Econometrics/Identification Strategies/Abadie Zhao 2021 - Synthetic Controls for Experimental Design/_Index\|Abadie Zhao 2021 - Synthetic Controls for Experimental Design]] | 5 | Abadie & Zhao (arXiv 2021, v5 2025): synthetic treated and synthetic control units that both reproduce the population's pre-period predictors, a factor-model bias bound, an exact blank-period permutation test and conformal-style intervals, and a Walmart placebo study against randomized designs |
+| [[Research/Econometrics/Identification Strategies/Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls/_Index\|Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls]] | 6 | Chernozhukov, Wüthrich & Zhu (JASA 2021): fit any counterfactual proxy under a sharp null and permute residuals over time; exact under exchangeability, approximately valid under consistency or stability; pointwise intervals by test inversion; Rhode Island decriminalization application |
+| [[Research/Econometrics/Identification Strategies/Proximal Causal Inference/_Index\|Proximal Causal Inference]] | 31 | Proximal causal inference across 5 papers: Tchetgen Tchetgen et al. (2020) foundations, the Ringlein et al. (2025) tutorial, regression-based PCI (Liu et al. 2024), PCI as a theory of synthetic control (Shi et al. 2021), and contrastive proxy forests (Hong, Gao & Liu 2026) |
 
 ## Concept Map
 

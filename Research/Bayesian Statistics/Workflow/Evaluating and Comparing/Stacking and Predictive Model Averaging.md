@@ -18,6 +18,7 @@ depends_on:
 used_by:
   - "[[Model Expansion - Predictive Consistency and Coherence]]"
   - "[[Models for Regression Coefficients - Student Grades]]"
+  - "[[Ahrens et al 2025 - Monopsony, Learner Choice and Stacking]]"
 aliases:
   - "Stacking"
   - "Bayesian model averaging"

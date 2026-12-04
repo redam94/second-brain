@@ -23,6 +23,14 @@ used_by:
   - "[[Q - Covariate Adjustment for Precision vs Identification]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
   - "[[Dillon et al - Observed Confounding and Double ML for Ad Spend]]"
+  - "[[Ahrens et al 2025 - Hospital Admission and Split Variability]]"
+  - "[[Ahrens et al 2025 - Implementation Guidance and Caveats]]"
+  - "[[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]]"
+  - "[[Ahrens et al 2025 - Two Nuisance Biases and the DML Algorithm]]"
+  - "[[Doss VandenBerg 2026 - Causal Bands with Cross-Fitting]]"
+  - "[[Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves - Overview]]"
+  - "[[Sun Xie Zhang 2025 - Estimation, Asymmetric Asymptotics and Bootstrap]]"
+  - "[[Hung Chen 2026 - Multiply Robust Estimation and Efficiency]]"
 aliases:
   - Cross-Fitting
   - DML1 and DML2

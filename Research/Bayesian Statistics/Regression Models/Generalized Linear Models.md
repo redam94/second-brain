@@ -34,6 +34,9 @@ used_by:
   - "[[Hierarchical Linear Models]]"
   - "[[Bioassay - A First Probabilistic Program]]"
   - "[[Multiple-Choice Exam - A Full Workflow Walkthrough]]"
+  - "[[Liu et al 2024 - Proximal Two-Stage Logistic and Polytomous Regression]]"
+  - "[[Liu et al 2024 - Proximal Two-Stage Poisson Regression]]"
+  - "[[Liu et al 2024 - Regression-Based Proximal Causal Inference - Overview]]"
 ---
 
 # Generalized Linear Models

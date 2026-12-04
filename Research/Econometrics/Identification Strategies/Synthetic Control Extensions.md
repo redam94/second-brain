@@ -22,6 +22,7 @@ used_by:
   - "[[Generalized Synthetic Control Method]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
+  - "[[Abadie Zhao 2021 - Synthetic Control Design Formulations]]"
 aliases:
   - "Abadie L'Hour synthetic control"
   - "penalized synthetic control"

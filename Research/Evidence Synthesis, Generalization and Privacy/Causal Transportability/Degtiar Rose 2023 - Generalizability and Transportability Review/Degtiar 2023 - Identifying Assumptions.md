@@ -17,6 +17,7 @@ used_by:
   - "[[Degtiar 2023 - Outcome Regression Methods]]"
   - "[[Degtiar 2023 - Doubly Robust and Combined Methods]]"
   - "[[Degtiar 2023 - Assessing Dissimilarity Between Study and Target]]"
+  - "[[Shi Pan Miao 2021 - Setup, Biases and Exchangeability Assumptions]]"
 aliases:
   - Conditional exchangeability for study selection
   - Positivity of selection

@@ -22,6 +22,7 @@ depends_on:
 used_by:
   - "[[Q - A Unified View of Sensitivity to Assumption Violations]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Wang et al 2026 - Benchmarking Against Covariates and Pre-Trends]]"
 aliases:
   - Honest DiD
   - HonestDiD
@@ -188,3 +189,4 @@ createSensitivityPlot_relativeMagnitudes(rm, orig)     # read off the breakdown 
 - [[Identifying Assumptions for Staggered DiD]]
 - [[Simultaneous Inference via Multiplier Bootstrap]]
 - [[SDID vs DiD vs Synthetic Control]]
+- [[Wang et al 2026 - OVB in DiD - Overview]] — sensitivity to an unobserved confounder instead of a bound on trend violations

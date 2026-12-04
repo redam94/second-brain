@@ -21,6 +21,10 @@ used_by:
   - "[[Conformal Inference for Counterfactuals and ITEs]]"
   - "[[Q - The Common Structure of Doubly-Robust Estimators]]"
   - "[[Gordon et al 2019 - RCT Estimands, Unconfoundedness and Six Observational Estimators]]"
+  - "[[Shi Pan Miao 2021 - Distributed, Bayesian and Causal Discovery Settings]]"
+  - "[[Shi Pan Miao 2021 - Generalizability and Transportability Estimators]]"
+  - "[[Athey Chetty Imbens Kang 2016 - Surrogacy, Comparability and the Surrogate Index]]"
+  - "[[Athey Chetty Imbens Kang 2016 - Surrogate Index Estimators]]"
 aliases:
   - Propensity Score
   - Rosenbaum-Rubin Theorem
