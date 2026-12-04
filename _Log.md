@@ -197,3 +197,7 @@ Find entries with: grep "^## \[" _Log.md
 - triage: 6 new, 0 update, 0 disputed; existing concept notes linked through depends_on and See Also
 - read from the arXiv PDF page by page; the raw record (Markdown, no PDF) says which pages were not read
 - ground: not run, because the raw record holds only metadata and the abstract
+
+## [2026-12-04] repair | Vault Index and Research index brought up to date
+- _Vault_Index.md: Recent Ingestions entry for the 28 papers of 2026-12-04, Research count 1375 to 1548, Clippings 13 to 20, concept_count 748 to 1472, one routing line
+- Research/_Index.md: topic counts set to the current note counts, routing line, key concepts and raw records for the 2026-12-04 ingest
