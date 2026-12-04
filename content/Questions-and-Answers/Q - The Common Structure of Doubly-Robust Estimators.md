@@ -39,6 +39,8 @@ aliases:
   - common structure of doubly robust estimators
   - model vs rate double robustness
   - is there a Bayesian doubly robust estimator
+used_by:
+  - "[[Shi Pan Miao 2021 - Generalizability and Transportability Estimators]]"
 ---
 
 # Doubly-robust estimation appears in the vault as AIPW, the DML interactive-model score, the Callaway–Sant'Anna doubly-robust ATT(g,t), SDID's double robustness, the X-learner and weighted conformal prediction. What is the common structure, and in what sense is each one "doubly" robust?

@@ -24,6 +24,8 @@ used_by:
   - "[[User-Level vs Geo-Level Experiments - When to Use Which]]"
   - "[[Wasserman Zhou 2010 - Rate Tables, Simulation and Open Questions]]"
   - "[[TBR Design Sensitivity and the Stationarity Assumption]]"
+  - "[[Chen Au 2019 - Symmetry-Test Estimators and Model-Based Alternatives]]"
+  - "[[Chen et al 2023 - Supergeo Design - Overview]]"
 aliases:
   - Geo-Based Regression
   - GBR

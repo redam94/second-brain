@@ -4,8 +4,8 @@ tags:
   - type/index
   - source/ingested
 parent: "[[../_Index|Causal Inference]]"
-date_updated: 2026-04-10
-concept_count: 3
+date_updated: 2026-12-04
+concept_count: 8
 ---
 
 # Sensitivity Analysis and Complex Mechanisms
@@ -15,6 +15,11 @@ concept_count: 3
 > - Need to assess robustness to unmeasured confounders (E-value, Rosenbaum bounds, copula)? → [[Sensitivity Analysis in Observational Studies]]
 > - Need IV, compliance strata, CACE / LATE, Bayesian mixture model for IV? → [[Instrumental Variables and Principal Stratification]]
 > - Need sequential treatments, g-formula, Bayesian g-computation, MSM? → [[Time-Varying Treatments and G-computation]]
+> - Need sharp ATE or LATE bounds under imperfect compliance with the cross-world correlation of potential treatments as the sensitivity parameter? → [[Tian et al 2026 - Cross-World Correlation Bounds - Overview]]
+
+## Sub-topics
+
+- [[Research/Bayesian Statistics/Causal Inference/Sensitivity and Complex Mechanisms/Tian et al 2026 - Cross-World Correlation Bounds/_Index|Tian et al 2026 - Cross-World Correlation Bounds]] (5 notes) — COVERS: Tian et al. (arXiv 2026): the correlation between a unit's two potential treatment statuses fixes the compliance-strata shares (monotonicity is the top of its range); closed-form sharp ATE bounds and when they beat Balke-Pearl, sharp LATE bounds, the Wald breakdown point, and four empirical applications. Worked example E137.
 
 ## Concept Map
 

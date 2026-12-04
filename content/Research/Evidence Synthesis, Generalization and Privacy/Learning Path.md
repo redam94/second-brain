@@ -5,25 +5,34 @@ tags:
   - source/generated
   - topic/differential-privacy
 generated: true
-date_updated: 2026-12-03
+date_updated: 2026-12-04
 ---
 
 # Evidence Synthesis, Generalization and Privacy - Learning Path
 
 > [!summary]
-> A reading order for the 190 notes of [[Research/Evidence Synthesis, Generalization and Privacy/_Index|Evidence Synthesis, Generalization and Privacy]], in 9 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
+> A reading order for the 209 notes of [[Research/Evidence Synthesis, Generalization and Privacy/_Index|Evidence Synthesis, Generalization and Privacy]], in 10 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
 
 ## Before you start
 
 Notes outside this topic that notes here depend on, most needed first.
 
+- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 7 notes
 - [[Hierarchical Models]] (Bayesian Statistics) — needed by 4 notes
 - [[Directed Acyclic Graphs]] (Econometrics) — needed by 3 notes
+- [[Rosenman 2020 - Combining Observational and Experimental Datasets - Overview]] (Applied Bayesian Model Families) — needed by 3 notes
 - [[Power Analysis and Sample Size]] (Research Methodology) — needed by 2 notes
+- [[Propensity Score and the Balancing Property]] (Econometrics) — needed by 2 notes
+- [[Athey Chetty Imbens Kang 2016 - Surrogate Index - Overview]] (Research Methodology) — needed by 1 note
+- [[Causal Discovery - Overview]] (Causal Discovery) — needed by 1 note
 - [[Causal Estimands]] (Bayesian Statistics) — needed by 1 note
+- [[Common Support and Overlap]] (Econometrics) — needed by 1 note
+- [[Conditional Independence Assumption]] (Econometrics) — needed by 1 note
 - [[Do-Calculus in Summary Causal DAGs]] (Bayesian Statistics) — needed by 1 note
+- [[Instrumental Variables]] (Econometrics) — needed by 1 note
+- [[Missing Data Models]] (Bayesian Statistics) — needed by 1 note
 - [[Nonparametric Models Overview]] (Bayesian Statistics) — needed by 1 note
-- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 1 note
+- [[Q - The Common Structure of Doubly-Robust Estimators]] (Questions-and-Answers) — needed by 1 note
 
 ## Stage 1
 
@@ -55,6 +64,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Allcott 2015 - Motivating Evidence from Microfinance and Clinical Trials]] — Two descriptive tests of whether RCT sites resemble policy-relevant target sites.
 
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Experimental Selection Correction - Overview]] — Athey, Chetty & Imbens combine an experiment that observes the treatment and a short-run (secondary) outcome with an observational dataset that observes the treatment, the secondary outcome and the long-run (primary) outcome but where treatment is not randomized.
+
 ### Causal Transportability / Dahabreh 2020 - Extending Inferences from Trial to Target Population
 
 - [[Dahabreh 2020 - Extending Inferences from a Randomized Trial - Overview]] — Dahabreh, Robertson, Steingrimsson, Stuart and Hernán (2020, *Statistics in Medicine* 39(14), a tutorial; arXiv:1805.00550v3) show how to estimate the average treatment effect in a target population of trial *non-participants* using trial outcome data plus only baseline covariates from the target sample.
@@ -62,6 +75,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Transportability / Pearl Bareinboim 2014 - External Validity and Transportability
 
 - [[Pearl Bareinboim 2014 - External Validity and Transportability - Overview]] — Pearl and Bareinboim replace the usual list of "threats to external validity" with a list of **licenses to transport**: explicit graphical assumptions (selection diagrams) under which a causal effect learned in an experiment on population $\Pi$ can be recomputed for a different population $\Pi^*$ where only observational data exist.
+
+### Causal Transportability / Yang et al 2025 - Cross-Validated Causal Inference
+
+- [[Yang et al 2025 - Cross-Validated Causal Inference - Overview]] — Yang, Lin, Athey, Jordan & Imbens estimate an average treatment effect from a small randomized experiment plus a larger, possibly confounded observational dataset by solving one weighted empirical-risk problem: $(1-\lambda)$ times an experimental loss (how far the causal parameter is from the experimental estimate) plus $\lambda$ times an observational loss (how well a full outcome model fits the observational data).
 
 ### Differential Privacy / Abadi 2016 - Deep Learning with Differential Privacy
 
@@ -138,6 +155,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Allcott 2015 - Model of External Validity and Site Selection Bias]] — Extends Hotz, Imbens and Mortimer (2005): the target ATE is identified from sample data if unconfoundedness, overlap, *external* unconfoundedness and *external* overlap hold.
 
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Setup and Linear Control Function]] — Two samples share a treatment $W_i$, a secondary outcome $Y_i^{\mathrm{S}}$ and covariates $X_i$; only the observational sample also has the primary outcome $Y_i^{\mathrm{P}}$, and only the experimental sample has randomized $W_i$.
+
 ### Causal Transportability / Bareinboim Pearl 2016 - Causal Inference and Data Fusion
 
 - [[Bareinboim Pearl 2016 - Causal Inference and Data Fusion - Overview]] — The paper unifies three classical biases under one structural-causal-model language and one inference method (do-calculus on a graph): **confounding bias** (tasks 1 and 2), **sample selection bias** (task 3) and **transportability / cross-population bias** (task 4).
@@ -149,6 +170,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Transportability / Pearl Bareinboim 2014 - External Validity and Transportability
 
 - [[Pearl 2014 - Threats vs Licenses and SCM Preliminaries]] — The paper argues that external-validity thinking has been dominated by *threats* (what could go wrong) rather than *licensing assumptions* (formal conditions under which transport is valid), and that causal diagrams plus the do-calculus finally let us state licenses precisely.
+
+### Causal Transportability / Yang et al 2025 - Cross-Validated Causal Inference
+
+- [[Yang et al 2025 - CVCI Procedure and ERM Formulation]] — CVCI fits a full outcome model $\theta$ whose treatment coefficient $\beta(\theta)$ is the causal parameter, by minimizing $(1-\lambda)$ times an experimental loss $(\beta(\theta)-\hat\tau^{\mathrm{exp}})^2$ plus $\lambda$ times an observational loss (the model's fit to the observational data).
 
 ### Differential Privacy / Abadi 2016 - Deep Learning with Differential Privacy
 
@@ -230,6 +255,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Allcott 2015 - Opower Program, Selection Mechanisms and Data]] — The Opower Home Energy Report is a mailed neighbor-comparison treatment run as RCTs at 111 sites (58 utilities, 8.6M households).
 
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Latent Unconfoundedness and Identification]] — In the general nonparametric case the estimand is the average effect on the primary outcome in the observational population.
+
 ### Causal Transportability / Bareinboim Pearl 2016 - Causal Inference and Data Fusion
 
 - [[Bareinboim 2016 - SCM Principles and Confounding Bias]] — This note covers the paper's setup: the four data-fusion "tasks" of Fig. 1, the structural causal model with its two principles (structural counterfactuals and structural independences), the do-calculus, and the complete treatment of **confounding bias**: backdoor adjustment, front-door adjustment, and identification using an experiment on an auxiliary variable $Z$ (**z-identification**).
@@ -245,6 +274,12 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Transportability / Pearl Bareinboim 2014 - External Validity and Transportability
 
 - [[Pearl 2014 - Motivating Examples and Transport Formulas]] — Three Los Angeles to New York City examples show that the right way to reuse an LA experiment depends on the *causal role* of the variable $Z$ whose distribution differs between cities.
+
+### Causal Transportability / Yang et al 2025 - Cross-Validated Causal Inference
+
+- [[Yang et al 2025 - Finite-Sample and Robustness Guarantees]] — Three results.
+- [[Yang et al 2025 - LaLonde Case Study]] — The National Supported Work (NSW) experiment (185 treated, 260 controls after the Dehejia-Wahba selection) is combined with non-experimental control groups from the PSID and CPS to estimate the effect of job training on 1978 earnings.
+- [[Yang et al 2025 - Simulation Comparisons]] — Across synthetic and semi-synthetic (IHDP, Tennessee STAR) designs with seven sources of observational bias, "No estimator performs universally well across settings."
 
 ### Differential Privacy / Abadi 2016 - Deep Learning with Differential Privacy
 
@@ -331,6 +366,10 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Allcott 2015 - Microdata Extrapolation and the Prediction Failure]] — Using standard extrapolation (linear prediction and Hellerstein-Imbens reweighting) on microdata from the first ten sites, Allcott predicts a nationwide first-year effect of about 1.7% of electricity use (\$2.3 billion).
 - [[Allcott 2015 - Site Selection Bias in Program Evaluation - Overview]] — Allcott (2015, *Quarterly Journal of Economics* 130(3); NBER WP 18373, rev.
 
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Estimators and Inference]] — Because the model is just-identified, control-function, imputation, weighting and influence-function estimators of $\tau$ are first-order equivalent.
+
 ### Causal Transportability / Bareinboim Pearl 2016 - Causal Inference and Data Fusion
 
 - [[Bareinboim 2016 - Sample Selection Bias and Recoverability]] — Sample selection bias arises when units enter the data by a mechanism (indicator $S=1$) that depends on treatment, outcome or their causes.
@@ -346,6 +385,14 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Transportability / Pearl Bareinboim 2014 - External Validity and Transportability
 
 - [[Pearl 2014 - Selection Diagrams and Definition of Transportability]] — A **selection diagram** augments the common causal diagram of two populations with square $S$-nodes pointing at exactly those mechanisms (functions or exogenous distributions) that may differ between them.
+
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]] — Shi, Pan & Miao (arXiv 2021) review causal inference methods that combine several datasets gathered under different designs from possibly different populations.
+
+### Causal Transportability / Yang et al 2025 - Cross-Validated Causal Inference
+
+- [[Yang et al 2025 - Related Work and Discussion]] — The paper borrows cross-validation from stacking, aggregation and the super learner but changes its objective from predictive fit to agreement of a causal parameter with experimental evidence, and splits only the experimental data.
 
 ### Differential Privacy / Abadi 2016 - Deep Learning with Differential Privacy
 
@@ -430,6 +477,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Transportability / Allcott 2015 - Site Selection Bias in Program Evaluation
 
 - [[Allcott 2015 - Metadata Analysis of Site Selection Mechanisms]] — With effect estimates from all 111 sites, Allcott shows efficacy falls 0.173 pp per year of site start date, separates a within-utility decline (heavy-user targeting, then expansion) from a between-utility decline (environmentalist, high-income, non-IOU utilities adopt early), and shows the 111-site sample is *still* positively selected from the national population: naive extrapolation overpredicts by \$350-$710$ million.
+
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Class Size and Graduation Application]] — Tennessee STAR (randomized class size, test scores but no usable graduation data) is combined with New York City administrative records (non-random class size, test scores and high-school graduation).
 
 ### Causal Transportability / Bareinboim Pearl 2016 - Causal Inference and Data Fusion
 
@@ -529,6 +580,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Allcott 2015 - Conclusions, Remedies and Marketing Implications]] — Replication is valuable but cannot remove site selection bias unless replication sites are randomly or quasi-randomly chosen.
 
+### Causal Transportability / Athey Chetty Imbens 2020 - Experimental Selection Correction
+
+- [[Athey Chetty Imbens 2020 - Surrogates, Holdout Tests and Related Work]] — The surrogate approach needs (i) treatment to affect the primary outcome only through the secondary outcome and (ii) no unobserved confounding of the secondary-primary relation in the observational data; it does not need treatment in the observational data.
+
 ### Causal Transportability / Degtiar Rose 2023 - Generalizability and Transportability Review
 
 - [[Degtiar 2023 - Assessing Dissimilarity Between Study and Target]] — Before estimating anything, quantify how different study and target populations are.
@@ -539,6 +594,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Pearl 2014 - Appendix Derivations of Transport Formulas]] — The Appendix derives, line by line, the transport formulas (5.9) for Fig. 6(d) and (5.10) for Fig. 7, justifying each step by a condition of Theorem 3 or a do-calculus rule.
 - [[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]] — The paper's LA-to-NYC examples map onto a daily marketing-measurement problem: a randomized geo or conversion-lift test gives an experimental effect in the test markets, and the question is what the same media change would do in other markets or later periods where only observational data exist.
+
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Setup, Biases and Exchangeability Assumptions]] — Section 2 fixes one notation for every setting in the review.
 
 ### Differential Privacy / Abowd 2022 - 2020 Census TopDown Algorithm
 
@@ -611,6 +670,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Pearl 2014 - Conclusions, Extensions and Limits]] — The paper's results are *worst-case* nonparametric licenses: they assume any variable may be an effect modifier, and they require the analyst to state where populations differ.
 
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Distributed, Bayesian and Causal Discovery Settings]] — Section 5 surveys three more integration settings.
+
 ### Differential Privacy / Abowd 2022 - 2020 Census TopDown Algorithm
 
 - [[Abowd 2022 - Utility Experiments]] — At production settings the redistricting criterion is met for places and off-spine entities with populations of 200-249 (target was 500) and for block groups with 450-499.
@@ -655,6 +718,10 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Degtiar 2023 - Marketing Application Transporting Experiment Results]] — A fully reproducible simulation of the review's central problem in a marketing frame: a randomized geo test over-represents large-covariate markets, effects vary with that covariate, and the planner needs the average effect in a rollout population with a different covariate mix.
 - [[Degtiar 2023 - Recommendations, Summary-Level Methods and Comparison Tables]] — The Discussion gives seven recommendations: define the target, plan for generalization in design, state and test assumptions, quantify dissimilarity (using several metrics), apply at least one generalizability estimator, use all available data, and release code.
 
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Generalizability and Transportability Estimators]] — Section 3.1 and Table 1 give outcome-regression (OR), inverse-probability-weighting (IPW) and augmented IPW (AIPW) formulas for extending a randomized trial to a target population.
+
 ### Differential Privacy / Abowd 2022 - 2020 Census TopDown Algorithm
 
 - [[Abowd 2022 - Conclusion, Limitations and Marketing Relevance]] — The TopDown Algorithm was developed from 2016, tested through public demonstration products, revised after public comment, and put into production on June 25, 2021; the redistricting file was released on August 12, 2021 with all code and parameters published in September 2021.
@@ -673,9 +740,20 @@ Notes outside this topic that notes here depend on, most needed first.
 
 ## Stage 9
 
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Bias Correction and External Controls]] — The review covers three uses of a trial alongside other data.
+- [[Shi Pan Miao 2021 - Data Combination Without Complete Data]] — Section 4.1 treats the case where no sample holds every variable.
+
 ### Meta-Analysis / Meager 2019 - Bayesian Hierarchical Analysis of Microcredit
 
 - [[Meager 2019 - Conclusion, Limitations and Marketing Analogues]] — Microcredit access does not transform the lives of poor households measurably, nor causes over-indebtedness; heterogeneity is moderate (about 60% of observed variation is sampling variation) so RCTs are reasonably externally valid; but the Bayesian predictive effect differs from classical meta-analysis.
+
+## Stage 10
+
+### Causal Transportability / Shi Pan Miao 2021 - Data Integration in Causal Inference
+
+- [[Shi Pan Miao 2021 - Two-Sample IV and Mendelian Randomization]] — In two-sample IV, one sample has the instrument and the treatment, and the other has the instrument and the outcome.
 
 ## Cycles
 

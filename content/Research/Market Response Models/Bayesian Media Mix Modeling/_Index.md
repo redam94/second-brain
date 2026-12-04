@@ -2,8 +2,8 @@
 title: "Index: Bayesian Media Mix Modeling"
 tags: [type/index, source/ingested]
 parent: "[[../_Index|Market Response Models]]"
-date_updated: 2026-10-13
-concept_count: 13
+date_updated: 2026-12-04
+concept_count: 25
 ---
 
 # Index: Bayesian Media Mix Modeling
@@ -24,6 +24,13 @@ Deep ingestion of Jin, Wang, Sun, Chan & Koehler (Google, 2017), *"Bayesian Meth
 > - Need the **shampoo data, control orthogonalisation, full Tables 8-9, Figs. 13-17 diagnostics**? -> [[Jin 2017 MMM - Shampoo Case Study Data, Diagnostics and Posteriors]]
 > - Need the **verbatim Stan program and the Gibbs/slice scheme**? -> [[Jin 2017 MMM - STAN Sampler Code and MCMC Implementation]]
 > - Need **stated limitations, the adstock-then-shape ordering rule, extensions or an MMM audit checklist**? -> [[Jin 2017 MMM - Conclusions, Limitations and Extensions]]
+> - Need to **select an MMM against experimental RoAS benchmarks** instead of out-of-sample fit? -> [[Chen Lim 2026 - When Predictive Fit Misleads - Overview]]
+> - Need **adstock, saturation and effectiveness estimated directly from geo-tests** (differencing out common factors)? -> [[Heusch 2026 - Structural MMM Estimation from Geo-Experiments - Overview]]
+
+## Sub-topics
+
+- [[Research/Market Response Models/Bayesian Media Mix Modeling/Chen Lim 2026 - When Predictive Fit Misleads/_Index|Chen Lim 2026 - When Predictive Fit Misleads]] (7 notes) — COVERS: Chen & Lim (arXiv 2026): a misspecified MMM that wins on out-of-sample $R^2$ but recovers RoAS far worse, the Hill/Weibull candidate family with a constrained estimator, a RoAS-MAE selection rule against geo-holdout benchmarks, simulation findings on when fit and RoAS rankings diverge, and two advertiser applications.
+- [[Research/Market Response Models/Bayesian Media Mix Modeling/Heusch 2026 - Structural MMM Estimation from Geo-Experiments/_Index|Heusch 2026 - Structural MMM Estimation from Geo-Experiments]] (5 notes) — COVERS: Heusch (arXiv 2026): differencing control and treatment geos cancels common factors and leaves an equation in one channel's adstock, saturation and effectiveness, fitted by Bayesian inference and pooled across tests; recovers the true ROAS on synthetic data with endogenous budgets where observational MMMs overstate it.
 
 ## Concept Map
 

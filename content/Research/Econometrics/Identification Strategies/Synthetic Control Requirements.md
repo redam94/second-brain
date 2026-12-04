@@ -23,6 +23,7 @@ used_by:
   - "[[Q - A Unified View of Sensitivity to Assumption Violations]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
   - "[[Q - Sample Splitting and Pre-registration as Cures for Forking Paths]]"
+  - "[[Sun Xie Zhang 2025 - Parallel Trends and Group-Level Synthetic Control]]"
 aliases:
   - "synthetic control feasibility"
   - "synthetic control assumptions"

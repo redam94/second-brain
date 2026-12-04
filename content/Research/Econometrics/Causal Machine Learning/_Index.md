@@ -26,6 +26,13 @@ parent: "[[Research/Econometrics/_Index|Econometrics]]"
 > - Need the CLT for forests, the subsample-size condition, infinitesimal jackknife or bootstrap of little bags? → [[Asymptotic Normality and Inference for Forests]]
 > - Need a loss function for CATE usable with any learner, or a way to cross-validate / stack CATE models? → [[R-Learner and Orthogonal CATE Estimation]]
 > - Which estimator do I use? → average effect with CI: [[DML Estimators for ATE and the Interactive Model#^thm-dml-ate|cross-fit AIPW]]; constant/"lift" coefficient with continuous treatment: [[Regularization Bias and the Partially Linear Model#^thm-dml-plr|DML-PLR]]; $\tau(x)$ with pointwise CIs: [[Generalized Random Forests - Local Moment Equations#^def-local-centering|centered causal forest]]; $\tau(\cdot)$ with a preferred learner: [[R-Learner and Orthogonal CATE Estimation#^alg-r-learner|R-learner]].
+> - Need simultaneous confidence bands for a monotone or convex dose-response curve? → [[Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves - Overview]]
+> - Need a practical DML tutorial: a table of orthogonal scores, Riesz representers, learner choice and stacking, split variability and implementation caveats? → [[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]]
+
+## Sub-topics
+
+- [[Research/Econometrics/Causal Machine Learning/Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves/_Index|Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves]] (7 notes) — COVERS: Doss & VandenBerg (arXiv 2026): honest, adaptive simultaneous confidence bands for a monotone or convex continuous-treatment effect curve under shape constraints. Worked example E135.
+- [[Research/Econometrics/Causal Machine Learning/Ahrens et al 2025 - Introduction to Double Debiased Machine Learning/_Index|Ahrens et al 2025 - Introduction to Double Debiased Machine Learning]] (8 notes) — COVERS: Ahrens, Chernozhukov, Hansen, Kozbur, Schaffer & Wiemann (arXiv 2025, v2 2026): the two nuisance biases and the DML algorithm, a table of Neyman orthogonal scores, constructing scores via Riesz representers, simulations, applications on hospital admission and monopsony, learner choice and stacking, and implementation guidance.
 
 ## Concept Map
 

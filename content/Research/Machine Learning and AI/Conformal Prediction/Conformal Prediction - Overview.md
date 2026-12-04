@@ -26,6 +26,7 @@ used_by:
   - "[[Q - Four Meanings of Calibration]]"
   - "[[Hooker Mentch Zhou 2021 - Conditional and Relearning Importance Measures]]"
   - "[[Liang 2022 - The Seven Metrics]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]]"
 aliases:
   - Conformal Inference
   - Conformal Prediction

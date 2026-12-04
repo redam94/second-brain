@@ -3,15 +3,15 @@ title: Applied Bayesian Model Families - Learning Path
 tags:
   - type/learning-path
   - source/generated
-  - topic/distributional-regression
+  - topic/causal-sensitivity
 generated: true
-date_updated: 2026-12-03
+date_updated: 2026-12-04
 ---
 
 # Applied Bayesian Model Families - Learning Path
 
 > [!summary]
-> A reading order for the 361 notes of [[Research/Applied Bayesian Model Families/_Index|Applied Bayesian Model Families]], in 8 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
+> A reading order for the 369 notes of [[Research/Applied Bayesian Model Families/_Index|Applied Bayesian Model Families]], in 8 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
 
 ## Before you start
 
@@ -22,10 +22,11 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[HMC and Stan in Practice]] (Bayesian Statistics) — needed by 7 notes
 - [[Linear-Gaussian State-Space Models]] (Bayesian Statistics) — needed by 7 notes
 - [[Efficient MCMC]] (Bayesian Statistics) — needed by 6 notes
-- [[Gaussian Process Regression]] (Probabilistic Numerics) — needed by 4 notes
+- [[Gaussian Process Regression]] (Probabilistic Numerics) — needed by 6 notes
+- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 5 notes
 - [[Monsters and Mixtures]] (Bayesian Statistics) — needed by 4 notes
 - [[Nonparametric Models Overview]] (Bayesian Statistics) — needed by 4 notes
-- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 3 notes
+- [[Sensitivity Analysis in Observational Studies]] (Bayesian Statistics) — needed by 3 notes
 - [[The Kalman Filter]] (Bayesian Statistics) — needed by 3 notes
 - [[Discrete Choice Models]] (Econometrics) — needed by 2 notes
 - [[Generalized Linear Models]] (Bayesian Statistics) — needed by 2 notes
@@ -38,7 +39,6 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Poststratification]] (Bayesian Statistics) — needed by 2 notes
 - [[Prior Predictive Checking]] (Bayesian Statistics) — needed by 2 notes
 - [[Proper Scoring Rules (CRPS, Log Score, Pinball Loss)]] (Machine Learning and AI) — needed by 2 notes
-- [[Sensitivity Analysis in Observational Studies]] (Bayesian Statistics) — needed by 2 notes
 - [[Variational Inference - Overview]] (Bayesian Statistics) — needed by 2 notes
 - [[Acquisition Functions]] (Probabilistic Numerics) — needed by 1 note
 - [[Bayesian Optimisation]] (Probabilistic Numerics) — needed by 1 note
@@ -115,6 +115,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Sensitivity and Mediation / Cinelli Hazlett 2020 - Making Sense of Sensitivity
 
 - [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]] — Cinelli & Hazlett (JRSS-B 2020) extend the classical omitted-variable-bias (OVB) formula into a sensitivity toolkit for OLS that needs no model of the confounder or of treatment assignment.
+
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion - Overview]] — Dimitriou, Fong, Tarp, Diaz-Ordaz & Lehmann (arXiv 2026) put a two-task Gaussian process prior (**Causal-ICM**) on the trial's causal response surface $\mu_{\mathrm e}$ and the observational outcome regression $\mu_{\mathrm o}$; their prior correlation $\rho\in[0,1]$ is the sensitivity parameter, and every value of $\rho$ returns a closed-form posterior for the ATE instead of a bound.
 
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
@@ -343,6 +347,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Cinelli Hazlett 2020 - Traditional OVB and Sensitivity Contours]] — The classical OVB identity says that omitting a confounder $Z$ biases the treatment coefficient by $\hat\gamma\hat\delta$: the confounder's "impact" on the outcome times its "imbalance" across treatment.
 
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Setup Assumptions and Confounding Bias]] — Two studies, an RCT $\mathcal D_{\mathrm e}$ and an observational study $\mathcal D_{\mathrm o}$, share covariates $X$; a latent $U$ confounds only the observational study.
+
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
 - [[Franks 2019 - Identified Sensitivity Parameters and Latent Confounder Pitfalls]] — In a latent-confounder sensitivity model the observed-data distribution depends on the sensitivity parameters, so the data partly *identify* them (Example 1: a binary latent class produces a two-component normal mixture).
@@ -565,6 +573,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Causal Sensitivity and Mediation / Cinelli Hazlett 2020 - Making Sense of Sensitivity
 
 - [[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]] — Re-expressing the OVB in terms of $R^2_{Y\sim Z|D,X}$ and $R^2_{D\sim Z|X}$ gives exact, scale-free formulas for the adjusted estimate and its standard error that need only $\text{se}(\hat\tau_{res})$ and $df$ from the regression table.
+
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Causal-ICM Prior and Joint Posterior]] — Causal-ICM writes the trial surface as $\mu_{\mathrm e}=u_1$ and the observational regression as $\mu_{\mathrm o}=\rho u_1+\sqrt{1-\rho^2}\,u_2$ with $u_1,u_2$ i.i.d.
 
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
@@ -811,6 +823,11 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Cinelli Hazlett 2020 - Multiple and Nonlinear Confounders]] — A *set* of omitted confounders $Z$ (possibly non-linear, interacted, or standing in for functional-form misspecification of $X$) induces the same bias as the single composite $Z^*=Z\hat\gamma$.
 - [[Cinelli Hazlett 2020 - Robustness Value and Extreme Scenarios]] — The **robustness value** $RV_q$ is the single partial-$R^2$ a confounder must have with *both* treatment and outcome to cut the estimate by $100q\%$; $RV_{q,\alpha}$ adds the requirement that significance be lost.
 
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Fusion Posterior Shift and Variance Bounds]] — With trial data, the Causal-ICM posterior of the causal surface is the trial-only posterior plus a mean shift $C(x_*;\rho)=\rho\,q\Sigma_{\mathrm{eo}}^{-1}r_{\mathrm o}$ and minus a variance reduction $R(x_*;\rho)=\rho^2q\Sigma_{\mathrm{eo}}^{-1}q^\top\ge0$ (Corollary 3.3).
+- [[Dimitriou 2026 - Observational-Only Posterior and the OSM]] — With only observational data, the likelihood depends on $\mu_{\mathrm o}$ alone, so the causal surface is learned only through the prior link: $\mu_{\mathrm e}(x_*)\mid\mathcal D_{\mathrm o}\sim\mathcal N(\rho\,m_{\mathrm o}(x_*),\,(1-\rho^2)k(x_*,x_*)+\rho^2V_{\mathrm o}(x_*))$ (Corollary 3.2).
+
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
 - [[Franks 2019 - Logistic Selection with Exponential Family Mixtures]] — If the log-odds of treatment are linear in a sufficient statistic $s(Y(t))$ of the potential outcome and the observed outcome is an exponential family (or a mixture of them), then the missing-outcome distribution is available in closed form: the natural parameter shifts by $\gamma_t$ and mixture weights are re-weighted.
@@ -1037,6 +1054,10 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Cinelli Hazlett 2020 - Informal Benchmarking Pitfalls and Related Methods]] — Informal benchmarking, meaning "plot the observed covariate's own partial $R^2$s as the confounder's strength", fails even when the analyst knows $Z$ is exactly like $X$ and $Z\perp X$: the observed $X$ statistics are themselves distorted by omitting $Z$ (collider bias through $D$) and by the $R^2$-vs-Cohen's-$f^2$ scale change.
 - [[Cinelli Hazlett 2020 - Planted Confounders and Bayesian Sketch]] — The OVB formula is an exact algebraic identity, so it can be verified by **planting** a synthetic confounder of known partial $R^2$ values and comparing the formula's predicted adjusted estimate with the regression that includes it.
 
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Bias Identification and Tipping Points]] — With a trial and Assumptions A1-A7, the OSM's average discrepancy $\Delta_{\mathrm{OSM}}(a)$, unidentified in a single observational study, equals $-\int d(x,a)\,dP(x\mid S=\mathrm o)$ and is identified; under Causal-ICM the bias $d(x_*,a)$ has the Gaussian posterior $\mathcal N(m_{\mathrm o\mid\mathcal D}-m_{\mathrm e\mid\mathcal D},\,V_{\mathrm o\mid\mathcal D}+V_{\mathrm e\mid\mathcal D}-2C_{\mathrm{eo}\mid\mathcal D})$ (Proposition 3.6).
+
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
 - [[Franks 2019 - Calibrating Sensitivity Parameters]] — The sign of $(\gamma_0,\gamma_1)$ says how potential outcomes are over- or under-represented among treated and control units; same-sign parameters bias the two arms in opposite directions so the ATE moves fast, opposite signs bias both arms the same way so it moves slowly.
@@ -1172,6 +1193,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Griffiths 2011 - Equivalence Classes and the Infinite Limit]] — Binary matrices are identified up to column permutation via the left-ordered form $\text{lof}(Z)$.
 
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Simulation and PIONEER 6 Application]] — In a simulation with a known unmeasured confounder ($n_{\mathrm o}=5000$, $n_{\mathrm e}=50$, true ATE $0.2$), the OSM tipping point is $\delta^*\approx0.48$, observational-only Causal-ICM tips at $\rho^*\approx0.96$, and data-fusion Causal-ICM at $\rho^*\approx0.86$; the fusion band contains the true ATE only for $\rho\le0.95$.
+
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 
 - [[Franks 2019 - NHANES and Job Training Applications]] — Two applications show the framework with flexible models.
@@ -1240,6 +1265,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Bayesian Nonparametrics and Topic Models / Griffiths 2011 - The Indian Buffet Process
 
 - [[Griffiths 2011 - The Indian Buffet Process and Its Properties]] — The IBP is the sequential process: customer 1 takes $\text{Poisson}(\alpha)$ dishes; customer $i$ takes each previously sampled dish $k$ with probability $m_k/i$ and then $\text{Poisson}(\alpha/i)$ new dishes.
+
+### Causal Sensitivity and Mediation / Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion
+
+- [[Dimitriou 2026 - Discussion Limitations and Marketing Use]] — The authors list six limitations: one scalar $\rho$ shared across covariates and arms; reliance on A6, so the "bias" also absorbs genuine between-study differences; a $\rho$ whose outcome-scale meaning depends on the kernel variance; plug-in hyperparameters; Gaussian continuous outcomes only; and sensitivity placed on outcome regressions rather than treatment assignment.
 
 ### Causal Sensitivity and Mediation / Franks DAmour Feller 2019 - Flexible Sensitivity Analysis
 

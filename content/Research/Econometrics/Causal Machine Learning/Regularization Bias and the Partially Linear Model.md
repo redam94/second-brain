@@ -27,6 +27,10 @@ used_by:
   - "[[Dillon et al - Observed Confounding and Double ML for Ad Spend]]"
   - "[[Dillon et al - SHAP and Causal Insights - Overview]]"
   - "[[Stability Selection Setup - Structure Estimation with Lasso and Graphical Lasso]]"
+  - "[[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]]"
+  - "[[Ahrens et al 2025 - Monopsony, Learner Choice and Stacking]]"
+  - "[[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]]"
+  - "[[Ahrens et al 2025 - Two Nuisance Biases and the DML Algorithm]]"
 aliases:
   - Partially Linear Regression Model
   - PLR Model

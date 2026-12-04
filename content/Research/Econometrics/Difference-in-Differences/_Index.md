@@ -2,8 +2,8 @@
 title: "Index: Difference-in-Differences"
 tags: [type/index, source/ingested]
 parent: "[[../_Index|Econometrics]]"
-date_updated: 2026-06-17
-concept_count: 6
+date_updated: 2026-12-04
+concept_count: 33
 ---
 
 # Difference-in-Differences
@@ -16,6 +16,17 @@ concept_count: 6
 > - Need the OR / IPW / doubly-robust identification (Theorem 1) and estimators? -> [[Doubly-Robust Estimands for ATT(g,t)]]
 > - Need event-study / group / calendar / overall ATT aggregation? -> [[Aggregating Group-Time Effects]]
 > - Need asymptotics, the multiplier bootstrap, uniform bands, or the minimum-wage results? -> [[Simultaneous Inference via Multiplier Bootstrap]]
+> - Need DiD with a **continuous dose** (level effects vs causal responses, strong parallel trends, TWFE decompositions)? -> [[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]]
+> - Need a **practitioner's guide**: 2x2 building blocks, forward engineering, covariates, doubly robust DiD, event-study pre-trends, staggered adoption? -> [[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]]
+> - Need **sensitivity of a DiD estimate to an unobserved confounder** (OVB formula, robustness values, benchmarking)? -> [[Wang et al 2026 - OVB in DiD - Overview]]
+> - Need an estimator that is valid under **either parallel trends or a group-level synthetic control** condition? -> [[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]]
+
+## Sub-topics
+
+- [[Research/Econometrics/Difference-in-Differences/Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment/_Index|Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment]] (7 notes) — COVERS: Callaway, Goodman-Bacon & Sant'Anna (arXiv 2021, v8 2025): $ATT(d|d)$ and $ATT(d)$ versus causal responses, why comparisons across doses add selection bias under ordinary parallel trends, strong parallel trends, four decompositions of the TWFE coefficient, forward-engineered estimators, staggered timing and event studies, and the Medicare PPS reanalysis. Relevant to heavy-up tests with varying spend.
+- [[Research/Econometrics/Difference-in-Differences/Baker et al 2025 - DiD Designs Practitioners Guide/_Index|Baker et al 2025 - DiD Designs Practitioners Guide]] (7 notes) — COVERS: Baker, Callaway, Cunningham, Goodman-Bacon & Sant'Anna (arXiv 2025): DiD as $2\times2$ building blocks and forward engineering (target, then assumptions, then estimator), population weights, conditional parallel trends and why TWFE with covariates misleads, regression adjustment, IPW and doubly robust DiD, $2\times T$ event studies and pre-trends, staggered adoption and comparison groups, and a checklist.
+- [[Research/Econometrics/Difference-in-Differences/Wang et al 2026 - OVB in DiD/_Index|Wang et al 2026 - OVB in DiD]] (7 notes) — COVERS: Wang, Sant'Anna, Chernozhukov & Cinelli (arXiv 2026): long and short DiD estimands, an exact OVB formula for the ATT, selection strength via treatment odds and imbalance, benchmarks against observed covariates and pre-trends, DML inference with robustness values, and a minimum-wage application. Extends [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]] to DiD.
+- [[Research/Econometrics/Difference-in-Differences/Sun Xie Zhang 2025 - DiD Meets Synthetic Control/_Index|Sun Xie Zhang 2025 - DiD Meets Synthetic Control]] (6 notes) — COVERS: Sun, Xie & Zhang (arXiv 2025, v3 2026): DiD-SC for short micro panels with group-level treatment, one moment that identifies the ATT under conditional parallel trends or a covariate-weighted synthetic control condition, asymmetric asymptotics, a multiplier bootstrap valid under both, repeated cross-sections and staggered adoption, and the Alaska minimum-wage application.
 
 ## Concept Map
 

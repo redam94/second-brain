@@ -33,6 +33,13 @@ used_by:
   - "[[Synthetic Control Requirements]]"
   - "[[Xu 2016 - Overview]]"
   - "[[Geo-Experiment Methodology - Overview]]"
+  - "[[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]]"
+  - "[[Abadie Zhao 2021 - Synthetic Control Design Formulations]]"
+  - "[[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Proxy Estimators]]"
+  - "[[Shi et al 2021 - Interactive Fixed Effects and SC Identification]]"
+  - "[[Shi et al 2021 - Proximal Causal Inference for Synthetic Controls - Overview]]"
 aliases:
   - synthetic controls
   - Abadie-Diamond-Hainmueller
@@ -247,3 +254,6 @@ Standard errors are not well-defined for $n=1$ treated unit. Instead, use **perm
 - [[Randomization Inference - Overview]] — the general theory behind the placebo/permutation inference used here
 - [[Synthetic Difference-in-Differences - Overview]] — SDID relaxes level matching and adds time weights
 - [[Difference-in-Differences with Multiple Time Periods - Overview]] — Callaway & Sant'Anna staggered DiD as a complementary alternative when multiple units are treated at different times
+- [[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]] — synthetic control weights used to design an experiment
+- [[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]] — exact and robust conformal inference for one treated unit
+- [[Shi et al 2021 - Proximal Causal Inference for Synthetic Controls - Overview]] — synthetic control justified through proximal causal inference

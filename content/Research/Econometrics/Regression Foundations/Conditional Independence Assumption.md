@@ -40,6 +40,9 @@ used_by:
   - "[[Model Reliance, Causal Effects and Conditional Model Reliance]]"
   - "[[Strobl 2008 - Marginal vs Conditional Importance and Spurious Correlation]]"
   - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
+  - "[[Doss VandenBerg 2026 - Setup and Doubly Robust Pseudo-Outcomes]]"
+  - "[[Tchetgen Tchetgen 2020 - Proxy Types and Identifying Assumptions]]"
+  - "[[Shi Pan Miao 2021 - Setup, Biases and Exchangeability Assumptions]]"
 status: grounded
 ---
 

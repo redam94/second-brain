@@ -15,6 +15,7 @@ depends_on:
   - "[[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]]"
 used_by:
   - "[[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]]"
+  - "[[Wang et al 2026 - Long and Short DiD Estimands]]"
 aliases:
   - impact times imbalance
   - OVB via Frisch-Waugh-Lovell

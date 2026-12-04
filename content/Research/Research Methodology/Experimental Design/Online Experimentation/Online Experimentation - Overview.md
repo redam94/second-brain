@@ -25,6 +25,7 @@ used_by:
   - "[[Interference and Marketplace Experiments]]"
   - "[[Switchback Experiment Design and Analysis]]"
   - "[[Q - How Adstock Breaks Switchback and Sequential Test Assumptions]]"
+  - "[[Zhang et al 2023 - Surrogate Index at Netflix - Overview]]"
 aliases:
   - Online Controlled Experiments
   - OCE
@@ -148,3 +149,5 @@ Each step is developed in its own note; step 2 is valid *because* $X_\text{pre}$
 - [[Pre-registration and Open Science - Overview]]
 - [[Multiple Comparisons - Bayesian Perspective]]
 - [[User-Level Ad Experiments - Overview]] — the advertising-specific application of user-randomized tests
+- [[Research/Research Methodology/Experimental Design/Surrogates and Long-Term Effects/_Index|Surrogates and Long-Term Effects]] — long-term effects from short-term A/B-test outcomes
+- [[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]] — designs for spatio-temporal interference

@@ -16,6 +16,7 @@ depends_on:
   - "[[Bareinboim 2016 - SCM Principles and Confounding Bias]]"
 used_by:
   - "[[Bareinboim 2016 - Transportability and Data Fusion]]"
+  - "[[Shi Pan Miao 2021 - Setup, Biases and Exchangeability Assumptions]]"
 aliases:
   - Selection backdoor criterion
   - S-backdoor

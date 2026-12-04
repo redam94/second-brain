@@ -38,6 +38,8 @@ used_by:
   - "[[The Global Optimisation Problem]]"
   - "[[The Local Optimisation Problem]]"
   - "[[Value Loss and Entropy Search]]"
+  - "[[Dimitriou 2026 - Causal-ICM Prior and Joint Posterior]]"
+  - "[[Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion - Overview]]"
 aliases:
   - GP Regression
   - Gaussian Process

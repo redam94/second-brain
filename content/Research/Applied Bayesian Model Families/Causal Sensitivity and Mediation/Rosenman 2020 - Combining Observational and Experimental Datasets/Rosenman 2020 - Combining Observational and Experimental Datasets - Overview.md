@@ -16,6 +16,9 @@ depends_on:
 used_by:
   - "[[Rosenman 2020 - Hierarchical Bias Model Sketch for Few Holdouts]]"
   - "[[Rosenman 2020 - Setup Assumptions and Bias Structure]]"
+  - "[[Athey Chetty Imbens 2020 - Experimental Selection Correction - Overview]]"
+  - "[[Shi Pan Miao 2021 - Bias Correction and External Controls]]"
+  - "[[Yang et al 2025 - Cross-Validated Causal Inference - Overview]]"
 aliases:
   - Rosenman Basse Owen Baiocchi 2020
   - Combining observational and experimental datasets using shrinkage estimators
@@ -84,3 +87,6 @@ Cited by: [[Degtiar Rose 2023 - Generalizability and Transportability Review - O
 ## See Also
 
 [[Hierarchical Models]], [[Partial Pooling as Multiple Comparisons Correction]], [[Propensity Score and the Balancing Property]]
+- [[Dimitriou 2026 - Nonparametric Sensitivity in Data Fusion - Overview]] — a GP trust dial between trial and observational estimates
+- [[Athey Chetty Imbens 2020 - Experimental Selection Correction - Overview]] — correcting observational selection with an experiment on a secondary outcome
+- [[Yang et al 2025 - Cross-Validated Causal Inference - Overview]] — choosing how much to trust observational data by cross-validation against an experiment

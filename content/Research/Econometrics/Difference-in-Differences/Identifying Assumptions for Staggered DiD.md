@@ -17,6 +17,8 @@ used_by:
   - "[[Doubly-Robust Estimands for ATT(g,t)]]"
   - "[[Simultaneous Inference via Multiplier Bootstrap]]"
   - "[[Event Study Designs and Dynamic Treatment Effects]]"
+  - "[[Baker et al 2025 - Staggered Adoption, Comparison Groups and TWFE]]"
+  - "[[Callaway Goodman-Bacon SantAnna 2021 - Parallel Trends and Selection Bias Across Doses]]"
 aliases:
   - parallel trends staggered
   - no-anticipation assumption

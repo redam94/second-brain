@@ -15,6 +15,8 @@ depends_on:
   - "[[Imai 2010 - Sensitivity Analysis with Error Correlation Rho]]"
 used_by:
   - "[[Unidentified Parameters - Keeping the Answer on the Question]]"
+  - "[[Tian et al 2026 - Cross-World Correlation Bounds - Overview]]"
+  - "[[Athey Chetty Imbens Kang 2016 - Bias and Bounds When Surrogacy or Comparability Fail]]"
 aliases:
   - partial identification Bayesian
   - ridge posterior unidentified

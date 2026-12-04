@@ -24,6 +24,15 @@ parent: "[[Research/Research Methodology/Experimental Design/_Index|Experimental
 > - Need to check whether an experiment's data can be trusted (SRM, A/A, carryover)? → [[Sample Ratio Mismatch and Trustworthiness Checks]]
 > - Need to handle SUTVA violations in networks, marketplaces or ad auctions? → [[Interference and Marketplace Experiments]]
 > - Need to design or analyse a time-randomized (switchback) test with carryover? → [[Switchback Experiment Design and Analysis]]
+> - Need a switchback design that also clusters in space, for spatio-temporal interference? → [[Jia Kallus Yu 2023 - Clustered Switchback Designs - Overview]]
+> - Need to choose global vs individual vs cluster randomization for a city-wide test with spatial interference? → [[Yang et al 2024 - Spatially Randomized Designs - Overview]]
+> - Need a minimax-optimal time-series design with both spillover and carryover? → [[Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover - Overview]]
+
+## Sub-topics
+
+- [[Research/Research Methodology/Experimental Design/Online Experimentation/Jia Kallus Yu 2023 - Clustered Switchback Designs/_Index|Jia Kallus Yu 2023 - Clustered Switchback Designs]] (6 notes) — COVERS: Jia, Kallus & Yu (arXiv 2023): graph spillover with Markov carryover, Bernoulli clustered switchbacks, truncated Horvitz-Thompson and Hájek estimators, an MSE bound that multiplies switchback and cluster rates, and hotel-network simulations.
+- [[Research/Research Methodology/Experimental Design/Online Experimentation/Yang et al 2024 - Spatially Randomized Designs/_Index|Yang et al 2024 - Spatially Randomized Designs]] (5 notes) — COVERS: Yang et al. (arXiv 2024): designs under mean-field spatial interference and correlated noise, OLS and doubly robust estimators, MSE and power against the global design, the optimal cluster size, a dynamic extension with switchback timing, and a Didi Chuxing experiment.
+- [[Research/Research Methodology/Experimental Design/Online Experimentation/Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover/_Index|Yu Ma Liu 2025 - Minimax Design with Spillover and Carryover]] (5 notes) — COVERS: Yu, Ma & Liu (arXiv 2025): a two-stage design randomizing the treated share and then units at chosen decision points, direct and spillover effects under m-carryover, the minimax coin and decision points generalizing switchbacks, asymptotics, and a stock-trading application.
 
 ## Concept Map
 

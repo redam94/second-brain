@@ -5,27 +5,39 @@ tags:
   - source/generated
   - topic/econometrics
 generated: true
-date_updated: 2026-12-03
+date_updated: 2026-12-04
 ---
 
 # Econometrics - Learning Path
 
 > [!summary]
-> A reading order for the 103 notes of [[Research/Econometrics/_Index|Econometrics]], in 16 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
+> A reading order for the 187 notes of [[Research/Econometrics/_Index|Econometrics]], in 19 stages. Each note comes after the notes it depends on, so finish a stage before starting the next.
 
 ## Before you start
 
 Notes outside this topic that notes here depend on, most needed first.
 
-- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 10 notes
+- [[Potential Outcomes Framework]] (Bayesian Statistics) — needed by 14 notes
+- [[Frequentist Causal Estimation]] (Bayesian Statistics) — needed by 4 notes
 - [[Copula Estimation]] (Bayesian Statistics) — needed by 3 notes
 - [[Fixed-Effects Model]] (Research Methodology) — needed by 3 notes
-- [[Frequentist Causal Estimation]] (Bayesian Statistics) — needed by 3 notes
+- [[Generalized Linear Models]] (Bayesian Statistics) — needed by 3 notes
 - [[Metalearners for CATE]] (Bayesian Statistics) — needed by 2 notes
+- [[Split Conformal Prediction and the Coverage Guarantee]] (Machine Learning and AI) — needed by 2 notes
 - [[Causal Estimands]] (Bayesian Statistics) — needed by 1 note
+- [[Cinelli Hazlett 2020 - Bounding Confounder Strength with Observed Covariates]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Cinelli Hazlett 2020 - Making Sense of Sensitivity - Overview]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Cinelli Hazlett 2020 - Partial R2 Parameterization and Bias Formulas]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Cinelli Hazlett 2020 - Robustness Value and Extreme Scenarios]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Cinelli Hazlett 2020 - Traditional OVB and Sensitivity Contours]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Conformal Prediction - Overview]] (Machine Learning and AI) — needed by 1 note
 - [[Estimands in Longitudinal Research]] (Research Methodology) — needed by 1 note
 - [[Geo-Experiment Methodology - Overview]] (Market Response Models) — needed by 1 note
 - [[Power Analysis and Sample Size]] (Research Methodology) — needed by 1 note
+- [[Rosenman 2020 - Sensitivity Analysis and Implied Gamma]] (Applied Bayesian Model Families) — needed by 1 note
+- [[Stacking and Predictive Model Averaging]] (Bayesian Statistics) — needed by 1 note
+- [[Survival Analysis]] (Research Methodology) — needed by 1 note
+- [[Time-Varying Treatments and G-computation]] (Bayesian Statistics) — needed by 1 note
 
 ## Stage 1
 
@@ -155,6 +167,14 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Group-Time Average Treatment Effects]] — The group-time average treatment effect $ATT(g,t) = \mathbb{E}[Y_t(g) - Y_t(0) \mid G_g = 1]$ is the disaggregated building block of the Callaway–Sant'Anna framework: the average effect at calendar time $t$ for the cohort first treated in period $g$.
 
+### Difference-in-Differences / Baker et al 2025 - DiD Designs Practitioners Guide
+
+- [[Baker et al 2025 - DiD Designs Practitioners Guide - Overview]] — Baker, Callaway, Cunningham, Goodman-Bacon and Sant'Anna write a practitioner's guide built on one idea: every DiD design, however elaborate, is assembled from **2×2 building blocks** (two groups, two periods), and a credible analysis is **forward-engineered**: first define the target parameter, then state the parallel-trends, no-anticipation and overlap assumptions that identify it, and only then derive the estimator, instead of starting from a regression and asking what it estimates.
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment - Overview]] — Callaway, Goodman-Bacon and Sant'Anna study difference-in-differences when units receive different **doses** of a treatment.
+
 ### Extensions
 
 - [[Quantile Regression]] — Quantile regression models the effect of covariates on different parts of the outcome distribution, not just the mean.
@@ -177,6 +197,10 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Propensity Score and the Balancing Property]] — The **propensity score** $e_i(X_i) = P(T_i = 1 \mid X_i)$ is the probability of receiving treatment given the observed covariates.
 
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning - Overview]] — Tchetgen Tchetgen, Ying, Cui, Shi and Miao argue that measured covariates are at best proxies of the true confounding mechanism, so "no unmeasured confounders" given covariates is rarely credible.
+
 ### Identification Strategies / Synthetic Difference-in-Differences
 
 - [[Synthetic Difference-in-Differences - Overview]] — **Synthetic Difference-in-Differences (SDID)**, from Arkhangelsky, Athey, Hirshberg, Imbens & Wager (2021, *AER*), is a panel-data estimator that fuses [[Differences-in-Differences|DiD]] and [[Synthetic Control|synthetic control (SC)]].
@@ -190,6 +214,14 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Difference-in-Differences
 
 - [[Identifying Assumptions for Staggered DiD]] — Point-identification of $ATT(g,t)$ in the Callaway–Sant'Anna framework rests on four assumptions beyond random sampling: **limited treatment anticipation** (Assumption 3, with horizon $\delta \ge 0$), one of two **conditional parallel trends** assumptions — based on a never-treated group (Assumption 4) or on not-yet-treated groups (Assumption 5) — and an **overlap/common-support** condition (Assumption 6).
+
+### Difference-in-Differences / Baker et al 2025 - DiD Designs Practitioners Guide
+
+- [[Baker et al 2025 - The 2x2 Building Block, Weights and Inference]] — The $2\times2$ design has one target, $ATT(2)$, the average effect in the post period on the treated group, possibly averaged with population weights.
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - Continuous DiD Setup and Causal Parameters]] — In a two-period panel where some units move from no treatment to a dose $d$, a unit has a **level effect** $Y_t(d)-Y_t(0)$ and a **causal response** $Y_t'(d)$.
 
 ### Extensions
 
@@ -216,11 +248,31 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Synthetic Control Requirements]] — Synthetic controls are appropriate tools for causal inference only when specific contextual and data requirements are met.
 - [[Xu 2016 - Overview]] — Yiqing Xu proposes the **Generalized Synthetic Control (GSC)** method, which unifies difference-in-differences and the synthetic control method under a single interactive fixed effects (IFE) framework.
 
+### Identification Strategies / Abadie Zhao 2021 - Synthetic Controls for Experimental Design
+
+- [[Abadie Zhao 2021 - Synthetic Controls for Experimental Design - Overview]] — Abadie (MIT) and Zhao (Boston University) ask how to run an experiment when the units are a few dozen markets or stores and only one or a handful can be treated.
+
 ### Identification Strategies / Propensity Score Matching
 
 - [[Common Support and Overlap]] — **Common support** is the region where the propensity-score (and covariate) distributions of the treated and control groups overlap.
 - [[Matching Methods and Distance Measures]] — Matching has two ingredients: a **distance measure** $D_{ij}$ defining how "close" two individuals are, and a **matching structure** that uses those distances to form matched groups.
 - [[Propensity Score Matching - Overview]] — Matching methods aim to replicate a randomized experiment from observational data by selecting treated and control subjects with **similar covariate distributions**, thereby reducing bias due to the covariates.
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Regression-Based Proximal Causal Inference - Overview]] — Liu, Park, Li and Tchetgen Tchetgen extend proximal two-stage least squares (P2SLS) from continuous outcomes to count, binary and polytomous outcomes and proxies, using two **generalized linear models** fitted with standard software.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - Demystifying Proximal Causal Inference - Overview]] — Ringlein, Nguyen, Zandi, Stuart and Parikh write a tutorial review of proximal causal inference (PCI) for applied researchers.
+
+### Identification Strategies / Proximal Causal Inference / Shi et al 2021 - Proximal Causal Inference for Synthetic Controls
+
+- [[Shi et al 2021 - Proximal Causal Inference for Synthetic Controls - Overview]] — Shi, Li, Miao, Hu and Tchetgen Tchetgen read synthetic control (SC) as proximal causal inference.
+
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - Proxy Types and Identifying Assumptions]] — Proximal causal learning sorts measured covariates $L=(X,Z,W)$ into common causes $X$ (type a), **treatment-inducing confounding proxies** $Z$ (type b) and **outcome-inducing confounding proxies** $W$ (type c), and replaces "no unmeasured confounding given $L$" with two conditional independences given the unmeasured confounder $U$: $Y\perp\!\!\!\perp Z\mid A,U,X$ and $W\perp\!\!\!\perp(A,Z)\mid U,X$.
 
 ### Identification Strategies / Synthetic Difference-in-Differences
 
@@ -239,6 +291,10 @@ Notes outside this topic that notes here depend on, most needed first.
 ### Difference-in-Differences
 
 - [[Doubly-Robust Estimands for ATT(g,t)]] — Theorem 1 shows the group-time ATT is nonparametrically point-identified three observationally-equivalent ways — **outcome regression (OR)**, **inverse probability weighting (IPW)**, and **doubly-robust (DR)** — extending Heckman et al. (1997/98), Abadie (2005), and Sant'Anna & Zhao (2020) to multiple groups and periods.
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - Parallel Trends and Selection Bias Across Doses]] — Under parallel trends in **untreated** outcomes across all dose groups, the DiD of dose group $d$ against the untreated group identifies $ATT(d|d)$, and the treated-vs-untreated DiD identifies $ATT^{loc}$ (Theorem 3.1).
 
 ### Extensions / BLP Demand Estimation
 
@@ -261,10 +317,26 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Synthetic Control Extensions]] — Section 8 of Abadie (2021) surveys recent extensions to the canonical synthetic control estimator.
 
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]] — Chernozhukov (MIT), Wüthrich (UC San Diego) and Zhu (Brandeis) give a permutation test for the effect of a policy on **one treated unit** observed for $T_0$ periods before and $T_*$ after the intervention, usable with almost any method that predicts the untreated outcome: difference-in-differences, synthetic control, a new tuning-free **constrained Lasso**, penalized regression, factor and matrix completion models, and time-series models.
+
 ### Identification Strategies / Propensity Score Matching
 
 - [[Covariate Balance Diagnostics]] — Diagnosing match quality is "perhaps the most important step."
 - [[Propensity Score Matching - Balancing Theorem and Failure Modes]] — Propensity score matching (PSM) exploits the Rosenbaum-Rubin balancing theorem: conditioning on $e(X) = P(T=1\mid X)$ is sufficient to achieve covariate balance between treatment groups, reducing a high-dimensional adjustment problem to a one-dimensional one.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - Base PCI Assumptions and Proxy Roles]] — Proximal causal inference (PCI) drops unconfoundedness given observed covariates $X$ and assumes instead that some unobserved $U$ would restore it (**latent unconfoundedness**), that treatment is possible at every level of $(U,X)$ (**latent positivity**), and that two kinds of observed proxy are available: a **treatment confounding proxy** $Z$ that carries no extra information about the outcome once $(U,A,X)$ are known, and an **outcome confounding proxy** $W$ that carries no extra information about treatment or $Z$ once $(U,X)$ are known.
+
+### Identification Strategies / Proximal Causal Inference / Shi et al 2021 - Proximal Causal Inference for Synthetic Controls
+
+- [[Shi et al 2021 - Interactive Fixed Effects and SC Identification]] — Under an interactive fixed effects model, the latent common factors $\lambda_t$ are an unmeasured confounder of the treated unit's outcome and its treatment status.
+
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - Outcome Confounding Bridge and Proximal g-Formula]] — The **outcome confounding bridge** $h(a,x,w)$ is any solution of $E(Y\mid a,z,x)=\sum_w h(a,x,w)f(w\mid a,x,z)$, a Fredholm integral equation of the first kind.
 
 ### Identification Strategies / Synthetic Difference-in-Differences
 
@@ -285,6 +357,15 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Aggregating Group-Time Effects]] — Once the family $\{ATT(g,t)\}$ is identified, the Callaway–Sant'Anna framework aggregates it into interpretable summary parameters of the form $\theta = \sum_g\sum_t w(g,t)\,ATT(g,t)$ with researcher-chosen, non-negative weights.
 
+### Difference-in-Differences / Baker et al 2025 - DiD Designs Practitioners Guide
+
+- [[Baker et al 2025 - Covariates and Conditional Parallel Trends]] — Covariates enter a DiD because unconditional parallel trends may fail when treated and comparison groups differ in characteristics that drive outcome **trends**.
+- [[Baker et al 2025 - Event Studies and Pre-Trends in 2xT Designs]] — With one treatment date and many periods, an event study is a set of $2\times2$ DiDs, each comparing period $t$ with the last pre-period $g-1$.
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - Strong Parallel Trends and Global Parameters]] — **Strong parallel trends** (SPT) says the average outcome path that the whole treated population would have had under dose $d$ equals the path dose group $d$ actually had.
+
 ### Extensions / BLP Demand Estimation
 
 - [[The BLP Contraction Mapping]] — Estimation requires inverting the random-coefficients share system to recover the vector of **mean utilities** $\boldsymbol{\delta}_t$ that rationalizes the **observed** market shares $\boldsymbol{\mathcal{S}}_t$ for a given guess of $\theta_2$.
@@ -302,9 +383,25 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Permutation Tests and Exact Inference]] — A **permutation test** computes a $p$-value by re-labeling the data under an **exchangeability** assumption and recomputing the statistic across all (or many) relabelings.
 
+### Identification Strategies / Abadie Zhao 2021 - Synthetic Controls for Experimental Design
+
+- [[Abadie Zhao 2021 - Synthetic Control Design Formulations]] — Before the experiment starts, choose treated weights $w$ and control weights $v$ on the $J$ units, with no unit in both, so that the weighted average of the treated units' pre-experiment predictors and the weighted average of the control units' predictors each reproduce the population average $\bar X=\sum_jf_jX_j$.
+
 ### Identification Strategies / Propensity Score Matching
 
 - [[Matching Algorithms and Caliper]] — After estimating the propensity score, multiple algorithms can form matched pairs or subclasses.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - Outcome and Treatment Bridge Identification]] — PCI has two main nonparametric identification paths.
+
+### Identification Strategies / Proximal Causal Inference / Shi et al 2021 - Proximal Causal Inference for Synthetic Controls
+
+- [[Shi et al 2021 - Supplemental Proxies and GMM for SC Weights]] — The SC weights become identifiable once a **supplemental proxy** $Z_t$ is available: a variable that depends on the latent factors $\lambda_t$ but is independent of the treated and donor outcomes given $\lambda_t$ (Assumption 4).
+
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - Proximal Identification with Time-Varying Treatments]] — With treatments $A(0),A(1)$ and covariates split each period into $(Z(j),W(j),X(j))$, sequential randomization can be replaced by longitudinal proxy conditions, completeness conditions and two nested bridge functions: $H_1(\bar a)=h_1(\bar W,\bar a,\bar X)$ solving $E(Y\mid\bar z,\bar a,\bar x)=E(H_1\mid\bar z,\bar a,\bar x)$ and $H_0(\bar a)=h_0(W(0),\bar a,X(0))$ matching $H_1$ given period-0 data.
 
 ### Identification Strategies / Synthetic Difference-in-Differences
 
@@ -323,9 +420,31 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Honest Trees and Causal Forests]] — A **causal forest** (Wager & Athey 2018, JASA) estimates the conditional average treatment effect $\tau(x)=\mathbb E[Y^{(1)}-Y^{(0)}\mid X=x]$ by averaging many **causal trees**, each of which estimates $\tau$ in a leaf as the difference in mean outcomes between treated and control units in that leaf.
 - [[R-Learner and Orthogonal CATE Estimation]] — The **R-learner** (Nie & Wager 2021, *Biometrika*) estimates the CATE function $\tau^*(x)=\mathbb E[Y(1)-Y(0)\mid X=x]$ by minimizing a loss built from **Robinson's (1988) transformation** $Y_i-m^*(X_i)=\{W_i-e^*(X_i)\}\tau^*(X_i)+\varepsilon_i$.
 
+### Causal Machine Learning / Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves
+
+- [[Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves - Overview]] — Doss & VandenBerg (arXiv 2026) build **simultaneous** confidence bands for the causal dose-response curve $\theta(a)=\mathbb E[Y^a]$ of a continuous treatment, assuming only that $\theta$ is monotone or convex (nonincreasing or concave by a sign flip) and that confounding is measured.
+
 ### Difference-in-Differences
 
 - [[Simultaneous Inference via Multiplier Bootstrap]] — The DR estimators of $ATT(g,t)$ are $\sqrt{n}$-asymptotically linear and jointly normal (Theorem 2), with a doubly-robust influence function.
+
+### Difference-in-Differences / Baker et al 2025 - DiD Designs Practitioners Guide
+
+- [[Baker et al 2025 - Regression Adjustment, IPW and Doubly Robust DiD]] — Starting from the conditional-parallel-trends identification result, three estimators target $ATT(2)$ directly.
+- [[Baker et al 2025 - Staggered Adoption, Comparison Groups and TWFE]] — With staggered adoption each treatment date defines a cohort $g$ with its own event study of group-time effects $ATT(g,t)$.
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - Estimators, Staggered Timing and Event Studies]] — Because identification reduces to the regression $\mathbb E[\Delta Y|D=d]$ among treated units minus the untreated mean change, estimation is a standard regression problem.
+- [[Callaway Goodman-Bacon SantAnna 2021 - TWFE Decompositions with a Continuous Dose]] — The two-period TWFE coefficient $\beta^{twfe}$ on $D_i\cdot Post_t$ equals the OLS slope of $\Delta Y$ on $D$ and can be written four ways (Theorem 3.4): (a) a positively weighted integral of $ACRT(l|l)$ **plus** selection bias; (b) a weighted integral of $ATT(l|l)$ with weights that integrate to **zero** (negative below the mean dose); (c) a weighted integral of $ATT(l|l)/l$ with negative weights that integrate to one; (d) a positively weighted integral of scaled $2\times2$ comparisons, each a causal response plus selection bias.
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - DiD Meets Synthetic Control - Overview]] — Sun, Xie and Zhang propose **DiD-SC**, an estimator of the ATT for short micro panels in which individuals belong to groups (households in states) and a whole group is treated.
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - OVB in DiD - Overview]] — Wang, Sant'Anna, Chernozhukov and Cinelli turn "parallel trends might fail" into a question about an **omitted confounder** $U$ that drives both who gets treated and how untreated outcomes evolve.
 
 ### Extensions / BLP Demand Estimation
 
@@ -340,9 +459,30 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Geometric Ergodicity and Uniform LLN]] — The first half of the SME consistency machinery.
 - [[SMM Python Implementation]] — Evans (2024) Ch. 19 demonstrates SMM estimation in Python using `scipy.optimize.minimize` with the L-BFGS-B method.
 
+### Identification Strategies / Abadie Zhao 2021 - Synthetic Controls for Experimental Design
+
+- [[Abadie Zhao 2021 - Factor Model and Bias Bounds]] — Untreated and treated potential outcomes each follow a linear factor model with observed covariates $Z_j$ and unobserved loadings $\mu_j$.
+
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Model and Permutation Test]] — The treated unit's untreated outcome is a mean-unbiased proxy plus a stationary error, $Y^N_{1t}=P^N_t+u_t$, and the policy adds $\theta_t$ in post periods.
+
 ### Identification Strategies / Propensity Score Matching
 
 - [[Covariate Balance and Matching Diagnostics]] — After matching, balance must be assessed empirically — not with hypothesis tests but with effect-size measures.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - Completeness Conditions in Practice]] — PCI uses four completeness conditions, all of the form $E[g(\cdot)\mid\ast,a,x]=0\Leftrightarrow g(\cdot)=0$.
+
+### Identification Strategies / Proximal Causal Inference / Shi et al 2021 - Proximal Causal Inference for Synthetic Controls
+
+- [[Shi et al 2021 - Nonparametric Confounding Bridge for SC]] — The linear factor model and linear weights are one case of a more general statement: there is some function $h$ of the donor outcomes whose conditional mean given the latent factors equals that of the treated unit's untreated outcome (a **confounding bridge**, Assumption 3').
+- [[Shi et al 2021 - Post-Treatment Gap as a Time Series and GMM Inference]] — Each post-treatment period has one observation, so $\tau_t$ cannot be estimated period by period.
+
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - Proximal g-Computation and Proximal 2SLS]] — **Proximal g-computation** sidesteps the ill-posed bridge equation by positing a parametric model $h(W,A,X;\eta)$ for the outcome bridge and a model for the proxies, fitting $\eta$ by regressing $Y$ on the implied mean $E\{h(W,A,X;\eta)\mid A,X,Z\}$, and averaging $h(W,a,X;\hat\eta)$.
 
 ### Identification Strategies / Synthetic Difference-in-Differences
 
@@ -360,6 +500,31 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[Generalized Random Forests - Local Moment Equations]] — **Generalized random forests** (Athey, Tibshirani & Wager 2019, *Annals of Statistics*) extend Breiman's forests from conditional-mean estimation to **any parameter $\theta(x)$ identified by a local moment condition** $\mathbb E[\psi_{\theta(x),\nu(x)}(O_i)\mid X_i=x]=0$.
 
+### Causal Machine Learning / Ahrens et al 2025 - Introduction to Double Debiased Machine Learning
+
+- [[Ahrens et al 2025 - Introduction to Double Debiased Machine Learning - Overview]] — Ahrens, Chernozhukov, Hansen, Kozbur, Schaffer & Wiemann (arXiv 2025, v2 2026) is a tutorial on Double/Debiased Machine Learning (DML) for applied economists.
+
+### Causal Machine Learning / Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves
+
+- [[Doss VandenBerg 2026 - Multiscale Bands Under Random Design]] — Dümbgen (2003) bounds a monotone or convex curve from below and above by kernel estimates whose bias has a known sign, corrected by a multiscale statistic $T$ that is a.s. finite (Dümbgen & Spokoiny 2001); taking $\kappa_\alpha$ as its $1-\alpha$ quantile gives simultaneous bands.
+- [[Doss VandenBerg 2026 - Setup and Doubly Robust Pseudo-Outcomes]] — The target is $\theta(a)=\mathbb E[Y^a]$ for a continuous treatment $A$ on $[b,c]$.
+
+### Difference-in-Differences / Baker et al 2025 - DiD Designs Practitioners Guide
+
+- [[Baker et al 2025 - Forward-Engineering Checklist and Extensions]] — The guide closes with an eight-step recipe for any DiD study: define the target parameters, state the identifying assumptions formally, choose the estimation method, say where uncertainty comes from, estimate, run a sensitivity analysis, analyze heterogeneity, and keep learning (use another design if DiD's assumptions fail).
+
+### Difference-in-Differences / Callaway Goodman-Bacon SantAnna 2021 - DiD with a Continuous Treatment
+
+- [[Callaway Goodman-Bacon SantAnna 2021 - Medicare PPS Application]] — The 1983 Medicare Prospective Payment System removed a labor subsidy proportional to each hospital's Medicare inpatient share $m$, raising the relative price of labor.
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - Parallel Trends and Group-Level Synthetic Control]] — Individuals are observed over $\mathcal T$ periods and belong to one of $N_G+1$ groups; group 1 is treated in the last period only.
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - Long and Short DiD Estimands]] — The setup is the canonical two-period DiD with observed covariates $X$ and an unobserved $U$.
+
 ### Extensions / BLP Demand Estimation
 
 - [[Numerical Integration and Optimization in PyBLP]] — Estimating BLP requires (1) approximating the **share integrals** over consumer heterogeneity and (2) optimizing a **non-convex GMM objective**.
@@ -370,11 +535,55 @@ Notes outside this topic that notes here depend on, most needed first.
 - [[Brock-Mirman Model - SMM Estimation Exercise]] — Evans (2024) Ch. 19 uses the Brock and Mirman (1972) stochastic optimal growth model as a canonical SMM exercise.
 - [[SME Consistency]] — Establishes that the [[Simulated Moments Estimator Definition|SME]] $b_T$ converges to the true $\beta_0$.
 
+### Identification Strategies / Abadie Zhao 2021 - Synthetic Controls for Experimental Design
+
+- [[Abadie Zhao 2021 - Blank-Period Permutation Test and Conformal Intervals]] — Split the pre-experiment periods into **fitting periods**, used to choose the weights, and **blank periods**, left unused.
+
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Proxy Estimators]] — The test works with any estimator of the proxy $P^N_t$ that is fitted to the data with the null imposed.
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - Contrastive Proxy Forests - Overview]] — Hong, Gao and Liu turn proxy *selection* in proximal causal inference into proxy *learning*.
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Proximal Control Variable and Linear Two-Stage Regression]] — Every regression-based proximal estimator in this paper has the same shape.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - Proxy Selection and the Antidepressant Example]] — Finding proxies starts with a clear statement of what $U$ is.
+
+### Identification Strategies / Proximal Causal Inference / Shi et al 2021 - Proximal Causal Inference for Synthetic Controls
+
+- [[Shi et al 2021 - Simulations and German Reunification]] — In simulations from a factor model where the true SC weights do not sum to one, the proximal (PI) estimator has negligible bias that shrinks with $T_0$ and confidence intervals with close to 95% coverage, while unconstrained OLS on all controls is substantially biased with coverage between 33.6% and 88.5%, and its bias does not fall as controls are added.
+
+### Identification Strategies / Proximal Causal Inference / Tchetgen Tchetgen 2020 - Introduction to Proximal Causal Learning
+
+- [[Tchetgen Tchetgen 2020 - RHC and Methotrexate Applications]] — Two re-analyses illustrate the methods.
+
 ## Stage 15
 
 ### Causal Machine Learning
 
 - [[Asymptotic Normality and Inference for Forests]] — Wager & Athey (2018) prove that predictions of a **subsampled, honest, regular, random-split** forest are **asymptotically Gaussian and centered** at the truth: $(\hat\mu_n(x)-\mu(x))/\sigma_n(x)\Rightarrow\mathcal N(0,1)$ provided the subsample size scales as $s_n\asymp n^\beta$ with $\beta_{\min}<\beta<1$ (Theorem 1), and the same holds for causal-forest estimates $\hat\tau(x)$ under unconfoundedness and overlap (Theorem 11).
+
+### Causal Machine Learning / Ahrens et al 2025 - Introduction to Double Debiased Machine Learning
+
+- [[Ahrens et al 2025 - Two Nuisance Biases and the DML Algorithm]] — The tutorial organises DML around a single expansion of the plug-in estimator.
+
+### Causal Machine Learning / Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves
+
+- [[Doss VandenBerg 2026 - Kernel Choice for Monotone and Convex Bands]] — The bands need estimators whose conditional bias has a known sign at every $(h,t)$.
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - Doubly Robust DiD-SC Moment]] — The DiD-SC moment multiplies a **synthetic control contrast** (treated indicator minus odds-weighted, synthetic-control-weighted donor indicators) by the **DiD forecast error** (the observed change minus the controls' average change at the same covariates).
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - OVB Formula for the ATT]] — The DiD bias from omitting $U$ is minus a covariance, among control units, between the part of the untreated trend that $U$ explains and the part of the treatment odds that $U$ explains.
 
 ### Extensions / BLP Demand Estimation
 
@@ -384,11 +593,123 @@ Notes outside this topic that notes here depend on, most needed first.
 
 - [[SME Asymptotic Distribution]] — The limiting distribution of the [[Simulated Moments Estimator Definition|SME]].
 
+### Identification Strategies / Abadie Zhao 2021 - Synthetic Controls for Experimental Design
+
+- [[Abadie Zhao 2021 - Walmart Illustration and Simulations]] — A placebo experiment on 45 Walmart stores (143 weeks of sales) shows that a design treating at most two stores tracks its synthetic control closely out of sample, gives p-value 0.933 and intervals covering zero, and has out-of-sample error 0.018 against 0.30 for randomized designs.
+
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Validity under Consistency and Stability]] — Outside the exchangeable case, the permutation test is approximately valid with an explicit, non-asymptotic bound on its size error along two routes.
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - Multimodal Proxies, Style and the Two Requirements]] — Hong, Gao and Liu replace the two hand-picked proxies of proximal causal inference with two **modalities**: a treatment-side record $M_z$ (clinical notes) and an outcome-side record $M_w$ (an ECG).
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Proximal Two-Stage Poisson Regression]] — For count outcomes and count proxies, replace both linear stages by Poisson regressions with log links.
+
+### Identification Strategies / Proximal Causal Inference / Ringlein et al 2025 - Demystifying Proximal Causal Inference
+
+- [[Ringlein et al 2025 - PCI Estimators Compared]] — Identification in PCI is nonparametric, but solving the bridge integral equations without structure is unstable, so most practice imposes a parametric bridge.
+
 ## Stage 16
+
+### Causal Machine Learning / Ahrens et al 2025 - Introduction to Double Debiased Machine Learning
+
+- [[Ahrens et al 2025 - Monopsony, Learner Choice and Stacking]] — Section 6 reanalyses Dube et al. (2020), who estimate the labour-supply elasticity facing employers on Amazon Mechanical Turk with a partially linear model whose controls are high-dimensional task characteristics, mostly text.
+- [[Ahrens et al 2025 - Table of Neyman Orthogonal Scores]] — Table 1 of the tutorial lists orthogonal scores for six targets: a linear-regression coefficient, the partially linear regression (PLR) coefficient, a linear IV coefficient, the ATE, the partially linear IV (PLIV) coefficient and the average structural derivative.
+
+### Causal Machine Learning / Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves
+
+- [[Doss VandenBerg 2026 - Adaptivity of Band Widths]] — With $h_{\min}=Cn^{-r}$, $r\in(0,2/3)$, and $\rho_n=\log n/n$, a bias-variance bound (Lemma 3.5) shows that the band width at $t$ is at most the best trade-off, over $h$, between how much $\phi$ moves within a window of width $h$ and $\sqrt{\log n}\,(nh)^{-1/2}$.
+- [[Doss VandenBerg 2026 - Causal Bands with Cross-Fitting]] — Running the random-design bands on cross-fitted pseudo-outcomes is not plug-and-play: within a fold the pseudo-outcomes share the term $\frac1{n_v}\sum_k\hat\mu_{-v}(\mathbf L_{k,v},A_{i,v})$, so they are dependent, and the standard error must include the covariance $\eta_0(a_1,a_2)=\operatorname{Cov}(\mu_0(\mathbf L,a_1),\mu_0(\mathbf L,a_2))$.
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - Estimation, Asymmetric Asymptotics and Bootstrap]] — One cross-fitted estimator is analyzed under each assumption.
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - DML Inference and Robustness Values for DiD]] — Given chosen values (or benchmarks) for alignment, trend and selection strength, the bounds are $\theta_\pm=\theta_s\pm\lvert\rho_0\rvert C_{0\Delta Y}C_{0D}S_0$.
+- [[Wang et al 2026 - Selection Strength via Treatment Odds and Imbalance]] — The selection factor $C^2_{0D}$ of the DiD OVB formula can be stated in three equivalent ways: as unexplained variation in the controls' treatment odds (its definition), as the **relative increase in the treated group's average treatment odds** when $U$ is added to $X$, or as the **extra chi-squared imbalance** between treated and controls that $U$ adds.
 
 ### Extensions / Simulation-Based Estimation
 
 - [[SME Extensions and Applications]] — Section 6 extends the [[Simulated Moments Estimator Definition|SME]] to let the **observation function depend on $\beta$** ($g^\beta$), which broadens applicability to many asset-pricing problems.
+
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Extensions, Placebo Tests and Prediction Sets]] — The appendix extends the test in five directions.
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - CPF Algorithm and X-Conditional Ridge CCA]] — CPF has two stages.
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Proximal Two-Stage Logistic and Polytomous Regression]] — Binary outcomes are the case linear P2SLS cannot handle, and the logit link is not collapsible: averaging a logistic model over $U$ does not give a logistic model in $E[U\mid A,Z]$.
+
+## Stage 17
+
+### Causal Machine Learning / Ahrens et al 2025 - Introduction to Double Debiased Machine Learning
+
+- [[Ahrens et al 2025 - Constructing Orthogonal Scores via Riesz Representers]] — Appendix B gives a recipe for turning any identifying moment $m$ whose nuisances are conditional expectations $\gamma^{(h)}_0(B^{(h)})=\mathbb E[A^{(h)}\mid B^{(h)}]$ into an orthogonal score: add, for each nuisance, the term $\alpha^{(h)}(B^{(h)})\,(A^{(h)}-\gamma^{(h)}(B^{(h)}))$, where the **adjustment factor** $\alpha^{(h)}_0(B)=\mathbb E[m_h\mid B]$ is the conditional expectation of the moment's derivative with respect to that nuisance.
+- [[Ahrens et al 2025 - Hospital Admission and Split Variability]] — Section 5 uses DML to estimate Callaway-Sant'Anna group-time ATTs of a first hospital admission on out-of-pocket medical spending, using 656 households from waves 7-11 of the Health and Retirement Study (the Dobkin et al. 2018 setting, sample as in Sun & Abraham 2021).
+- [[Ahrens et al 2025 - Many-Instrument and ATE Simulations]] — Two Monte Carlo designs isolate the two biases.
+
+### Causal Machine Learning / Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves
+
+- [[Doss VandenBerg 2026 - Simulations and Nurse Staffing Application]] — In simulations with four confounders, a truncated-normal continuous treatment on $[0,5]$ and three monotone or convex target curves ($n=1000,2000$; $10^4$ replications), nominal 95% causal bands covered the true curve 99% to 99.7% of the time, more conservatively when the estimators are biased (curves with kinks), and were visibly narrower where the curve is flat (monotone) or linear (convex).
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - Repeated Cross-Sections and Staggered Adoption]] — **Repeated cross-sections.**
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - Benchmarking Against Covariates and Pre-Trends]] — Absolute statements about $U$ are hard; relative ones are easier.
+
+### Identification Strategies / Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls
+
+- [[Chernozhukov Wuthrich Zhu 2017 - Rhode Island Application and Simulations]] — Re-analysing Cunningham and Shah (2018), the paper tests whether Rhode Island's 2003 decriminalization of indoor prostitution changed log female gonorrhea incidence, using DiD, synthetic control and constrained Lasso with the 49 other states and DC as controls ($T_0=19$, $T_*=6$).
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - Completeness Inheritance and Failure of PCA]] — Learning cannot create completeness, but it can keep it.
+- [[Hong Gao Liu 2026 - Exclusion Inheritance, Bridges and X-Conditioning]] — Three results about how learned proxies must be built and used.
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Link Combinations, Inference and Software]] — Appendix A.1 collects the two-stage recipe for every pairing of outcome type (continuous, count, binary, polytomous) with proxy type, in a single table.
+
+## Stage 18
+
+### Causal Machine Learning / Ahrens et al 2025 - Introduction to Double Debiased Machine Learning
+
+- [[Ahrens et al 2025 - Implementation Guidance and Caveats]] — Section 7 turns the tutorial's examples into recommendations.
+
+### Difference-in-Differences / Sun Xie Zhang 2025 - DiD Meets Synthetic Control
+
+- [[Sun Xie Zhang 2025 - Alaska Minimum Wage and Simulations]] — Applied to Alaska's 2003 minimum wage rise, with CPS households treated as repeated cross-sections and four donor states, DiD-SC finds no statistically significant immediate effect on family income in any of nine education-by-children subgroups, in line with doubly robust DiD, distributional synthetic control and Gunsilius (2023).
+
+### Difference-in-Differences / Wang et al 2026 - OVB in DiD
+
+- [[Wang et al 2026 - Minimum Wage Sensitivity Application]] — Revisiting Callaway and Sant'Anna's (2021) minimum-wage example, the paper estimates the 2007 effect of state minimum-wage rises on county teen employment.
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - Synthetic Benchmarks and Ablations]] — Synthetic survival data replace the tabular proxies of the NC-CSF design with two records: a token sequence (notes) and a waveform (ECG).
+
+### Identification Strategies / Proximal Causal Inference / Liu et al 2024 - Regression-Based Proximal Causal Inference
+
+- [[Liu et al 2024 - Simulation and RHC Application]] — A simulation with binary $Y$ and $W$ generated exactly from the logistic proximal models shows the two-stage logistic estimator is close to unbiased from $N=250$ and has near-nominal bootstrap coverage from $N=500$, while a naive regression that ignores $U$ is biased by roughly $-0.55$ to $-0.7$ on the log odds ratio scale.
+
+## Stage 19
+
+### Identification Strategies / Proximal Causal Inference / Hong Gao Liu 2026 - Contrastive Proxy Forests
+
+- [[Hong Gao Liu 2026 - MIMIC-IV and NHANES Trial Benchmarks]] — The authors test CPF on observational questions whose answers are known from randomized trials.
 
 ## Cycles
 

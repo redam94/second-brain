@@ -26,6 +26,8 @@ used_by:
   - "[[Strobl 2007 - RF Importance Measures and the cforest Alternative]]"
   - "[[Strobl et al 2007 - Bias in RF Variable Importance - Overview]]"
   - "[[Strobl et al 2008 - Conditional Variable Importance - Overview]]"
+  - "[[Abadie Zhao 2021 - Blank-Period Permutation Test and Conformal Intervals]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Model and Permutation Test]]"
 aliases:
   - Permutation Test
   - Exact Inference

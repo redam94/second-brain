@@ -25,6 +25,7 @@ used_by:
   - "[[Do-Calculus in Summary Causal DAGs]]"
   - "[[Zeng 2025 - Overview]]"
   - "[[Propensity Score Matching - Balancing Theorem and Failure Modes]]"
+  - "[[Doss VandenBerg 2026 - Shape-Constrained Bands for Treatment Curves - Overview]]"
 aliases:
   - IPW estimator
   - doubly robust estimator

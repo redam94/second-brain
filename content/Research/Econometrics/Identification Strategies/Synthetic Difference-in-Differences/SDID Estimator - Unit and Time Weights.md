@@ -23,6 +23,7 @@ used_by:
   - "[[SDID Inference - Bootstrap, Jackknife and Placebo]]"
   - "[[SDID for Geo Experiments and Marketing Panels]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
+  - "[[Sun Xie Zhang 2025 - Doubly Robust DiD-SC Moment]]"
 aliases:
   - SDID weights
   - SDID unit weights

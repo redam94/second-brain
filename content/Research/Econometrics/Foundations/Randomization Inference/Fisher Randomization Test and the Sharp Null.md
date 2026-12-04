@@ -18,6 +18,8 @@ used_by:
   - "[[Studentized Randomization Tests]]"
   - "[[Permutation Tests and Exact Inference]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Counterfactual Model and Permutation Test]]"
+  - "[[Chen et al 2023 - Supergeo Size, Robustness and Inference]]"
 aliases:
   - FRT
   - Fisher Randomization Test

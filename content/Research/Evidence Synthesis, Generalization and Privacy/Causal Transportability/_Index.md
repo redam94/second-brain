@@ -5,8 +5,8 @@ tags:
   - source/ingested
   - topic/causal-transportability
 parent: "[[../_Index|Evidence Synthesis, Generalization and Privacy]]"
-date_updated: 2026-11-08
-concept_count: 36
+date_updated: 2026-12-04
+concept_count: 55
 ---
 
 # Causal Transportability
@@ -19,6 +19,9 @@ concept_count: 36
 > - Need trial-to-target estimators with a simulation and an application? → [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Dahabreh 2020 - Extending Inferences from Trial to Target Population/_Index|Dahabreh et al. 2020]]
 > - Need evidence that early test sites overstate effects (Opower, 111 sites)? → [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Allcott 2015 - Site Selection Bias in Program Evaluation/_Index|Allcott 2015]]
 > - Transporting a geo test or lift study to new markets? → [[Pearl 2014 - Marketing Application Transporting Geo and Lift Results]], [[Degtiar 2023 - Marketing Application Transporting Experiment Results]], [[Allcott 2015 - Conclusions, Remedies and Marketing Implications]]
+> - Need to correct a confounded observational estimate using an experiment that measures a secondary outcome? → [[Athey Chetty Imbens 2020 - Experimental Selection Correction - Overview]]
+> - Need to decide by cross-validation how far to pull an observational model toward an experimental estimate? → [[Yang et al 2025 - Cross-Validated Causal Inference - Overview]]
+> - Need a map of data-integration designs (generalizing trials, external controls, data combination, two-sample IV, distributed data)? → [[Shi Pan Miao 2021 - Data Integration in Causal Inference - Overview]]
 ^routing-summary
 
 ## Sub-topics
@@ -28,6 +31,9 @@ concept_count: 36
 - [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Degtiar Rose 2023 - Generalizability and Transportability Review/_Index|Degtiar & Rose 2023 - Review]] (10 notes) — COVERS: populations, estimands and the decomposition of external-validity bias; identifying assumptions; assessing study–target dissimilarity; weighting and matching; outcome regression; doubly robust methods; heterogeneity tests; comparison tables; marketing application.
 - [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Dahabreh 2020 - Extending Inferences from Trial to Target Population/_Index|Dahabreh et al. 2020 - Trial to Target]] (7 notes) — COVERS: the participation process, designs and estimands; identifiability conditions; outcome-model, inverse-odds-weighting and doubly robust estimators; a 36-scenario simulation; the CASS application; diagnostics.
 - [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Allcott 2015 - Site Selection Bias in Program Evaluation/_Index|Allcott 2015 - Site Selection Bias]] (7 notes) — COVERS: a model of external validity; the Opower program and data; microdata extrapolation overpredicting by 0.40–0.64 pp; metadata analysis of selection mechanisms; microfinance and clinical-trial evidence; remedies and marketing implications.
+- [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Athey Chetty Imbens 2020 - Experimental Selection Correction/_Index|Athey Chetty Imbens 2020 - Experimental Selection Correction]] (6 notes) — COVERS: Athey, Chetty & Imbens (arXiv 2020, revised 2025): the Experimental Selection Correction estimator for a primary outcome seen only in confounded observational data, using an experiment that shares a secondary outcome.
+- [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Yang et al 2025 - Cross-Validated Causal Inference/_Index|Yang et al 2025 - Cross-Validated Causal Inference]] (6 notes) — COVERS: Yang, Lin, Athey, Jordan & Imbens (arXiv 2025, revised 2026): a weighted empirical-risk estimator that pulls a full outcome model's treatment coefficient toward the experimental estimate, with the weight chosen by cross-validation.
+- [[Research/Evidence Synthesis, Generalization and Privacy/Causal Transportability/Shi Pan Miao 2021 - Data Integration in Causal Inference/_Index|Shi Pan Miao 2021 - Data Integration in Causal Inference]] (7 notes) — COVERS: Shi, Pan & Miao (arXiv 2021): a review of data integration for causal inference: exchangeability assumptions, generalizability and transportability estimators, bias correction with external controls, combining incomplete data, two-sample IV and Mendelian randomization, and distributed, Bayesian and causal-discovery settings.
 
 ## Cross-Cutting Concepts
 

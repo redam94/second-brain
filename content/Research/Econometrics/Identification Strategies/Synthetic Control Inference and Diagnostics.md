@@ -22,6 +22,8 @@ used_by:
   - "[[Q - A Unified View of Sensitivity to Assumption Violations]]"
   - "[[Q - Comparing Geo-Test Estimators from TBR to Synthetic DiD]]"
   - "[[Q - Exchangeability and What Replaces It When It Fails]]"
+  - "[[Abadie Zhao 2021 - Blank-Period Permutation Test and Conformal Intervals]]"
+  - "[[Chernozhukov Wuthrich Zhu 2017 - Conformal Inference for Synthetic Controls - Overview]]"
 aliases:
   - "synthetic control permutation test"
   - "RMSPE ratio"

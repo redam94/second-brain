@@ -16,6 +16,7 @@ depends_on:
 used_by:
   - "[[Propensity Score Matching - Overview]]"
   - "[[Gordon et al 2019 - Propensity Estimation, Bootstrap Inference and Balance Diagnostics]]"
+  - "[[Baker et al 2025 - Covariates and Conditional Parallel Trends]]"
 aliases:
   - Balance Diagnostics
   - Standardized Mean Difference
